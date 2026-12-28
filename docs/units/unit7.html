@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الوحدة 7: التعلّم الآلي والذكاء الاصطناعي — البرمجة والذكاء الاصطناعي</title>
+<meta name="description" content="شرح دروس الوحدة 7 (التعلّم الآلي والذكاء الاصطناعي) في مادة البرمجة والذكاء الاصطناعي للصف الثاني الثانوي: 3 دروس مع المصطلحات وحل أسئلة الكتاب والشرح الإضافي وروابط النماذج الامتحانية.">
+<meta name="theme-color" content="#7A4E28">
+<meta name="author" content="المهندس محمد محمود شاهين">
+<meta property="og:title" content="الوحدة 7: التعلّم الآلي والذكاء الاصطناعي — البرمجة والذكاء الاصطناعي">
+<meta property="og:description" content="شرح دروس الوحدة 7 (التعلّم الآلي والذكاء الاصطناعي) في مادة البرمجة والذكاء الاصطناعي للصف الثاني الثانوي: 3 دروس مع المصطلحات وحل أسئلة الكتاب والشرح الإضافي وروابط النماذج الامتحانية.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
+<link rel="preload" href="../assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/content.css">
+</head>
+<body>
+<div class="read-bar" aria-hidden="true"><i></i></div>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="../index.html" aria-label="منهج البرمجة والذكاء الاصطناعي — الرئيسية"><span class="brand-mark"><img src="../assets/img/logo.svg" alt="" width="36" height="36"></span><span class="brand-text"><b>البرمجة والذكاء الاصطناعي</b><span>مع المهندس محمد محمود شاهين — تانية بكالوريا</span></span></a>
+<button class="hc-toggle" id="hcToggle" type="button" aria-label="تبديل التباين العالي" aria-pressed="false" title="تشغيل التباين العالي">تباين</button>
+<button class="nav-toggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-controls="siteNav" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="site-nav" id="siteNav" aria-label="التنقل الرئيسي">
+<ul class="nav-list">
+<li><a href="../index.html">الرئيسية</a></li>
+<li><a href="../lessons.html">الدروس</a></li>
+<li class="nav-drop"><button type="button" aria-haspopup="true">الوحدات <span aria-hidden="true">▾</span></button><div class="drop-menu"><a href="../units/unit1.html"><span class="u-no">1</span><span>الوحدة 1 — تكنولوجيا المعلومات والمجتمع</span></a><a href="../units/unit2.html"><span class="u-no">2</span><span>الوحدة 2 — الأمن السيبراني</span></a><a href="../units/unit3.html"><span class="u-no">3</span><span>الوحدة 3 — تطبيقات الويب</span></a><a href="../units/unit4.html"><span class="u-no">4</span><span>الوحدة 4 — تصميم الويب والوسائط</span></a><a href="../units/unit5.html"><span class="u-no">5</span><span>الوحدة 5 — جمع البيانات وتنقيتها</span></a><a href="../units/unit6.html"><span class="u-no">6</span><span>الوحدة 6 — التحليل والتواصل</span></a><a href="../units/unit7.html" aria-current="page"><span class="u-no">7</span><span>الوحدة 7 — التعلّم الآلي والذكاء الاصطناعي</span></a><a href="../lessons.html"><span class="u-no">✓</span><span>كل الدروس الـ23</span></a></div></li>
+<li><a href="../lab.html">المعمل</a></li>
+<li><a href="../quiz.html">التقييم</a></li>
+<li><a href="../glossary.html">المصطلحات</a></li>
+<li><a href="../cards.html">البطاقات</a></li>
+<li><a href="../exams.html">النماذج</a></li>
+<li><a href="../about.html">عن المهندس</a></li>
+<li class="nav-drop"><button type="button" aria-haspopup="true">المزيد <span aria-hidden="true">▾</span></button><div class="drop-menu"><a href="../interactive.html"><span class="u-no">▣</span><span>العرض التفاعلي والطباعة</span></a><a href="../sitemap.html"><span class="u-no">▤</span><span>خريطة الموقع</span></a></div></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" class="memo">
+<section class="page-hero">
+<div class="container">
+<nav class="crumbs" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a><span>/</span><a href="../lessons.html">الدروس</a><span>/</span><span>الوحدة 7</span></nav>
+<div class="phero-row"><span class="phero-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="7" r="2"/><circle cx="6" cy="17" r="2"/><circle cx="12" cy="12" r="2.4"/><circle cx="18" cy="7" r="2"/><circle cx="18" cy="17" r="2"/><path d="M8 8.2 10 10.6M8 15.8l2-2.6M14 10.6l2.2-2.4M14 13.4l2.2 2.4"/></svg></span><div>
+<h1>الوحدة 7: التعلّم الآلي والذكاء الاصطناعي</h1>
+<p>الفصل السابع — الترم الثاني — الجزء الثاني · كتاب الوزارة: صفحات 51–76</p>
+<div class="chips"><span class="chip">3 دروس</span><span class="chip">37 مصطلحًا</span><span class="chip">4 نماذج (A–D) — 50 درجة</span><span class="chip">10 نماذج شاملة للترمين</span></div>
+</div></div>
+</div>
+</section>
+<section class="page-body">
+<div class="container"><div class="layout"><aside class="side"><div class="side-box"><div class="side-progress" id="sideProgress"><div class="sp-bar"><i></i></div><span class="sp-text">أنجزتَ <b>0</b> من 3 دروس</span></div><h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg> دروس الوحدة</h2><ul class="toc"><li><a href="#lesson-7-1"><span class="t-code">7-1</span><span>أساسيات التعلّم الآلي<span class="t-sub">صفحات 51–59 · 14 مصطلحًا</span></span></a></li><li><a href="#lesson-7-2"><span class="t-code">7-2</span><span>الشبكات العصبية والتعلّم العميق<span class="t-sub">صفحات 60–67 · 12 مصطلحًا</span></span></a></li><li><a href="#lesson-7-3"><span class="t-code">7-3</span><span>نماذج اللغة الكبيرة والذكاء التوليدي<span class="t-sub">صفحات 68–75 · 11 مصطلحًا</span></span></a></li></ul><div class="side-links"><a href="../quiz.html?unit=7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M9.6 11a2.4 2.4 0 1 1 3.6 2.1c-.8.5-1.2 1-1.2 1.8"/><circle cx="12" cy="17.4" r=".7" fill="currentColor" stroke="none"/></svg> تقييم تفاعلي للوحدة <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../lab.html#lab-ml"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.5L4.8 18a2.5 2.5 0 0 0 2.2 3.5h10a2.5 2.5 0 0 0 2.2-3.5L14 9.5V3"/><path d="M8.2 15h7.6"/></svg> المعمل الافتراضي <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../exams/units/unit7_student.html">كراسة الطالب <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../exams/units/unit7_teacher.html">دليل المعلم والمفاتيح <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../glossary.html#unit-7">مصطلحات الوحدة (37) <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../cards.html#unit-select">بطاقات مراجعة الوحدة <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../interactive.html#unit7">الوحدة في العرض التفاعلي <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></div></aside><div class="content"><section class="lesson" id="lesson-7-1" data-lesson="7-1"><header class="lesson-head"><span class="l-code">7-1</span><h2>أساسيات التعلّم الآلي</h2><button type="button" class="mark-btn" data-lesson="7-1" aria-pressed="false"><span class="mb-txt">علّمتُه كمذاكَر</span></button><p class="lesson-q">أنواع التعلّم الآلي التلاتة، التصنيف والتجميع والتعلّم المعزّز، والسمات وحدود التعلّم الآلي.</p><span class="l-meta">كتاب الوزارة: صفحات 51–59 · الفصل السابع</span><a class="l-src" href="https://elbakalorya.com/dars-bermaga-7-1/" target="_blank" rel="noopener">المصدر الأصلي ↗</a><div class="lesson-actions"><a class="pill-link gold" href="../quiz.html?lesson=7-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M9.6 11a2.4 2.4 0 1 1 3.6 2.1c-.8.5-1.2 1-1.2 1.8"/><circle cx="12" cy="17.4" r=".7" fill="currentColor" stroke="none"/></svg> اختبر نفسك في الدرس</a><a class="pill-link" href="../exams.html#unit-7">نماذج الوحدة 7</a><a class="pill-link" href="../interactive.html#unit7">العرض التفاعلي</a><a class="pill-link" href="../cards.html">بطاقات المراجعة</a><a class="pill-link" href="../glossary.html#lesson-7-1">مصطلحات الدرس</a><a class="pill-link" href="../lab.html#lab-ml"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.5L4.8 18a2.5 2.5 0 0 0 2.2 3.5h10a2.5 2.5 0 0 0 2.2-3.5L14 9.5V3"/><path d="M8.2 15h7.6"/></svg> المعمل الافتراضي</a></div></header><div class="lesson-body"><p>إزاي تعلّم كمبيوتر يفرّق بين قطة وكلب وأنت أصلًا <strong>ماتقدرش تكتب القاعدة</strong>؟</p>
+<p>الإجابة: <strong>ماتكتبش القاعدة</strong> — ورّيه آلاف الأمثلة وسيبه يطلّع القاعدة بنفسه. ده هو <strong>التعلّم الآلي</strong>، المحرّك ورا معظم الذكاء الاصطناعي النهارده.</p>
+<p>ده أول درس في الفصل السابع — <strong>الفصل الأخير في الكتاب</strong> — من <a href="../index.html#curriculum">منهج البرمجة والذكاء الاصطناعي</a>. وهنا المنهج بيرجع لـ<a href="unit1.html#lesson-1-2">الدرس 1-2</a>، بس المرة دي <strong>بالآلية مش بالتعريف</strong>.</p>
+<h2>أهداف الدرس</h2>
+<ul>
+<li>تشرح فكرة التعلّم الآلي وتميّز بين التعلّم الخاضع للإشراف وغير الخاضع للإشراف والمعزّز.</li>
+<li>توصف التصنيف والتجميع والتعلّم المعزّز بأمثلة، وتشرح الحدود الناتجة عن تحيّز البيانات ومشكلة الصندوق الأسود.</li>
+</ul>
+<h2>أولًا: فكرة التعلّم الآلي</h2>
+<p><strong>التعلّم الآلي</strong> تقنية بتتعلم الأنماط والانتظامات من كميات كبيرة من البيانات، عشان تاخد أحكام وتنبؤات على <strong>بيانات جديدة</strong>. وهو الأسلوب الأكثر شيوعًا في تشغيل الذكاء الاصطناعي.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الأسلوب</th>
+<th>البشر بيدّوا إيه</th>
+<th>الكمبيوتر بيعمل إيه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>البرمجة التقليدية</strong></td>
+<td>قواعد الحكم (الإجراءات) وبيانات الإدخال</td>
+<td>بينتج الإجابات باتباع القواعد</td>
+</tr>
+<tr>
+<td><strong>التعلّم الآلي</strong></td>
+<td>كميات كبيرة من البيانات — مع إجابات صحيحة لو متاحة</td>
+<td><strong>بيلاقي قواعد الحكم من البيانات بنفسه</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>والتعلّم الآلي بيتستخدم في المشاكل اللي <strong>صعب على البشر يعبّروا عن قواعدها بالكلام</strong> — زي الحكم إذا كانت الصورة كلب ولا قطة، أو تمييز الرسائل المزعجة، أو تحويل الصوت لنص.</p>
+<h2>ثانيًا: أنواع التعلّم التلاتة</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>النوع</th>
+<th>English</th>
+<th>البيانات</th>
+<th>الهدف</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>خاضع للإشراف</strong></td>
+<td dir="ltr" style="text-align:left">Supervised</td>
+<td>معاها <strong>إجابات صحيحة</strong> (labels)</td>
+<td>يتنبأ بالفئة أو القيمة لبيانات جديدة</td>
+</tr>
+<tr>
+<td><strong>غير خاضع للإشراف</strong></td>
+<td dir="ltr" style="text-align:left">Unsupervised</td>
+<td><strong>من غير إجابات</strong></td>
+<td>يكتشف مجموعات أو أنماط مخفية</td>
+</tr>
+<tr>
+<td><strong>معزّز</strong></td>
+<td dir="ltr" style="text-align:left">Reinforcement</td>
+<td>مكافآت نتيجة أفعال</td>
+<td>يتعلّم يختار أفعال أحسن</td>
+</tr>
+</tbody>
+</table></div>
+<h2>ثالثًا: التصنيف</h2>
+<p>مثال ممثّل للتعلّم الخاضع للإشراف. بتتدّي كميات كبيرة من البيانات <strong>معاها إجابات صحيحة</strong> للتعلّم، وبعد ما التدريب يخلص النموذج يقدر يتنبأ بالفئة اللي بيانات جديدة تنتمي ليها.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المرحلة</th>
+<th>بيحصل فيها إيه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>التدريب</strong></td>
+<td>إيجاد قواعد التصنيف من أزواج (بيانات الإدخال + الإجابة الصحيحة)</td>
+</tr>
+<tr>
+<td><strong>التنبؤ</strong></td>
+<td>استخدام القواعد المتعلَّمة لتحديد فئة البيانات الجديدة</td>
+</tr>
+</tbody>
+</table></div>
+<p>و<strong>السمة (Feature)</strong> هي المعلومة في بيانات التدريب اللي بتصلح كدليل مفيد للتنبؤ. في تصنيف الرسائل المزعجة مثلًا: أنواع الكلمات في الرسالة، وعنوان المرسِل، وطول المتن.</p>
+<div class="notice"><strong>اختيار السمات بيأثر بشكل كبير على دقة التصنيف.</strong> واختيار سمات تناسب الغرض هو المهم لبناء نموذج تصنيف كويس.</div>
+<h2>رابعًا: التجميع</h2>
+<p><strong>التجميع (Clustering)</strong> أسلوب بيجمّع المتشابهات في مجموعات (<strong>عناقيد</strong>) جوّه البيانات. وهو مثال ممثّل للتعلّم غير الخاضع للإشراف.</p>
+<p><strong>أمثلة:</strong> تجميع مستخدمي متجر إلكتروني حسب تشابه ميولهم الشرائية · تجميع مستخدمي خدمة موسيقى بأنماط استماع متشابهة للترشيح · تجميع الأخبار المتشابهة تلقائيًا.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الأسلوب</th>
+<th>الإجابات الصحيحة</th>
+<th>الغرض</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>التصنيف</strong></td>
+<td>بتتدّي مقدمًا</td>
+<td>التنبؤ بالفئة اللي البيانات الجديدة تنتمي ليها</td>
+</tr>
+<tr>
+<td><strong>التجميع</strong></td>
+<td><strong>مابتتدّيش</strong></td>
+<td>إيجاد المجموعات الطبيعية جوّه البيانات</td>
+</tr>
+</tbody>
+</table></div><figcaption>الفرق بينهم في كلمة واحدة: <strong>هل الإجابات اتدّت ولا لأ.</strong></figcaption>
+<p>وفي التجميع، <strong>الكمبيوتر نفسه بيلاقي «إيه اللي متشابه»</strong>. حتى لو أسماء المجموعات أو عددها مش معروفين مقدمًا، التجميع بيتم تلقائيًا بناءً على سمات البيانات. والبشر بيفسّروا نتائج التجميع ويستخدموها في التسويق وتطوير المنتجات.</p>
+<h2>خامسًا: التعلّم المعزّز</h2>
+<p><strong>التعلّم المعزّز</strong> أسلوب بتتختار فيه الأفعال في موقف معيّن، وبيتعلّم إزاي يختار أفعال أحسن <strong>بناءً على المكافأة</strong> اللي بيحصل عليها كنتيجة.</p>
+<p><strong>أمثلة:</strong> تعلّم الحصول على نقاط عالية في لعبة بالتجربة والخطأ · روبوت بيتعلّم يمشي من غير ما يقع بتجريب الحركات · سيارة ذاتية القيادة بتتعلّم عمليات قيادة آمنة.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>العنصر</th>
+<th>English</th>
+<th>الوصف</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>الحالة</strong></td>
+<td dir="ltr" style="text-align:left">State</td>
+<td>الموقف اللي الوكيل (الطرف المتعلّم) موجود فيه</td>
+</tr>
+<tr>
+<td><strong>الفعل</strong></td>
+<td dir="ltr" style="text-align:left">Action</td>
+<td>الاختيارات اللي ممكن تتاخد في الموقف ده</td>
+</tr>
+<tr>
+<td><strong>المكافأة</strong></td>
+<td dir="ltr" style="text-align:left">Reward</td>
+<td>التقييم اللي بيتدّي نتيجة الفعل — قيمة رقمية</td>
+</tr>
+</tbody>
+</table></div><figcaption>التعلّم بيتم <strong>بتكرار تجريب تركيبات الأفعال والنتائج</strong>.</figcaption>
+<h2>سادسًا: حدود التعلّم الآلي</h2>
+<div class="notice"><strong>التعلّم الآلي مش عصا سحرية.</strong> وعشان جودة بيانات التدريب وانحيازها بيأثروا على النتائج، فالبيانات المنحازة بتوصّل <strong>لأحكام منحازة</strong>. وفي كمان <strong>مشكلة الصندوق الأسود</strong>، اللي أساس أحكام النموذج بيبقى فيها صعب على البشر إنهم يشوفوه.</p>
+<p>وعشان الحدود دي، المهم إنك تستخدمه <strong>كأداة بتدعم الحكم البشري — مش كبديل عنه</strong>.</div>
+<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المصطلح</th>
+<th>English</th>
+<th>المعنى</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>التعلّم الآلي</strong></td>
+<td dir="ltr" style="text-align:left">Machine learning</td>
+<td>تقنية بتتعلم الأنماط والانتظامات من كميات كبيرة من البيانات، عشان تاخد أحكام وتنبؤات على بيانات جديدة.</td>
+</tr>
+<tr>
+<td><strong>التعلّم الخاضع للإشراف</strong></td>
+<td dir="ltr" style="text-align:left">Supervised learning</td>
+<td>التعلّم من أمثلة <strong>معاها إجابات صحيحة</strong>.</td>
+</tr>
+<tr>
+<td><strong>التعلّم غير الخاضع للإشراف</strong></td>
+<td dir="ltr" style="text-align:left">Unsupervised learning</td>
+<td>اكتشاف مجموعات مخفية في البيانات <strong>من غير إجابات</strong>.</td>
+</tr>
+<tr>
+<td><strong>التعلّم المعزّز</strong></td>
+<td dir="ltr" style="text-align:left">Reinforcement learning</td>
+<td>تعلّم الأفعال من <strong>المكافآت</strong>.</td>
+</tr>
+<tr>
+<td><strong>التصنيف</strong></td>
+<td dir="ltr" style="text-align:left">Classification</td>
+<td>مثال ممثّل للتعلّم الخاضع للإشراف — بيتنبأ بالفئة اللي البيانات الجديدة تنتمي ليها.</td>
+</tr>
+<tr>
+<td><strong>السمة</strong></td>
+<td dir="ltr" style="text-align:left">Feature</td>
+<td>معلومة في بيانات التدريب بتصلح كدليل مفيد للتنبؤ.</td>
+</tr>
+<tr>
+<td><strong>التجميع</strong></td>
+<td dir="ltr" style="text-align:left">Clustering</td>
+<td>مثال ممثّل للتعلّم غير الخاضع للإشراف — بيجمّع المتشابهات في مجموعات (عناقيد).</td>
+</tr>
+<tr>
+<td><strong>الحالة</strong></td>
+<td dir="ltr" style="text-align:left">State</td>
+<td>الموقف اللي الوكيل (الطرف المتعلّم) موجود فيه.</td>
+</tr>
+<tr>
+<td><strong>الفعل</strong></td>
+<td dir="ltr" style="text-align:left">Action</td>
+<td>الاختيارات المتاحة في الموقف ده.</td>
+</tr>
+<tr>
+<td><strong>المكافأة</strong></td>
+<td dir="ltr" style="text-align:left">Reward</td>
+<td>التقييم اللي بيتدّي نتيجة الفعل — قيمة رقمية بتقيس الفعل كان كويس قد إيه.</td>
+</tr>
+<tr>
+<td><strong>التحيّز</strong></td>
+<td dir="ltr" style="text-align:left">Bias</td>
+<td>بيانات منحازة بتوصّل لأحكام منحازة.</td>
+</tr>
+<tr>
+<td><strong>مشكلة الصندوق الأسود</strong></td>
+<td dir="ltr" style="text-align:left">Black-box problem</td>
+<td>أساس الحكم بيبقى صعب على البشر إنهم يشوفوه.</td>
+</tr>
+</tbody>
+</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>
+<h2>حل أسئلة الكتاب</h2>
+<h3>1) إيه الفرق الجوهري بين البرمجة التقليدية والتعلّم الآلي؟</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الأسلوب</th>
+<th>البشر بيدّوا إيه</th>
+<th>الكمبيوتر بيعمل إيه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>البرمجة التقليدية</td>
+<td>قواعد الحكم (الإجراءات) + بيانات الإدخال</td>
+<td>بينتج الإجابات باتباع القواعد</td>
+</tr>
+<tr>
+<td>التعلّم الآلي</td>
+<td>كميات كبيرة من البيانات (مع إجابات صحيحة لو متاحة)</td>
+<td><strong>بيلاقي قواعد الحكم من البيانات بنفسه</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p class="note">الفكرة في جملة: <strong>في التقليدية إحنا بندّي القواعد، وفي التعلّم الآلي إحنا بندّي الأمثلة والكمبيوتر بيطلّع القواعد.</strong></p>
+<h3>2) كلمة واحدة بتفرّق بين التصنيف والتجميع — إيه هي؟</h3>
+<p><strong>الإجابات (labels).</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الأسلوب</th>
+<th>الإجابات الصحيحة</th>
+<th>الغرض</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>التصنيف</strong></td>
+<td>بتتدّي مقدمًا</td>
+<td>التنبؤ بالفئة اللي البيانات الجديدة تنتمي ليها</td>
+</tr>
+<tr>
+<td><strong>التجميع</strong></td>
+<td><strong>مابتتدّيش</strong></td>
+<td>اكتشاف المجموعات الطبيعية جوّه البيانات</td>
+</tr>
+</tbody>
+</table></div>
+<h3>3) إيه اسم المعلومة في بيانات التدريب اللي بتصلح كدليل مفيد للتنبؤ؟</h3>
+<p><strong>السمة (Feature)</strong>.</p>
+<p><strong>مثال:</strong> في تصنيف الرسائل المزعجة، السمات هي أنواع الكلمات اللي في الرسالة، وعنوان المرسِل، وطول المتن.</p>
+<p class="note">واختيار السمات <strong>بيأثر بشكل كبير على دقة التصنيف</strong> — فاختيار سمات تناسب الغرض مهم لبناء نموذج كويس.</p>
+<h3>4) التعلّم من المكافآت بالتجربة والخطأ — ده أنهي نوع من التلاتة؟</h3>
+<p><strong>التعلّم المعزّز (Reinforcement learning)</strong>.</p>
+<h3>5) اذكر عناصر التعلّم المعزّز.</h3>
+<ul>
+<li><strong>الحالة (State)</strong> — الموقف اللي الوكيل موجود فيه.</li>
+<li><strong>الفعل (Action)</strong> — الاختيارات المتاحة في الموقف ده.</li>
+<li><strong>المكافأة (Reward)</strong> — التقييم الرقمي اللي بيتدّي نتيجة الفعل.</li>
+</ul>
+<h3>6) اذكر مثالين على مشاكل التعلّم الآلي بيتفوّق فيها على البرمجة التقليدية.</h3>
+<p>أي اتنين من دول: <strong>الحكم إذا كانت الصورة فيها كلب ولا قطة</strong> · <strong>تمييز الرسائل المزعجة</strong> · <strong>تحويل الصوت لنص</strong>.</p>
+<p>والسبب المشترك: <strong>القواعد أعقد من إن البشر يكتبوها بالكامل</strong>، فأسلوب إن الكمبيوتر يتعلّم من الأمثلة بيبقى فعّال.</p>
+<h3>7) إيه حدود التعلّم الآلي؟</h3>
+<p>حاجتين بيذكرهم الكتاب:</p>
+<ol>
+<li><strong>التحيّز</strong> — جودة بيانات التدريب وانحيازها بيأثروا على النتائج، فبيانات منحازة بتوصّل لأحكام منحازة.</li>
+<li><strong>مشكلة الصندوق الأسود</strong> — أساس أحكام النموذج بيبقى صعب على البشر إنهم يشوفوه.</li>
+</ol>
+<p><strong>والخلاصة اللي الكتاب بيقولها صراحةً:</strong> استخدم التعلّم الآلي كأداة <strong>بتدعم الحكم البشري</strong> — مش كبديل عنه.</p>
+<p class="note">دي نفس النتيجة اللي وصل لها <a href="unit1.html#lesson-1-3">الدرس 1-3</a> و<a href="unit1.html#lesson-1-4">الدرس 1-4</a> في الفصل الأول — الكتاب بيقفل الدايرة.</p>
+<h2>الدرس ده بيقفل دايرة بدأت من أول الكتاب</h2>
+<p>في <a href="unit1.html#lesson-1-2">الدرس 1-2</a> عرفت إن <strong>الذكاء الاصطناعي &gt; التعلّم الآلي &gt; التعلّم العميق &gt; التوليدي</strong> — دواير جوّه بعض.</p>
+<p>ودلوقتي بقيت عارف <strong>الدايرة التانية بتشتغل إزاي</strong>: بتتعلم القواعد من البيانات بدل ما حد يكتبها، وبتلاقي بتلات طرق حسب شكل البيانات المتاحة.</p>
+<p>و<a href="unit7.html#lesson-7-2">الدرس اللي بعده</a> بيفتح <strong>الدايرة التالتة</strong>.</p>
+<h2>تحميل الكتاب</h2>
+<ul>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-ar-eb-part2/">كتاب البرمجة والذكاء الاصطناعي — الجزء الثاني (عربي)</a> — الدرس من صفحة 50</li>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-en-eb-part2/">Programming &amp; AI — Part 2 (English)</a> — الدرس من صفحة 57</li>
+</ul>
+<h2>باقي الدروس</h2>
+<p><a href="unit6.html#lesson-6-3">→ الدرس السابق 6-3</a> &nbsp;·&nbsp; <a href="../index.html#curriculum">كل دروس المنهج</a> &nbsp;·&nbsp; <a href="unit7.html#lesson-7-2">الدرس التالي 7-2 ←</a></p>
+<p class="ebc-subject-refs"><strong>مراجع البرمجة:</strong> <a href="../glossary.html"><strong>قاموس مصطلحات البرمجة</strong></a> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <a href="https://elbakalorya.com/tawzee3-manhag-bermaga/"><strong>توزيع المنهج</strong></a> — خطة أسبوعية بصفحات الكتاب</p>
+<h2>جرّب نفسك في الفصل السابع</h2>
+<p><a href="https://elbakalorya.com/asila-ikhtiyar-bermaga-fasl-7/"><strong>20 سؤال اختيار من متعدد</strong> على الجزء ده</a> — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>
+<h2>المصدر</h2>
+<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من <a href="https://ellibrary.moe.gov.eg/EgyptianBaccalaureate/" rel="noopener" target="_blank">المكتبة الإلكترونية</a>. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في <a href="https://elbakalorya.com/tasheeh/">سياسة التصحيح</a>.</p></div><div class="term2-note">الشرح الإضافي المبسّط بالعربية والإنجليزية غير متاح لهذا الدرس حاليًا؛ الشرح الكامل أعلاه منسوخ من مصدر الشرح الأساسي، والمصطلحات متاحة في القاموس.</div><footer class="lesson-foot"><span class="src-note">شرح منسوخ من المصدر المحلي بتاريخ 2026-08-23</span><span><a class="pill-link" href="../glossary.html#lesson-7-1">مصطلحات الدرس (14)</a> <a class="pill-link gold" href="../exams.html#unit-7">نماذج الوحدة</a></span></footer></section><section class="lesson" id="lesson-7-2" data-lesson="7-2"><header class="lesson-head"><span class="l-code">7-2</span><h2>الشبكات العصبية والتعلّم العميق</h2><button type="button" class="mark-btn" data-lesson="7-2" aria-pressed="false"><span class="mb-txt">علّمتُه كمذاكَر</span></button><p class="lesson-q">بنية الشبكة العصبية، طبقات الإدخال والمخفية والإخراج، الأوزان والتدريب، وليه التعلّم العميق نقل الذكاء الاصطناعي.</p><span class="l-meta">كتاب الوزارة: صفحات 60–67 · الفصل السابع</span><a class="l-src" href="https://elbakalorya.com/dars-bermaga-7-2/" target="_blank" rel="noopener">المصدر الأصلي ↗</a><div class="lesson-actions"><a class="pill-link gold" href="../quiz.html?lesson=7-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M9.6 11a2.4 2.4 0 1 1 3.6 2.1c-.8.5-1.2 1-1.2 1.8"/><circle cx="12" cy="17.4" r=".7" fill="currentColor" stroke="none"/></svg> اختبر نفسك في الدرس</a><a class="pill-link" href="../exams.html#unit-7">نماذج الوحدة 7</a><a class="pill-link" href="../interactive.html#unit7">العرض التفاعلي</a><a class="pill-link" href="../cards.html">بطاقات المراجعة</a><a class="pill-link" href="../glossary.html#lesson-7-2">مصطلحات الدرس</a><a class="pill-link" href="../lab.html#lab-ml"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.5L4.8 18a2.5 2.5 0 0 0 2.2 3.5h10a2.5 2.5 0 0 0 2.2-3.5L14 9.5V3"/><path d="M8.2 15h7.6"/></svg> المعمل الافتراضي</a></div></header><div class="lesson-body"><p>إزاي الآلة تفرّق بين كلب وقطة، أو تحوّل كلام لنص؟</p>
+<p>الإجابة — <strong>مستوحاة بشكل عام من المخ</strong> — هي <strong>الشبكة العصبية</strong>: طبقات من وحدات بسيطة اسمها <strong>عقد (نيورونات)</strong>، كل واحدة بتمرّر إشارات للي بعدها.</p>
+<div class="notice">العقدة الواحدة بتعمل حاجة بسيطة جدًا: <strong>بتضرب مُدخلاتها في أوزان وتجمعهم</strong>. مفيش أي تعقيد لوحدها.<br />بس كدّس عدد كافي منها عبر طبقات كافية، وبضبط الأوزان دي على البيانات، الشبكة بتتعلّم تتعرّف على أنماط <strong>مفيش إنسان يقدر يكتب قواعدها</strong>.</div>
+<p>ده تاني درس في الفصل السابع من <a href="../index.html#curriculum">منهج البرمجة والذكاء الاصطناعي</a>، وبيفتح <strong>الدايرة التالتة</strong> اللي <a href="unit1.html#lesson-1-2">الدرس 1-2</a> سمّاها وبس.</p>
+<h2>أهداف الدرس</h2>
+<ul>
+<li>توصف بنية الشبكة العصبية وتشرح إزاي النيورون الواحد بيعالج مُدخلاته.</li>
+<li>تشرح إيه هو التعلّم العميق، وليه تكديس طبقات مخفية كتير جاب نقلة في أداء الذكاء الاصطناعي.</li>
+</ul>
+<h2>أولًا: بنية الشبكة العصبية</h2>
+<p>الشبكة العصبية ليها بنية بتتوصّل فيها <strong>عقد</strong> كتير — واللي بتتسمّى كمان <strong>نيورونات</strong>. والعقد بتترتّب في <strong>طبقات</strong>، وعقد الطبقات المتجاورة بتتوصّل ببعض.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>نوع الطبقة</th>
+<th>English</th>
+<th>الدور</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>طبقة الإدخال</strong></td>
+<td dir="ltr" style="text-align:left">Input layer</td>
+<td>بتستقبل البيانات من الخارج</td>
+</tr>
+<tr>
+<td><strong>الطبقة المخفية</strong> (الوسطى)</td>
+<td dir="ltr" style="text-align:left">Hidden layer</td>
+<td>بتعالج معلومات الإدخال و<strong>بتستخرج السمات</strong></td>
+</tr>
+<tr>
+<td><strong>طبقة الإخراج</strong></td>
+<td dir="ltr" style="text-align:left">Output layer</td>
+<td>بتخرج نتيجة المعالجة كإجابة</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>مثال الكتاب:</strong> في شبكة بتحكم إذا كان الحيوان في الصورة كلب ولا قطة — <strong>طبقة الإدخال</strong> بتستقبل معلومات بكسلات الصورة، و<strong>الطبقات المخفية</strong> بتستخرج سمات زي الشكل والنمط، و<strong>طبقة الإخراج</strong> بتطلّع الحكم: «كلب» أو «قطة».</p>
+<p>وعدد الطبقات المخفية وعدد العقد في كل طبقة <strong>بيتصمّموا حسب صعوبة المشكلة</strong> — كل ما المشكلة تعقّدت، كل ما احتاجت طبقات وعقد أكتر.</p>
+<h2>ثانيًا: العقدة بتشتغل إزاي</h2>
+<p>العقدة الواحدة بتعمل حاجة واحدة: <strong>بتضرب كل مُدخل في وزنه وتجمع النواتج</strong>.</p>
+<p>و<strong>الوزن (Weight)</strong> بيمثّل <strong>قد إيه المُدخل ده بيتأكّد عليه</strong>. وزن كبير يعني المُدخل ده مهم في القرار، ووزن صغير يعني تأثيره أقل.</p>
+<div class="notice"><strong>و«التدريب» هو بالظبط ضبط الأوزان دي باستخدام كمية كبيرة من البيانات.</strong><br />الشبكة مابتحفظش الأمثلة — <strong>بتظبط أوزانها</strong> لحد ما تطلّع إجابات صح على الأمثلة اللي شافتها.</div>
+<h2>ثالثًا: التعلّم العميق</h2>
+<p><strong>التعلّم العميق</strong> تقنية بتستخدم شبكات عصبية <strong>بطبقات مخفية كتير مكدّسة بعمق</strong>. وكلمة «عميق» بتشير <strong>لكتر الطبقات المخفية</strong>.</p>
+<p>ولما الطبقات المخفية تتعمّق، سمات البيانات بتتبني <strong>خطوة بخطوة</strong>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>موضع الطبقة</th>
+<th>أمثلة على السمات المستخرجة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>الطبقات السطحية</strong></td>
+<td>سمات بسيطة زي الخطوط وتغيّرات اللون</td>
+</tr>
+<tr>
+<td><strong>الطبقات الوسطى</strong></td>
+<td>أشكال أجزاء زي العين والأنف والودن</td>
+</tr>
+<tr>
+<td><strong>الطبقات العميقة</strong></td>
+<td>بنية الوش أو الجسم ككل</td>
+</tr>
+</tbody>
+</table></div><figcaption>وبالبناء الهرمي ده، التعلّم العميق بيتعرّف على أنماط معقدة <strong>بدقة عالية</strong>.</figcaption>
+<h3>ليه دلوقتي بالذات؟</h3>
+<p>التعلّم العميق بقى عملي نتيجة إتاحة حاجتين:</p>
+<ol>
+<li><strong>كميات كبيرة من البيانات</strong></li>
+<li><strong>قدرة حسابية عالية</strong> — خصوصًا معالجات متخصّصة مناسبة لحسابات الذكاء الاصطناعي زي <strong>GPU</strong> و<strong>TPU</strong></li>
+</ol>
+<p>وقبل كده كان <strong>صعب تقنيًا</strong> إن التعلّم يتقدّم بشكل كافٍ حتى لما الطبقات تتعمّق.</p>
+<h2>رابعًا: النقلة اللي جابها</h2>
+<p>بإتاحة التعلّم العميق، بقى ممكن تتحقّق دقة <strong>قريبة من البشر أو متفوّقة عليهم</strong> في مهام كتير كانت بتُعتبر صعبة على الكمبيوتر.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المجال</th>
+<th>أمثلة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>التعرّف على الصور</strong></td>
+<td>أنظمة التعرّف على الوجوه · دعم تشخيص الصور الطبية · اكتشاف الأجسام للسيارات ذاتية القيادة</td>
+</tr>
+<tr>
+<td><strong>التعرّف على الكلام</strong></td>
+<td>التشغيل الصوتي للسماعات الذكية · تحويل الكلام لنص</td>
+</tr>
+<tr>
+<td><strong>معالجة اللغة الطبيعية</strong></td>
+<td>الترجمة الآلية · تلخيص النصوص · الإجابة على الأسئلة</td>
+</tr>
+</tbody>
+</table></div><figcaption>وبتراكم القدرات دي، اتحطّ الأساس للذكاء الاصطناعي اللي <strong>بينشئ نصوص وصور جديدة</strong>.</figcaption>
+<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المصطلح</th>
+<th>English</th>
+<th>المعنى</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>العقدة</strong></td>
+<td dir="ltr" style="text-align:left">Node / Neuron</td>
+<td>وحدة معالجة واحدة في الشبكة.</td>
+</tr>
+<tr>
+<td><strong>الطبقة</strong></td>
+<td dir="ltr" style="text-align:left">Layer</td>
+<td>مجموعة عقد في مرحلة واحدة.</td>
+</tr>
+<tr>
+<td><strong>طبقة الإدخال</strong></td>
+<td dir="ltr" style="text-align:left">Input layer</td>
+<td>بتستقبل البيانات من الخارج.</td>
+</tr>
+<tr>
+<td><strong>الطبقة المخفية</strong></td>
+<td dir="ltr" style="text-align:left">Hidden layer</td>
+<td>بتعالج معلومات الإدخال و<strong>بتستخرج السمات</strong>.</td>
+</tr>
+<tr>
+<td><strong>طبقة الإخراج</strong></td>
+<td dir="ltr" style="text-align:left">Output layer</td>
+<td>بتخرج نتيجة المعالجة كإجابة.</td>
+</tr>
+<tr>
+<td><strong>الوزن</strong></td>
+<td dir="ltr" style="text-align:left">Weight</td>
+<td>قد إيه المُدخل ده بيتأكّد عليه.</td>
+</tr>
+<tr>
+<td><strong>التدريب</strong></td>
+<td dir="ltr" style="text-align:left">Training</td>
+<td>ضبط الأوزان بين العقد باستخدام كمية كبيرة من البيانات.</td>
+</tr>
+<tr>
+<td><strong>التعلّم العميق</strong></td>
+<td dir="ltr" style="text-align:left">Deep learning</td>
+<td>استخدام شبكات عصبية بـ<strong>طبقات مخفية كتير مكدّسة</strong>.</td>
+</tr>
+<tr>
+<td><strong>السمات الهرمية</strong></td>
+<td dir="ltr" style="text-align:left">Hierarchical features</td>
+<td>بناء السمات خطوة بخطوة من البسيط للمعقّد عبر الطبقات.</td>
+</tr>
+<tr>
+<td><strong>وحدة معالجة الرسوميات</strong></td>
+<td dir="ltr" style="text-align:left">GPU / TPU</td>
+<td>معالجات متخصّصة مناسبة لحسابات الذكاء الاصطناعي.</td>
+</tr>
+</tbody>
+</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>
+<h2>حل أسئلة الكتاب</h2>
+<h3>1) صح ولا غلط: «الشبكة العصبية فيها تلات أنواع من الطبقات: الإدخال والمخفية والإخراج».</h3>
+<p><strong>صح ✓</strong>.</p>
+<h3>2) صح ولا غلط: «طبقة الإدخال هي اللي بتخرج نتائج المعالجة كإجابة للخارج».</h3>
+<p><strong>غلط ✗</strong> — دي <strong>طبقة الإخراج</strong>. طبقة الإدخال <strong>بتستقبل</strong> البيانات من الخارج.</p>
+<h3>3) صح ولا غلط: «التعلّم العميق تقنية بتستخدم شبكة عصبية بطبقة مخفية <em>واحدة</em> بس».</h3>
+<p><strong>غلط ✗</strong> — «عميق» معناها <strong>طبقات مخفية كتير</strong>. ودي الكلمة اللي الاسم كله جاي منها.</p>
+<h3>4) صح ولا غلط: «تدريب الشبكة العصبية هو عملية ضبط الأوزان بين العقد باستخدام كمية كبيرة من البيانات».</h3>
+<p><strong>صح ✓</strong>.</p>
+<h3>5) أنهي طبقة بتستقبل البيانات وأنهي واحدة بتدّي الإجابة النهائية؟</h3>
+<p><strong>الإدخال بتستقبل · الإخراج بتدّي الإجابة</strong>، والمخفية اللي في النص بتستخرج السمات.</p>
+<h3>6) إيه الحاجتين اللي لازم يتوفّروا قبل ما التعلّم العميق يبقى عملي؟</h3>
+<p><strong>1) كميات كبيرة من البيانات</strong> و<strong>2) قدرة حسابية عالية</strong> — خصوصًا معالجات متخصّصة مناسبة لحسابات الذكاء الاصطناعي زي <strong>GPU</strong> و<strong>TPU</strong>.</p>
+<p>وقبل كده كان <strong>صعب تقنيًا</strong> إن التعلّم يتقدّم بشكل كافٍ حتى لما الطبقات تتعمّق.</p>
+<p class="note">نقطة مهمة: <strong>فكرة الشبكات العصبية مش جديدة</strong> — اللي اتغيّر هو توفّر البيانات والقدرة الحسابية. وده سؤال بييجي بصيغة «ليه دلوقتي؟».</p>
+<h3>7) ازاي التعلّم العميق بيبني السمات في التعرّف على الصور؟</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>موضع الطبقة</th>
+<th>السمات المستخرجة</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>الطبقات السطحية</td>
+<td>سمات بسيطة زي الخطوط وتغيّرات اللون</td>
+</tr>
+<tr>
+<td>الطبقات الوسطى</td>
+<td>أشكال أجزاء زي العين والأنف والودن</td>
+</tr>
+<tr>
+<td>الطبقات العميقة</td>
+<td>بنية الوش أو الجسم ككل</td>
+</tr>
+</tbody>
+</table></div>
+<p>وبالبناء الهرمي ده، التعلّم العميق بيقدر يتعرّف على <strong>أنماط معقدة بدقة عالية</strong>.</p>
+<h3>8) اذكر المجالات اللي حصل فيها تقدّم كبير بفضل التعلّم العميق.</h3>
+<ul>
+<li><strong>التعرّف على الصور</strong> — أنظمة التعرّف على الوجوه، دعم تشخيص الصور الطبية، اكتشاف الأجسام للسيارات ذاتية القيادة.</li>
+<li><strong>التعرّف على الكلام</strong> — التشغيل الصوتي للسماعات الذكية، تحويل الكلام لنص.</li>
+<li><strong>معالجة اللغة الطبيعية</strong> — الترجمة الآلية، تلخيص النصوص، الإجابة على الأسئلة.</li>
+</ul>
+<p>وبتراكم القدرات دي، <strong>اتحطّ الأساس للذكاء الاصطناعي اللي بينشئ نصوص وصور جديدة</strong> — وده موضوع <a href="unit7.html#lesson-7-3">الدرس اللي بعده</a>.</p>
+<h2>أكتر تلات غلطات في الدرس ده</h2>
+<ol>
+<li><strong>عكس طبقة الإدخال والإخراج.</strong> الإدخال بتستقبل، والإخراج بتجاوب.</li>
+<li><strong>اعتبار «عميق» معناها معقّد.</strong> عميق = <strong>طبقات مخفية كتير</strong>، وبس.</li>
+<li><strong>الاعتقاد إن الشبكة بتحفظ الأمثلة.</strong> هي بتظبط <strong>أوزان</strong> — والأوزان دي هي «اللي اتعلمته».</li>
+</ol>
+<h2>تحميل الكتاب</h2>
+<ul>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-ar-eb-part2/">كتاب البرمجة والذكاء الاصطناعي — الجزء الثاني (عربي)</a> — الدرس من صفحة 59</li>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-en-eb-part2/">Programming &amp; AI — Part 2 (English)</a> — الدرس من صفحة 68</li>
+</ul>
+<h2>باقي الدروس</h2>
+<p><a href="unit7.html#lesson-7-1">→ الدرس السابق 7-1</a> &nbsp;·&nbsp; <a href="../index.html#curriculum">كل دروس المنهج</a> &nbsp;·&nbsp; <a href="unit7.html#lesson-7-3">الدرس التالي 7-3 ←</a></p>
+<p class="ebc-subject-refs"><strong>مراجع البرمجة:</strong> <a href="../glossary.html"><strong>قاموس مصطلحات البرمجة</strong></a> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <a href="https://elbakalorya.com/tawzee3-manhag-bermaga/"><strong>توزيع المنهج</strong></a> — خطة أسبوعية بصفحات الكتاب</p>
+<h2>جرّب نفسك في الفصل السابع</h2>
+<p><a href="https://elbakalorya.com/asila-ikhtiyar-bermaga-fasl-7/"><strong>20 سؤال اختيار من متعدد</strong> على الجزء ده</a> — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>
+<h2>المصدر</h2>
+<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من <a href="https://ellibrary.moe.gov.eg/EgyptianBaccalaureate/" rel="noopener" target="_blank">المكتبة الإلكترونية</a>. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في <a href="https://elbakalorya.com/tasheeh/">سياسة التصحيح</a>.</p></div><div class="term2-note">الشرح الإضافي المبسّط بالعربية والإنجليزية غير متاح لهذا الدرس حاليًا؛ الشرح الكامل أعلاه منسوخ من مصدر الشرح الأساسي، والمصطلحات متاحة في القاموس.</div><footer class="lesson-foot"><span class="src-note">شرح منسوخ من المصدر المحلي بتاريخ 2026-08-23</span><span><a class="pill-link" href="../glossary.html#lesson-7-2">مصطلحات الدرس (12)</a> <a class="pill-link gold" href="../exams.html#unit-7">نماذج الوحدة</a></span></footer></section><section class="lesson" id="lesson-7-3" data-lesson="7-3"><header class="lesson-head"><span class="l-code">7-3</span><h2>نماذج اللغة الكبيرة والذكاء التوليدي</h2><button type="button" class="mark-btn" data-lesson="7-3" aria-pressed="false"><span class="mb-txt">علّمتُه كمذاكَر</span></button><p class="lesson-q">نماذج اللغة والتنبؤ بالكلمة التالية، الهلوسة، المعاملات، ضبط RLHF، وتعدّد الوسائط — آخر درس في المنهج.</p><span class="l-meta">كتاب الوزارة: صفحات 68–75 · الفصل السابع</span><a class="l-src" href="https://elbakalorya.com/dars-bermaga-7-3/" target="_blank" rel="noopener">المصدر الأصلي ↗</a><div class="lesson-actions"><a class="pill-link gold" href="../quiz.html?lesson=7-3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M9.6 11a2.4 2.4 0 1 1 3.6 2.1c-.8.5-1.2 1-1.2 1.8"/><circle cx="12" cy="17.4" r=".7" fill="currentColor" stroke="none"/></svg> اختبر نفسك في الدرس</a><a class="pill-link" href="../exams.html#unit-7">نماذج الوحدة 7</a><a class="pill-link" href="../interactive.html#unit7">العرض التفاعلي</a><a class="pill-link" href="../cards.html">بطاقات المراجعة</a><a class="pill-link" href="../glossary.html#lesson-7-3">مصطلحات الدرس</a><a class="pill-link" href="../lab.html#lab-ml"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.5L4.8 18a2.5 2.5 0 0 0 2.2 3.5h10a2.5 2.5 0 0 0 2.2-3.5L14 9.5V3"/><path d="M8.2 15h7.6"/></svg> المعمل الافتراضي</a></div></header><div class="lesson-body"><p>لما روبوت المحادثة يكتب لك فقرة سليمة، هو <strong>مش بيدوّر على إجابة</strong> — هو <strong>بيخمّن الكلمة اللي بعدها</strong>، وبعدين اللي بعدها، باستخدام أنماط اتعلّمها من كميات هائلة من النصوص.</p>
+<div class="notice">الحيلة البسيطة دي، مكبّرة لمليارات المعاملات، هي مصدر قوة نماذج اللغة الكبيرة في الترجمة والتلخيص والمحادثة.<br />وعشان كل كلمة بتتختار <strong>لأنها معقولة إحصائيًا</strong> مش <strong>لأنها صحيحة يقينًا</strong>، النماذج دي ممكن تقول كلام غلط بشكل مقنع — وده اسمه <strong>الهلوسة</strong>.</div>
+<p>ده <strong>آخر درس في منهج البرمجة والذكاء الاصطناعي</strong> — <a href="../index.html#curriculum">شوف المنهج كامل</a>.</p>
+<h2>أهداف الدرس</h2>
+<ul>
+<li>تشرح إزاي نموذج اللغة بيولّد نص بالتنبؤ بالكلمة التالية، وليه ده بيسبّب الهلوسة.</li>
+<li>توصف إيه اللي بيخلي نموذج اللغة «كبير»، وتشرح أدوار ضبط RLHF وتعدّد الوسائط.</li>
+</ul>
+<h2>أولًا: التنبؤ بالكلمة التالية</h2>
+<p><strong>نموذج اللغة</strong> نموذج اتعمل عشان يتعلم من كميات كبيرة من النصوص ويتنبأ <strong>بالكلمة اللي على الأرجح هتيجي بعد كده</strong>. وبالتدريب بيكتسب أنماط استخدام الكلمات والصياغة حسب السياق.</p>
+<p>وتوليد النص بيتحقّق <strong>بتكرار التنبؤ بالكلمة التالية</strong>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الخطوة</th>
+<th>جملة الإدخال</th>
+<th>الكلمة المتنبأ بيها</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>«الجو النهارده»</td>
+<td>«مشمس»</td>
+</tr>
+<tr>
+<td>2</td>
+<td>«الجو النهارده مشمس»</td>
+<td>«و»</td>
+</tr>
+<tr>
+<td>3</td>
+<td>«الجو النهارده مشمس و»</td>
+<td>«دافي»</td>
+</tr>
+</tbody>
+</table></div><figcaption>وبالطريقة دي الجملة الكاملة بتتبني <strong>بربط نتائج التنبؤ كلمة واحدة في المرة</strong>.</figcaption>
+<div class="notice"><strong>وهنا سبب الهلوسة:</strong> اللي النموذج بيختاره <strong>مش الكلمة الصحيحة</strong> — هو بيختار <strong>الكلمة المعقولة إحصائيًا</strong>. وبسبب الخاصية دي بتحصل <strong>الهلوسة</strong>: ردود مخالفة للحقايق بس مصوغة بطريقة مقنعة.</div>
+<h2>ثانيًا: نماذج اللغة الكبيرة</h2>
+<p><strong>نموذج اللغة الكبير (LLM)</strong> نموذج لغة مبني على <strong>شبكة عصبية ضخمة جدًا</strong>، متدرّبة باستخدام كميات هائلة من النصوص من الإنترنت.</p>
+<p>واللي بيخلّيه «كبير» حاجتين: <strong>حجم بيانات التدريب</strong> و<strong>عدد المعاملات</strong> (الأوزان اللي بيتعلّمها) — واللي بيوصل للمليارات.</p>
+<p class="note">ولما عدد المعاملات أو كمية بيانات التدريب تتعدّى حجم معيّن، <strong>بتظهر أحيانًا قدرات جديدة نوعيًا</strong> — يعني مش بس النموذج بيبقى أحسن في اللي بيعمله، لكن بيبقى قادر على حاجات ماكانش بيعملها خالص.</p>
+<h2>ثالثًا: الضبط بـRLHF</h2>
+<p>النموذج الضخم لوحده ممكن يرد <strong>من غير ما يمسك قصد السؤال</strong>، أو يرجّع ردود فيها محتوى غير مناسب.</p>
+<p>والأسلوب الممثّل لحل المشاكل دي هو <strong>RLHF — التعلّم المعزّز من التغذية الراجعة البشرية</strong>، وهو تطبيق <strong>التعلّم المعزّز</strong> في ضبط نماذج اللغة.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المرحلة</th>
+<th>الوصف</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1) التدريب الأولي</strong></td>
+<td>بناء نموذج لغة اتعلّم استخدام الكلمات من كميات كبيرة من النصوص</td>
+</tr>
+<tr>
+<td><strong>2) التقييم البشري</strong></td>
+<td>البشر بيدّوا تقييمات على ردود النموذج، زي «أنهي رد أفضل»</td>
+</tr>
+<tr>
+<td><strong>3) الضبط بالتعلّم المعزّز</strong></td>
+<td>باستخدام تقييمات البشر <strong>كمكافآت</strong>، النموذج بيتظبط عشان يرجّع ردود أفضل</td>
+</tr>
+</tbody>
+</table></div><figcaption>لاحظ إن دي نفس عناصر التعلّم المعزّز من <a href="unit7.html#lesson-7-1">الدرس 7-1</a> — بس المكافأة هنا <strong>حكم إنسان</strong>.</figcaption>
+<p>وبفضل RLHF، نماذج اللغة بتبدأ ترجّع ردود <strong>طبيعية ومهذّبة</strong>، و<strong>متماشية مع قصد السؤال</strong>، و<strong>بتتجنّب المحتوى غير المناسب</strong>. وإحساس المستخدمين إن أدوات زي ChatGPT «سهلة الاستخدام» بيرجع للضبط ده بدرجة كبيرة.</p>
+<h2>رابعًا: تعدّد الوسائط</h2>
+<p><strong>تعدّد الوسائط</strong> هو خاصية القدرة على التعامل مع <strong>أنواع بيانات متعدّدة بنموذج واحد</strong> — نص وصور وصوت وفيديو. وكل نوع بيانات اسمه <strong>وسيطة (modality)</strong>.</p>
+<p><strong>أمثلة:</strong> يبص على صورة ويوصف محتواها بالنص · يسمع صوت ويحوّله لنص · تدّيله تعليمات نصية فيولّد صورة · يلخّص محتوى فيديو.</p>
+<div class="notice"><strong>إزاي ده ممكن؟</strong> لأن الشبكات العصبية بقت تقدر تتعامل مع أنواع البيانات المختلفة عن طريق <strong>تحويلها لتمثيل رقمي مشترك</strong>. وجوّه الشبكة، النص والصور والصوت <strong>كلهم بيتعالجوا بنفس الطريقة — كمجموعات من القيم الرقمية</strong>.</div>
+<p>وبتعدّد الوسائط، الذكاء التوليدي بيتطوّر من تقنية بتتعامل مع اللغة بس لتقنية <strong>بتتعامل بشكل متكامل مع أنواع المعلومات المختلفة اللي البشر بيتعاملوا معاها يوميًا</strong>.</p>
+<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المصطلح</th>
+<th>English</th>
+<th>المعنى</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>نموذج اللغة</strong></td>
+<td dir="ltr" style="text-align:left">Language model</td>
+<td>نموذج بيتعلم من كميات كبيرة من النصوص ويتنبأ <strong>بالكلمة اللي على الأرجح هتيجي بعد كده</strong>.</td>
+</tr>
+<tr>
+<td><strong>التنبؤ بالكلمة التالية</strong></td>
+<td dir="ltr" style="text-align:left">Next-word prediction</td>
+<td>آلية توليد النص — بتتكرّر كلمة ورا كلمة.</td>
+</tr>
+<tr>
+<td><strong>الهلوسة</strong></td>
+<td dir="ltr" style="text-align:left">Hallucination</td>
+<td>رد <strong>مقنع في صياغته لكنه مخالف للحقيقة</strong>.</td>
+</tr>
+<tr>
+<td><strong>نموذج اللغة الكبير</strong></td>
+<td dir="ltr" style="text-align:left">Large Language Model (LLM)</td>
+<td>نموذج لغة مبني على شبكة عصبية ضخمة جدًا، متدرّبة على كميات هائلة من نصوص الإنترنت.</td>
+</tr>
+<tr>
+<td><strong>المعاملات</strong></td>
+<td dir="ltr" style="text-align:left">Parameters</td>
+<td>الأوزان اللي النموذج بيتعلّمها — بالمليارات في النماذج الكبيرة.</td>
+</tr>
+<tr>
+<td><strong>RLHF</strong></td>
+<td dir="ltr" style="text-align:left">Reinforcement Learning from Human Feedback</td>
+<td>تطبيق التعلّم المعزّز في ضبط نماذج اللغة، باستخدام <strong>تقييمات البشر كمكافآت</strong>.</td>
+</tr>
+<tr>
+<td><strong>تعدّد الوسائط</strong></td>
+<td dir="ltr" style="text-align:left">Multimodality</td>
+<td>قدرة نموذج واحد على التعامل مع أنواع بيانات متعدّدة — نص وصور وصوت وفيديو.</td>
+</tr>
+<tr>
+<td><strong>الوسيطة</strong></td>
+<td dir="ltr" style="text-align:left">Modality</td>
+<td>نوع واحد من البيانات — نص، صورة، صوت.</td>
+</tr>
+</tbody>
+</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>
+<h2>حل أسئلة الكتاب</h2>
+<h3>1) صح ولا غلط: «نموذج اللغة نموذج بيتنبأ بالكلمة اللي على الأرجح هتيجي بعد كده في الجملة».</h3>
+<p><strong>صح ✓</strong>.</p>
+<h3>2) صح ولا غلط: «نموذج اللغة بيخلّص المعالجة بعد ما يتنبأ بكلمة واحدة ومابيولّدش نص».</h3>
+<p><strong>غلط ✗</strong> — توليد النص بيتحقّق <strong>بتكرار</strong> التنبؤ بالكلمة التالية. الجملة الكاملة بتتبني بربط نتائج التنبؤ كلمة ورا كلمة.</p>
+<h3>3) صح ولا غلط: «في نموذج اللغة الكبير، لما عدد المعاملات أو كمية بيانات التدريب تتعدّى حجم معيّن، بتظهر أحيانًا قدرات جديدة نوعيًا».</h3>
+<p><strong>صح ✓</strong>.</p>
+<h3>4) صح ولا غلط: «تعدّد الوسائط خاصية التعامل مع النصوص بس».</h3>
+<p><strong>غلط ✗</strong> — بالعكس: تعدّد الوسائط هو التعامل مع <strong>أنواع بيانات متعدّدة</strong> — نص وصور وصوت وفيديو — بنموذج واحد.</p>
+<h3>5) ليه بتحصل الهلوسة؟</h3>
+<p>لأن اللي النموذج بيختاره <strong>مش الكلمة الصحيحة</strong> — هو بيختار <strong>الكلمة المعقولة إحصائيًا</strong>.</p>
+<p>وبسبب الخاصية دي، بتحصل <strong>الهلوسة</strong>: ردود مخالفة للحقايق لكن <strong>مصوغة بطريقة مقنعة</strong>.</p>
+<p class="note">دي أهم فكرة في الدرس. النموذج <strong>مش بيدوّر على إجابة</strong> — هو بيخمّن الكلمة اللي بعدها. والطلاقة والثقة في الصياغة <strong>مالهاش علاقة بالصحة</strong>.</p>
+<h3>6) لو النموذج بيتكلم بثقة وطلاقة، هل ده يضمن إنه صح؟</h3>
+<p><strong>لأ إطلاقًا.</strong> الطلاقة نتيجة إنه اتدرّب على كميات هائلة من النصوص فبقى بيصيغ كويس. والصحة حاجة تانية خالص.</p>
+<p>وده بالظبط اللي بيخلي الهلوسة خطيرة: <strong>الرد الغلط بيبان زي الرد الصح بالظبط</strong>.</p>
+<h3>7) إيه هي مراحل RLHF؟</h3>
+<ol>
+<li><strong>التدريب الأولي</strong> — بناء نموذج لغة اتعلّم استخدام الكلمات من كميات كبيرة من النصوص.</li>
+<li><strong>التقييم البشري</strong> — البشر بيدّوا تقييمات على ردود النموذج، زي «أنهي رد أفضل».</li>
+<li><strong>الضبط بالتعلّم المعزّز</strong> — باستخدام تقييمات البشر <strong>كمكافآت</strong>، النموذج بيتظبط عشان يرجّع ردود أفضل.</li>
+</ol>
+<p class="note">لاحظ إن ده <strong>التعلّم المعزّز</strong> من <a href="unit7.html#lesson-7-1">الدرس 7-1</a> بالظبط — حالة، فعل، مكافأة — بس المكافأة هنا <strong>حكم إنسان</strong> مش نقاط لعبة.</p>
+<h3>8) نموذج ضخم من غير ضبط ممكن يرد بشكل وحش أو خارج الموضوع. إيه اللي بيصلّح ده؟</h3>
+<p><strong>RLHF</strong>. وبفضله نماذج اللغة بتبدأ ترجّع:</p>
+<ul>
+<li>ردود <strong>طبيعية ومهذّبة</strong></li>
+<li>ردود <strong>متماشية مع قصد السؤال</strong></li>
+<li>ردود <strong>بتتجنّب المحتوى غير المناسب</strong></li>
+</ul>
+<p>وإحساس المستخدمين إن أدوات زي ChatGPT «<strong>سهلة الاستخدام</strong>» بيرجع للضبط ده بدرجة كبيرة.</p>
+<h3>9) إزاي بقى ممكن نموذج واحد يتعامل مع نص وصورة وصوت؟</h3>
+<p>لأن الشبكات العصبية بقت تقدر تتعامل مع أنواع بيانات مختلفة عن طريق <strong>تحويلها لتمثيل رقمي مشترك</strong>.</p>
+<p>جوّه الشبكة، <strong>النص والصور والصوت كلهم بيتعالجوا بنفس الطريقة — كمجموعات من القيم الرقمية</strong>.</p>
+<h2>خلاصة الفصل السابع</h2>
+<ul>
+<li><a href="unit7.html#lesson-7-1">7-1</a> — التعلّم الآلي بيلاقي <strong>القواعد من البيانات</strong>، بتلات طرق.</li>
+<li><a href="unit7.html#lesson-7-2">7-2</a> — الشبكات العصبية بتعمل ده <strong>بضبط أوزان</strong> عبر طبقات، والعمق بيبني السمات خطوة بخطوة.</li>
+<li><strong>7-3</strong> — ولما ده يتكبّر على النصوص، بتطلع <strong>نماذج اللغة الكبيرة</strong>.</li>
+</ul>
+<h2>وبكده المنهج كله خلص</h2>
+<p>تلات وعشرين درس في سبع فصول، وكلها متشرّحة عندنا:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الجزء</th>
+<th>الفصل</th>
+<th>الدروس</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td rowspan="4"><strong>الأول</strong></td>
+<td>1 — تكنولوجيا المعلومات والمجتمع</td>
+<td><a href="unit1.html#lesson-1-1">1-1</a> · <a href="unit1.html#lesson-1-2">1-2</a> · <a href="unit1.html#lesson-1-3">1-3</a> · <a href="unit1.html#lesson-1-4">1-4</a></td>
+</tr>
+<tr>
+<td>2 — الأمن السيبراني</td>
+<td><a href="unit2.html#lesson-2-1">2-1</a> · <a href="unit2.html#lesson-2-2">2-2</a> · <a href="unit2.html#lesson-2-3">2-3</a></td>
+</tr>
+<tr>
+<td>3 — تطبيقات الويب</td>
+<td><a href="unit3.html#lesson-3-1">3-1</a> · <a href="unit3.html#lesson-3-2">3-2</a> · <a href="unit3.html#lesson-3-3">3-3</a></td>
+</tr>
+<tr>
+<td>4 — تصميم الويب والوسائط</td>
+<td><a href="unit4.html#lesson-4-1">4-1</a> · <a href="unit4.html#lesson-4-2">4-2</a> · <a href="unit4.html#lesson-4-3">4-3</a> · <a href="unit4.html#lesson-4-4">4-4</a></td>
+</tr>
+<tr>
+<td rowspan="3"><strong>الثاني</strong></td>
+<td>5 — جمع البيانات وتنقيتها</td>
+<td><a href="unit5.html#lesson-5-1">5-1</a> · <a href="unit5.html#lesson-5-2">5-2</a> · <a href="unit5.html#lesson-5-3">5-3</a></td>
+</tr>
+<tr>
+<td>6 — التحليل والتواصل</td>
+<td><a href="unit6.html#lesson-6-1">6-1</a> · <a href="unit6.html#lesson-6-2">6-2</a> · <a href="unit6.html#lesson-6-3">6-3</a></td>
+</tr>
+<tr>
+<td>7 — التعلّم الآلي والذكاء الاصطناعي</td>
+<td><a href="unit7.html#lesson-7-1">7-1</a> · <a href="unit7.html#lesson-7-2">7-2</a> · <strong>7-3</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>ولاحظ إن الكتاب <strong>بيقفل دايرة</strong>: في <a href="unit1.html#lesson-1-2">الدرس 1-2</a> اتقال لك إن <strong>الذكاء الاصطناعي &gt; التعلّم الآلي &gt; التعلّم العميق &gt; التوليدي</strong> من غير ما تعرف أي واحدة بتشتغل إزاي. والفصل السابع فتح التلات دواير واحدة واحدة.</p>
+<p>وفي <a href="unit1.html#lesson-1-2">الدرس 1-2</a> برضه اتعرّفت على <strong>الهلوسة</strong> كتعريف. ودلوقتي بقيت عارف <strong>ليه</strong> بتحصل: لأن النموذج بيختار الكلمة <strong>المعقولة إحصائيًا</strong> مش الصحيحة.</p>
+<p class="note">للمعلمين: <a href="https://elbakalorya.com/tawzee3-manhag-bermaga/">توزيع المنهج الأسبوعي</a> موزون بعدد صفحات كل درس.</p>
+<h2>تحميل الكتاب</h2>
+<ul>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-ar-eb-part2/">كتاب البرمجة والذكاء الاصطناعي — الجزء الثاني (عربي)</a> — الدرس من صفحة 67</li>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-en-eb-part2/">Programming &amp; AI — Part 2 (English)</a> — الدرس من صفحة 77</li>
+</ul>
+<h2>باقي الدروس</h2>
+<p><a href="unit7.html#lesson-7-2">→ الدرس السابق 7-2</a> &nbsp;·&nbsp; <a href="../index.html#curriculum">كل دروس المنهج</a></p>
+<p class="ebc-subject-refs"><strong>مراجع البرمجة:</strong> <a href="../glossary.html"><strong>قاموس مصطلحات البرمجة</strong></a> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <a href="https://elbakalorya.com/tawzee3-manhag-bermaga/"><strong>توزيع المنهج</strong></a> — خطة أسبوعية بصفحات الكتاب</p>
+<h2>جرّب نفسك في الفصل السابع</h2>
+<p><a href="https://elbakalorya.com/asila-ikhtiyar-bermaga-fasl-7/"><strong>20 سؤال اختيار من متعدد</strong> على الجزء ده</a> — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>
+<h2>المصدر</h2>
+<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من <a href="https://ellibrary.moe.gov.eg/EgyptianBaccalaureate/" rel="noopener" target="_blank">المكتبة الإلكترونية</a>. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في <a href="https://elbakalorya.com/tasheeh/">سياسة التصحيح</a>.</p></div><div class="term2-note">الشرح الإضافي المبسّط بالعربية والإنجليزية غير متاح لهذا الدرس حاليًا؛ الشرح الكامل أعلاه منسوخ من مصدر الشرح الأساسي، والمصطلحات متاحة في القاموس.</div><footer class="lesson-foot"><span class="src-note">شرح منسوخ من المصدر المحلي بتاريخ 2026-08-23</span><span><a class="pill-link" href="../glossary.html#lesson-7-3">مصطلحات الدرس (11)</a> <a class="pill-link gold" href="../exams.html#unit-7">نماذج الوحدة</a></span></footer></section><div class="grid grid-2" style="margin-top:22px"><a class="card" href="unit6.html"><div class="u-no">الوحدة السابقة</div><h3>الوحدة 6: التحليل والتواصل</h3></a></div>
+<div class="cta-band" style="margin-top:26px"><div><h2>اختبر نفسك في الوحدة 7</h2><p>4 نماذج امتحانية كاملة (A، B، C، D) مع مفاتيح تفسيرية وسلالم تصحيح، أو تصفّحها في العرض التفاعلي.</p></div><div class="btn-row"><a class="btn btn-gold" href="../exams.html#unit-7">نماذج الوحدة</a><a class="btn btn-ghost" href="../interactive.html#unit7">العرض التفاعلي</a></div></div>
+</div></div>
+</div>
+</section>
+</main><footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div><div class="footer-brand"><img src="../assets/img/logo.svg" alt="" width="44" height="44"><div><b>المهندس محمد محمود شاهين</b><span>خبير البرمجة والذكاء الاصطناعي</span></div></div><p class="small">موقع تعليمي ثابت يجمع منهج <b>البرمجة والذكاء الاصطناعي</b> للصف الثاني الثانوي (البكالوريا المصرية): شرح 23 درسًا في 7 وحدات، وقاموس مصطلحات، وشرح إضافي بالعربية والإنجليزية، وبطاقات مراجعة، و38 نموذجًا امتحانيًا مع عرض تفاعلي وطباعة ذكية.</p><img class="footer-sign" src="../assets/img/people/calligraphy-1.jpg" alt="توقيع المهندس محمد محمود شاهين" loading="lazy" width="300" height="224"></div>
+<div><h4>روابط سريعة</h4><ul><li><a href="../lessons.html">الدروس الـ23</a></li><li><a href="../index.html#units">الوحدات السبع</a></li><li><a href="../lab.html">المعمل الافتراضي</a></li><li><a href="../quiz.html">التقييم التفاعلي</a></li><li><a href="../glossary.html">قاموس المصطلحات</a></li><li><a href="../cards.html">بطاقات المراجعة</a></li><li><a href="../exams.html">النماذج الامتحانية</a></li><li><a href="../interactive.html">العرض التفاعلي والطباعة</a></li><li><a href="../sitemap.html">خريطة الموقع</a></li><li><a href="../about.html">عن المهندس وروابطه</a></li></ul></div>
+<div><h4>وحدات المنهج</h4><ul><li><a href="../units/unit1.html">الوحدة 1: تكنولوجيا المعلومات والمجتمع</a></li><li><a href="../units/unit2.html">الوحدة 2: الأمن السيبراني</a></li><li><a href="../units/unit3.html">الوحدة 3: تطبيقات الويب</a></li><li><a href="../units/unit4.html">الوحدة 4: تصميم الويب والوسائط</a></li><li><a href="../units/unit5.html">الوحدة 5: جمع البيانات وتنقيتها</a></li><li><a href="../units/unit6.html">الوحدة 6: التحليل والتواصل</a></li><li><a href="../units/unit7.html">الوحدة 7: التعلّم الآلي والذكاء الاصطناعي</a></li></ul></div>
+<div><h4>تواصل وروابط</h4><p class="small">وزارة التربية والتعليم — إدارة قلين التعليمية</p><div class="footer-contact"><a href="tel:01029966799" dir="ltr">01029966799</a><a href="tel:01043647668" dir="ltr">01043647668</a><a href="tel:01013077856" dir="ltr">01013077856</a><a href="https://wa.me/201029966799" target="_blank" rel="noopener">واتساب</a><a href="mailto:mhshahen6@gmail.com">البريد</a></div><ul style="margin-top:10px"><li><a href="https://github.com/mhshahe" target="_blank" rel="noopener">GitHub — mhshahe</a></li><li><a href="https://mhshahe.github.io/cv/" target="_blank" rel="noopener">السيرة الذاتية والبرتفوليو</a></li><li><a href="https://mhshahe.github.io/project/" target="_blank" rel="noopener">دليل المشروعات البحثية</a></li><li><a href="https://elbakalorya.com/manhag-bermaga-tanya-bac/" target="_blank" rel="noopener">elbakalorya.com — شرح الدروس</a></li><li><a href="https://parmaga.com/" target="_blank" rel="noopener">parmaga.com — شرح إضافي</a></li></ul></div>
+</div>
+<div class="footer-bottom"><span>© 2026 البرمجة والذكاء الاصطناعي — الصف الثاني الثانوي — البكالوريا المصرية · إعداد المهندس محمد محمود شاهين</span><span>ملفات ثابتة جاهزة للنشر على GitHub Pages</span></div>
+</div>
+</footer>
+<button class="back-top" id="backTop" type="button" aria-label="العودة إلى الأعلى">↑</button>
+<div class="ticker" role="region" aria-label="بيانات المصمم وروابط التواصل"><div class="ticker-track"><div class="ticker-group"><span class="tk-name">المهندس محمد محمود شاهين</span><span class="tk-sep">✦</span><span class="tk-role">خبير البرمجة والذكاء الاصطناعي</span><span class="tk-sep">✦</span><span>وزارة التربية والتعليم — إدارة قلين التعليمية</span><span class="tk-sep">✦</span><a class="tk-phone" href="tel:01029966799" dir="ltr">01029966799</a><span class="tk-sep">·</span><a class="tk-phone" href="tel:01043647668" dir="ltr">01043647668</a><span class="tk-sep">·</span><a class="tk-phone" href="tel:01013077856" dir="ltr">01013077856</a><span class="tk-sep">·</span><a href="https://wa.me/201029966799" target="_blank" rel="noopener">واتساب</a><span class="tk-sep">✦</span><a href="https://github.com/mhshahe" target="_blank" rel="noopener">GitHub — mhshahe</a><span class="tk-sep">✦</span><a href="https://mhshahe.github.io/cv/" target="_blank" rel="noopener">السيرة الذاتية والبرتفوليو</a><span class="tk-sep">✦</span><a href="mailto:mhshahen6@gmail.com">البريد الإلكتروني</a><span class="tk-sep">✦</span><span>منصة تعليمية متكاملة لمادة البرمجة والذكاء الاصطناعي</span><span class="tk-sep">✦</span><span>شرح • صوت • معمل افتراضي • تقييم • نماذج امتحانية</span><span class="tk-sep">✦</span></div><div class="ticker-group" aria-hidden="true"><span class="tk-name">المهندس محمد محمود شاهين</span><span class="tk-sep">✦</span><span class="tk-role">خبير البرمجة والذكاء الاصطناعي</span><span class="tk-sep">✦</span><span>وزارة التربية والتعليم — إدارة قلين التعليمية</span><span class="tk-sep">✦</span><a class="tk-phone" href="tel:01029966799" dir="ltr">01029966799</a><span class="tk-sep">·</span><a class="tk-phone" href="tel:01043647668" dir="ltr">01043647668</a><span class="tk-sep">·</span><a class="tk-phone" href="tel:01013077856" dir="ltr">01013077856</a><span class="tk-sep">·</span><a href="https://wa.me/201029966799" target="_blank" rel="noopener">واتساب</a><span class="tk-sep">✦</span><a href="https://github.com/mhshahe" target="_blank" rel="noopener">GitHub — mhshahe</a><span class="tk-sep">✦</span><a href="https://mhshahe.github.io/cv/" target="_blank" rel="noopener">السيرة الذاتية والبرتفوليو</a><span class="tk-sep">✦</span><a href="mailto:mhshahen6@gmail.com">البريد الإلكتروني</a><span class="tk-sep">✦</span><span>منصة تعليمية متكاملة لمادة البرمجة والذكاء الاصطناعي</span><span class="tk-sep">✦</span><span>شرح • صوت • معمل افتراضي • تقييم • نماذج امتحانية</span><span class="tk-sep">✦</span></div></div></div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الوحدة 6: التحليل والتواصل — البرمجة والذكاء الاصطناعي</title>
+<meta name="description" content="شرح دروس الوحدة 6 (التحليل والتواصل) في مادة البرمجة والذكاء الاصطناعي للصف الثاني الثانوي: 3 دروس مع المصطلحات وحل أسئلة الكتاب والشرح الإضافي وروابط النماذج الامتحانية.">
+<meta name="theme-color" content="#7A4E28">
+<meta name="author" content="المهندس محمد محمود شاهين">
+<meta property="og:title" content="الوحدة 6: التحليل والتواصل — البرمجة والذكاء الاصطناعي">
+<meta property="og:description" content="شرح دروس الوحدة 6 (التحليل والتواصل) في مادة البرمجة والذكاء الاصطناعي للصف الثاني الثانوي: 3 دروس مع المصطلحات وحل أسئلة الكتاب والشرح الإضافي وروابط النماذج الامتحانية.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
+<link rel="preload" href="../assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/content.css">
+</head>
+<body>
+<div class="read-bar" aria-hidden="true"><i></i></div>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="../index.html" aria-label="منهج البرمجة والذكاء الاصطناعي — الرئيسية"><span class="brand-mark"><img src="../assets/img/logo.svg" alt="" width="36" height="36"></span><span class="brand-text"><b>البرمجة والذكاء الاصطناعي</b><span>مع المهندس محمد محمود شاهين — تانية بكالوريا</span></span></a>
+<button class="hc-toggle" id="hcToggle" type="button" aria-label="تبديل التباين العالي" aria-pressed="false" title="تشغيل التباين العالي">تباين</button>
+<button class="nav-toggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-controls="siteNav" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="site-nav" id="siteNav" aria-label="التنقل الرئيسي">
+<ul class="nav-list">
+<li><a href="../index.html">الرئيسية</a></li>
+<li><a href="../lessons.html">الدروس</a></li>
+<li class="nav-drop"><button type="button" aria-haspopup="true">الوحدات <span aria-hidden="true">▾</span></button><div class="drop-menu"><a href="../units/unit1.html"><span class="u-no">1</span><span>الوحدة 1 — تكنولوجيا المعلومات والمجتمع</span></a><a href="../units/unit2.html"><span class="u-no">2</span><span>الوحدة 2 — الأمن السيبراني</span></a><a href="../units/unit3.html"><span class="u-no">3</span><span>الوحدة 3 — تطبيقات الويب</span></a><a href="../units/unit4.html"><span class="u-no">4</span><span>الوحدة 4 — تصميم الويب والوسائط</span></a><a href="../units/unit5.html"><span class="u-no">5</span><span>الوحدة 5 — جمع البيانات وتنقيتها</span></a><a href="../units/unit6.html" aria-current="page"><span class="u-no">6</span><span>الوحدة 6 — التحليل والتواصل</span></a><a href="../units/unit7.html"><span class="u-no">7</span><span>الوحدة 7 — التعلّم الآلي والذكاء الاصطناعي</span></a><a href="../lessons.html"><span class="u-no">✓</span><span>كل الدروس الـ23</span></a></div></li>
+<li><a href="../lab.html">المعمل</a></li>
+<li><a href="../quiz.html">التقييم</a></li>
+<li><a href="../glossary.html">المصطلحات</a></li>
+<li><a href="../cards.html">البطاقات</a></li>
+<li><a href="../exams.html">النماذج</a></li>
+<li><a href="../about.html">عن المهندس</a></li>
+<li class="nav-drop"><button type="button" aria-haspopup="true">المزيد <span aria-hidden="true">▾</span></button><div class="drop-menu"><a href="../interactive.html"><span class="u-no">▣</span><span>العرض التفاعلي والطباعة</span></a><a href="../sitemap.html"><span class="u-no">▤</span><span>خريطة الموقع</span></a></div></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" class="memo">
+<section class="page-hero">
+<div class="container">
+<nav class="crumbs" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a><span>/</span><a href="../lessons.html">الدروس</a><span>/</span><span>الوحدة 6</span></nav>
+<div class="phero-row"><span class="phero-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6" stroke-width="2.4"/></svg></span><div>
+<h1>الوحدة 6: التحليل والتواصل</h1>
+<p>الفصل السادس — الترم الثاني — الجزء الثاني · كتاب الوزارة: صفحات 27–50</p>
+<div class="chips"><span class="chip">3 دروس</span><span class="chip">39 مصطلحًا</span><span class="chip">4 نماذج (A–D) — 50 درجة</span><span class="chip">10 نماذج شاملة للترمين</span></div>
+</div></div>
+</div>
+</section>
+<section class="page-body">
+<div class="container"><div class="layout"><aside class="side"><div class="side-box"><div class="side-progress" id="sideProgress"><div class="sp-bar"><i></i></div><span class="sp-text">أنجزتَ <b>0</b> من 3 دروس</span></div><h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg> دروس الوحدة</h2><ul class="toc"><li><a href="#lesson-6-1"><span class="t-code">6-1</span><span>الاستدلال الإحصائي<span class="t-sub">صفحات 27–34 · 16 مصطلحًا</span></span></a></li><li><a href="#lesson-6-2"><span class="t-code">6-2</span><span>استخدام تحليل الانحدار وتقييمه<span class="t-sub">صفحات 35–42 · 15 مصطلحًا</span></span></a></li><li><a href="#lesson-6-3"><span class="t-code">6-3</span><span>تمثيل البيانات المرئي والتواصل<span class="t-sub">صفحات 43–50 · 8 مصطلحًا</span></span></a></li></ul><div class="side-links"><a href="../quiz.html?unit=6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M9.6 11a2.4 2.4 0 1 1 3.6 2.1c-.8.5-1.2 1-1.2 1.8"/><circle cx="12" cy="17.4" r=".7" fill="currentColor" stroke="none"/></svg> تقييم تفاعلي للوحدة <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../lab.html#lab-data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.5L4.8 18a2.5 2.5 0 0 0 2.2 3.5h10a2.5 2.5 0 0 0 2.2-3.5L14 9.5V3"/><path d="M8.2 15h7.6"/></svg> المعمل الافتراضي <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../exams/units/unit6_student.html">كراسة الطالب <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../exams/units/unit6_teacher.html">دليل المعلم والمفاتيح <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../glossary.html#unit-6">مصطلحات الوحدة (39) <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../cards.html#unit-select">بطاقات مراجعة الوحدة <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../interactive.html#unit6">الوحدة في العرض التفاعلي <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></div></aside><div class="content"><section class="lesson" id="lesson-6-1" data-lesson="6-1"><header class="lesson-head"><span class="l-code">6-1</span><h2>الاستدلال الإحصائي</h2><button type="button" class="mark-btn" data-lesson="6-1" aria-pressed="false"><span class="mb-txt">علّمتُه كمذاكَر</span></button><p class="lesson-q">التقدير النقطي والفتري، مستوى الثقة، اختبار الفرضيات، القيمة الاحتمالية، وأخطاء النوع الأول والثاني.</p><span class="l-meta">كتاب الوزارة: صفحات 27–34 · الفصل السادس</span><a class="l-src" href="https://elbakalorya.com/dars-bermaga-6-1/" target="_blank" rel="noopener">المصدر الأصلي ↗</a><div class="lesson-actions"><a class="pill-link gold" href="../quiz.html?lesson=6-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M9.6 11a2.4 2.4 0 1 1 3.6 2.1c-.8.5-1.2 1-1.2 1.8"/><circle cx="12" cy="17.4" r=".7" fill="currentColor" stroke="none"/></svg> اختبر نفسك في الدرس</a><a class="pill-link" href="../exams.html#unit-6">نماذج الوحدة 6</a><a class="pill-link" href="../interactive.html#unit6">العرض التفاعلي</a><a class="pill-link" href="../cards.html">بطاقات المراجعة</a><a class="pill-link" href="../glossary.html#lesson-6-1">مصطلحات الدرس</a><a class="pill-link" href="../lab.html#lab-data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.5L4.8 18a2.5 2.5 0 0 0 2.2 3.5h10a2.5 2.5 0 0 0 2.2-3.5L14 9.5V3"/><path d="M8.2 15h7.6"/></svg> المعمل الافتراضي</a></div></header><div class="lesson-body"><p>مستحيل تمسح كل الناس، فبتدرس <strong>عينة</strong> وتستنتج منها على <strong>المجتمع كله</strong> — وده اسمه <strong>الاستدلال الإحصائي</strong>.</p>
+<p>وهو بيجاوب على نوعين من الأسئلة: <strong>«حوالي قد إيه؟»</strong> (تقدير) و<strong>«ده حقيقي ولا مجرد صدفة؟»</strong> (اختبار فرضيات).</p>
+<div class="notice">وعشان العينة جزء من الكل، <strong>كل إجابة بتحمل عدم يقين</strong>. والمهارة مش إنك تخفي عدم اليقين ده — المهارة إنك <strong>تقيسه</strong>.</div>
+<p>ده أول درس في الفصل السادس من <a href="../index.html#curriculum">منهج البرمجة والذكاء الاصطناعي</a>، وهو أتقل درس مفاهيميًا في المنهج.</p>
+<h2>أهداف الدرس</h2>
+<ul>
+<li>تشرح الفرق بين التقدير النقطي والفتري، بما في ذلك معنى مستوى الثقة.</li>
+<li>توصف إجراء اختبار الفرضيات، وتشرح الاحتياطات المطلوبة عند تفسير نتائجه.</li>
+</ul>
+<h2>أولًا: مرحلة الاستدلال الإحصائي</h2>
+<p>بتسحب <strong>عينة</strong> من المجموعة الكاملة محل التحليل (<strong>المجتمع</strong>) وتمسحها، وبعدين تستنتج خصائص المجتمع من نتائج العينة.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الأسلوب</th>
+<th>الوصف</th>
+<th>مثال</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>التقدير</strong></td>
+<td>استنتاج خصائص المجتمع بصورة رقمية</td>
+<td>استنتاج متوسط طول المجتمع من متوسط طول العينة</td>
+</tr>
+<tr>
+<td><strong>اختبار الفرضيات</strong></td>
+<td>تحديد إذا كانت فرضية عن المجتمع صحيحة</td>
+<td>تحديد إذا كانت طريقة تعلّم جديدة أفعل من التقليدية</td>
+</tr>
+</tbody>
+</table></div><figcaption>في الحالتين، وعشان العينة جزء من المجتمع، <strong>الاستدلال بيتضمّن عدم يقين دايمًا</strong>.</figcaption>
+<h2>ثانيًا: التقدير النقطي والفتري</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>التقدير النقطي</th>
+<th>التقدير الفتري</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>يعني إيه</strong></td>
+<td>قيمة <strong>واحدة</strong> محسوبة من العينة</td>
+<td>خاصية المجتمع واقعة ضمن <strong>مدى</strong></td>
+</tr>
+<tr>
+<td><strong>مثال</strong></td>
+<td>متوسط طول العينة 168 سم، فمتوسط المجتمع يُقدَّر بـ168 سم</td>
+<td>متوسط طول المجتمع يُقدَّر بين 166 سم و170 سم</td>
+</tr>
+<tr>
+<td><strong>الميزة</strong></td>
+<td>سهل الفهم — رقم واحد</td>
+<td>بيبيّن <strong>درجة عدم اليقين</strong></td>
+</tr>
+<tr>
+<td><strong>العيب</strong></td>
+<td><strong>عدم اليقين مخفي تمامًا</strong></td>
+<td>له عرض، فتفسيره محتاج انتباه</td>
+</tr>
+</tbody>
+</table></div>
+<p>والمدى المستخدم اسمه <strong>فترة الثقة</strong>، وقد إيه من الفترات دي بتحتوي قيمة المجتمع على مدى مسوح متكرّرة اسمه <strong>مستوى الثقة</strong>. والشائع 95% أو 99%.</p>
+<div class="notice"><strong>معنى الـ95% بالظبط:</strong> لو نفس أسلوب المسح اتكرّر <strong>100 مرة</strong>، حوالي <strong>95 فترة</strong> من الفترات الناتجة هتحتوي على المتوسط الحقيقي للمجتمع.</div>
+<h2>ثالثًا: اختبار الفرضيات</h2>
+<p>إجراء لتحديد إذا كانت فرضية عن المجتمع مقبولة بناءً على البيانات المتاحة. وبيتحطّ فيه فرضيتين:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الفرضية</th>
+<th>الرمز</th>
+<th>الوصف</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>فرضية العدم</strong></td>
+<td dir="ltr" style="text-align:center">H₀</td>
+<td>نقطة بداية الاختبار — «مفيش فرق» أو «مفيش علاقة»</td>
+</tr>
+<tr>
+<td><strong>الفرضية البديلة</strong></td>
+<td dir="ltr" style="text-align:center">H₁</td>
+<td>اللي بتتبنّى لو اترفضت فرضية العدم</td>
+</tr>
+</tbody>
+</table></div>
+<p>و<strong>القيمة الاحتمالية (p-value)</strong> هي احتمال الحصول على نتيجة بنفس التطرّف أو أكتر، <strong>بافتراض إن فرضية العدم صحيحة</strong>. وبتتقارن بـ<strong>مستوى الدلالة</strong> — القيمة الحدية للرفض.</p>
+<h2>رابعًا: نوعا الخطأ</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الخطأ</th>
+<th>يعني إيه</th>
+<th>بالبلدي</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>النوع الأول</strong></td>
+<td>رفض فرضية العدم وهي <strong>صحيحة</strong></td>
+<td>إنذار كاذب — قلت في فرق وماكانش في فرق</td>
+</tr>
+<tr>
+<td><strong>النوع الثاني</strong></td>
+<td>عدم رفض فرضية العدم وهي <strong>غير صحيحة</strong></td>
+<td>فوّتها — كان في فرق وماشفتوش</td>
+</tr>
+</tbody>
+</table></div><figcaption>تخفيض مستوى الدلالة بيقلّل النوع الأول وبيميل لزيادة النوع التاني — <strong>مقايضة</strong>.</figcaption>
+<h2>خامسًا: تفسير القيمة الاحتمالية — تلات أخطاء</h2>
+<ol>
+<li>القيمة الاحتمالية <strong>مش</strong> «احتمال إن فرضية العدم صحيحة».</li>
+<li>قيمة احتمالية صغيرة <strong>مش</strong> معناها «الأثر كبير».</li>
+<li>مقارنة القيمة بمستوى الدلالة <strong>مش معيار صحة مطلق</strong> — هي <strong>دليل استرشادي للحكم</strong>. ومستوى الدلالة (0.05 أو 0.01) قيمة مختارة حسب غرض التحليل أو أعراف المجال، والنزول تحتها <strong>مش معناه إن النتيجة صحيحة بالتأكيد</strong>.</li>
+</ol>
+<h2>سادسًا: الدلالة الإحصائية ≠ الأهمية العملية</h2>
+<div class="notice"><strong>ده أهم تمييز في الدرس، وبييجي في الامتحان كل سنة تقريبًا.</strong></div>
+<p><strong>مثال الكتاب:</strong> تجربة بتقارن تصميمين لموقع، ببيانات نقر من <strong>100,000 شخص</strong> مقسومين بالتساوي:</p>
+<ul>
+<li>التصميم القديم: نسبة نقر <strong>0.4%</strong></li>
+<li>التصميم الجديد: نسبة نقر <strong>0.5%</strong></li>
+</ul>
+<p>الفرق <strong>0.1 نقطة مئوية بس</strong>. وعشان حجم البيانات ضخم، الفرق ده على الأغلب <strong>هيطلع دال إحصائيًا</strong>.</p>
+<p>لكن هل يوصّل لربح فعلي أو تجربة مستخدم أحسن؟ ده لازم يتحكم عليه <strong>من زاوية منفصلة</strong>.</p>
+<p class="note">القاعدة اللي تطلع بيها: <strong>«دال إحصائيًا» معناها «على الأغلب مش صدفة» — مش «مهم».</strong> وبيانات كبيرة كفاية بتخلي أي فرق ضئيل يطلع دال.</p>
+<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المصطلح</th>
+<th>English</th>
+<th>المعنى</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>الاستدلال الإحصائي</strong></td>
+<td dir="ltr" style="text-align:left">Statistical inference</td>
+<td>استنتاج خصائص المجتمع من العينة.</td>
+</tr>
+<tr>
+<td><strong>التقدير</strong></td>
+<td dir="ltr" style="text-align:left">Estimation</td>
+<td>استنتاج خصائص المجتمع بصورة رقمية.</td>
+</tr>
+<tr>
+<td><strong>اختبار الفرضيات</strong></td>
+<td dir="ltr" style="text-align:left">Hypothesis testing</td>
+<td>تحديد إذا كانت فرضية عن المجتمع مقبولة بناءً على البيانات المتاحة.</td>
+</tr>
+<tr>
+<td><strong>التقدير النقطي</strong></td>
+<td dir="ltr" style="text-align:left">Point estimation</td>
+<td>تقدير خاصية المجتمع بـ<strong>قيمة واحدة</strong> محسوبة من العينة.</td>
+</tr>
+<tr>
+<td><strong>التقدير الفتري</strong></td>
+<td dir="ltr" style="text-align:left">Interval estimation</td>
+<td>تقدير إن خاصية المجتمع واقعة ضمن <strong>مدى معيّن</strong>.</td>
+</tr>
+<tr>
+<td><strong>فترة الثقة</strong></td>
+<td dir="ltr" style="text-align:left">Confidence interval</td>
+<td>المدى المستخدم في التقدير الفتري.</td>
+</tr>
+<tr>
+<td><strong>مستوى الثقة</strong></td>
+<td dir="ltr" style="text-align:left">Confidence level</td>
+<td>قد إيه من الفترات دي بتحتوي القيمة الحقيقية لو المسح اتكرّر — وبيكون 95% أو 99% عادةً.</td>
+</tr>
+<tr>
+<td><strong>فرضية العدم</strong></td>
+<td dir="ltr" style="text-align:left">Null hypothesis (H₀)</td>
+<td>نقطة البداية للاختبار — «مفيش فرق» أو «مفيش علاقة».</td>
+</tr>
+<tr>
+<td><strong>الفرضية البديلة</strong></td>
+<td dir="ltr" style="text-align:left">Alternative hypothesis (H₁)</td>
+<td>اللي بتتبنّى لو اترفضت فرضية العدم.</td>
+</tr>
+<tr>
+<td><strong>القيمة الاحتمالية</strong></td>
+<td dir="ltr" style="text-align:left">p-value</td>
+<td>احتمال الحصول على نتيجة بنفس التطرّف أو أكتر، <strong>بافتراض إن فرضية العدم صحيحة</strong>.</td>
+</tr>
+<tr>
+<td><strong>مستوى الدلالة</strong></td>
+<td dir="ltr" style="text-align:left">Significance level</td>
+<td>القيمة الحدية اللي بنقرّر عندها نرفض فرضية العدم ولا لأ.</td>
+</tr>
+<tr>
+<td><strong>خطأ النوع الأول</strong></td>
+<td dir="ltr" style="text-align:left">Type I error</td>
+<td>رفض فرضية العدم وهي <strong>صحيحة</strong> — إنذار كاذب.</td>
+</tr>
+<tr>
+<td><strong>خطأ النوع الثاني</strong></td>
+<td dir="ltr" style="text-align:left">Type II error</td>
+<td>عدم رفض فرضية العدم وهي <strong>غير صحيحة</strong> — فوّت الحقيقة.</td>
+</tr>
+</tbody>
+</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>
+<h2>حل أسئلة الكتاب</h2>
+<h3>1) صح ولا غلط: «استنتاج خصائص المجتمع من العينة اسمه الاستدلال الإحصائي».</h3>
+<p><strong>صح ✓</strong>.</p>
+<h3>2) صح ولا غلط: «التقدير النقطي أسلوب بيقدّر خصائص المجتمع ضمن مدى معيّن».</h3>
+<p><strong>غلط ✗</strong> — ده <strong>التقدير الفتري</strong>. التقدير النقطي بيدّي <strong>قيمة واحدة</strong>.</p>
+<h3>3) صح ولا غلط: «في اختبار الفرضيات، بيتم تقييم احتمال الحصول على البيانات المتاحة بافتراض إن فرضية العدم صحيحة».</h3>
+<p><strong>صح ✓</strong> — ودي بالظبط فكرة القيمة الاحتمالية.</p>
+<h3>4) صح ولا غلط: «لو النتيجة دالة إحصائيًا، يبقى الفرق مهم عمليًا بالضرورة».</h3>
+<p><strong>غلط ✗</strong> — وده أهم سؤال في الدرس كله.</p>
+<p><strong>مثال الكتاب:</strong> تجربة على تصميمين لموقع، ببيانات نقر من 100,000 شخص مقسومين بالتساوي. التصميم القديم بيتنقر عليه من 0.4% من الزوار، والجديد 0.5% — فرق <strong>عُشر نقطة مئوية</strong>. وعشان البيانات ضخمة، الفرق ده على الأغلب هيطلع <strong>دال إحصائيًا</strong>.</p>
+<p>لكن هل الـ0.1 نقطة دي هتجيب ربح فعلي أو تجربة مستخدم أحسن؟ ده <strong>حكم من زاوية تانية خالص</strong>.</p>
+<h3>5) وصّل: (أ) فرضية نقطة البداية زي «مفيش فرق» · (ب) احتمال الحصول على نتيجة بنفس التطرّف أو أكتر بافتراض صحة فرضية العدم · (ج) القيمة الحدية لتقرير رفض فرضية العدم.</h3>
+<p><strong>أ ← فرضية العدم</strong> · <strong>ب ← القيمة الاحتمالية</strong> · <strong>ج ← مستوى الدلالة</strong>.</p>
+<h3>6) قيمة واحدة ولا مدى — أنهي تقدير بيوريك قد إيه أنت غير متأكد؟</h3>
+<p><strong>التقدير الفتري.</strong> عنده عرض، فبيبيّن <strong>درجة عدم اليقين</strong>.</p>
+<p>التقدير النقطي أسهل في الفهم لأنه رقم واحد، لكن <strong>عدم اليقين فيه مخفي تمامًا</strong>.</p>
+<h3>7) يعني إيه «مستوى ثقة 95%» بالظبط؟</h3>
+<p>لو الطول المتوسط للمجتمع اتقدّر بفترة ثقة «من 166 سم إلى 170 سم» عند مستوى ثقة 95%، فالـ95% معناها: <strong>لو نفس أسلوب المسح اتكرّر 100 مرة، حوالي 95 فترة من الناتجة هتحتوي على المتوسط الحقيقي</strong>.</p>
+<p class="note">لاحظ الصياغة بالظبط: الكلام عن <strong>الفترات</strong> على المدى الطويل، مش «في احتمال 95% إن الحقيقة في الفترة دي». الفرق دقيق والامتحان بيسأل عليه.</p>
+<h3>8) لو خفّضنا مستوى الدلالة، بيحصل إيه للأخطاء؟</h3>
+<p>تخفيض مستوى الدلالة <strong>بيقلّل خطأ النوع الأول</strong>، لكنه <strong>بيميل لزيادة خطأ النوع الثاني</strong>. العلاقة بينهم <strong>مقايضة (trade-off)</strong>.</p>
+<p class="note">منطقيًا: لو بقيت متشدّد أكتر قبل ما تعلن اكتشاف، هتقلّل الإنذارات الكاذبة — بس هتفوّت اكتشافات حقيقية أكتر.</p>
+<h2>أكتر تلات غلطات في الدرس ده</h2>
+<ol>
+<li><strong>الخلط بين النقطي والفتري.</strong> نقطة = رقم واحد. فترة = مدى.</li>
+<li><strong>تفسير القيمة الاحتمالية كاحتمال صحة فرضية العدم.</strong> هي احتمال <em>البيانات</em> بافتراض الفرضية، مش العكس.</li>
+<li><strong>اعتبار الدلالة الإحصائية دليل أهمية.</strong> الاتنين سؤالين مختلفين تمامًا.</li>
+</ol>
+<h2>تحميل الكتاب</h2>
+<ul>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-ar-eb-part2/">كتاب البرمجة والذكاء الاصطناعي — الجزء الثاني (عربي)</a> — الدرس من صفحة 26</li>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-en-eb-part2/">Programming &amp; AI — Part 2 (English)</a> — الدرس من صفحة 29</li>
+</ul>
+<h2>باقي الدروس</h2>
+<p><a href="unit5.html#lesson-5-3">→ الدرس السابق 5-3</a> &nbsp;·&nbsp; <a href="../index.html#curriculum">كل دروس المنهج</a> &nbsp;·&nbsp; <a href="unit6.html#lesson-6-2">الدرس التالي 6-2 ←</a></p>
+<p class="ebc-subject-refs"><strong>مراجع البرمجة:</strong> <a href="../glossary.html"><strong>قاموس مصطلحات البرمجة</strong></a> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <a href="https://elbakalorya.com/tawzee3-manhag-bermaga/"><strong>توزيع المنهج</strong></a> — خطة أسبوعية بصفحات الكتاب</p>
+<h2>جرّب نفسك في الفصل السادس</h2>
+<p><a href="https://elbakalorya.com/asila-ikhtiyar-bermaga-fasl-6/"><strong>20 سؤال اختيار من متعدد</strong> على الجزء ده</a> — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>
+<h2>المصدر</h2>
+<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من <a href="https://ellibrary.moe.gov.eg/EgyptianBaccalaureate/" rel="noopener" target="_blank">المكتبة الإلكترونية</a>. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في <a href="https://elbakalorya.com/tasheeh/">سياسة التصحيح</a>.</p></div><div class="term2-note">الشرح الإضافي المبسّط بالعربية والإنجليزية غير متاح لهذا الدرس حاليًا؛ الشرح الكامل أعلاه منسوخ من مصدر الشرح الأساسي، والمصطلحات متاحة في القاموس.</div><footer class="lesson-foot"><span class="src-note">شرح منسوخ من المصدر المحلي بتاريخ 2026-08-23</span><span><a class="pill-link" href="../glossary.html#lesson-6-1">مصطلحات الدرس (16)</a> <a class="pill-link gold" href="../exams.html#unit-6">نماذج الوحدة</a></span></footer></section><section class="lesson" id="lesson-6-2" data-lesson="6-2"><header class="lesson-head"><span class="l-code">6-2</span><h2>استخدام تحليل الانحدار وتقييمه</h2><button type="button" class="mark-btn" data-lesson="6-2" aria-pressed="false"><span class="mb-txt">علّمتُه كمذاكَر</span></button><p class="lesson-q">الانحدار البسيط والمتعدّد، معامل التحديد R² و RMSE و MAE، والفرق بين الارتباط والسببية.</p><span class="l-meta">كتاب الوزارة: صفحات 35–42 · الفصل السادس</span><a class="l-src" href="https://elbakalorya.com/dars-bermaga-6-2/" target="_blank" rel="noopener">المصدر الأصلي ↗</a><div class="lesson-actions"><a class="pill-link gold" href="../quiz.html?lesson=6-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M9.6 11a2.4 2.4 0 1 1 3.6 2.1c-.8.5-1.2 1-1.2 1.8"/><circle cx="12" cy="17.4" r=".7" fill="currentColor" stroke="none"/></svg> اختبر نفسك في الدرس</a><a class="pill-link" href="../exams.html#unit-6">نماذج الوحدة 6</a><a class="pill-link" href="../interactive.html#unit6">العرض التفاعلي</a><a class="pill-link" href="../cards.html">بطاقات المراجعة</a><a class="pill-link" href="../glossary.html#lesson-6-2">مصطلحات الدرس</a><a class="pill-link" href="../lab.html#lab-data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.5L4.8 18a2.5 2.5 0 0 0 2.2 3.5h10a2.5 2.5 0 0 0 2.2-3.5L14 9.5V3"/><path d="M8.2 15h7.6"/></svg> المعمل الافتراضي</a></div></header><div class="lesson-body"><p>البيانات غالبًا بتخبّي علاقة تقدر تحوّلها لتنبؤ: كل ما اليوم يسخن، المبيعات من الآيس كريم تزيد.</p>
+<p><strong>تحليل الانحدار</strong> بيكتب العلاقة دي كمعادلة، فتقدر تحطّ توقّع حرارة بكرة وتتنبأ بمبيعات بكرة.</p>
+<div class="notice">بس معادلة التنبؤ <strong>مجرد نموذج</strong> — صورة مبسّطة. والمحلّل الكويس بيسأل سؤالين كمان: <strong>دقيقة قد إيه؟</strong> و<strong>هل «بتتوافق» معناها «بتسبّب»؟</strong></div>
+<p>ده تاني درس في الفصل السادس من <a href="../index.html#curriculum">منهج البرمجة والذكاء الاصطناعي</a>، وبيكمّل <a href="unit6.html#lesson-6-1">الدرس 6-1</a>.</p>
+<h2>أهداف الدرس</h2>
+<ul>
+<li>تشرح الفرق بين الانحدار البسيط والمتعدّد، وإيه اللي النموذج بيمثّله.</li>
+<li>تقيّم نموذج انحدار باستخدام R² و RMSE و MAE، وتشرح ليه التوافق الجيد <strong>مش</strong> إثبات للسببية.</li>
+</ul>
+<h2>أولًا: يعني إيه تحليل انحدار؟</h2>
+<p><strong>تحليل الانحدار</strong> أسلوب بيعبّر عن العلاقة بين المتغيرات في البيانات كمعادلة، ويستخدمها في <strong>التنبؤ والمحاكاة</strong>.</p>
+<p><strong>مثال:</strong> من بيانات سابقة عن الحرارة والمبيعات، تعبّر عن إزاي المبيعات بتتغيّر لما الحرارة ترتفع كمعادلة، وتحطّ توقّع حرارة بكرة في المعادلة عشان تتنبأ بالمبيعات.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المصطلح</th>
+<th>English</th>
+<th>يعني إيه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>المتغير المستقل</strong></td>
+<td dir="ltr" style="text-align:left">Explanatory variable</td>
+<td>المُدخل اللي بتستخدمه في التنبؤ — الحرارة</td>
+</tr>
+<tr>
+<td><strong>المتغير التابع</strong></td>
+<td dir="ltr" style="text-align:left">Response variable</td>
+<td>النتيجة اللي بتتنبأ بيها — المبيعات</td>
+</tr>
+<tr>
+<td><strong>النموذج</strong></td>
+<td dir="ltr" style="text-align:left">Model</td>
+<td>المعادلة الناتجة — تمثيل <strong>مبسّط</strong> لعلاقة حقيقية</td>
+</tr>
+</tbody>
+</table></div>
+<p class="note"><strong>نقطة بيذكرها الكتاب صراحةً:</strong> بناء النموذج <em>و</em> تقييم إمكانية استخدامه <strong>الاتنين مهمين</strong>. نموذج اتبنى وبس <strong>مش مفيد</strong> — الفايدة بتيجي لما تتأكد من دقته وحدوده.</p>
+<h2>ثانيًا: البسيط والمتعدّد</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>النوع</th>
+<th>عدد المتغيرات المستقلة</th>
+<th>مناسب لإيه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>الانحدار البسيط</strong></td>
+<td>واحد</td>
+<td>علاقة واحدة واضحة</td>
+</tr>
+<tr>
+<td><strong>الانحدار المتعدّد</strong></td>
+<td>أكتر من واحد</td>
+<td>التنبؤ الواقعي — لأن النتائج في البيانات الحقيقية <strong>نادرًا ما بتتحدّد بسبب واحد</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h2>ثالثًا: تقييم النموذج</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المؤشر</th>
+<th>بيقيس إيه</th>
+<th>إزاي تقراه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="ltr" style="text-align:left"><strong>R²</strong></td>
+<td>قد إيه النموذج بيفسّر التباين في البيانات</td>
+<td>كل ما زاد كل ما كان النموذج بيفسّر أكتر</td>
+</tr>
+<tr>
+<td dir="ltr" style="text-align:left"><strong>RMSE</strong></td>
+<td>الجذر التربيعي لمتوسط <strong>مربعات</strong> الفروق بين المتنبأ والفعلي</td>
+<td>كل ما قلّ كل ما زادت الدقة · بنفس وحدة المتغير التابع · <strong>بيدّي وزن أكبر للفروق الكبيرة</strong></td>
+</tr>
+<tr>
+<td dir="ltr" style="text-align:left"><strong>MAE</strong></td>
+<td>متوسط <strong>القيم المطلقة</strong> للفروق</td>
+<td>كل ما قلّ كل ما زادت الدقة · <strong>أقل تأثرًا بالفروق الضخمة</strong></td>
+</tr>
+</tbody>
+</table></div><figcaption>الاتنين RMSE و MAE بيوضّحوا حجم أخطاء التنبؤ، بس RMSE بيميل لتثقيل الفروق الكبيرة، و MAE بيقيّم في المتوسط. الاستخدام بيختلف حسب غرض التحليل.</figcaption>
+<h2>رابعًا: احتياطات استخدام النموذج</h2>
+<ol>
+<li><strong>ماتخلطش بين الارتباط والسببية.</strong> معادلة تنبؤ متوافقة <strong>مش بتثبت</strong> السببية. السببية محتاجة <strong>أسبقية زمنية</strong>، و<strong>استبعاد تأثير عوامل تانية</strong>، و<strong>سند نظري</strong>.</li>
+<li><strong>النموذج تمثيل مبسّط</strong> — مش الواقع.</li>
+<li><strong>ماتحكمش بـR² لوحده</strong> — استخدم مؤشرات تانية معاه.</li>
+<li><strong>زيادة المتغيرات مش بالضرورة تحسين.</strong> لازم تختار المتغيرات المناسبة حسب الغرض.</li>
+</ol>
+<div class="notice">نتائج تحليل الانحدار <strong>ماينفعش تتعامل كحقيقة مطلقة</strong> — هي <strong>وجهة نظر واحدة بتقدّمها البيانات</strong>. والتفسير المناسب واستخدامها في الحكم الواقعي هو المهم.</div>
+<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المصطلح</th>
+<th>English</th>
+<th>المعنى</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>تحليل الانحدار</strong></td>
+<td dir="ltr" style="text-align:left">Regression analysis</td>
+<td>أسلوب بيعبّر عن العلاقة بين المتغيرات بمعادلة، ويستخدمها في التنبؤ والمحاكاة.</td>
+</tr>
+<tr>
+<td><strong>المتغير التابع</strong></td>
+<td dir="ltr" style="text-align:left">Response variable</td>
+<td>النتيجة اللي بنتنبأ بيها.</td>
+</tr>
+<tr>
+<td><strong>المتغير المستقل</strong></td>
+<td dir="ltr" style="text-align:left">Explanatory variable</td>
+<td>المُدخل اللي بنستخدمه في التنبؤ.</td>
+</tr>
+<tr>
+<td><strong>النموذج</strong></td>
+<td dir="ltr" style="text-align:left">Model</td>
+<td>المعادلة الناتجة من البيانات — <strong>تمثيل مبسّط</strong> لعلاقة حقيقية.</td>
+</tr>
+<tr>
+<td><strong>الانحدار البسيط</strong></td>
+<td dir="ltr" style="text-align:left">Simple regression</td>
+<td>التنبؤ بالمتغير التابع باستخدام <strong>متغير مستقل واحد</strong>.</td>
+</tr>
+<tr>
+<td><strong>الانحدار المتعدّد</strong></td>
+<td dir="ltr" style="text-align:left">Multiple regression</td>
+<td>التنبؤ بالمتغير التابع باستخدام <strong>أكتر من متغير مستقل</strong>.</td>
+</tr>
+<tr>
+<td><strong>معامل التحديد</strong></td>
+<td dir="ltr" style="text-align:left">R² — Coefficient of determination</td>
+<td>مؤشر بيوضّح قد إيه النموذج بيفسّر التباين في البيانات.</td>
+</tr>
+<tr>
+<td><strong>جذر متوسط مربع الخطأ</strong></td>
+<td dir="ltr" style="text-align:left">RMSE</td>
+<td>الجذر التربيعي لمتوسط مربعات الفروق بين المتنبأ والفعلي — بيدّي وزن أكبر للفروق الكبيرة.</td>
+</tr>
+<tr>
+<td><strong>متوسط الخطأ المطلق</strong></td>
+<td dir="ltr" style="text-align:left">MAE</td>
+<td>متوسط القيم المطلقة للفروق — <strong>أقل تأثرًا بالقيم الشاذة</strong>.</td>
+</tr>
+<tr>
+<td><strong>الارتباط</strong></td>
+<td dir="ltr" style="text-align:left">Correlation</td>
+<td>إن متغيرين بيتحرّكوا مع بعض.</td>
+</tr>
+<tr>
+<td><strong>السببية</strong></td>
+<td dir="ltr" style="text-align:left">Causation</td>
+<td>إن متغير <strong>بيسبّب</strong> التاني — ومحتاجة أسبقية زمنية واستبعاد عوامل تانية وسند نظري.</td>
+</tr>
+<tr>
+<td><strong>الإفراط في التوفيق</strong></td>
+<td dir="ltr" style="text-align:left">Overfitting</td>
+<td>نموذج بيلاحق الضوضاء في البيانات بدل الاتجاه العام.</td>
+</tr>
+</tbody>
+</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>
+<h2>حل أسئلة الكتاب</h2>
+<h3>1) صح ولا غلط: «الانحدار المتعدّد أسلوب بيتنبأ بالمتغير التابع باستخدام متغير مستقل واحد».</h3>
+<p><strong>غلط ✗</strong> — التنبؤ بمتغير واحد هو <strong>الانحدار البسيط</strong>. والمتعدّد بيستخدم <strong>أكتر من متغير</strong>.</p>
+<h3>2) صح ولا غلط: «معامل التحديد R² مؤشر بيوضّح قد إيه النموذج بيفسّر التباين في البيانات».</h3>
+<p><strong>صح ✓</strong>.</p>
+<h3>3) صح ولا غلط: «المعادلة الناتجة من البيانات اسمها النموذج، وهي تمثيل مبسّط لعلاقة حقيقية».</h3>
+<p><strong>صح ✓</strong>.</p>
+<h3>4) صح ولا غلط: «لو معادلة التنبؤ متوافقة مع البيانات، يبقى في علاقة سببية بين المتغير المستقل والتابع».</h3>
+<p><strong>غلط ✗</strong> — ودي أهم غلطة في الدرس. <strong>خط بيتوافق مع البيانات مش دليل على السبب.</strong></p>
+<p>السببية محتاجة تلات حاجات إضافية:</p>
+<ul>
+<li><strong>أسبقية زمنية</strong> — السبب قبل النتيجة.</li>
+<li><strong>استبعاد تأثير عوامل تانية</strong>.</li>
+<li><strong>سند نظري</strong> يفسّر ليه العلاقة دي منطقية.</li>
+</ul>
+<h3>5) وصّل: (أ) متوسط القيم المطلقة للفروق بين المتنبأ والفعلي · (ب) الجذر التربيعي لمتوسط مربعات الفروق · (ج) قد إيه النموذج بيفسّر التباين في البيانات.</h3>
+<p><strong>أ ← MAE</strong> · <strong>ب ← RMSE</strong> · <strong>ج ← R²</strong></p>
+<h3>6) لو في كام قيمة شاذة ضخمة، أنهي مقياس خطأ تثق فيه أكتر؟</h3>
+<p><strong>MAE.</strong> لأنه بيقيّم الفروق <strong>في المتوسط</strong>، فأقل تأثرًا بالقيم الشاذة.</p>
+<p>و<strong>RMSE بيربّع الفروق</strong> قبل ما ياخد متوسطها، فبيدّي وزن أكبر للفروق الكبيرة — وقيمة شاذة واحدة ضخمة ممكن تسيطر على الرقم كله.</p>
+<p class="note">مش معناها إن MAE أحسن دايمًا. لو الأخطاء الكبيرة <strong>مكلّفة فعلًا</strong> في مشكلتك، فإن RMSE بيعاقب عليها هي الميزة مش العيب. <strong>الاستخدام بيختلف حسب غرض التحليل.</strong></p>
+<h3>7) اذكر أربع احتياطات عند استخدام نماذج الانحدار.</h3>
+<ol>
+<li><strong>ماتخلطش بين الارتباط والسببية.</strong></li>
+<li><strong>النموذج تمثيل مبسّط</strong> — مش الواقع نفسه.</li>
+<li><strong>ماتحكمش على النموذج بـR² لوحده</strong> — احكم بمؤشرات تانية معاه.</li>
+<li><strong>زيادة المتغيرات المستقلة مش بالضرورة بتحسّن النموذج</strong> — لازم تختار المتغيرات المناسبة حسب الغرض.</li>
+</ol>
+<h2>الارتباط والسببية — المثال اللي بيوضّح الفكرة</h2>
+<p>مبيعات الآيس كريم وحالات الغرق بيزيدوا مع بعض. الارتباط بينهم قوي، والنموذج هيتوافق كويس.</p>
+<p>هل الآيس كريم بيسبّب الغرق؟ طبعًا لأ. في <strong>عامل تالت</strong> — <strong>الحرارة</strong> — بيسبّب الاتنين.</p>
+<p class="note">وده بالظبط اللي شرط «<strong>استبعاد تأثير عوامل تانية</strong>» موجود عشانه. أي إجابة عن السببية بتذكر التلات شروط بتاخد الدرجة كاملة.</p>
+<h2>تحميل الكتاب</h2>
+<ul>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-ar-eb-part2/">كتاب البرمجة والذكاء الاصطناعي — الجزء الثاني (عربي)</a> — الدرس من صفحة 34</li>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-en-eb-part2/">Programming &amp; AI — Part 2 (English)</a> — الدرس من صفحة 39</li>
+</ul>
+<h2>باقي الدروس</h2>
+<p><a href="unit6.html#lesson-6-1">→ الدرس السابق 6-1</a> &nbsp;·&nbsp; <a href="../index.html#curriculum">كل دروس المنهج</a> &nbsp;·&nbsp; <a href="unit6.html#lesson-6-3">الدرس التالي 6-3 ←</a></p>
+<p class="ebc-subject-refs"><strong>مراجع البرمجة:</strong> <a href="../glossary.html"><strong>قاموس مصطلحات البرمجة</strong></a> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <a href="https://elbakalorya.com/tawzee3-manhag-bermaga/"><strong>توزيع المنهج</strong></a> — خطة أسبوعية بصفحات الكتاب</p>
+<h2>جرّب نفسك في الفصل السادس</h2>
+<p><a href="https://elbakalorya.com/asila-ikhtiyar-bermaga-fasl-6/"><strong>20 سؤال اختيار من متعدد</strong> على الجزء ده</a> — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>
+<h2>المصدر</h2>
+<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من <a href="https://ellibrary.moe.gov.eg/EgyptianBaccalaureate/" rel="noopener" target="_blank">المكتبة الإلكترونية</a>. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في <a href="https://elbakalorya.com/tasheeh/">سياسة التصحيح</a>.</p></div><div class="term2-note">الشرح الإضافي المبسّط بالعربية والإنجليزية غير متاح لهذا الدرس حاليًا؛ الشرح الكامل أعلاه منسوخ من مصدر الشرح الأساسي، والمصطلحات متاحة في القاموس.</div><footer class="lesson-foot"><span class="src-note">شرح منسوخ من المصدر المحلي بتاريخ 2026-08-23</span><span><a class="pill-link" href="../glossary.html#lesson-6-2">مصطلحات الدرس (15)</a> <a class="pill-link gold" href="../exams.html#unit-6">نماذج الوحدة</a></span></footer></section><section class="lesson" id="lesson-6-3" data-lesson="6-3"><header class="lesson-head"><span class="l-code">6-3</span><h2>تمثيل البيانات المرئي والتواصل</h2><button type="button" class="mark-btn" data-lesson="6-3" aria-pressed="false"><span class="mb-txt">علّمتُه كمذاكَر</span></button><p class="lesson-q">دور التمثيل المرئي، الخريطة الحرارية والمخطط الفسيفسائي، التزاحم، وسرد القصة بالبيانات.</p><span class="l-meta">كتاب الوزارة: صفحات 43–50 · الفصل السادس</span><a class="l-src" href="https://elbakalorya.com/dars-bermaga-6-3/" target="_blank" rel="noopener">المصدر الأصلي ↗</a><div class="lesson-actions"><a class="pill-link gold" href="../quiz.html?lesson=6-3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M9.6 11a2.4 2.4 0 1 1 3.6 2.1c-.8.5-1.2 1-1.2 1.8"/><circle cx="12" cy="17.4" r=".7" fill="currentColor" stroke="none"/></svg> اختبر نفسك في الدرس</a><a class="pill-link" href="../exams.html#unit-6">نماذج الوحدة 6</a><a class="pill-link" href="../interactive.html#unit6">العرض التفاعلي</a><a class="pill-link" href="../cards.html">بطاقات المراجعة</a><a class="pill-link" href="../glossary.html#lesson-6-3">مصطلحات الدرس</a><a class="pill-link" href="../lab.html#lab-data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.5L4.8 18a2.5 2.5 0 0 0 2.2 3.5h10a2.5 2.5 0 0 0 2.2-3.5L14 9.5V3"/><path d="M8.2 15h7.6"/></svg> المعمل الافتراضي</a></div></header><div class="lesson-body"><p>جدول أرقام ممكن يخبّي بالظبط الحاجة اللي أنت محتاج تشوفها. حوّله للصورة الصح والنمط بيقفز في وشك — أزحم ساعة، أقوى علاقة، القيمة الشاذة الغريبة.</p>
+<div class="notice"><strong>التمثيل المرئي بيعمل شغلانتين:</strong> بيساعدك <strong>تفهم بياناتك أنت</strong>، وبيساعدك <strong>تشرحها لغيرك</strong>. والرسم لوحده <strong>مش رسالة</strong>.</div>
+<p>ده تالت وآخر درس في الفصل السادس من <a href="../index.html#curriculum">منهج البرمجة والذكاء الاصطناعي</a>.</p>
+<h2>أهداف الدرس</h2>
+<ul>
+<li>تشرح دور التمثيل المرئي للبيانات وتختار الرسوم المناسبة، بما فيها رسوم المتغيرات المتعدّدة.</li>
+<li>تطبّق سرد القصة بالبيانات لتوصيل رسالة واضحة وأمينة.</li>
+</ul>
+<h2>أولًا: دور التمثيل المرئي</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الدور</th>
+<th>الوصف</th>
+<th>مثال</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>تعميق فهم المحلّل نفسه</strong></td>
+<td>تفهم بصريًا توزيع البيانات واتجاهاتها وقيمها الشاذة، وتكتسب رؤية</td>
+<td>لما سجلات التدريب أو وقت المذاكرة تتعرض كرسم خطي، التغيرات والاتجاهات الصعب ملاحظتها في جدول أرقام بتبان بسهولة</td>
+</tr>
+<tr>
+<td><strong>توصيل البيانات للآخرين</strong></td>
+<td>توصيل نتائج التحليل أو ادّعاءاتك بشكل سهل الفهم</td>
+<td>لما متوسط درجات كل فصل يتعرض كرسم أعمدة، حتى حد بيشوف البيانات لأول مرة يقدر يقارن الفروق بنظرة</td>
+</tr>
+</tbody>
+</table></div><figcaption>في الدورين، المهم تختار رسم يناسب المحتوى وتستخدم تمثيلات <strong>ماتدعوش لسوء الفهم</strong>.</figcaption>
+<h2>ثانيًا: رسوم المتغيرات المتعدّدة</h2>
+<p>الرسوم الشائعة — <strong>الأعمدة والخطوط ومخطط الانتشار</strong> — مناسبة لتمثيل العلاقة بين <strong>متغير أو اتنين</strong>.</p>
+<p>لكن في التحليل بتظهر مواقف لازم تعرض فيها <strong>تلات متغيرات أو أكتر</strong>، أو تركيبات كتير من المعلومات، <strong>في نفس الوقت</strong>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الرسم</th>
+<th>English</th>
+<th>بيمثّل إيه</th>
+<th>بإيه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>مخطط الانتشار</strong></td>
+<td dir="ltr" style="text-align:left">Scatter plot</td>
+<td>العلاقة بين متغيرين <strong>كمّيين</strong></td>
+<td>موضع النقاط</td>
+</tr>
+<tr>
+<td><strong>الخريطة الحرارية</strong></td>
+<td dir="ltr" style="text-align:left">Heatmap</td>
+<td>قيمة <strong>ثالثة</strong> مقابلة لتركيبات على محورين</td>
+<td>تدرّج اللون أو اختلاف درجته</td>
+</tr>
+<tr>
+<td><strong>المخطط الفسيفسائي</strong></td>
+<td dir="ltr" style="text-align:left">Mosaic plot</td>
+<td>العلاقة بين متغيرين <strong>فئويين</strong></td>
+<td>مساحة المستطيلات</td>
+</tr>
+</tbody>
+</table></div><figcaption>القاعدة اللي بتحل أسئلة الوصل: <strong>كمّي ← نقاط</strong> · <strong>فئوي ← مساحات</strong> · <strong>قيمة ثالثة ← ألوان</strong>.</figcaption>
+<h2>ثالثًا: التزاحم</h2>
+<p><strong>التزاحم (Overplotting)</strong> هو إن النقاط تتداخل فوق بعض لدرجة إن <strong>الكثافة الحقيقية بتتخفي</strong>.</p>
+<p class="note">يعني مخطط انتشار عليه آلاف النقاط ممكن يبان كأنه بقعة سوداء واحدة — فمش هتعرف لو في 100 نقطة في مكان ولا 10,000. والرسم وقتها بيخفي المعلومة بدل ما يوضّحها.</p>
+<h2>رابعًا: سرد القصة بالبيانات</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>العنصر</th>
+<th>الوصف</th>
+<th>مثال</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>توضيح الرسالة</strong></td>
+<td>تقدر تعبّر في <strong>جملة واحدة</strong> عن اللي عايز توصّله بالرسم</td>
+<td>عنوان الرسم يحمل الادّعاء: «الفصل حقّق درجات عالية عمومًا في امتحان الرياضيات»</td>
+</tr>
+<tr>
+<td><strong>اختيار العناصر</strong></td>
+<td><strong>شيل</strong> العناصر غير المرتبطة بالرسالة، وأبرز اللي عايز تلفت الانتباه له</td>
+<td>تلوّن العناصر المهمة بس، والباقي بألوان باهتة</td>
+</tr>
+<tr>
+<td><strong>المعلومات المساعدة</strong></td>
+<td>ترتيب العنوان وتسميات المحاور والوحدات والملاحظات</td>
+<td>عنوان زي «متوسط درجات الرياضيات حسب الفصل»، ووحدات واضحة زي «درجة» على الرأسي و«فصل» على الأفقي</td>
+</tr>
+</tbody>
+</table></div><figcaption>لاحظ إن العنصر التاني <strong>حذف</strong> مش إضافة — وده عكس ما يتوقّع أغلب الطلبة.</figcaption>
+<p>وعمق فهم الجمهور <strong>بيتغيّر كتير حسب طريقة توصيل نفس النتيجة</strong>. فبعد ما تمثّل البيانات، المهم إنك <strong>تحطّ نفسك مكان الجمهور</strong> وتتحقّق إن الرسالة وصلت.</p>
+<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المصطلح</th>
+<th>English</th>
+<th>المعنى</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>التمثيل المرئي للبيانات</strong></td>
+<td dir="ltr" style="text-align:left">Data visualization</td>
+<td>تمثيل البيانات كرسوم بيانية أو أشكال عشان الخصائص اللي صعب تُقرأ من الأرقام لوحدها تتفهم بصريًا.</td>
+</tr>
+<tr>
+<td><strong>الخريطة الحرارية</strong></td>
+<td dir="ltr" style="text-align:left">Heatmap</td>
+<td>شبكة ألوان على محورين، بتمثّل قيمة ثالثة بتدرّج اللون أو اختلاف درجته.</td>
+</tr>
+<tr>
+<td><strong>المخطط الفسيفسائي</strong></td>
+<td dir="ltr" style="text-align:left">Mosaic plot</td>
+<td>بيمثّل العلاقة بين متغيرين فئويين <strong>بمساحة المستطيلات</strong>.</td>
+</tr>
+<tr>
+<td><strong>مخطط الانتشار</strong></td>
+<td dir="ltr" style="text-align:left">Scatter plot</td>
+<td>بيمثّل العلاقة بين متغيرين كمّيين <strong>بموضع النقاط</strong>.</td>
+</tr>
+<tr>
+<td><strong>التزاحم</strong></td>
+<td dir="ltr" style="text-align:left">Overplotting</td>
+<td>تداخل النقاط فوق بعض لدرجة إن <strong>الكثافة الحقيقية بتتخفي</strong>.</td>
+</tr>
+<tr>
+<td><strong>سرد القصة بالبيانات</strong></td>
+<td dir="ltr" style="text-align:left">Data storytelling</td>
+<td>تحويل الرسم البياني لرسالة واضحة يفهمها غيرك.</td>
+</tr>
+</tbody>
+</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>
+<h2>حل أسئلة الكتاب</h2>
+<h3>1) صح ولا غلط: «التمثيل المرئي ليه دور تعميق فهم المحلّل نفسه ودور توصيل البيانات للآخرين».</h3>
+<p><strong>صح ✓</strong> — دول الدورين اللي الكتاب بيذكرهم.</p>
+<h3>2) صح ولا غلط: «الخريطة الحرارية رسم بيمثّل حجم قيمة ثالثة مقابلة لتركيبات على محورين، بتدرّج اللون أو اختلاف درجته».</h3>
+<p><strong>صح ✓</strong>.</p>
+<h3>3) صح ولا غلط: «المخطط الفسيفسائي بيمثّل العلاقة بين متغيرين فئويين بمساحة المستطيلات».</h3>
+<p><strong>صح ✓</strong>.</p>
+<h3>4) صح ولا غلط: «في سرد القصة بالبيانات، المهم إنك تضيف أكبر عدد ممكن من العناصر المتعلقة بالرسم».</h3>
+<p><strong>غلط ✗</strong> — <strong>العكس بالظبط</strong>. المطلوب <strong>إزالة العناصر غير المرتبطة بالرسالة</strong> وإبراز اللي عايز تلفت الانتباه له.</p>
+<p class="note">إضافة عناصر أكتر <strong>بتدفن الرسالة</strong> مش بتوضّحها. ودي أكتر غلطة بيقع فيها الطلبة في الدرس ده.</p>
+<h3>5) وصّل: (أ) بيمثّل حجم قيمة رقمية مقابلة لتركيبات على محورين بتدرّج اللون · (ب) بيمثّل العلاقة بين متغيرين فئويين بمساحة المستطيلات · (ج) بيمثّل العلاقة بين متغيرين كمّيين بموضع النقاط.</h3>
+<p><strong>أ ← الخريطة الحرارية</strong> · <strong>ب ← المخطط الفسيفسائي</strong> · <strong>ج ← مخطط الانتشار</strong></p>
+<p class="note">الفرق المفتاحي بين ب و ج: <strong>فئوي ← مساحات</strong> · <strong>كمّي ← نقاط</strong>. كلمة «فئوي» أو «كمّي» في السؤال هي اللي بتحدّد الإجابة.</p>
+<h3>6) إمتى تستخدم خريطة حرارية بدل رسم عادي؟</h3>
+<p>لما تحتاج تعرض <strong>تلات متغيرات أو أكتر</strong> — أو تركيبات كتير من المعلومات — <strong>في وقت واحد</strong>.</p>
+<p>الرسوم الشائعة — الأعمدة والخطوط ومخطط الانتشار — مناسبة لعلاقة <strong>متغير أو اتنين</strong>. وفوق كده بنستخدم أساليب أكثر تقدّمًا زي الخريطة الحرارية والمخطط الفسيفسائي.</p>
+<h3>7) إيه عناصر سرد القصة بالبيانات التلاتة؟</h3>
+<ol>
+<li><strong>توضيح الرسالة</strong> — تقدر تعبّر في <strong>جملة واحدة</strong> عن اللي عايز توصّله. مثال: عنوان الرسم يحمل الادّعاء نفسه — «الفصل حقّق درجات عالية عمومًا في امتحان الرياضيات».</li>
+<li><strong>اختيار العناصر</strong> — تشيل اللي مش مرتبط بالرسالة، وتبرز اللي عايز تلفت الانتباه له. مثال: تلوّن العناصر المهمة بس، والباقي بألوان باهتة.</li>
+<li><strong>توفير المعلومات المساعدة</strong> — ترتّب العنوان وتسميات المحاور والوحدات والملاحظات صح.</li>
+</ol>
+<h3>8) إضافة عناصر أكتر للرسم بتوضّح الرسالة ولا بتدفنها؟</h3>
+<p><strong>بتدفنها.</strong> وده بالظبط سبب وجود عنصر «<strong>اختيار العناصر</strong>» في سرد القصة بالبيانات: الشغل هنا <strong>حذف</strong> مش إضافة.</p>
+<h2>خلاصة الفصل السادس</h2>
+<ul>
+<li><a href="unit6.html#lesson-6-1">6-1</a> — تستنتج على المجتمع من عينة، <strong>وتقيس عدم يقينك</strong>.</li>
+<li><a href="unit6.html#lesson-6-2">6-2</a> — تحوّل العلاقة لمعادلة تتنبأ بيها، <strong>من غير ما تدّعي السببية</strong>.</li>
+<li><strong>6-3</strong> — توصّل النتيجة بصورة <strong>واضحة وأمينة</strong>.</li>
+</ul>
+<p>وفي خيط واحد ماشي في التلاتة: <strong>التحليل الأمين هو اللي بيوضّح حدوده</strong> — فترة الثقة بتوضّح عدم اليقين، والانحدار مابيدّعيش السببية، والرسم مابيخفيش الكثافة.</p>
+<h2>تحميل الكتاب</h2>
+<ul>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-ar-eb-part2/">كتاب البرمجة والذكاء الاصطناعي — الجزء الثاني (عربي)</a> — الدرس من صفحة 42</li>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-en-eb-part2/">Programming &amp; AI — Part 2 (English)</a> — الدرس من صفحة 48</li>
+</ul>
+<h2>باقي الدروس</h2>
+<p><a href="unit6.html#lesson-6-2">→ الدرس السابق 6-2</a> &nbsp;·&nbsp; <a href="../index.html#curriculum">كل دروس المنهج</a> &nbsp;·&nbsp; <a href="unit7.html#lesson-7-1">الدرس التالي 7-1 ←</a></p>
+<p class="ebc-subject-refs"><strong>مراجع البرمجة:</strong> <a href="../glossary.html"><strong>قاموس مصطلحات البرمجة</strong></a> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <a href="https://elbakalorya.com/tawzee3-manhag-bermaga/"><strong>توزيع المنهج</strong></a> — خطة أسبوعية بصفحات الكتاب</p>
+<h2>جرّب نفسك في الفصل السادس</h2>
+<p><a href="https://elbakalorya.com/asila-ikhtiyar-bermaga-fasl-6/"><strong>20 سؤال اختيار من متعدد</strong> على الجزء ده</a> — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>
+<h2>المصدر</h2>
+<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من <a href="https://ellibrary.moe.gov.eg/EgyptianBaccalaureate/" rel="noopener" target="_blank">المكتبة الإلكترونية</a>. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في <a href="https://elbakalorya.com/tasheeh/">سياسة التصحيح</a>.</p></div><div class="term2-note">الشرح الإضافي المبسّط بالعربية والإنجليزية غير متاح لهذا الدرس حاليًا؛ الشرح الكامل أعلاه منسوخ من مصدر الشرح الأساسي، والمصطلحات متاحة في القاموس.</div><footer class="lesson-foot"><span class="src-note">شرح منسوخ من المصدر المحلي بتاريخ 2026-08-23</span><span><a class="pill-link" href="../glossary.html#lesson-6-3">مصطلحات الدرس (8)</a> <a class="pill-link gold" href="../exams.html#unit-6">نماذج الوحدة</a></span></footer></section><div class="grid grid-2" style="margin-top:22px"><a class="card" href="unit5.html"><div class="u-no">الوحدة السابقة</div><h3>الوحدة 5: جمع البيانات وتنقيتها</h3></a><a class="card" href="unit7.html"><div class="u-no">الوحدة التالية</div><h3>الوحدة 7: التعلّم الآلي والذكاء الاصطناعي</h3></a></div>
+<div class="cta-band" style="margin-top:26px"><div><h2>اختبر نفسك في الوحدة 6</h2><p>4 نماذج امتحانية كاملة (A، B، C، D) مع مفاتيح تفسيرية وسلالم تصحيح، أو تصفّحها في العرض التفاعلي.</p></div><div class="btn-row"><a class="btn btn-gold" href="../exams.html#unit-6">نماذج الوحدة</a><a class="btn btn-ghost" href="../interactive.html#unit6">العرض التفاعلي</a></div></div>
+</div></div>
+</div>
+</section>
+</main><footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div><div class="footer-brand"><img src="../assets/img/logo.svg" alt="" width="44" height="44"><div><b>المهندس محمد محمود شاهين</b><span>خبير البرمجة والذكاء الاصطناعي</span></div></div><p class="small">موقع تعليمي ثابت يجمع منهج <b>البرمجة والذكاء الاصطناعي</b> للصف الثاني الثانوي (البكالوريا المصرية): شرح 23 درسًا في 7 وحدات، وقاموس مصطلحات، وشرح إضافي بالعربية والإنجليزية، وبطاقات مراجعة، و38 نموذجًا امتحانيًا مع عرض تفاعلي وطباعة ذكية.</p><img class="footer-sign" src="../assets/img/people/calligraphy-1.jpg" alt="توقيع المهندس محمد محمود شاهين" loading="lazy" width="300" height="224"></div>
+<div><h4>روابط سريعة</h4><ul><li><a href="../lessons.html">الدروس الـ23</a></li><li><a href="../index.html#units">الوحدات السبع</a></li><li><a href="../lab.html">المعمل الافتراضي</a></li><li><a href="../quiz.html">التقييم التفاعلي</a></li><li><a href="../glossary.html">قاموس المصطلحات</a></li><li><a href="../cards.html">بطاقات المراجعة</a></li><li><a href="../exams.html">النماذج الامتحانية</a></li><li><a href="../interactive.html">العرض التفاعلي والطباعة</a></li><li><a href="../sitemap.html">خريطة الموقع</a></li><li><a href="../about.html">عن المهندس وروابطه</a></li></ul></div>
+<div><h4>وحدات المنهج</h4><ul><li><a href="../units/unit1.html">الوحدة 1: تكنولوجيا المعلومات والمجتمع</a></li><li><a href="../units/unit2.html">الوحدة 2: الأمن السيبراني</a></li><li><a href="../units/unit3.html">الوحدة 3: تطبيقات الويب</a></li><li><a href="../units/unit4.html">الوحدة 4: تصميم الويب والوسائط</a></li><li><a href="../units/unit5.html">الوحدة 5: جمع البيانات وتنقيتها</a></li><li><a href="../units/unit6.html">الوحدة 6: التحليل والتواصل</a></li><li><a href="../units/unit7.html">الوحدة 7: التعلّم الآلي والذكاء الاصطناعي</a></li></ul></div>
+<div><h4>تواصل وروابط</h4><p class="small">وزارة التربية والتعليم — إدارة قلين التعليمية</p><div class="footer-contact"><a href="tel:01029966799" dir="ltr">01029966799</a><a href="tel:01043647668" dir="ltr">01043647668</a><a href="tel:01013077856" dir="ltr">01013077856</a><a href="https://wa.me/201029966799" target="_blank" rel="noopener">واتساب</a><a href="mailto:mhshahen6@gmail.com">البريد</a></div><ul style="margin-top:10px"><li><a href="https://github.com/mhshahe" target="_blank" rel="noopener">GitHub — mhshahe</a></li><li><a href="https://mhshahe.github.io/cv/" target="_blank" rel="noopener">السيرة الذاتية والبرتفوليو</a></li><li><a href="https://mhshahe.github.io/project/" target="_blank" rel="noopener">دليل المشروعات البحثية</a></li><li><a href="https://elbakalorya.com/manhag-bermaga-tanya-bac/" target="_blank" rel="noopener">elbakalorya.com — شرح الدروس</a></li><li><a href="https://parmaga.com/" target="_blank" rel="noopener">parmaga.com — شرح إضافي</a></li></ul></div>
+</div>
+<div class="footer-bottom"><span>© 2026 البرمجة والذكاء الاصطناعي — الصف الثاني الثانوي — البكالوريا المصرية · إعداد المهندس محمد محمود شاهين</span><span>ملفات ثابتة جاهزة للنشر على GitHub Pages</span></div>
+</div>
+</footer>
+<button class="back-top" id="backTop" type="button" aria-label="العودة إلى الأعلى">↑</button>
+<div class="ticker" role="region" aria-label="بيانات المصمم وروابط التواصل"><div class="ticker-track"><div class="ticker-group"><span class="tk-name">المهندس محمد محمود شاهين</span><span class="tk-sep">✦</span><span class="tk-role">خبير البرمجة والذكاء الاصطناعي</span><span class="tk-sep">✦</span><span>وزارة التربية والتعليم — إدارة قلين التعليمية</span><span class="tk-sep">✦</span><a class="tk-phone" href="tel:01029966799" dir="ltr">01029966799</a><span class="tk-sep">·</span><a class="tk-phone" href="tel:01043647668" dir="ltr">01043647668</a><span class="tk-sep">·</span><a class="tk-phone" href="tel:01013077856" dir="ltr">01013077856</a><span class="tk-sep">·</span><a href="https://wa.me/201029966799" target="_blank" rel="noopener">واتساب</a><span class="tk-sep">✦</span><a href="https://github.com/mhshahe" target="_blank" rel="noopener">GitHub — mhshahe</a><span class="tk-sep">✦</span><a href="https://mhshahe.github.io/cv/" target="_blank" rel="noopener">السيرة الذاتية والبرتفوليو</a><span class="tk-sep">✦</span><a href="mailto:mhshahen6@gmail.com">البريد الإلكتروني</a><span class="tk-sep">✦</span><span>منصة تعليمية متكاملة لمادة البرمجة والذكاء الاصطناعي</span><span class="tk-sep">✦</span><span>شرح • صوت • معمل افتراضي • تقييم • نماذج امتحانية</span><span class="tk-sep">✦</span></div><div class="ticker-group" aria-hidden="true"><span class="tk-name">المهندس محمد محمود شاهين</span><span class="tk-sep">✦</span><span class="tk-role">خبير البرمجة والذكاء الاصطناعي</span><span class="tk-sep">✦</span><span>وزارة التربية والتعليم — إدارة قلين التعليمية</span><span class="tk-sep">✦</span><a class="tk-phone" href="tel:01029966799" dir="ltr">01029966799</a><span class="tk-sep">·</span><a class="tk-phone" href="tel:01043647668" dir="ltr">01043647668</a><span class="tk-sep">·</span><a class="tk-phone" href="tel:01013077856" dir="ltr">01013077856</a><span class="tk-sep">·</span><a href="https://wa.me/201029966799" target="_blank" rel="noopener">واتساب</a><span class="tk-sep">✦</span><a href="https://github.com/mhshahe" target="_blank" rel="noopener">GitHub — mhshahe</a><span class="tk-sep">✦</span><a href="https://mhshahe.github.io/cv/" target="_blank" rel="noopener">السيرة الذاتية والبرتفوليو</a><span class="tk-sep">✦</span><a href="mailto:mhshahen6@gmail.com">البريد الإلكتروني</a><span class="tk-sep">✦</span><span>منصة تعليمية متكاملة لمادة البرمجة والذكاء الاصطناعي</span><span class="tk-sep">✦</span><span>شرح • صوت • معمل افتراضي • تقييم • نماذج امتحانية</span><span class="tk-sep">✦</span></div></div></div>
+<script src="../assets/app.js"></script>
+</body>
+</html>
