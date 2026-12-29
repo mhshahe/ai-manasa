@@ -1,0 +1,17 @@
+{
+ "unit": 2,
+ "chapter": "الفصل الثاني",
+ "title": "الأمن السيبراني",
+ "term": "الترم الأول — الجزء الأول",
+ "book": "part1.pdf",
+ "page_range": "31–49",
+ "notes": "الوحدة 2 تلي الوحدة 1 (تكنولوجيا المعلومات والمجتمع). تشمل دراسة الحالة في كل نموذج رابطًا تراكميًا بمبدأ من الوحدة 1.",
+ "lessons": [
+  {"code": "2-1", "title": "تقنيات التشفير والمصادقة", "book_pages": "31–37", "site_url": "https://elbakalorya.com/dars-bermaga-2-1/", "site_date": "2026-08-23"},
+  {"code": "2-2", "title": "تصميم أمن الشبكات", "book_pages": "38–43", "site_url": "https://elbakalorya.com/dars-bermaga-2-2/", "site_date": "2026-08-23"},
+  {"code": "2-3", "title": "الاستجابة للحوادث وإدارة المخاطر", "book_pages": "44–49", "site_url": "https://elbakalorya.com/dars-bermaga-2-3/", "site_date": "2026-08-23"}
+ ],
+ "mcq_bank_url": "https://elbakalorya.com/asila-ikhtiyar-bermaga-fasl-2/",
+ "mcq_bank_date": "2026-09-06",
+ "mcq_bank_title": "أسئلة برمجة الفصل الثاني تانية بكالوريا بالإجابات"
+}

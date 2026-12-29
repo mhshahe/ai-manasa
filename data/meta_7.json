@@ -1,0 +1,17 @@
+{
+ "unit": 7,
+ "chapter": "الفصل السابع",
+ "title": "التعلّم الآلي والذكاء الاصطناعي",
+ "term": "الترم الثاني — الجزء الثاني",
+ "book": "part2.pdf",
+ "page_range": "51–76",
+ "notes": "الوحدة 7 هي خاتمة المنهج وتلي الوحدة 6. تشمل دراسة الحالة في كل نموذج رابطًا تراكميًا ببعض الوحدات السابقة.",
+ "lessons": [
+  {"code": "7-1", "title": "أساسيات التعلّم الآلي", "book_pages": "51–59", "site_url": "https://elbakalorya.com/dars-bermaga-7-1/", "site_date": "2026-08-23"},
+  {"code": "7-2", "title": "الشبكات العصبية والتعلّم العميق", "book_pages": "60–67", "site_url": "https://elbakalorya.com/dars-bermaga-7-2/", "site_date": "2026-08-23"},
+  {"code": "7-3", "title": "نماذج اللغة الكبيرة والذكاء التوليدي", "book_pages": "68–75", "site_url": "https://elbakalorya.com/dars-bermaga-7-3/", "site_date": "2026-08-23"}
+ ],
+ "mcq_bank_url": "https://elbakalorya.com/asila-ikhtiyar-bermaga-fasl-7/",
+ "mcq_bank_date": "2026-09-06",
+ "mcq_bank_title": "أسئلة برمجة الفصل السابع تانية بكالوريا بالإجابات"
+}

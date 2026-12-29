@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" role="img" aria-label="رسم توضيحي: لوحة برمجة وشبكة عصبية ورسم بياني للبيانات">
+  <defs>
+    <linearGradient id="gGreen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a8a68"/><stop offset="1" stop-color="#0b3d2e"/></linearGradient>
+    <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0d983"/><stop offset="1" stop-color="#c9a227"/></linearGradient>
+    <linearGradient id="gPanel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".97"/><stop offset="1" stop-color="#eef7f2" stop-opacity=".94"/></linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#031a13" flood-opacity=".35"/></filter>
+  </defs>
+
+  <circle cx="300" cy="210" r="190" fill="#ffffff" opacity=".05"/>
+  <circle cx="300" cy="210" r="140" fill="#ffffff" opacity=".05"/>
+
+  <!-- code editor window -->
+  <g filter="url(#sh)">
+    <rect x="38" y="52" width="300" height="210" rx="18" fill="url(#gPanel)"/>
+    <rect x="38" y="52" width="300" height="40" rx="18" fill="#0b3d2e"/>
+    <rect x="38" y="74" width="300" height="18" fill="#0b3d2e"/>
+    <circle cx="66" cy="72" r="6" fill="#e3c566"/><circle cx="86" cy="72" r="6" fill="#7fd0b4"/><circle cx="106" cy="72" r="6" fill="#ffffff" opacity=".65"/>
+    <rect x="270" y="64" width="52" height="16" rx="8" fill="#ffffff" opacity=".18"/>
+    <g font-family="Consolas,Menlo,monospace" font-size="15" font-weight="700" fill="#0f5a44">
+      <text x="64" y="122" fill="#c9a227">def</text><text x="100" y="122">train(model, data):</text>
+      <text x="64" y="150" fill="#8a6d1f">for</text><text x="100" y="150">epoch</text><text x="152" y="150" fill="#c9a227">in</text><text x="174" y="150">range(n):</text>
+      <text x="84" y="178">loss = model(data)</text>
+      <text x="84" y="206">update(loss)</text>
+      <text x="64" y="234" fill="#c9a227">return</text><text x="122" y="234">model</text>
+    </g>
+    <rect x="56" y="116" width="10" height="120" rx="5" fill="#147a5c" opacity=".10"/>
+  </g>
+
+  <!-- neural network panel -->
+  <g filter="url(#sh)">
+    <rect x="292" y="138" width="232" height="220" rx="18" fill="url(#gPanel)"/>
+    <text x="408" y="170" text-anchor="middle" font-family="Tajawal,Segoe UI,Tahoma,sans-serif" font-size="14" font-weight="700" fill="#0b3d2e">الشبكة العصبية</text>
+    <g stroke="#1a8a68" stroke-width="1.6" opacity=".55">
+      <path d="M328 204 378 228M328 204 378 270M328 204 378 312M328 258 378 228M328 258 378 270M328 258 378 312M328 312 378 228M328 312 378 270M328 312 378 312"/>
+      <path d="M378 228 438 246M378 270 438 246M378 312 438 246M378 228 458 286M378 270 458 286M378 312 458 286"/>
+    </g>
+    <g fill="#c9a227"><circle cx="328" cy="204" r="9"/><circle cx="328" cy="258" r="9"/><circle cx="328" cy="312" r="9"/></g>
+    <g fill="#0f5a44"><circle cx="378" cy="228" r="10"/><circle cx="378" cy="270" r="10"/><circle cx="378" cy="312" r="10"/></g>
+    <g fill="#147a5c"><circle cx="438" cy="246" r="11"/><circle cx="458" cy="286" r="11"/></g>
+    <rect x="312" y="334" width="192" height="8" rx="4" fill="#d9e6df"/>
+    <rect x="312" y="334" width="138" height="8" rx="4" fill="#1a8a68"/>
+  </g>
+
+  <!-- bar chart panel -->
+  <g filter="url(#sh)">
+    <rect x="84" y="286" width="236" height="118" rx="16" fill="url(#gPanel)"/>
+    <g>
+      <rect x="112" y="352" width="24" height="36" rx="6" fill="#c9a227"/>
+      <rect x="148" y="336" width="24" height="52" rx="6" fill="#147a5c"/>
+      <rect x="184" y="318" width="24" height="70" rx="6" fill="#c9a227"/>
+      <rect x="220" y="344" width="24" height="44" rx="6" fill="#147a5c"/>
+      <rect x="256" y="326" width="24" height="62" rx="6" fill="#0f5a44"/>
+    </g>
+    <path d="M108 394h196" stroke="#b9d3c7" stroke-width="2" stroke-linecap="round"/>
+    <path d="M112 366 160 346 196 326 232 352 268 332" fill="none" stroke="#e3c566" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+  </g>
+
+  <!-- floating chips -->
+  <g filter="url(#sh)">
+    <rect x="386" y="72" width="160" height="44" rx="22" fill="url(#gGold)"/>
+    <text x="466" y="100" text-anchor="middle" font-family="Tajawal,Segoe UI,Tahoma,sans-serif" font-size="17" font-weight="800" fill="#2b2105">الذكاء الاصطناعي</text>
+  </g>
+  <g filter="url(#sh)">
+    <rect x="16" y="250" width="96" height="40" rx="20" fill="#ffffff" opacity=".95"/>
+    <text x="64" y="277" text-anchor="middle" font-family="Consolas,monospace" font-size="17" font-weight="800" fill="#0b3d2e">0101</text>
+  </g>
+</svg>

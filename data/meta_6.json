@@ -1,0 +1,17 @@
+{
+ "unit": 6,
+ "chapter": "الفصل السادس",
+ "title": "التحليل والتواصل",
+ "term": "الترم الثاني — الجزء الثاني",
+ "book": "part2.pdf",
+ "page_range": "27–50",
+ "notes": "الوحدة 6 تلي الوحدة 5. تشمل دراسة الحالة في كل نموذج رابطًا تراكميًا ببعض الوحدات السابقة.",
+ "lessons": [
+  {"code": "6-1", "title": "الاستدلال الإحصائي", "book_pages": "27–34", "site_url": "https://elbakalorya.com/dars-bermaga-6-1/", "site_date": "2026-08-23"},
+  {"code": "6-2", "title": "استخدام تحليل الانحدار وتقييمه", "book_pages": "35–42", "site_url": "https://elbakalorya.com/dars-bermaga-6-2/", "site_date": "2026-08-23"},
+  {"code": "6-3", "title": "تمثيل البيانات المرئي والتواصل", "book_pages": "43–50", "site_url": "https://elbakalorya.com/dars-bermaga-6-3/", "site_date": "2026-08-23"}
+ ],
+ "mcq_bank_url": "https://elbakalorya.com/asila-ikhtiyar-bermaga-fasl-6/",
+ "mcq_bank_date": "2026-09-06",
+ "mcq_bank_title": "أسئلة برمجة الفصل السادس تانية بكالوريا بالإجابات"
+}

@@ -1,0 +1,17 @@
+{
+ "unit": 3,
+ "chapter": "الفصل الثالث",
+ "title": "تطبيقات الويب",
+ "term": "الترم الأول — الجزء الأول",
+ "book": "part1.pdf",
+ "page_range": "51–68",
+ "notes": "الوحدة 3 تلي الوحدتين 1 و2. تشمل دراسة الحالة في كل نموذج رابطًا تراكميًا بالأمان والخصوصية من الوحدتين السابقتين.",
+ "lessons": [
+  {"code": "3-1", "title": "البنية العامة لتطبيقات الويب", "book_pages": "51–56", "site_url": "https://elbakalorya.com/dars-bermaga-3-1/", "site_date": "2026-08-23"},
+  {"code": "3-2", "title": "طرق الاتصال في تطبيقات الويب", "book_pages": "57–62", "site_url": "https://elbakalorya.com/dars-bermaga-3-2/", "site_date": "2026-08-23"},
+  {"code": "3-3", "title": "أساسيات تكنولوجيا الواجهة الأمامية", "book_pages": "63–68", "site_url": "https://elbakalorya.com/dars-bermaga-3-3/", "site_date": "2026-08-23"}
+ ],
+ "mcq_bank_url": "https://elbakalorya.com/asila-ikhtiyar-bermaga-fasl-3/",
+ "mcq_bank_date": "2026-09-06",
+ "mcq_bank_title": "أسئلة برمجة الفصل الثالث تانية بكالوريا بالإجابات"
+}

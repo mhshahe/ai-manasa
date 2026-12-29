@@ -1,0 +1,18 @@
+{
+ "unit": 4,
+ "chapter": "الفصل الرابع",
+ "title": "تصميم الويب والوسائط",
+ "term": "الترم الأول — الجزء الأول",
+ "book": "part1.pdf",
+ "page_range": "69–91",
+ "notes": "الوحدة 4 تلي الوحدات 1 و2 و3. تشمل دراسة الحالة في كل نموذج رابطًا تراكميًا بالواجهة الأمامية أو الأمان من الوحدات السابقة.",
+ "lessons": [
+  {"code": "4-1", "title": "أنواع الوسائط وخصائصها", "book_pages": "69–74", "site_url": "https://elbakalorya.com/dars-bermaga-4-1/", "site_date": "2026-08-23"},
+  {"code": "4-2", "title": "تصميم المعلومات وتجربة المستخدم", "book_pages": "75–81", "site_url": "https://elbakalorya.com/dars-bermaga-4-2/", "site_date": "2026-08-23"},
+  {"code": "4-3", "title": "أساليب تقييم المواقع الإلكترونية", "book_pages": "82–87", "site_url": "https://elbakalorya.com/dars-bermaga-4-3/", "site_date": "2026-08-23"},
+  {"code": "4-4", "title": "عملية التحسين التكراري للمواقع", "book_pages": "88–91", "site_url": "https://elbakalorya.com/dars-bermaga-4-4/", "site_date": "2026-08-23"}
+ ],
+ "mcq_bank_url": "https://elbakalorya.com/asila-ikhtiyar-bermaga-fasl-4/",
+ "mcq_bank_date": "2026-09-06",
+ "mcq_bank_title": "أسئلة برمجة الفصل الرابع تانية بكالوريا بالإجابات"
+}

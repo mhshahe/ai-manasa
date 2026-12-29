@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الوحدة 5: جمع البيانات وتنقيتها — البرمجة والذكاء الاصطناعي</title>
+<meta name="description" content="شرح دروس الوحدة 5 (جمع البيانات وتنقيتها) في مادة البرمجة والذكاء الاصطناعي للصف الثاني الثانوي: 3 دروس مع المصطلحات وحل أسئلة الكتاب والشرح الإضافي وروابط النماذج الامتحانية.">
+<meta name="theme-color" content="#7A4E28">
+<meta name="author" content="المهندس محمد محمود شاهين">
+<meta property="og:title" content="الوحدة 5: جمع البيانات وتنقيتها — البرمجة والذكاء الاصطناعي">
+<meta property="og:description" content="شرح دروس الوحدة 5 (جمع البيانات وتنقيتها) في مادة البرمجة والذكاء الاصطناعي للصف الثاني الثانوي: 3 دروس مع المصطلحات وحل أسئلة الكتاب والشرح الإضافي وروابط النماذج الامتحانية.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
+<link rel="preload" href="../assets/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../assets/content.css">
+</head>
+<body>
+<div class="read-bar" aria-hidden="true"><i></i></div>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="../index.html" aria-label="منهج البرمجة والذكاء الاصطناعي — الرئيسية"><span class="brand-mark"><img src="../assets/img/logo.svg" alt="" width="36" height="36"></span><span class="brand-text"><b>البرمجة والذكاء الاصطناعي</b><span>مع المهندس محمد محمود شاهين — تانية بكالوريا</span></span></a>
+<button class="hc-toggle" id="hcToggle" type="button" aria-label="تبديل التباين العالي" aria-pressed="false" title="تشغيل التباين العالي">تباين</button>
+<button class="nav-toggle" id="navToggle" type="button" aria-label="فتح القائمة" aria-controls="siteNav" aria-expanded="false"><span></span><span></span><span></span></button>
+<nav class="site-nav" id="siteNav" aria-label="التنقل الرئيسي">
+<ul class="nav-list">
+<li><a href="../index.html">الرئيسية</a></li>
+<li><a href="../lessons.html">الدروس</a></li>
+<li class="nav-drop"><button type="button" aria-haspopup="true">الوحدات <span aria-hidden="true">▾</span></button><div class="drop-menu"><a href="../units/unit1.html"><span class="u-no">1</span><span>الوحدة 1 — تكنولوجيا المعلومات والمجتمع</span></a><a href="../units/unit2.html"><span class="u-no">2</span><span>الوحدة 2 — الأمن السيبراني</span></a><a href="../units/unit3.html"><span class="u-no">3</span><span>الوحدة 3 — تطبيقات الويب</span></a><a href="../units/unit4.html"><span class="u-no">4</span><span>الوحدة 4 — تصميم الويب والوسائط</span></a><a href="../units/unit5.html" aria-current="page"><span class="u-no">5</span><span>الوحدة 5 — جمع البيانات وتنقيتها</span></a><a href="../units/unit6.html"><span class="u-no">6</span><span>الوحدة 6 — التحليل والتواصل</span></a><a href="../units/unit7.html"><span class="u-no">7</span><span>الوحدة 7 — التعلّم الآلي والذكاء الاصطناعي</span></a><a href="../lessons.html"><span class="u-no">✓</span><span>كل الدروس الـ23</span></a></div></li>
+<li><a href="../lab.html">المعمل</a></li>
+<li><a href="../quiz.html">التقييم</a></li>
+<li><a href="../glossary.html">المصطلحات</a></li>
+<li><a href="../cards.html">البطاقات</a></li>
+<li><a href="../exams.html">النماذج</a></li>
+<li><a href="../about.html">عن المهندس</a></li>
+<li class="nav-drop"><button type="button" aria-haspopup="true">المزيد <span aria-hidden="true">▾</span></button><div class="drop-menu"><a href="../interactive.html"><span class="u-no">▣</span><span>العرض التفاعلي والطباعة</span></a><a href="../sitemap.html"><span class="u-no">▤</span><span>خريطة الموقع</span></a></div></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" class="memo">
+<section class="page-hero">
+<div class="container">
+<nav class="crumbs" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a><span>/</span><a href="../lessons.html">الدروس</a><span>/</span><span>الوحدة 5</span></nav>
+<div class="phero-row"><span class="phero-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="3"/><path d="M4.5 5.5v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/><path d="M4.5 11.5v6c0 1.7 3.4 3 7.5 3 1 0 2-.1 2.9-.3"/></svg></span><div>
+<h1>الوحدة 5: جمع البيانات وتنقيتها</h1>
+<p>الفصل الخامس — الترم الثاني — الجزء الثاني · كتاب الوزارة: صفحات 5–26</p>
+<div class="chips"><span class="chip">3 دروس</span><span class="chip">35 مصطلحًا</span><span class="chip">4 نماذج (A–D) — 50 درجة</span><span class="chip">10 نماذج شاملة للترمين</span></div>
+</div></div>
+</div>
+</section>
+<section class="page-body">
+<div class="container"><div class="layout"><aside class="side"><div class="side-box"><div class="side-progress" id="sideProgress"><div class="sp-bar"><i></i></div><span class="sp-text">أنجزتَ <b>0</b> من 3 دروس</span></div><h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/></svg> دروس الوحدة</h2><ul class="toc"><li><a href="#lesson-5-1"><span class="t-code">5-1</span><span>طرق جمع البيانات<span class="t-sub">صفحات 5–11 · 12 مصطلحًا</span></span></a></li><li><a href="#lesson-5-2"><span class="t-code">5-2</span><span>تنقية البيانات وتحويلها<span class="t-sub">صفحات 12–19 · 14 مصطلحًا</span></span></a></li><li><a href="#lesson-5-3"><span class="t-code">5-3</span><span>البيانات المفتوحة وواجهات برمجة التطبيقات<span class="t-sub">صفحات 20–26 · 9 مصطلحًا</span></span></a></li></ul><div class="side-links"><a href="../quiz.html?unit=5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M9.6 11a2.4 2.4 0 1 1 3.6 2.1c-.8.5-1.2 1-1.2 1.8"/><circle cx="12" cy="17.4" r=".7" fill="currentColor" stroke="none"/></svg> تقييم تفاعلي للوحدة <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../lab.html#lab-data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.5L4.8 18a2.5 2.5 0 0 0 2.2 3.5h10a2.5 2.5 0 0 0 2.2-3.5L14 9.5V3"/><path d="M8.2 15h7.6"/></svg> المعمل الافتراضي <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../exams/units/unit5_student.html">كراسة الطالب <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../exams/units/unit5_teacher.html">دليل المعلم والمفاتيح <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../glossary.html#unit-5">مصطلحات الوحدة (35) <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../cards.html#unit-select">بطاقات مراجعة الوحدة <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a href="../interactive.html#unit5">الوحدة في العرض التفاعلي <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div></div></aside><div class="content"><section class="lesson" id="lesson-5-1" data-lesson="5-1"><header class="lesson-head"><span class="l-code">5-1</span><h2>طرق جمع البيانات</h2><button type="button" class="mark-btn" data-lesson="5-1" aria-pressed="false"><span class="mb-txt">علّمتُه كمذاكَر</span></button><p class="lesson-q">البيانات الأولية والثانوية، المجتمع والعينة، العينة العشوائية والطبقية، وتحيّز الاختيار.</p><span class="l-meta">كتاب الوزارة: صفحات 5–11 · الفصل الخامس</span><a class="l-src" href="https://elbakalorya.com/dars-bermaga-5-1/" target="_blank" rel="noopener">المصدر الأصلي ↗</a><div class="lesson-actions"><a class="pill-link gold" href="../quiz.html?lesson=5-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M9.6 11a2.4 2.4 0 1 1 3.6 2.1c-.8.5-1.2 1-1.2 1.8"/><circle cx="12" cy="17.4" r=".7" fill="currentColor" stroke="none"/></svg> اختبر نفسك في الدرس</a><a class="pill-link" href="../exams.html#unit-5">نماذج الوحدة 5</a><a class="pill-link" href="../interactive.html#unit5">العرض التفاعلي</a><a class="pill-link" href="../cards.html">بطاقات المراجعة</a><a class="pill-link" href="../glossary.html#lesson-5-1">مصطلحات الدرس</a><a class="pill-link" href="../lab.html#lab-data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.5L4.8 18a2.5 2.5 0 0 0 2.2 3.5h10a2.5 2.5 0 0 0 2.2-3.5L14 9.5V3"/><path d="M8.2 15h7.6"/></svg> المعمل الافتراضي</a></div></header><div class="lesson-body"><p>قبل ما تثق في اللي البيانات بتقوله، لازم تثق في <strong>طريقة جمعها</strong>.</p>
+<div class="notice"><strong>الجملة اللي الدرس كله مبني عليها:</strong> لو البيانات الغلط اتجمعت، <strong>مفيش شغل متقن بعد كده هينقذ التحليل</strong>.</div>
+<p>ده أول درس في الفصل الخامس — و<strong>أول درس في الجزء الثاني</strong> من <a href="../index.html#curriculum">منهج البرمجة والذكاء الاصطناعي</a>. وهنا المنهج بيتحوّل من مفاهيم عامة لـ<strong>شغل البيانات</strong>.</p>
+<h2>أهداف الدرس</h2>
+<ul>
+<li>تميّز البيانات الأولية عن الثانوية وتشرح إمتى كل نوع مناسب.</li>
+<li>تشرح إزاي المعاينة بتشتغل، وتوصف إزاي تحيّز المعاينة ممكن يوصّل لنتائج واثقة لكنها غلط.</li>
+</ul>
+<h2>أولًا: مرحلة جمع البيانات</h2>
+<p>تحليل البيانات بيمشي في تسلسل: <strong>جمع ← تنظيم ← تحليل</strong> — بعد توضيح الغرض.</p>
+<p>وفي مرحلة الجمع لازم تخطّط <strong>هتجمع بيانات إيه وإزاي</strong>، بما يتماشى مع غرض التحليل.</p>
+<p>ولو اتجمعت بيانات <strong>مش مطابقة للغرض</strong>، يبقى مستحيل توصل لنتائج مناسبة مهما كان التنظيم والتحليل بعدها متقن. عشان كده مرحلة الجمع هي اللي <strong>بتحدّد جودة التحليل كله</strong>.</p>
+<h2>ثانيًا: البيانات الأولية والثانوية</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>البيانات الأولية</th>
+<th>البيانات الثانوية</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>التعريف</strong></td>
+<td>بتتجمع من جديد لتناسب غرض محدّد</td>
+<td>اتجمعت ونُشرت من قبل ناس تانية</td>
+</tr>
+<tr>
+<td><strong>أمثلة</strong></td>
+<td>استبيانات · مقابلات · ملاحظة · تجارب</td>
+<td>بيانات مفتوحة · إحصاءات موجودة · تقارير قطاعية</td>
+</tr>
+<tr>
+<td><strong>الميزة</strong></td>
+<td>بتصمّم بنودها على مقاس غرضك — أصالة وموثوقية ممتازة</td>
+<td>كمية كبيرة من البيانات في وقت قصير</td>
+</tr>
+<tr>
+<td><strong>القيد</strong></td>
+<td>الجمع بياخد وقت ومجهود وتكلفة</td>
+<td>ممكن ماتطابقش غرضك بالظبط · وممكن يكون دخلها تحيّز أو حذف أثناء التحرير والتلخيص</td>
+</tr>
+</tbody>
+</table></div><figcaption>مفيش نوع «أحسن» — الاتنين بيتجمعوا مع بعض حسب الغرض والقيود.</figcaption>
+<h2>ثالثًا: المعاينة</h2>
+<p>لما المجموعة كلها تكون أكبر من إنك تمسحها، بتدرس <strong>عينة</strong>:</p>
+<ul>
+<li><strong>المجتمع (Population)</strong> — المجموعة كاملة اللي بيتم تحليلها.</li>
+<li><strong>العينة (Sample)</strong> — الجزء اللي فعلًا بيتم مسحه.</li>
+<li><strong>المعاينة (Sampling)</strong> — عملية اختيار العينة من المجتمع.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>أسلوب المعاينة</th>
+<th>English</th>
+<th>يعني إيه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>العشوائية البسيطة</strong></td>
+<td dir="ltr" style="text-align:left">Simple random sampling</td>
+<td>تختار من المجتمع بالصدفة من غير تحيّز</td>
+</tr>
+<tr>
+<td><strong>الطبقية</strong></td>
+<td dir="ltr" style="text-align:left">Stratified sampling</td>
+<td>تقسّم المجتمع لطبقات — نوع، فئة عمرية — وتختار عشوائيًا من كل طبقة</td>
+</tr>
+</tbody>
+</table></div><figcaption>الطبقية بتضمن إن كل فئة ليها تمثيل، والبسيطة ممكن بالصدفة تسيب فئة صغيرة برّه.</figcaption>
+<h2>رابعًا: تحيّز المعاينة</h2>
+<p><strong>تحيّز المعاينة</strong> عينة غير عادلة بتمثّل المجتمع تمثيل خاطئ — <strong>فبتدّي إجابة واثقة وهي غلط</strong>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>نوع التحيّز</th>
+<th>السبب</th>
+<th>مثال</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>الاختيار الذاتي</strong></td>
+<td>اللي بيرد هم بس اللي عايزين يردّوا</td>
+<td>في استبيان إنترنت، المهتمين جدًا بس هم اللي بيردّوا</td>
+</tr>
+<tr>
+<td><strong>الاستجابة</strong></td>
+<td>المستجيب بيدّي إجابة شكلها مرغوب بدل ما تكون دقيقة</td>
+<td>يقول «وقت مذاكرة» أطول من الحقيقي</td>
+</tr>
+<tr>
+<td><strong>الزمان والمكان</strong></td>
+<td>توقيت أو مكان المسح محدود</td>
+<td>مسح قدام محطة بعد الضهر في يوم شغل — الموظفين والطلبة مش موجودين</td>
+</tr>
+</tbody>
+</table></div><figcaption>الاختيار الذاتي والزمان/المكان مشاكل في <strong>مين دخل العينة</strong>. وتحيّز الاستجابة مشكلة في <strong>اللي قالوه</strong> — حتى لو العينة نفسها مظبوطة.</figcaption>
+<p>و<strong>إلغاء التحيّز تمامًا صعب</strong>، لكن ينفع تقلّله بتصميم المسح بعناية: إزاي بتختار المستجيبين، وإزاي بتصيغ الأسئلة، وإزاي بتجري المسح.</p>
+<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المصطلح</th>
+<th>English</th>
+<th>المعنى</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>جمع البيانات</strong></td>
+<td dir="ltr" style="text-align:left">Data collection</td>
+<td>المرحلة الأولى: تخطّط تجمع بيانات إيه وإزاي، بما يتماشى مع هدف التحليل.</td>
+</tr>
+<tr>
+<td><strong>البيانات الأولية</strong></td>
+<td dir="ltr" style="text-align:left">Primary data</td>
+<td>بيانات <strong>بتتجمع من جديد</strong> لتناسب غرض محدّد — استبيانات، مقابلات، ملاحظة، تجارب.</td>
+</tr>
+<tr>
+<td><strong>البيانات الثانوية</strong></td>
+<td dir="ltr" style="text-align:left">Secondary data</td>
+<td>بيانات <strong>اتجمعت ونُشرت من قبل ناس تانية</strong> — بيانات مفتوحة، إحصاءات موجودة، تقارير قطاعية.</td>
+</tr>
+<tr>
+<td><strong>المجتمع</strong></td>
+<td dir="ltr" style="text-align:left">Population</td>
+<td>المجموعة كاملة اللي بيتم تحليلها.</td>
+</tr>
+<tr>
+<td><strong>العينة</strong></td>
+<td dir="ltr" style="text-align:left">Sample</td>
+<td>الجزء اللي فعلًا بيتم مسحه.</td>
+</tr>
+<tr>
+<td><strong>المعاينة</strong></td>
+<td dir="ltr" style="text-align:left">Sampling</td>
+<td>اختيار عينة من المجتمع.</td>
+</tr>
+<tr>
+<td><strong>العينة العشوائية البسيطة</strong></td>
+<td dir="ltr" style="text-align:left">Simple random sampling</td>
+<td>اختيار العينة من المجتمع بالصدفة من غير تحيّز.</td>
+</tr>
+<tr>
+<td><strong>العينة الطبقية</strong></td>
+<td dir="ltr" style="text-align:left">Stratified sampling</td>
+<td>تقسيم المجتمع لطبقات (نوع، فئة عمرية) واختيار عشوائي من كل طبقة.</td>
+</tr>
+<tr>
+<td><strong>تحيّز المعاينة</strong></td>
+<td dir="ltr" style="text-align:left">Sampling bias</td>
+<td>عينة غير عادلة بتمثّل المجتمع تمثيل خاطئ.</td>
+</tr>
+<tr>
+<td><strong>تحيّز الاختيار الذاتي</strong></td>
+<td dir="ltr" style="text-align:left">Self-selection bias</td>
+<td>تحيّز سببه إن اللي بيرد هم بس اللي عايزين يردّوا.</td>
+</tr>
+<tr>
+<td><strong>تحيّز الاستجابة</strong></td>
+<td dir="ltr" style="text-align:left">Response bias</td>
+<td>المستجيب بيدّي إجابة <strong>شكلها مرغوب</strong> بدل ما تكون دقيقة.</td>
+</tr>
+<tr>
+<td><strong>تحيّز الزمان والمكان</strong></td>
+<td dir="ltr" style="text-align:left">Time/location bias</td>
+<td>تحيّز سببه إن توقيت أو مكان المسح محدود.</td>
+</tr>
+</tbody>
+</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>
+<h2>حل أسئلة الكتاب</h2>
+<h3>1) صح ولا غلط: «البيانات الأولية هي اللي اتجمعت ونُشرت من قبل ناس تانية».</h3>
+<p><strong>غلط ✗</strong> — دي البيانات <strong>الثانوية</strong>. البيانات الأولية هي اللي <strong>بتتجمع من جديد</strong> لغرض محدّد.</p>
+<p class="note">طريقة تفتكرها: <strong>أولية = أنت أول واحد جمعها</strong>. لو حد تاني جمعها قبلك، هي ثانوية بالنسبة لك.</p>
+<h3>2) صح ولا غلط: «اختيار عينة من مجتمع بيتسمّى معاينة».</h3>
+<p><strong>صح ✓</strong>.</p>
+<h3>3) صح ولا غلط: «العينة الطبقية أسلوب بيتقسّم فيه المجتمع لطبقات وبيتم الاختيار عشوائيًا من كل طبقة».</h3>
+<p><strong>صح ✓</strong>.</p>
+<h3>4) صح ولا غلط: «لما يكون في تحيّز في المعاينة، النتائج ممكن ماتنطبقش على المجتمع ككل».</h3>
+<p><strong>صح ✓</strong> — ودي بالظبط خطورة التحيّز: بيدّي إجابة <strong>واثقة وغلط</strong>.</p>
+<h3>5) وصّل: (أ) تختار العينة من المجتمع بالصدفة من غير تحيّز · (ب) تقسّم المجتمع لطبقات زي النوع أو الفئة العمرية وتختار عشوائيًا من كل طبقة.</h3>
+<p><strong>أ ← العينة العشوائية البسيطة</strong></p>
+<p><strong>ب ← العينة الطبقية</strong></p>
+<h3>6) تعداد حكومي بتنزّله من الإنترنت — بيانات أولية ولا ثانوية بالنسبة لك؟</h3>
+<p><strong>ثانوية.</strong> هي أولية <em>بالنسبة للجهة اللي عملت التعداد</em>، لكن بالنسبة لك أنت بتستخدم بيانات <strong>حد تاني جمعها ونشرها</strong>.</p>
+<p class="note">التصنيف مش صفة في البيانات نفسها — هو <strong>علاقة بينك وبين البيانات</strong>. وده اللي بيلخبط الطلبة في السؤال ده.</p>
+<h3>7) استبيان على الإنترنت عن وقت المذاكرة — إيه أنواع التحيّز المتوقّعة؟</h3>
+<ul>
+<li><strong>تحيّز الاختيار الذاتي:</strong> اللي بيرد على استبيان الإنترنت هم بس المهتمين بالموضوع أصلًا.</li>
+<li><strong>تحيّز الاستجابة:</strong> الطالب ممكن يقول إنه بيذاكر وقت أطول من الحقيقة، لأن ده شكله أحسن.</li>
+<li><strong>تحيّز الزمان والمكان:</strong> لو الاستبيان اتوزّع في وقت أو مكان محدود، فئات كاملة هتغيب.</li>
+</ul>
+<p class="note">الفرق المهم: <strong>الاختيار الذاتي مشكلة في مين رد</strong>، و<strong>تحيّز الاستجابة مشكلة في اللي قاله</strong> — حتى لو العينة نفسها كانت مظبوطة.</p>
+<h3>8) ممكن نلغي تحيّز المعاينة تمامًا؟</h3>
+<p><strong>صعب جدًا.</strong> بس ينفع <strong>نقلّله</strong> بتصميم المسح بعناية: إزاي بنختار المستجيبين، وإزاي بنصيغ الأسئلة، وإزاي بنجري المسح.</p>
+<h2>الفكرة اللي تطلع بيها من الدرس</h2>
+<p>لو حفظت حاجة واحدة، خليها دي: <strong>البيانات الغلط مالهاش علاج.</strong></p>
+<p>تقدر تصلّح تحليل ضعيف، وتقدر ترسم شارت أحسن، لكن عينة متحيّزة بتدّي نتيجة غلط <em>مهما كان</em> الشغل اللي بعدها متقن. وده بالظبط سبب إن الفصل الخامس بيبدأ بالجمع مش بالتحليل.</p>
+<h2>تحميل الكتاب</h2>
+<ul>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-ar-eb-part2/">كتاب البرمجة والذكاء الاصطناعي — الجزء الثاني (عربي)</a> — الدرس من صفحة 3</li>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-en-eb-part2/">Programming &amp; AI — Part 2 (English)</a> — الدرس من صفحة 4</li>
+</ul>
+<h2>باقي الدروس</h2>
+<p><a href="unit4.html#lesson-4-4">→ الدرس السابق 4-4</a> &nbsp;·&nbsp; <a href="../index.html#curriculum">كل دروس المنهج</a> &nbsp;·&nbsp; <a href="unit5.html#lesson-5-2">الدرس التالي 5-2 ←</a></p>
+<p class="ebc-subject-refs"><strong>مراجع البرمجة:</strong> <a href="../glossary.html"><strong>قاموس مصطلحات البرمجة</strong></a> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <a href="https://elbakalorya.com/tawzee3-manhag-bermaga/"><strong>توزيع المنهج</strong></a> — خطة أسبوعية بصفحات الكتاب</p>
+<h2>جرّب نفسك في الفصل الخامس</h2>
+<p><a href="https://elbakalorya.com/asila-ikhtiyar-bermaga-fasl-5/"><strong>20 سؤال اختيار من متعدد</strong> على الجزء ده</a> — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>
+<h2>المصدر</h2>
+<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من <a href="https://ellibrary.moe.gov.eg/EgyptianBaccalaureate/" rel="noopener" target="_blank">المكتبة الإلكترونية</a>. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في <a href="https://elbakalorya.com/tasheeh/">سياسة التصحيح</a>.</p></div><div class="term2-note">الشرح الإضافي المبسّط بالعربية والإنجليزية غير متاح لهذا الدرس حاليًا؛ الشرح الكامل أعلاه منسوخ من مصدر الشرح الأساسي، والمصطلحات متاحة في القاموس.</div><footer class="lesson-foot"><span class="src-note">شرح منسوخ من المصدر المحلي بتاريخ 2026-08-23</span><span><a class="pill-link" href="../glossary.html#lesson-5-1">مصطلحات الدرس (12)</a> <a class="pill-link gold" href="../exams.html#unit-5">نماذج الوحدة</a></span></footer></section><section class="lesson" id="lesson-5-2" data-lesson="5-2"><header class="lesson-head"><span class="l-code">5-2</span><h2>تنقية البيانات وتحويلها</h2><button type="button" class="mark-btn" data-lesson="5-2" aria-pressed="false"><span class="mb-txt">علّمتُه كمذاكَر</span></button><p class="lesson-q">القيم المفقودة والقيم الشاذة والتكرار، تحويل الأنواع، التطبيع والمعيرة، وإعادة تشكيل البيانات.</p><span class="l-meta">كتاب الوزارة: صفحات 12–19 · الفصل الخامس</span><a class="l-src" href="https://elbakalorya.com/dars-bermaga-5-2/" target="_blank" rel="noopener">المصدر الأصلي ↗</a><div class="lesson-actions"><a class="pill-link gold" href="../quiz.html?lesson=5-2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M9.6 11a2.4 2.4 0 1 1 3.6 2.1c-.8.5-1.2 1-1.2 1.8"/><circle cx="12" cy="17.4" r=".7" fill="currentColor" stroke="none"/></svg> اختبر نفسك في الدرس</a><a class="pill-link" href="../exams.html#unit-5">نماذج الوحدة 5</a><a class="pill-link" href="../interactive.html#unit5">العرض التفاعلي</a><a class="pill-link" href="../cards.html">بطاقات المراجعة</a><a class="pill-link" href="../glossary.html#lesson-5-2">مصطلحات الدرس</a><a class="pill-link" href="../lab.html#lab-data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.5L4.8 18a2.5 2.5 0 0 0 2.2 3.5h10a2.5 2.5 0 0 0 2.2-3.5L14 9.5V3"/><path d="M8.2 15h7.6"/></svg> المعمل الافتراضي</a></div></header><div class="lesson-body"><p>البيانات الحقيقية بتوصل ملخبطة: خانات فاضية، قيمة أكبر عشر مرات من المفروض، نفس الصف مدخّل مرتين، وتواريخ مكتوبة بتلات طرق مختلفة.</p>
+<div class="notice"><strong>القاعدة اللي الدرس بيبني عليها:</strong> «<strong>زبالة تدخل، زبالة تخرج</strong>» — حساب متقن على بيانات معيبة بيدّي إجابة معيبة برضه.</div>
+<p>ده تاني درس في الفصل الخامس من <a href="../index.html#curriculum">منهج البرمجة والذكاء الاصطناعي</a>، وبيكمّل <a href="unit5.html#lesson-5-1">الدرس 5-1</a>: الأول عن <em>جمع</em> بيانات تستاهل الثقة، وده عن <em>تجهيزها</em> للتحليل.</p>
+<h2>أهداف الدرس</h2>
+<ul>
+<li>تشرح إزاي بيتعامل مع القيم المفقودة والشاذة والمكرّرة عند تنقية مجموعة بيانات.</li>
+<li>توصف تحويل نوع البيانات، والتطبيع والمعيرة، وإعادة تشكيل البيانات لتناسب الغرض.</li>
+</ul>
+<h2>أولًا: التنقية والتحويل</h2>
+<p>البيانات المجمّعة غالبًا <strong>مينفعش تتستخدم زي ما هي</strong>. وضبط مشاكل زي القيم المفقودة والشاذة والمكرّرة، وترتيب البيانات في صيغة تناسب غرض التحليل — ده اسمه <strong>تنقية البيانات</strong> و<strong>تحويل البيانات</strong>.</p>
+<p>ولو المشاكل دي اتسابت من غير معالجة، ممكن توصل <strong>لنتائج غلط</strong>. عشان كده المرحلتين دول بيدعموا <strong>دقة التحليل وموثوقيته</strong>.</p>
+<h2>ثانيًا: القيم المفقودة</h2>
+<p>استخدام بيانات فيها قيم مفقودة مباشرةً ممكن يمنع الحسابات من إنها تتم صح، أو يسبّب <strong>نتائج متحيّزة</strong>. وفي تلات استجابات:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الاستجابة</th>
+<th>English</th>
+<th>الوصف</th>
+<th>إمتى تستخدمها</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>الحذف</strong></td>
+<td dir="ltr" style="text-align:left">Deletion</td>
+<td>إزالة الصفوف أو الأعمدة اللي فيها قيم مفقودة</td>
+<td>لما المفقود قليل وتأثيره على الكل بسيط</td>
+</tr>
+<tr>
+<td><strong>التعويض</strong></td>
+<td dir="ltr" style="text-align:left">Imputation</td>
+<td>ملء المفقود بقيم زي المتوسط أو الوسيط أو القيم المجاورة</td>
+<td>لما المفقود متناثر من غير تحيّز، والاستبدال مش هيغيّر الاتجاه العام بشكل كبير</td>
+</tr>
+<tr>
+<td><strong>الوسم</strong></td>
+<td dir="ltr" style="text-align:left">Flagging</td>
+<td>تسيب علامة إن القيمة كانت مفقودة وتحلّل البيانات زي ما هي</td>
+<td>لما <strong>الغياب نفسه ليه معنى</strong> — زي إن حد رفض يجاوب</td>
+</tr>
+</tbody>
+</table></div><figcaption>مفيش استجابة «صح» دايمًا — الاختيار بيعتمد على نسبة المفقود ونمطه وغرض التحليل.</figcaption>
+<h2>ثالثًا: القيم الشاذة والبيانات المكرّرة</h2>
+<div class="notice"><strong>أهم فكرة في الدرس:</strong> القيمة الشاذة <strong>مش بالضرورة خطأ</strong>. ممكن تكون <strong>قيمة غير طبيعية</strong> سببها خطأ إدخال أو قياس، وممكن تكون <strong>قيمة بتعكس الواقع</strong>.</div>
+<p>ومعالجة القيم الشاذة بتبدأ بـ<strong>تحديد السبب</strong>:</p>
+<ul>
+<li><strong>لو السبب خطأ إدخال أو قياس</strong> — صحّح القيمة أو احذفها.</li>
+<li><strong>لو القيمة بتعكس الواقع</strong> — من حيث المبدأ احتفظ بيها، وقرّر التعامل معاها حسب غرض التحليل.</li>
+</ul>
+<p>و<strong>البيانات المكرّرة</strong> بتأثر على نتائج التجميع وبتتشال من حيث المبدأ — لكن <strong>لازم تتأكد إنها مكرّرة فعلًا</strong>. سجلات شكلها متطابق ممكن تكون عمليات منفصلة.</p>
+<h2>رابعًا: تحويل نوع البيانات</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>نوع التحويل</th>
+<th>الوصف</th>
+<th>مثال</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>من نص لرقم</strong></td>
+<td>تحويل أرقام مخزّنة كنصوص لقيم رقمية تنفع في الحسابات</td>
+<td dir="ltr" style="text-align:left">&#8220;25&#8221; → 25</td>
+</tr>
+<tr>
+<td><strong>توحيد صيغة التاريخ</strong></td>
+<td>توحيد التواريخ المكتوبة بطرق مختلفة في صيغة واحدة</td>
+<td dir="ltr" style="text-align:left">2026/4/1 · 2026-04-01 · 01 Apr 2026 → 2026-04-01</td>
+</tr>
+<tr>
+<td><strong>توحيد الترميز</strong></td>
+<td>دمج القيم اللي ليها نفس المعنى في ترميز واحد</td>
+<td>خليط من «ذكر/أنثى» و«M/F» → ترميز موحّد</td>
+</tr>
+</tbody>
+</table></div><figcaption>لو الصيغ مش موحّدة، البيانات <strong>مينفعش تتجمّع صح</strong>.</figcaption>
+<h2>خامسًا: التطبيع والمعيرة</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المعالجة</th>
+<th>English</th>
+<th>بتعمل إيه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>التطبيع</strong></td>
+<td dir="ltr" style="text-align:left">Normalization</td>
+<td>تحويل البيانات لمدى من <strong>0 إلى 1</strong></td>
+</tr>
+<tr>
+<td><strong>المعيرة</strong></td>
+<td dir="ltr" style="text-align:left">Standardization</td>
+<td>تحويل البيانات لصورة متوسطها <strong>0</strong> وانحرافها المعياري <strong>1</strong></td>
+</tr>
+</tbody>
+</table></div><figcaption>الاتنين بيحطّوا متغيرات بوحدات مختلفة على مقياس مشترك، عشان الأرقام الكبيرة ماتسيطرش على التحليل لمجرد إنها كبيرة.</figcaption>
+<h2>سادسًا: إعادة تشكيل البيانات</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>العملية</th>
+<th>English</th>
+<th>الوصف</th>
+<th>مثال</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>المحورية</strong></td>
+<td dir="ltr" style="text-align:left">Pivot</td>
+<td>إعادة تشكيل بيانات مرتّبة رأسيًا لجدول صفوف × أعمدة</td>
+<td>بيانات فيها تاريخ ومنتج ومبيعات رأسيًا → جدول «تاريخ × منتج»</td>
+</tr>
+<tr>
+<td><strong>الدمج</strong></td>
+<td dir="ltr" style="text-align:left">Join</td>
+<td>ربط أكتر من مجموعة بيانات عن طريق عنصر مشترك</td>
+<td>ربط كشف الطلبة بكشف الدرجات عن طريق «رقم الطالب»</td>
+</tr>
+<tr>
+<td><strong>التجميع</strong></td>
+<td dir="ltr" style="text-align:left">Aggregation</td>
+<td>حساب المجاميع والمتوسطات لكل مجموعة وتلخيصها</td>
+<td>حساب إجماليات شهرية من مبيعات يومية</td>
+</tr>
+</tbody>
+</table></div><figcaption>العملية بتتحدّد حسب غرض التحليل — وضّح الغرض الأول، وبعدين خطّط شكل البيانات.</figcaption>
+<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المصطلح</th>
+<th>English</th>
+<th>المعنى</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>تنقية البيانات</strong></td>
+<td dir="ltr" style="text-align:left">Data cleaning</td>
+<td>معالجة القيم المفقودة والشاذة والمكرّرة.</td>
+</tr>
+<tr>
+<td><strong>تحويل البيانات</strong></td>
+<td dir="ltr" style="text-align:left">Data transformation</td>
+<td>إعادة تشكيل البيانات أو تغيير مقياسها لتناسب الغرض.</td>
+</tr>
+<tr>
+<td><strong>القيمة المفقودة</strong></td>
+<td dir="ltr" style="text-align:left">Missing value</td>
+<td>قيمة غير موجودة أصلًا في البيانات.</td>
+</tr>
+<tr>
+<td><strong>القيمة الشاذة</strong></td>
+<td dir="ltr" style="text-align:left">Outlier</td>
+<td>قيمة بعيدة بشكل ملحوظ عن باقي البيانات — <strong>مش بالضرورة خطأ</strong>.</td>
+</tr>
+<tr>
+<td><strong>القيمة غير الطبيعية</strong></td>
+<td dir="ltr" style="text-align:left">Abnormal value</td>
+<td>قيمة شاذة <strong>سببها خطأ</strong> في الإدخال أو القياس.</td>
+</tr>
+<tr>
+<td><strong>الحذف</strong></td>
+<td dir="ltr" style="text-align:left">Deletion</td>
+<td>إزالة الصفوف أو الأعمدة اللي فيها قيم مفقودة.</td>
+</tr>
+<tr>
+<td><strong>التعويض</strong></td>
+<td dir="ltr" style="text-align:left">Imputation</td>
+<td>ملء المفقود بقيم زي المتوسط أو الوسيط أو القيم المجاورة.</td>
+</tr>
+<tr>
+<td><strong>الوسم</strong></td>
+<td dir="ltr" style="text-align:left">Flagging</td>
+<td>تسيب علامة إن القيمة كانت مفقودة وتحلّل البيانات زي ما هي.</td>
+</tr>
+<tr>
+<td><strong>تحويل نوع البيانات</strong></td>
+<td dir="ltr" style="text-align:left">Data type conversion</td>
+<td>ترتيب الصيغة عشان البيانات تبقى قابلة للاستخدام في التحليل.</td>
+</tr>
+<tr>
+<td><strong>التطبيع</strong></td>
+<td dir="ltr" style="text-align:left">Normalization</td>
+<td>تحويل البيانات لمدى من 0 إلى 1.</td>
+</tr>
+<tr>
+<td><strong>المعيرة</strong></td>
+<td dir="ltr" style="text-align:left">Standardization</td>
+<td>تحويل البيانات لصورة متوسطها <strong>0</strong> وانحرافها المعياري <strong>1</strong>.</td>
+</tr>
+<tr>
+<td><strong>المحورية</strong></td>
+<td dir="ltr" style="text-align:left">Pivot</td>
+<td>إعادة تشكيل بيانات مرتّبة رأسيًا لجدول صفوف × أعمدة.</td>
+</tr>
+<tr>
+<td><strong>الدمج</strong></td>
+<td dir="ltr" style="text-align:left">Join</td>
+<td>ربط أكتر من مجموعة بيانات عن طريق عنصر مشترك.</td>
+</tr>
+<tr>
+<td><strong>التجميع</strong></td>
+<td dir="ltr" style="text-align:left">Aggregation</td>
+<td>حساب المجاميع والمتوسطات لكل مجموعة وتلخيصها.</td>
+</tr>
+</tbody>
+</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>
+<h2>حل أسئلة الكتاب</h2>
+<h3>1) صح ولا غلط: «تنقية البيانات شغل بيتعمل قبل جمع البيانات».</h3>
+<p><strong>غلط ✗</strong> — التنقية بتيجي <strong>بعد</strong> الجمع. الترتيب: جمع ← تنقية وتحويل ← تحليل.</p>
+<h3>2) صح ولا غلط: «الاستجابات للقيم المفقودة تلاتة: الحذف والتعويض والوسم».</h3>
+<p><strong>صح ✓</strong>.</p>
+<h3>3) صح ولا غلط: «كل القيم الشاذة سببها أخطاء إدخال أو قياس، فلازم دايمًا تتحذف».</h3>
+<p><strong>غلط ✗</strong> — والغلطة دي بتتكرّر كتير. القيمة الشاذة <strong>مش بالضرورة خطأ</strong>؛ ممكن تكون بتعكس الواقع فعلًا.</p>
+<p class="note"><strong>مثال الكتاب:</strong> محل مبيعاته في يوم واحد عالية بشكل ملحوظ. ممكن يكون خطأ إدخال — وممكن يكون <strong>في أوكازيون أو مناسبة</strong> فعلًا في اليوم ده. اللي بيحدّد هو <strong>السبب</strong> مش الرقم.</p>
+<h3>4) صح ولا غلط: «المعيرة معالجة بتحوّل البيانات لصورة متوسطها 0 وانحرافها المعياري 1».</h3>
+<p><strong>صح ✓</strong>.</p>
+<h3>5) وصّل: (أ) تحويل البيانات لمدى من 0 إلى 1 · (ب) معالجة بتربط مجموعات بيانات مختلفة عن طريق عنصر مشترك · (ج) معالجة بتحسب المجاميع والمتوسطات لكل مجموعة وتلخّصها.</h3>
+<p><strong>أ ← التطبيع (Normalization)</strong></p>
+<p><strong>ب ← الدمج (Join)</strong></p>
+<p><strong>ج ← التجميع (Aggregation)</strong></p>
+<p class="note">التطبيع والمعيرة بيتلخبطوا: <strong>التطبيع بيحبس القيم بين 0 و1</strong>، و<strong>المعيرة بتخلي المتوسط 0 والانحراف 1</strong>. الأرقام في التعريف هي اللي بتفرّق.</p>
+<h3>6) خانة فاضية في استبيان — تحذف الصف، تملاها، ولا تعلّم عليها؟ إيه اللي بيحدّد؟</h3>
+<p>اللي بيحدّد تلات حاجات: <strong>نسبة القيم المفقودة، ونمطها، وغرض التحليل</strong>.</p>
+<ul>
+<li><strong>حذف</strong> — لو المفقود قليل وتأثيره على الكل بسيط.</li>
+<li><strong>تعويض</strong> — لو المفقود متناثر من غير تحيّز، واستبداله بقيم ممثّلة مش هيغيّر الاتجاه العام.</li>
+<li><strong>وسم</strong> — لو <strong>الغياب نفسه ليه معنى</strong>، زي إن حد رفض يجاوب.</li>
+</ul>
+<p class="note">تحذير من الكتاب نفسه: تعويض المتوسط في بند <strong>نسبة المفقود فيه كبيرة</strong> ممكن ينتج قيم بعيدة عن الواقع. مفيش إجابة واحدة صح — <strong>الحكم حسب الغرض</strong>.</p>
+<h3>7) نفس العميل اشترى نفس المنتج مرتين في نفس اليوم. تعتبرهم تكرار وتحذف واحد؟</h3>
+<p><strong>لأ.</strong> دول <strong>عمليتين شراء منفصلتين</strong>، ودمجهم في واحدة هيخلي تجميع المبيعات <strong>غلط</strong>.</p>
+<p>القاعدة: البيانات المكرّرة بتتشال من حيث المبدأ، لكن لازم <strong>تتأكد إنها مكرّرة فعلًا</strong>. سجلات شكلها متطابق ممكن تكون سجلات مستقلة يستاهل تحتفظ بيها.</p>
+<h3>8) الطول بالسنتيمتر والوزن بالكيلوجرام — ليه الأرقام الأكبر ممكن تسيطر على التحليل؟</h3>
+<p>لأن الطول بيتقاس بأرقام حوالين 170، والوزن حوالين 70. لو حطّيتهم في نفس الحساب من غير معالجة، <strong>الطول هياخد وزن أكبر لمجرد إن أرقامه أكبر</strong> — مش لأنه فعلًا أهم.</p>
+<p>وده بالظبط اللي <strong>التطبيع</strong> و<strong>المعيرة</strong> بيحلوه: بيحطّوا المتغيرات على <strong>مقياس مشترك</strong> فيتقارنوا بعدل.</p>
+<h2>أكتر تلات غلطات في الدرس ده</h2>
+<ol>
+<li><strong>اعتبار كل قيمة شاذة خطأ.</strong> الشاذ يستحق <em>تحقيق</em> مش حذف تلقائي.</li>
+<li><strong>الخلط بين التطبيع والمعيرة.</strong> التطبيع → 0 إلى 1. المعيرة → متوسط 0 وانحراف 1.</li>
+<li><strong>حذف أي سجلات متطابقة كتكرار.</strong> اتأكد إنها نفس الواقعة مش واقعتين متشابهتين.</li>
+</ol>
+<h2>تحميل الكتاب</h2>
+<ul>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-ar-eb-part2/">كتاب البرمجة والذكاء الاصطناعي — الجزء الثاني (عربي)</a> — الدرس من صفحة 11</li>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-en-eb-part2/">Programming &amp; AI — Part 2 (English)</a> — الدرس من صفحة 12</li>
+</ul>
+<h2>باقي الدروس</h2>
+<p><a href="unit5.html#lesson-5-1">→ الدرس السابق 5-1</a> &nbsp;·&nbsp; <a href="../index.html#curriculum">كل دروس المنهج</a> &nbsp;·&nbsp; <a href="unit5.html#lesson-5-3">الدرس التالي 5-3 ←</a></p>
+<p class="ebc-subject-refs"><strong>مراجع البرمجة:</strong> <a href="../glossary.html"><strong>قاموس مصطلحات البرمجة</strong></a> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <a href="https://elbakalorya.com/tawzee3-manhag-bermaga/"><strong>توزيع المنهج</strong></a> — خطة أسبوعية بصفحات الكتاب</p>
+<h2>جرّب نفسك في الفصل الخامس</h2>
+<p><a href="https://elbakalorya.com/asila-ikhtiyar-bermaga-fasl-5/"><strong>20 سؤال اختيار من متعدد</strong> على الجزء ده</a> — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>
+<h2>المصدر</h2>
+<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من <a href="https://ellibrary.moe.gov.eg/EgyptianBaccalaureate/" rel="noopener" target="_blank">المكتبة الإلكترونية</a>. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في <a href="https://elbakalorya.com/tasheeh/">سياسة التصحيح</a>.</p></div><div class="term2-note">الشرح الإضافي المبسّط بالعربية والإنجليزية غير متاح لهذا الدرس حاليًا؛ الشرح الكامل أعلاه منسوخ من مصدر الشرح الأساسي، والمصطلحات متاحة في القاموس.</div><footer class="lesson-foot"><span class="src-note">شرح منسوخ من المصدر المحلي بتاريخ 2026-08-23</span><span><a class="pill-link" href="../glossary.html#lesson-5-2">مصطلحات الدرس (14)</a> <a class="pill-link gold" href="../exams.html#unit-5">نماذج الوحدة</a></span></footer></section><section class="lesson" id="lesson-5-3" data-lesson="5-3"><header class="lesson-head"><span class="l-code">5-3</span><h2>البيانات المفتوحة وواجهات برمجة التطبيقات</h2><button type="button" class="mark-btn" data-lesson="5-3" aria-pressed="false"><span class="mb-txt">علّمتُه كمذاكَر</span></button><p class="lesson-q">البيانات المفتوحة ومصادرها، الحصول على البيانات عبر API، وشروط الاستخدام وذكر المصدر.</p><span class="l-meta">كتاب الوزارة: صفحات 20–26 · الفصل الخامس</span><a class="l-src" href="https://elbakalorya.com/dars-bermaga-5-3/" target="_blank" rel="noopener">المصدر الأصلي ↗</a><div class="lesson-actions"><a class="pill-link gold" href="../quiz.html?lesson=5-3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M9.6 11a2.4 2.4 0 1 1 3.6 2.1c-.8.5-1.2 1-1.2 1.8"/><circle cx="12" cy="17.4" r=".7" fill="currentColor" stroke="none"/></svg> اختبر نفسك في الدرس</a><a class="pill-link" href="../exams.html#unit-5">نماذج الوحدة 5</a><a class="pill-link" href="../interactive.html#unit5">العرض التفاعلي</a><a class="pill-link" href="../cards.html">بطاقات المراجعة</a><a class="pill-link" href="../glossary.html#lesson-5-3">مصطلحات الدرس</a><a class="pill-link" href="../lab.html#lab-data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6.5L4.8 18a2.5 2.5 0 0 0 2.2 3.5h10a2.5 2.5 0 0 0 2.2-3.5L14 9.5V3"/><path d="M8.2 15h7.6"/></svg> المعمل الافتراضي</a></div></header><div class="lesson-body"><p>بعض أقوى البيانات في العالم <strong>مجانية</strong> — أرقام السكان من البنك الدولي، إحصاءات عالمية من الأمم المتحدة، مجموعات بيانات المسابقات على كاجل.</p>
+<div class="notice"><strong>بس «مجاني» مش معناه «من غير قواعد».</strong> عشان تعتمد على بيانات مفتوحة لازم تعرف: تجيبها منين، وتجيبها إزاي، ومسموح لك تستخدمها إزاي.</div>
+<p>ده تالت وآخر درس في الفصل الخامس من <a href="../index.html#curriculum">منهج البرمجة والذكاء الاصطناعي</a>.</p>
+<h2>أهداف الدرس</h2>
+<ul>
+<li>تشرح إيه هي البيانات المفتوحة وتحدّد أهم مصادرها الموثوقة.</li>
+<li>توصف إزاي بتتجاب البيانات عن طريق API، وتشرح أهمية شروط الاستخدام وذكر المصدر.</li>
+</ul>
+<h2>أولًا: استخدام البيانات المفتوحة</h2>
+<p>عشان تستخدم بيانات مفتوحة في التحليل لازم تفهم تلات حاجات: <strong>تجيبها منين، وتجيبها إزاي، وتستخدمها إزاي</strong>.</p>
+<p>والبيانات المفتوحة بتيجي من مصادر متنوعة — منظمات دولية، جهات حكومية، ومجموعات بيانات منشورة من باحثين وشركات. والمهم إنك <strong>تختار مصادر موثوقية عالية تناسب غرض التحليل</strong>.</p>
+<h2>ثانيًا: أهم مصادر البيانات المفتوحة</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المزوّد</th>
+<th>الوصف</th>
+<th>الاستخدامات الرئيسية</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td dir="ltr" style="text-align:left"><strong>World Bank Open Data</strong></td>
+<td>إحصاءات عن الاقتصاد والسكان والتعليم والصحة لدول العالم</td>
+<td>المقارنات الدولية وتحليل الاتجاهات الاجتماعية والاقتصادية لكل دولة</td>
+</tr>
+<tr>
+<td dir="ltr" style="text-align:left"><strong>UN Data</strong></td>
+<td>إحصاءات دولية منشورة من الأمم المتحدة ووكالاتها</td>
+<td>تحليل القضايا العالمية زي السكان والتنمية والبيئة</td>
+</tr>
+<tr>
+<td dir="ltr" style="text-align:left"><strong>Kaggle</strong></td>
+<td>منصة بتنظّم مسابقات تحليل بيانات، ومجموعات بياناتها في مجالات مختلفة منشورة للعامة</td>
+<td>الحصول على بيانات لدراسة التعلّم الآلي والبحث</td>
+</tr>
+</tbody>
+</table></div><figcaption>لاحظ الفرق: أول اتنين <strong>جهات رسمية</strong>، وكاجل <strong>منصة</strong> بيانات مستخدميها بتتفاوت في موثوقيتها.</figcaption>
+<p>وعلى المنصات دي البيانات بتتبحث وتتنزّل من المتصفح، وفي حالات كتير بتتجاب كمان عن طريق <strong>API</strong>.</p>
+<h2>ثالثًا: الحصول على البيانات عبر API</h2>
+<p><strong>واجهة برمجة التطبيقات (API)</strong> هي قواعد لطريقة تفاعل البرمجيات مع بعضها. وفي خدمات الويب بتُستخدم على نطاق واسع كوسيلة للحصول على البيانات.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>الطريقة</th>
+<th>إزاي بتشتغل</th>
+<th>مناسبة لإيه</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>التحميل من المتصفح</strong></td>
+<td>تدوّر على البيانات وتنزّلها كملف</td>
+<td>مرة واحدة، أو كمية محدودة</td>
+</tr>
+<tr>
+<td><strong>عن طريق API</strong></td>
+<td>برنامجك بيبعت طلب والخادم بيرجّع البيانات <strong>مباشرةً — من غير متصفح</strong>، وغالبًا بصيغة JSON</td>
+<td>التحديث المتكرّر، أو كميات كبيرة، أو التحليل الآلي</td>
+</tr>
+</tbody>
+</table></div><figcaption>دي نفس فكرة العميل والخادم من <a href="unit3.html#lesson-3-2">الدرس 3-2</a> — بس اللي بيطلب هنا برنامج تحليل مش متصفح.</figcaption>
+<h2>رابعًا: شروط الاستخدام وذكر المصدر</h2>
+<div class="notice"><strong>القاعدة اللي بيتسأل عليها أكتر من غيرها:</strong> حتى في البيانات المفتوحة، <strong>شروط الاستخدام بتختلف من مجموعة بيانات للتانية</strong>، فلازم تتراجع <strong>دايمًا</strong> قبل الاستخدام.</div>
+<p>و<strong>ذكر المصدر</strong> لازم يشمل:</p>
+<ul>
+<li><strong>الجهة</strong> المزوّدة للبيانات</li>
+<li><strong>اسم</strong> مجموعة البيانات</li>
+<li><strong>تاريخ</strong> الحصول عليها</li>
+<li><strong>الرابط</strong></li>
+</ul>
+<p class="note">تاريخ الحصول مهم أكتر مما يبدو: البيانات المفتوحة <strong>بتتحدّث</strong>. من غير التاريخ، حد بيراجع شغلك ممكن يلاقي أرقام مختلفة ويفتكر إنك غلطت.</p>
+<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>المصطلح</th>
+<th>English</th>
+<th>المعنى</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>البيانات المفتوحة</strong></td>
+<td dir="ltr" style="text-align:left">Open data</td>
+<td>بيانات متاحة للعامة عشان أي حد يستخدمها.</td>
+</tr>
+<tr>
+<td><strong>بيانات البنك الدولي المفتوحة</strong></td>
+<td dir="ltr" style="text-align:left">World Bank Open Data</td>
+<td>إحصاءات عن الاقتصاد والسكان والتعليم والصحة لدول العالم.</td>
+</tr>
+<tr>
+<td><strong>بيانات الأمم المتحدة</strong></td>
+<td dir="ltr" style="text-align:left">UN Data</td>
+<td>إحصاءات دولية منشورة من الأمم المتحدة ووكالاتها.</td>
+</tr>
+<tr>
+<td><strong>كاجل</strong></td>
+<td dir="ltr" style="text-align:left">Kaggle</td>
+<td>منصة بتنظّم مسابقات تحليل بيانات، وبتنشر مجموعات بيانات في مجالات مختلفة.</td>
+</tr>
+<tr>
+<td><strong>واجهة برمجة التطبيقات</strong></td>
+<td dir="ltr" style="text-align:left">API</td>
+<td>قواعد لطريقة تفاعل البرمجيات مع بعضها — وبتُستخدم في خدمات الويب للحصول على البيانات.</td>
+</tr>
+<tr>
+<td><strong>نقطة النهاية</strong></td>
+<td dir="ltr" style="text-align:left">Endpoint</td>
+<td>العنوان اللي البرنامج بيبعت له الطلب عشان ياخد البيانات.</td>
+</tr>
+<tr>
+<td><strong>JSON</strong></td>
+<td dir="ltr" style="text-align:left">JSON</td>
+<td>صيغة البيانات المستخدمة على نطاق واسع في الردود الراجعة من الـAPI.</td>
+</tr>
+<tr>
+<td><strong>شروط الاستخدام</strong></td>
+<td dir="ltr" style="text-align:left">Terms of use</td>
+<td>القواعد اللي بتحدّد إنت مسموح لك تستخدم البيانات إزاي — وبتختلف من مجموعة للتانية.</td>
+</tr>
+<tr>
+<td><strong>ذكر المصدر</strong></td>
+<td dir="ltr" style="text-align:left">Source citation</td>
+<td>ذكر الجهة واسم البيانات وتاريخ الحصول عليها والرابط.</td>
+</tr>
+</tbody>
+</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>
+<h2>حل أسئلة الكتاب</h2>
+<h3>1) إيه اسم بوابة البيانات المفتوحة للبنك الدولي اللي بتنشر إحصاءات عن الاقتصاد والسكان والتعليم لدول العالم؟</h3>
+<p><strong>بيانات البنك الدولي المفتوحة (World Bank Open Data)</strong>.</p>
+<h3>2) إيه المصطلح لقواعد تفاعل البرمجيات مع بعضها، واللي بتُستخدم في خدمات الويب للحصول على البيانات؟</h3>
+<p><strong>واجهة برمجة التطبيقات (API)</strong>.</p>
+<h3>3) إيه اسم صيغة البيانات المستخدمة على نطاق واسع في الردود الراجعة من الـAPI؟</h3>
+<p><strong>JSON</strong>.</p>
+<p class="note">دي نفس الصيغة اللي اتعرّفت عليها في <a href="unit3.html#lesson-3-2">الدرس 3-2</a> — المنهج بيبني على نفسه.</p>
+<h3>4) إيه اللي لازم يتذكر عند استخدام البيانات، للدلالة على الموثوقية؟</h3>
+<p><strong>المصدر</strong> — يشمل الجهة واسم البيانات وتاريخ الحصول عليها والرابط.</p>
+<h3>5) صح ولا غلط: «باستخدام API، البيانات المطلوبة ممكن تتجاب مباشرةً من غير المرور بمتصفح».</h3>
+<p><strong>صح ✓</strong> — ودي الميزة الأساسية للـAPI: البرنامج بياخد البيانات <strong>مباشرةً</strong>.</p>
+<h3>6) صح ولا غلط: «طالما البيانات مفتوحة، ينفع تستخدمها بحرية من غير ما تراجع شروط الاستخدام».</h3>
+<p><strong>غلط ✗</strong> — وده أهم سؤال في الدرس. حتى في البيانات المفتوحة، <strong>شروط الاستخدام بتختلف من مجموعة بيانات للتانية</strong>، فلازم <strong>تتراجع دايمًا قبل الاستخدام</strong>.</p>
+<p class="note">«مفتوح» مش معناها «من غير قواعد». بعض المجموعات بتسمح بالاستخدام التجاري وبعضها لأ، وبعضها بتشترط ذكر المصدر بصيغة معيّنة.</p>
+<h3>7) وصّل: (أ) بينشر إحصاءات عن الاقتصاد والسكان والتعليم لدول العالم · (ب) بيوفّر إحصاءات دولية منشورة من الأمم المتحدة ووكالاتها · (ج) منصة بتنظّم مسابقات تحليل بيانات.</h3>
+<p><strong>أ ← بيانات البنك الدولي المفتوحة</strong></p>
+<p><strong>ب ← بيانات الأمم المتحدة</strong></p>
+<p><strong>ج ← كاجل (Kaggle)</strong></p>
+<h3>8) في نداء API، مين بيبعت الطلب ومين بيرجّع البيانات؟</h3>
+<p><strong>برنامجك (العميل)</strong> هو اللي بيبعت الطلب، و<strong>الخادم</strong> بتاع مزوّد البيانات هو اللي بيرجّع الرد.</p>
+<p class="note">ده نفس نموذج العميل والخادم من <a href="unit3.html#lesson-3-2">الدرس 3-2</a> بالظبط — بس المرة دي اللي بيطلب برنامج تحليل مش متصفح.</p>
+<h2>سؤال المقال المتوقّع</h2>
+<p>«اشرح ليه المحلّل لازم يراجع شروط الاستخدام ويذكر المصدر حتى لما البيانات تكون مجانية ومفتوحة» — ستة درجات. والسؤال بيطلب: <strong>حقك في استخدام البيانات · الموثوقية · تمكين الآخرين من التحقق</strong>.</p>
+<ol>
+<li><strong>حق الاستخدام:</strong> «مفتوح» مش معناه «بلا قيود». كل مجموعة ليها شروط — بعضها بتمنع الاستخدام التجاري، وبعضها بتشترط صيغة معيّنة للإسناد. الاستخدام من غير مراجعة ممكن يبقى <strong>مخالفة</strong>.</li>
+<li><strong>الموثوقية:</strong> ذكر المصدر بيوضّح إن الأرقام جاية من <strong>جهة معروفة</strong> مش من مجهول، وده بيدّي التحليل مصداقية.</li>
+<li><strong>إمكانية التحقق:</strong> من غير المصدر والتاريخ والرابط، محدش يقدر <strong>يراجع شغلك</strong> — ونتيجة مينفعش التحقق منها مش نتيجة علمية.</li>
+</ol>
+<p class="note">إجابة بتتكلم عن الأمانة العلمية بس بتاخد جزء من الدرجة. اللي بيكمّلها إنك تربط <strong>الحق القانوني في الاستخدام</strong> — وده اللي معظم الطلبة بينسوه.</p>
+<h2>خلاصة الفصل الخامس</h2>
+<ul>
+<li><a href="unit5.html#lesson-5-1">5-1</a> — تجمع بيانات <strong>تستاهل الثقة</strong>.</li>
+<li><a href="unit5.html#lesson-5-2">5-2</a> — تنقّيها وتحوّلها عشان <strong>تنفع للتحليل</strong>.</li>
+<li><strong>5-3</strong> — أو تجيبها <strong>جاهزة من مصادر مفتوحة</strong>، بشرط تحترم قواعدها.</li>
+</ul>
+<p>والفصل كله بيخدم فكرة واحدة: <strong>التحليل بيبدأ قبل التحليل بكتير.</strong></p>
+<h2>تحميل الكتاب</h2>
+<ul>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-ar-eb-part2/">كتاب البرمجة والذكاء الاصطناعي — الجزء الثاني (عربي)</a> — الدرس من صفحة 19</li>
+<li><a href="https://elbakalorya.com/programming-artificialintelligence-en-eb-part2/">Programming &amp; AI — Part 2 (English)</a> — الدرس من صفحة 21</li>
+</ul>
+<h2>باقي الدروس</h2>
+<p><a href="unit5.html#lesson-5-2">→ الدرس السابق 5-2</a> &nbsp;·&nbsp; <a href="../index.html#curriculum">كل دروس المنهج</a> &nbsp;·&nbsp; <a href="unit6.html#lesson-6-1">الدرس التالي 6-1 ←</a></p>
+<p class="ebc-subject-refs"><strong>مراجع البرمجة:</strong> <a href="../glossary.html"><strong>قاموس مصطلحات البرمجة</strong></a> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <a href="https://elbakalorya.com/tawzee3-manhag-bermaga/"><strong>توزيع المنهج</strong></a> — خطة أسبوعية بصفحات الكتاب</p>
+<h2>جرّب نفسك في الفصل الخامس</h2>
+<p><a href="https://elbakalorya.com/asila-ikhtiyar-bermaga-fasl-5/"><strong>20 سؤال اختيار من متعدد</strong> على الجزء ده</a> — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>
+<h2>المصدر</h2>
+<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من <a href="https://ellibrary.moe.gov.eg/EgyptianBaccalaureate/" rel="noopener" target="_blank">المكتبة الإلكترونية</a>. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في <a href="https://elbakalorya.com/tasheeh/">سياسة التصحيح</a>.</p></div><div class="term2-note">الشرح الإضافي المبسّط بالعربية والإنجليزية غير متاح لهذا الدرس حاليًا؛ الشرح الكامل أعلاه منسوخ من مصدر الشرح الأساسي، والمصطلحات متاحة في القاموس.</div><footer class="lesson-foot"><span class="src-note">شرح منسوخ من المصدر المحلي بتاريخ 2026-08-23</span><span><a class="pill-link" href="../glossary.html#lesson-5-3">مصطلحات الدرس (9)</a> <a class="pill-link gold" href="../exams.html#unit-5">نماذج الوحدة</a></span></footer></section><div class="grid grid-2" style="margin-top:22px"><a class="card" href="unit4.html"><div class="u-no">الوحدة السابقة</div><h3>الوحدة 4: تصميم الويب والوسائط</h3></a><a class="card" href="unit6.html"><div class="u-no">الوحدة التالية</div><h3>الوحدة 6: التحليل والتواصل</h3></a></div>
+<div class="cta-band" style="margin-top:26px"><div><h2>اختبر نفسك في الوحدة 5</h2><p>4 نماذج امتحانية كاملة (A، B، C، D) مع مفاتيح تفسيرية وسلالم تصحيح، أو تصفّحها في العرض التفاعلي.</p></div><div class="btn-row"><a class="btn btn-gold" href="../exams.html#unit-5">نماذج الوحدة</a><a class="btn btn-ghost" href="../interactive.html#unit5">العرض التفاعلي</a></div></div>
+</div></div>
+</div>
+</section>
+</main><footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div><div class="footer-brand"><img src="../assets/img/logo.svg" alt="" width="44" height="44"><div><b>المهندس محمد محمود شاهين</b><span>خبير البرمجة والذكاء الاصطناعي</span></div></div><p class="small">موقع تعليمي ثابت يجمع منهج <b>البرمجة والذكاء الاصطناعي</b> للصف الثاني الثانوي (البكالوريا المصرية): شرح 23 درسًا في 7 وحدات، وقاموس مصطلحات، وشرح إضافي بالعربية والإنجليزية، وبطاقات مراجعة، و38 نموذجًا امتحانيًا مع عرض تفاعلي وطباعة ذكية.</p><img class="footer-sign" src="../assets/img/people/calligraphy-1.jpg" alt="توقيع المهندس محمد محمود شاهين" loading="lazy" width="300" height="224"></div>
+<div><h4>روابط سريعة</h4><ul><li><a href="../lessons.html">الدروس الـ23</a></li><li><a href="../index.html#units">الوحدات السبع</a></li><li><a href="../lab.html">المعمل الافتراضي</a></li><li><a href="../quiz.html">التقييم التفاعلي</a></li><li><a href="../glossary.html">قاموس المصطلحات</a></li><li><a href="../cards.html">بطاقات المراجعة</a></li><li><a href="../exams.html">النماذج الامتحانية</a></li><li><a href="../interactive.html">العرض التفاعلي والطباعة</a></li><li><a href="../sitemap.html">خريطة الموقع</a></li><li><a href="../about.html">عن المهندس وروابطه</a></li></ul></div>
+<div><h4>وحدات المنهج</h4><ul><li><a href="../units/unit1.html">الوحدة 1: تكنولوجيا المعلومات والمجتمع</a></li><li><a href="../units/unit2.html">الوحدة 2: الأمن السيبراني</a></li><li><a href="../units/unit3.html">الوحدة 3: تطبيقات الويب</a></li><li><a href="../units/unit4.html">الوحدة 4: تصميم الويب والوسائط</a></li><li><a href="../units/unit5.html">الوحدة 5: جمع البيانات وتنقيتها</a></li><li><a href="../units/unit6.html">الوحدة 6: التحليل والتواصل</a></li><li><a href="../units/unit7.html">الوحدة 7: التعلّم الآلي والذكاء الاصطناعي</a></li></ul></div>
+<div><h4>تواصل وروابط</h4><p class="small">وزارة التربية والتعليم — إدارة قلين التعليمية</p><div class="footer-contact"><a href="tel:01029966799" dir="ltr">01029966799</a><a href="tel:01043647668" dir="ltr">01043647668</a><a href="tel:01013077856" dir="ltr">01013077856</a><a href="https://wa.me/201029966799" target="_blank" rel="noopener">واتساب</a><a href="mailto:mhshahen6@gmail.com">البريد</a></div><ul style="margin-top:10px"><li><a href="https://github.com/mhshahe" target="_blank" rel="noopener">GitHub — mhshahe</a></li><li><a href="https://mhshahe.github.io/cv/" target="_blank" rel="noopener">السيرة الذاتية والبرتفوليو</a></li><li><a href="https://mhshahe.github.io/project/" target="_blank" rel="noopener">دليل المشروعات البحثية</a></li><li><a href="https://elbakalorya.com/manhag-bermaga-tanya-bac/" target="_blank" rel="noopener">elbakalorya.com — شرح الدروس</a></li><li><a href="https://parmaga.com/" target="_blank" rel="noopener">parmaga.com — شرح إضافي</a></li></ul></div>
+</div>
+<div class="footer-bottom"><span>© 2026 البرمجة والذكاء الاصطناعي — الصف الثاني الثانوي — البكالوريا المصرية · إعداد المهندس محمد محمود شاهين</span><span>ملفات ثابتة جاهزة للنشر على GitHub Pages</span></div>
+</div>
+</footer>
+<button class="back-top" id="backTop" type="button" aria-label="العودة إلى الأعلى">↑</button>
+<div class="ticker" role="region" aria-label="بيانات المصمم وروابط التواصل"><div class="ticker-track"><div class="ticker-group"><span class="tk-name">المهندس محمد محمود شاهين</span><span class="tk-sep">✦</span><span class="tk-role">خبير البرمجة والذكاء الاصطناعي</span><span class="tk-sep">✦</span><span>وزارة التربية والتعليم — إدارة قلين التعليمية</span><span class="tk-sep">✦</span><a class="tk-phone" href="tel:01029966799" dir="ltr">01029966799</a><span class="tk-sep">·</span><a class="tk-phone" href="tel:01043647668" dir="ltr">01043647668</a><span class="tk-sep">·</span><a class="tk-phone" href="tel:01013077856" dir="ltr">01013077856</a><span class="tk-sep">·</span><a href="https://wa.me/201029966799" target="_blank" rel="noopener">واتساب</a><span class="tk-sep">✦</span><a href="https://github.com/mhshahe" target="_blank" rel="noopener">GitHub — mhshahe</a><span class="tk-sep">✦</span><a href="https://mhshahe.github.io/cv/" target="_blank" rel="noopener">السيرة الذاتية والبرتفوليو</a><span class="tk-sep">✦</span><a href="mailto:mhshahen6@gmail.com">البريد الإلكتروني</a><span class="tk-sep">✦</span><span>منصة تعليمية متكاملة لمادة البرمجة والذكاء الاصطناعي</span><span class="tk-sep">✦</span><span>شرح • صوت • معمل افتراضي • تقييم • نماذج امتحانية</span><span class="tk-sep">✦</span></div><div class="ticker-group" aria-hidden="true"><span class="tk-name">المهندس محمد محمود شاهين</span><span class="tk-sep">✦</span><span class="tk-role">خبير البرمجة والذكاء الاصطناعي</span><span class="tk-sep">✦</span><span>وزارة التربية والتعليم — إدارة قلين التعليمية</span><span class="tk-sep">✦</span><a class="tk-phone" href="tel:01029966799" dir="ltr">01029966799</a><span class="tk-sep">·</span><a class="tk-phone" href="tel:01043647668" dir="ltr">01043647668</a><span class="tk-sep">·</span><a class="tk-phone" href="tel:01013077856" dir="ltr">01013077856</a><span class="tk-sep">·</span><a href="https://wa.me/201029966799" target="_blank" rel="noopener">واتساب</a><span class="tk-sep">✦</span><a href="https://github.com/mhshahe" target="_blank" rel="noopener">GitHub — mhshahe</a><span class="tk-sep">✦</span><a href="https://mhshahe.github.io/cv/" target="_blank" rel="noopener">السيرة الذاتية والبرتفوليو</a><span class="tk-sep">✦</span><a href="mailto:mhshahen6@gmail.com">البريد الإلكتروني</a><span class="tk-sep">✦</span><span>منصة تعليمية متكاملة لمادة البرمجة والذكاء الاصطناعي</span><span class="tk-sep">✦</span><span>شرح • صوت • معمل افتراضي • تقييم • نماذج امتحانية</span><span class="tk-sep">✦</span></div></div></div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

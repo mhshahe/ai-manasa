@@ -1,0 +1,18 @@
+{
+ "unit": 1,
+ "chapter": "الفصل الأول",
+ "title": "تكنولوجيا المعلومات والمجتمع",
+ "term": "الترم الأول — الجزء الأول",
+ "book": "part1.pdf",
+ "page_range": "3–30",
+ "notes": "وحدات الترم الأول: 1، 2، 3، 4. الوحدة 1 هي نقطة البداية فلا توجد وحدات سابقة لها.",
+ "lessons": [
+  {"code": "1-1", "title": "تطور تكنولوجيا المعلومات والتحول الاجتماعي", "book_pages": "3–11", "site_url": "https://elbakalorya.com/dars-bermaga-1-1/", "site_date": "2026-08-23"},
+  {"code": "1-2", "title": "كيف يعمل الذكاء الاصطناعي", "book_pages": "12–17", "site_url": "https://elbakalorya.com/dars-bermaga-1-2/", "site_date": "2026-08-23"},
+  {"code": "1-3", "title": "الذكاء الاصطناعي في الحياة اليومية والصناعة", "book_pages": "18–23", "site_url": "https://elbakalorya.com/dars-bermaga-1-3/", "site_date": "2026-08-23"},
+  {"code": "1-4", "title": "القضايا الأخلاقية للذكاء الاصطناعي", "book_pages": "24–30", "site_url": "https://elbakalorya.com/dars-bermaga-1-4/", "site_date": "2026-08-23"}
+ ],
+ "mcq_bank_url": "https://elbakalorya.com/asila-ikhtiyar-bermaga-fasl-1/",
+ "mcq_bank_date": "2026-09-06",
+ "mcq_bank_title": "أسئلة برمجة الفصل الأول تانية بكالوريا بالإجابات"
+}

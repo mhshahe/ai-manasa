@@ -1,0 +1,17 @@
+{
+ "unit": 5,
+ "chapter": "الفصل الخامس",
+ "title": "جمع البيانات وتنقيتها",
+ "term": "الترم الثاني — الجزء الثاني",
+ "book": "part2.pdf",
+ "page_range": "5–26",
+ "notes": "الوحدة 5 هي أول وحدات الترم الثاني، وتلي وحدات الترم الأول (1–4). تشمل دراسة الحالة رابطًا تراكميًا ببعض الوحدات السابقة.",
+ "lessons": [
+  {"code": "5-1", "title": "طرق جمع البيانات", "book_pages": "5–11", "site_url": "https://elbakalorya.com/dars-bermaga-5-1/", "site_date": "2026-08-23"},
+  {"code": "5-2", "title": "تنقية البيانات وتحويلها", "book_pages": "12–19", "site_url": "https://elbakalorya.com/dars-bermaga-5-2/", "site_date": "2026-08-23"},
+  {"code": "5-3", "title": "البيانات المفتوحة وواجهات برمجة التطبيقات", "book_pages": "20–26", "site_url": "https://elbakalorya.com/dars-bermaga-5-3/", "site_date": "2026-08-23"}
+ ],
+ "mcq_bank_url": "https://elbakalorya.com/asila-ikhtiyar-bermaga-fasl-5/",
+ "mcq_bank_date": "2026-09-06",
+ "mcq_bank_title": "أسئلة برمجة الفصل الخامس تانية بكالوريا بالإجابات"
+}

@@ -1,0 +1,136 @@
+"use client";
+
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { FormEvent, useState } from "react";
+import { useConvex } from "convex/react";
+import { useSignInWithUsernamePassword } from "@convex-dev/auth/methods/username-password/react";
+import { api } from "../../../convex/_generated/api";
+import { CONVEX_CONFIGURED } from "@/lib/convex-ready";
+import { SetupNotice } from "@/components/setup-notice";
+
+export default function LoginPage() {
+  if (!CONVEX_CONFIGURED) return <SetupNotice />;
+  return <LoginForm />;
+}
+
+type SignInUserError = {
+  error: string;
+  minimumLength?: number;
+  maximumLength?: number;
+  retryAfterMs?: number;
+};
+
+function signInErrorText(e: SignInUserError): string {
+  switch (e.error) {
+    case "USER_NOT_FOUND":
+      return "لا يوجد حساب بهذا الاسم أو الرقم. تأكد من البيانات أو أنشئ حسابًا جديدًا.";
+    case "INVALID_CREDENTIALS":
+      return "كلمة السر غير صحيحة.";
+    case "RATE_LIMITED":
+      return `محاولات كثيرة. حاول مرة أخرى بعد ${Math.ceil((e.retryAfterMs ?? 0) / 1000)} ثانية.`;
+    case "PASSWORD_TOO_SHORT":
+      return `كلمة السر قصيرة جدًا (${e.minimumLength ?? 10} أحرف على الأقل).`;
+    case "PASSWORD_TOO_LONG":
+      return "كلمة السر طويلة جدًا.";
+    case "PASSWORD_HAS_SURROUNDING_WHITESPACE":
+      return "كلمة السر لا تبدأ ولا تنتهي بمسافة.";
+    default:
+      return "تعذّر تسجيل الدخول. حاول مرة أخرى.";
+  }
+}
+
+function LoginForm() {
+  const router = useRouter();
+  const convex = useConvex();
+  const { signIn, pending } = useSignInWithUsernamePassword(api.auth);
+
+  const [identifier, setIdentifier] = useState("");
+  const [password, setPassword] = useState("");
+  const [error, setError] = useState<string | null>(null);
+
+  const onSubmit = async (e: FormEvent) => {
+    e.preventDefault();
+    setError(null);
+    const raw = identifier.trim();
+    if (!raw || !password) {
+      setError("اكتب اسم المستخدم أو رقم التليفون، وكلمة السر.");
+      return;
+    }
+    // نحوّل رقم التليفون إلى اسم المستخدم المخزَّن، ثم ندخل باسم المستخدم وكلمة السر.
+    const username: string | null = await convex.query(
+      api.users.usernameForLogin,
+      { identifier: raw },
+    );
+    if (!username) {
+      setError("لا يوجد حساب مسجَّل بهذا الرقم.");
+      return;
+    }
+    const result = await signIn({ username, password });
+    if (result.status === "complete") {
+      router.replace("/student");
+      return;
+    }
+    setError(signInErrorText(result.userError));
+  };
+
+  return (
+    <main className="mx-auto max-w-md px-4 py-10">
+      <h1 className="mb-1 text-2xl font-bold">تسجيل الدخول</h1>
+      <p className="mb-6 text-sm text-slate-600">
+        ادخل باسم المستخدم أو رقم التليفون وكلمة السر.
+      </p>
+
+      <form method="post" onSubmit={onSubmit} className="space-y-4 rounded-lg border bg-white p-5">
+        <label className="block text-sm">
+          <span className="mb-1 block font-medium">اسم المستخدم أو رقم التليفون</span>
+          <input
+            type="text"
+            name="identifier"
+            autoComplete="username"
+            value={identifier}
+            onChange={(e) => setIdentifier(e.target.value)}
+            placeholder="مثال: ahmed_2010 أو 01012345678"
+            className="w-full rounded border px-3 py-2"
+            disabled={pending}
+            required
+          />
+        </label>
+        <label className="block text-sm">
+          <span className="mb-1 block font-medium">كلمة السر</span>
+          <input
+            type="password"
+            name="password"
+            autoComplete="current-password"
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+            className="w-full rounded border px-3 py-2"
+            disabled={pending}
+            required
+          />
+        </label>
+
+        {error ? (
+          <p role="alert" className="rounded border border-red-300 bg-red-50 p-2 text-sm">
+            {error}
+          </p>
+        ) : null}
+
+        <button
+          type="submit"
+          disabled={pending}
+          className="w-full rounded bg-blue-600 px-4 py-2 text-white disabled:opacity-60"
+        >
+          {pending ? "جارٍ الدخول…" : "دخول"}
+        </button>
+      </form>
+
+      <p className="mt-6 text-center text-sm text-slate-600">
+        ليس لديك حساب؟{" "}
+        <Link href="/register" className="text-blue-600 hover:underline">
+          إنشاء حساب جديد
+        </Link>
+      </p>
+    </main>
+  );
+}
