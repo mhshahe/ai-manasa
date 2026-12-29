@@ -10,8 +10,6 @@ const devOrigins = (process.env.DEV_ORIGINS ?? "")
 const nextConfig: NextConfig = {
   /* config options here */
   allowedDevOrigins: devOrigins,
-  cacheComponents: true,
-  partialPrefetching: true,
   turbopack: {
     rules: {
       "*.css": {

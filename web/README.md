@@ -26,17 +26,36 @@ npm run dev
 
 ### التفعيل — الحالة الحالية
 
-- الـ deployment (تجريبي): `expert-warbler-941` — الرابط `https://expert-warbler-941.eu-west-1.convex.cloud`.
+- الـ deployment (إنتاجي): `beloved-goldfinch-928` — الرابط `https://beloved-goldfinch-928.eu-west-1.convex.cloud`.
 - `NEXT_PUBLIC_CONVEX_URL` مضبوط في `web/.env.local`.
 - `convex/_generated/` مولَّد فعليًا عبر `npx convex deploy --yes`.
 - الدخول باسم المستخدم أو رقم التليفون يعمل (تم اختباره: إنشاء حساب، دخول بالاسم، دخول بالرقم، كلمة سر خاطئة).
 - لا يحتاج الخادم أي متغيرات بيئة إضافية (لا يوجد دخول بحساب جوجل).
 
-### عند النشر على استضافة حقيقية
+### النشر على Vercel
 
-- اضبط `NEXT_PUBLIC_CONVEX_URL=https://expert-warbler-941.eu-west-1.convex.cloud` في إعدادات الاستضافة.
-- للتجربة على نطاق معاينة في التطوير: `DEV_ORIGINS=<preview-hostname> npm run dev`.
-- لإعادة رفع أي تعديل على دوال Convex: `cd web && npx convex deploy --yes`.
+المشروع جاهز لـ Vercel (اختبرنا `npm run build` وينجح):
+
+1. ارفع المستودع إلى GitHub (الفرع الرئيسي) مع مجلد `web/`.
+2. في Vercel: **Add New ← Project** ثم اختر المستودع.
+3. **Root Directory:** `web` — و**Framework Preset:** Next.js (يكتشفه Vercel تلقائيًا).
+4. **Environment Variables:** أضف `NEXT_PUBLIC_CONVEX_URL` = عنوان خادم Convex الإنتاجي (`https://beloved-goldfinch-928.eu-west-1.convex.cloud`).
+5. اضغط **Deploy**. لا تحتاج أي إعداد آخر (ولا تستخدم `vercel.json`).
+
+بديل بدون GitHub: `npx vercel deploy --prod` من مجلد `web` بعد `npx vercel login`، مع إضافة المتغير نفسه.
+
+ملاحظة: لا تستخدم مجلد `docs/` ولا ملفات `freebuff-sites-build/` في Vercel؛ المنصة كلها في `web/`.
+
+### النشر (Freebuff Sites) — الحالة الحالية
+
+- المنشور: `https://site-c746hd.freebuff.site` (الإنتاج) — نسخة المعاينة: `https://site-c746hd-preview.freebuff.site`.
+- الخادم (Convex): النشر الإنتاجي `beloved-goldfinch-928`، وعنوانه مُدمج في البناء من `NEXT_PUBLIC_CONVEX_URL` في `.env.local`.
+- إعادة البناء بعد أي تعديل: `cd web && bash scripts/publish.sh` ثم نشر `web/freebuff-sites-build/manifest.json` (من زر Publish في Sites).
+  - السكربت يثبّت `@opennextjs/cloudflare@1.21.2` و`wrangler@4.177.0` لأن الإصدار 1.20.12 (الذي يضعه زر Publish) لا يعمل مع Next 16.5، ثم يبني ويكتب الحزمة.
+  - لا تُستخدم `cacheComponents` / `partialPrefetching` في `next.config.ts` لأنها تسبب توقف Worker على Cloudflare.
+- في التطوير على نطاق معاينة: `DEV_ORIGINS=<preview-hostname> npm run dev`.
+- لإعادة رفع تعديل على دوال Convex إلى الإنتاج: `cd web && CONVEX_DEPLOY_KEY="$CONVEX_DEPLOY_KEY_PROD" npx convex deploy --yes` (المفتاح الإنتاجي محفوظ في أسرار المشروع باسم `CONVEX_DEPLOY_KEY_PROD`).
+- الـ deployment التجريبي `expert-warbler-941` لم يعد مستخدمًا في الموقع المنشور.
 
 ## Structure
 - `src/app/` — pages: home, units, lessons (with parmaga embed), login, register, student, admin.
