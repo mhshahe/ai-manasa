@@ -9,7 +9,7 @@ import type { NextRequest } from "next/server";
 const CONVEX_URL = process.env.NEXT_PUBLIC_CONVEX_URL ?? "";
 const LEARN_PREFIX = "/learn/";
 const ASSET_RE =
-  /^\/learn\/interactive\/(\d-\d)\/(?:pages\/page-\d+\.svg|audio\/page-\d+-(?:ar|en)\.m4a)$/;
+  /^\/learn\/interactive\/(\d-\d)\/(?:pages\/page-\d+\.svg|audio\/page-\d+-(?:ar|en)\.(?:m4a|mp3))$/;
 
 async function lessonAllowed(lessonSlug: string, token: string | null): Promise<boolean> {
   if (!/^\d-\d$/.test(lessonSlug)) return false;

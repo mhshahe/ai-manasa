@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" preserveAspectRatio="xMidYMid meet" style="width:100%;height:auto;max-width:1080px;display:block;margin:0 auto;" role="img" aria-label="شروط الاستخدام — Terms of Use">
+  <title>شروط الاستخدام</title>
+  <desc>شروط الاستخدام — Terms of Use</desc>
+  <defs>
+    <linearGradient id="pgDesk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b07a45"/><stop offset="1" stop-color="#7d4f28"/></linearGradient>
+    <linearGradient id="pgPanel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#effaf3"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+    <pattern id="pgRules" x="0" y="120" width="1080" height="40" patternUnits="userSpaceOnUse"><line x1="0" y1="39.5" x2="1080" y2="39.5" stroke="#cfe0f0" stroke-width="1.4"/></pattern>
+  </defs>
+  <rect x="0" y="0" width="1080" height="1350" fill="url(#pgDesk)"/>
+  <path d="M0 420 C 300 380, 700 470, 1080 410" fill="none" stroke="#3a2411" stroke-width="3" opacity=".12"/>
+  <path d="M0 980 C 350 940, 720 1030, 1080 960" fill="none" stroke="#3a2411" stroke-width="3" opacity=".12"/>
+  <rect x="40" y="38" width="1012" height="1290" fill="#3a2411" opacity=".18"/>
+  <rect x="34" y="30" width="1012" height="1290" fill="#fffdf7"/>
+  <rect x="67" y="120" width="946" height="1152" fill="url(#pgRules)"/>
+  <rect x="67" y="64" width="946" height="1222" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+  <rect x="84" y="84" width="330" height="52" rx="26" fill="#2f6db3" opacity=".92"/>
+  <text x="249" y="118" font-family="'Segoe UI', Tahoma, 'Noto Sans Arabic', 'Noto Kufi Arabic', Arial, sans-serif" font-size="23" font-weight="800" fill="#fff" text-anchor="middle" direction="rtl" opacity="1">الوحدة الخامسة · الدرس 5-3</text>
+  <text x="965" y="128" font-family="'Segoe UI', Tahoma, 'Noto Sans Arabic', 'Noto Kufi Arabic', Arial, sans-serif" font-size="46" font-weight="800" fill="#22303f" text-anchor="start" direction="rtl" opacity="1">شروط الاستخدام</text>
+  <text x="965" y="172" font-family="'Segoe UI', Tahoma, 'Noto Sans Arabic', 'Noto Kufi Arabic', Arial, sans-serif" font-size="26" font-weight="600" fill="#3c5670" text-anchor="end" direction="ltr" opacity="1">Terms of Use</text>
+  <rect x="105" y="215" width="870" height="770" rx="28" fill="url(#pgPanel)" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M 540 270 L 760 340 V 560 C 760 720 660 830 540 890 C 420 830 320 720 320 560 V 340 Z" fill="#d9f2e3" stroke="#2e8b57" stroke-width="7" stroke-linejoin="round"/><path d="M 450 570 l 70 70 l 130 -150" fill="none" stroke="#2e8b57" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="105" y="1015" width="870" height="190" rx="24" fill="#fffdf7" stroke="#c0392b" stroke-width="2.4"/>
+  <text x="540" y="1082" font-family="'Segoe UI', Tahoma, 'Noto Sans Arabic', 'Noto Kufi Arabic', Arial, sans-serif" font-size="33" font-weight="800" fill="#22303f" text-anchor="middle" direction="rtl" opacity="1">حتى البيانات المفتوحة لها حدود: لكل مجموعة</text><text x="540" y="1124" font-family="'Segoe UI', Tahoma, 'Noto Sans Arabic', 'Noto Kufi Arabic', Arial, sans-serif" font-size="33" font-weight="800" fill="#22303f" text-anchor="middle" direction="rtl" opacity="1">بيانات نطاق محدد للاستخدام المجاني.</text><text x="540" y="1172" font-family="'Segoe UI', Tahoma, 'Noto Sans Arabic', 'Noto Kufi Arabic', Arial, sans-serif" font-size="23" font-weight="600" fill="#3c5670" text-anchor="middle" direction="ltr" opacity="1">Even open data has limits: each dataset sets its own scope of …</text>
+  <text x="112" y="1272" font-family="'Segoe UI', Tahoma, 'Noto Sans Arabic', 'Noto Kufi Arabic', Arial, sans-serif" font-size="22" font-weight="600" fill="#7d4f28" text-anchor="end" direction="rtl" opacity="1">برمجة — البرمجة والذكاء الاصطناعي · تانية بكالوريا</text>
+  <text x="960" y="1272" font-family="'Segoe UI', Tahoma, 'Noto Sans Arabic', 'Noto Kufi Arabic', Arial, sans-serif" font-size="24" font-weight="800" fill="#7d4f28" text-anchor="end" direction="ltr" opacity="1">6 / 8</text>
+</svg>
