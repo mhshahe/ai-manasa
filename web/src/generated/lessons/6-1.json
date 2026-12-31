@@ -13,7 +13,41 @@
     "arHtml": "<h3>الاستدلال الإحصائي</h3><p>الوحدة السادسة: التحليل والتواصل. الدرس الأول من الوحدة السادسة.</p><p>لا تستطيع دائمًا مسح المجتمع كله، لذلك تدرس عينة وتستنتج منها خصائص المجتمع: هذا هو الاستدلال الإحصائي.</p><p>يجيب عن سؤالين: «كم تقريبًا؟» بالتقدير، و«هل هذا حقيقي أم مجرد صدفة؟» باختبار الفروض.</p>",
     "enHtml": "<h3>Statistical Inference</h3><p>Unit 6: Analysis and Communication. Lesson 6-1.</p><p>You can never survey everyone, so you study a sample and reason back to the population: that is statistical inference.</p><p>It answers two questions: &quot;about how big?&quot; by estimation, and &quot;is this real or just chance?&quot; by hypothesis testing.</p>",
     "audioAr": "/learn/interactive/6-1/audio/page-001-ar.mp3",
-    "audioEn": "/learn/interactive/6-1/audio/page-001-en.mp3"
+    "captionsAr": [
+     {
+      "start": 0.1,
+      "end": 6.2,
+      "text": "الوحدة السادسة: التحليل والتواصل. الدرس الأول من الوحدة السادسة."
+     },
+     {
+      "start": 6.99,
+      "end": 15.74,
+      "text": "لا تستطيع دائمًا مسح المجتمع كله، لذلك تدرس عينة وتستنتج منها خصائص المجتمع: هذا هو الاستدلال الإحصائي."
+     },
+     {
+      "start": 16.52,
+      "end": 23.92,
+      "text": "يجيب عن سؤالين: «كم تقريبًا؟» بالتقدير، و«هل هذا حقيقي أم مجرد صدفة؟» باختبار الفروض."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-1/audio/page-001-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.1,
+      "end": 4.91,
+      "text": "Unit 6: Analysis and Communication. Lesson 6-1."
+     },
+     {
+      "start": 5.78,
+      "end": 12.32,
+      "text": "You can never survey everyone, so you study a sample and reason back to the population: that is statistical inference."
+     },
+     {
+      "start": 13.19,
+      "end": 20.5,
+      "text": "It answers two questions: \"about how big?\" by estimation, and \"is this real or just chance?\" by hypothesis testing."
+     }
+    ]
    },
    {
     "no": 2,
@@ -22,7 +56,41 @@
     "arHtml": "<h3>ما هو الاستدلال الإحصائي؟</h3><p>الاستدلال الإحصائي: استنتاج خصائص المجتمع من نتائج عينة مسحوبة منه.</p><p>له مدخلان: التقدير، ويستنتج خصائص المجتمع بأرقام، واختبار الفروض، ويحكم على صحة فرض عن المجتمع.</p><p>العينة جزء من المجتمع، لذلك يرافق كل استنتاج قدر من عدم اليقين يجب وضعه في الحسبان.</p>",
     "enHtml": "<h3>The Statistical Inference Stage</h3><p>Statistical inference: inferring the properties of the population from the results of a sample drawn from it.</p><p>It has two approaches: estimation, which infers population properties in numbers, and hypothesis testing, which judges a claim about the population.</p><p>The sample is only part of the population, so every inference carries uncertainty that must be taken into account.</p>",
     "audioAr": "/learn/interactive/6-1/audio/page-002-ar.mp3",
-    "audioEn": "/learn/interactive/6-1/audio/page-002-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.61,
+      "end": 8.09,
+      "text": "الاستدلال الإحصائي: استنتاج خصائص المجتمع من نتائج عينة مسحوبة منه."
+     },
+     {
+      "start": 8.88,
+      "end": 17.91,
+      "text": "له مدخلان: التقدير، ويستنتج خصائص المجتمع بأرقام، واختبار الفروض، ويحكم على صحة فرض عن المجتمع."
+     },
+     {
+      "start": 18.7,
+      "end": 25.92,
+      "text": "العينة جزء من المجتمع، لذلك يرافق كل استنتاج قدر من عدم اليقين يجب وضعه في الحسبان."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-1/audio/page-002-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.68,
+      "end": 7.26,
+      "text": "Statistical inference: inferring the properties of the population from the results of a sample drawn from it."
+     },
+     {
+      "start": 8.12,
+      "end": 16.96,
+      "text": "It has two approaches: estimation, which infers population properties in numbers, and hypothesis testing, which judges a claim about the population."
+     },
+     {
+      "start": 17.82,
+      "end": 23.93,
+      "text": "The sample is only part of the population, so every inference carries uncertainty that must be taken into account."
+     }
+    ]
    },
    {
     "no": 3,
@@ -31,7 +99,51 @@
     "arHtml": "<h3>التقدير بنقطة والتقدير بفترة</h3><p>التقدير بنقطة: تقدير خصائص المجتمع بقيمة واحدة محسوبة من العينة، مثل متوسط طول 168 سم.</p><p>التقدير بفترة: تقدير أن تقع خصائص المجتمع داخل مدى معين، مثل من 166 سم إلى 170 سم.</p><p>الفترة المستخدمة تسمى فترة الثقة، ونسبة مرات احتوائها على القيمة الحقيقية عند تكرار المسح تسمى مستوى الثقة، والشائع 95% أو 99%.</p><p>التقدير بنقطة سهل الفهم لكن عدم اليقين فيه غير مرئي، والفترة تُظهر درجة عدم اليقين لكنها تحتاج حذرًا في التفسير.</p>",
     "enHtml": "<h3>Point Estimation and Interval Estimation</h3><p>Point estimation: estimating a population property as a single value from the sample, such as a mean height of 168 cm.</p><p>Interval estimation: estimating that the population property falls within a range, such as 166 cm to 170 cm.</p><p>The range is called the confidence interval; how often it contains the true value over repeated surveys is the confidence level, commonly 95% or 99%.</p><p>A point estimate is easy to read but hides uncertainty; an interval shows the uncertainty but needs care in interpretation.</p>",
     "audioAr": "/learn/interactive/6-1/audio/page-003-ar.mp3",
-    "audioEn": "/learn/interactive/6-1/audio/page-003-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.42,
+      "end": 11.53,
+      "text": "التقدير بنقطة: تقدير خصائص المجتمع بقيمة واحدة محسوبة من العينة، مثل متوسط طول 168 سم."
+     },
+     {
+      "start": 12.31,
+      "end": 22.15,
+      "text": "التقدير بفترة: تقدير أن تقع خصائص المجتمع داخل مدى معين، مثل من 166 سم إلى 170 سم."
+     },
+     {
+      "start": 22.93,
+      "end": 35.69,
+      "text": "الفترة المستخدمة تسمى فترة الثقة، ونسبة مرات احتوائها على القيمة الحقيقية عند تكرار المسح تسمى مستوى الثقة، والشائع 95% أو 99%."
+     },
+     {
+      "start": 36.48,
+      "end": 46.0,
+      "text": "التقدير بنقطة سهل الفهم لكن عدم اليقين فيه غير مرئي، والفترة تُظهر درجة عدم اليقين لكنها تحتاج حذرًا في التفسير."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-1/audio/page-003-en.mp3",
+    "captionsEn": [
+     {
+      "start": 2.42,
+      "end": 10.72,
+      "text": "Point estimation: estimating a population property as a single value from the sample, such as a mean height of 168 cm."
+     },
+     {
+      "start": 10.82,
+      "end": 19.86,
+      "text": "Interval estimation: estimating that the population property falls within a range, such as 166 cm to 170 cm."
+     },
+     {
+      "start": 20.73,
+      "end": 30.49,
+      "text": "The range is called the confidence interval; how often it contains the true value over repeated surveys is the confidence level, commonly 95% or 99%."
+     },
+     {
+      "start": 31.35,
+      "end": 37.9,
+      "text": "A point estimate is easy to read but hides uncertainty; an interval shows the uncertainty but needs care in interpretation."
+     }
+    ]
    },
    {
     "no": 4,
@@ -40,7 +152,31 @@
     "arHtml": "<h3>ماذا تعني نسبة الثقة 95%؟</h3><p>لو حصلنا على فترة ثقة «من 166 إلى 170 سم» بمستوى ثقة 95%، فهذا يعني أن تكرار نفس طريقة المسح 100 مرة يعطي نحو 95 فترة تحتوي المتوسط الحقيقي.</p><p>مستوى الثقة وصف لطريقة التقدير، وليس ضمانًا لفترة واحدة بعينها.</p>",
     "enHtml": "<h3>What Does 95% Confidence Mean?</h3><p>If a 95% confidence interval is &quot;166 cm to 170 cm&quot;, repeating the same survey method 100 times gives about 95 intervals that contain the true mean.</p><p>The confidence level describes the method, not a guarantee for one particular interval.</p>",
     "audioAr": "/learn/interactive/6-1/audio/page-004-ar.mp3",
-    "audioEn": "/learn/interactive/6-1/audio/page-004-en.mp3"
+    "captionsAr": [
+     {
+      "start": 4.1,
+      "end": 20.15,
+      "text": "لو حصلنا على فترة ثقة «من 166 إلى 170 سم» بمستوى ثقة 95%، فهذا يعني أن تكرار نفس طريقة المسح 100 مرة يعطي نحو 95 فترة تحتوي المتوسط الحقيقي."
+     },
+     {
+      "start": 20.94,
+      "end": 26.5,
+      "text": "مستوى الثقة وصف لطريقة التقدير، وليس ضمانًا لفترة واحدة بعينها."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-1/audio/page-004-en.mp3",
+    "captionsEn": [
+     {
+      "start": 3.17,
+      "end": 15.32,
+      "text": "If a 95% confidence interval is \"166 cm to 170 cm\", repeating the same survey method 100 times gives about 95 intervals that contain the true mean."
+     },
+     {
+      "start": 16.19,
+      "end": 20.85,
+      "text": "The confidence level describes the method, not a guarantee for one particular interval."
+     }
+    ]
    },
    {
     "no": 5,
@@ -49,7 +185,41 @@
     "arHtml": "<h3>فكرة اختبار الفروض</h3><p>اختبار الفروض: إجراء للحكم على قبول فرض عن المجتمع أو رفضه بناءً على البيانات المتاحة.</p><p>الفرض الصفري H0: نقطة البداية، مثل «لا يوجد فرق» أو «لا توجد علاقة».</p><p>الفرض البديل H1: الفرض الذي نتبناه إذا رُفض الفرض الصفري، مثل «يوجد فرق» أو «توجد علاقة».</p>",
     "enHtml": "<h3>The Idea of Hypothesis Testing</h3><p>Hypothesis testing: a procedure for judging whether a hypothesis about the population is acceptable, using the data at hand.</p><p>The null hypothesis H0 is the starting point, such as &quot;no difference&quot; or &quot;no relationship.&quot;</p><p>The alternative hypothesis H1 is adopted when H0 is rejected, such as &quot;there is a difference&quot; or &quot;there is a relationship.&quot;</p>",
     "audioAr": "/learn/interactive/6-1/audio/page-005-ar.mp3",
-    "audioEn": "/learn/interactive/6-1/audio/page-005-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.38,
+      "end": 8.2,
+      "text": "اختبار الفروض: إجراء للحكم على قبول فرض عن المجتمع أو رفضه بناءً على البيانات المتاحة."
+     },
+     {
+      "start": 8.98,
+      "end": 15.74,
+      "text": "الفرض الصفري H0: نقطة البداية، مثل «لا يوجد فرق» أو «لا توجد علاقة»."
+     },
+     {
+      "start": 16.52,
+      "end": 24.66,
+      "text": "الفرض البديل H1: الفرض الذي نتبناه إذا رُفض الفرض الصفري، مثل «يوجد فرق» أو «توجد علاقة»."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-1/audio/page-005-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.88,
+      "end": 9.2,
+      "text": "Hypothesis testing: a procedure for judging whether a hypothesis about the population is acceptable, using the data at hand."
+     },
+     {
+      "start": 10.06,
+      "end": 15.36,
+      "text": "The null hypothesis H0 is the starting point, such as \"no difference\" or \"no relationship.\""
+     },
+     {
+      "start": 16.23,
+      "end": 23.44,
+      "text": "The alternative hypothesis H1 is adopted when H0 is rejected, such as \"there is a difference\" or \"there is a relationship.\""
+     }
+    ]
    },
    {
     "no": 6,
@@ -58,7 +228,51 @@
     "arHtml": "<h3>لماذا نبدأ بفرض العدم؟</h3><p>نقيّم احتمال الحصول على البيانات المتاحة بافتراض «لا يوجد فرق أو علاقة».</p><p>إثبات «يوجد فرق» مباشرة صعب، لكن إظهار أن البيانات غير محتملة تحت فرض «لا يوجد فرق» أسهل منطقيًا.</p><p>مثال: لاختبار طريقة تعلم جديدة، نفترض أولًا «لا يوجد أثر»، ثم نحسب كم من غير المحتمل الحصول على الفرق الذي ظهر.</p><p>إذا كان هذا الاحتمال صغيرًا كفاية، نحكم أن فرض «لا يوجد أثر» غير محتمل.</p>",
     "enHtml": "<h3>Why Start with the Null?</h3><p>We judge the chance of getting the data at hand, assuming &quot;there is no difference or relationship.&quot;</p><p>Showing &quot;there is a difference&quot; directly is hard; showing the data is unlikely under &quot;no difference&quot; is logically easier.</p><p>Example: to test a new learning method, assume first &quot;no effect&quot;, then compute how unlikely the observed difference is.</p><p>If that chance is small enough, we judge that &quot;no effect&quot; is unlikely.</p>",
     "audioAr": "/learn/interactive/6-1/audio/page-006-ar.mp3",
-    "audioEn": "/learn/interactive/6-1/audio/page-006-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.74,
+      "end": 8.37,
+      "text": "نقيّم احتمال الحصول على البيانات المتاحة بافتراض «لا يوجد فرق أو علاقة»."
+     },
+     {
+      "start": 9.17,
+      "end": 18.26,
+      "text": "إثبات «يوجد فرق» مباشرة صعب، لكن إظهار أن البيانات غير محتملة تحت فرض «لا يوجد فرق» أسهل منطقيًا."
+     },
+     {
+      "start": 19.06,
+      "end": 28.65,
+      "text": "مثال: لاختبار طريقة تعلم جديدة، نفترض أولًا «لا يوجد أثر»، ثم نحسب كم من غير المحتمل الحصول على الفرق الذي ظهر."
+     },
+     {
+      "start": 29.44,
+      "end": 35.55,
+      "text": "إذا كان هذا الاحتمال صغيرًا كفاية، نحكم أن فرض «لا يوجد أثر» غير محتمل."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-1/audio/page-006-en.mp3",
+    "captionsEn": [
+     {
+      "start": 2.08,
+      "end": 7.05,
+      "text": "We judge the chance of getting the data at hand, assuming \"there is no difference or relationship.\""
+     },
+     {
+      "start": 7.91,
+      "end": 14.2,
+      "text": "Showing \"there is a difference\" directly is hard; showing the data is unlikely under \"no difference\" is logically easier."
+     },
+     {
+      "start": 15.06,
+      "end": 21.96,
+      "text": "Example: to test a new learning method, assume first \"no effect\", then compute how unlikely the observed difference is."
+     },
+     {
+      "start": 22.82,
+      "end": 26.61,
+      "text": "If that chance is small enough, we judge that \"no effect\" is unlikely."
+     }
+    ]
    },
    {
     "no": 7,
@@ -67,7 +281,51 @@
     "arHtml": "<h3>خطوات اختبار الفروض</h3><p>أولًا: حدد الفرض الصفري H0 والفرض البديل H1.</p><p>ثانيًا: اختر مستوى الدلالة، والشائع 5% أي 0.05 أو 1% أي 0.01.</p><p>ثالثًا: احسب القيمة الاحتمالية من البيانات المتاحة.</p><p>رابعًا: قارن القيمة الاحتمالية بمستوى الدلالة واتخذ القرار.</p>",
     "enHtml": "<h3>The Procedure of Hypothesis Testing</h3><p>First: set the null hypothesis H0 and the alternative hypothesis H1.</p><p>Second: choose the significance level, commonly 5% (0.05) or 1% (0.01).</p><p>Third: compute the p-value from the data at hand.</p><p>Fourth: compare the p-value with the significance level and make the judgment.</p>",
     "audioAr": "/learn/interactive/6-1/audio/page-007-ar.mp3",
-    "audioEn": "/learn/interactive/6-1/audio/page-007-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.44,
+      "end": 6.08,
+      "text": "أولًا: حدد الفرض الصفري H0 والفرض البديل H1."
+     },
+     {
+      "start": 6.88,
+      "end": 15.02,
+      "text": "ثانيًا: اختر مستوى الدلالة، والشائع 5% أي 0.05 أو 1% أي 0.01."
+     },
+     {
+      "start": 15.82,
+      "end": 19.85,
+      "text": "ثالثًا: احسب القيمة الاحتمالية من البيانات المتاحة."
+     },
+     {
+      "start": 20.65,
+      "end": 25.59,
+      "text": "رابعًا: قارن القيمة الاحتمالية بمستوى الدلالة واتخذ القرار."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-1/audio/page-007-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.99,
+      "end": 6.91,
+      "text": "First: set the null hypothesis H0 and the alternative hypothesis H1."
+     },
+     {
+      "start": 7.78,
+      "end": 15.96,
+      "text": "Second: choose the significance level, commonly 5% (0.05) or 1% (0.01)."
+     },
+     {
+      "start": 16.82,
+      "end": 19.71,
+      "text": "Third: compute the p-value from the data at hand."
+     },
+     {
+      "start": 20.57,
+      "end": 24.79,
+      "text": "Fourth: compare the p-value with the significance level and make the judgment."
+     }
+    ]
    },
    {
     "no": 8,
@@ -76,7 +334,51 @@
     "arHtml": "<h3>القيمة الاحتمالية ومستوى الدلالة</h3><p>القيمة الاحتمالية (p-value): بافتراض صحة الفرض الصفري، احتمال الحصول على نتيجة مماثلة أو أكثر تطرفًا من البيانات المتاحة.</p><p>كلما صغرت القيمة الاحتمالية، كان الحصول على البيانات تحت الفرض الصفري أقل احتمالًا.</p><p>مستوى الدلالة: الحد الفاصل الذي نقرر به رفض الفرض الصفري.</p><p>إذا كانت p أصغر من مستوى الدلالة، نرفض H0 ونتبنى H1 وتكون النتيجة دالة إحصائيًا؛ وإلا فلا نرفض H0.</p>",
     "enHtml": "<h3>p-value and Significance Level</h3><p>p-value: assuming the null hypothesis is correct, the chance of getting a result as extreme as, or more extreme than, the data at hand.</p><p>The smaller the p-value, the less likely it is to get the data under the null hypothesis.</p><p>Significance level: the threshold used to decide whether to reject the null hypothesis.</p><p>If p is below the significance level, reject H0 and adopt H1: the result is statistically significant. Otherwise, do not reject H0.</p>",
     "audioAr": "/learn/interactive/6-1/audio/page-008-ar.mp3",
-    "audioEn": "/learn/interactive/6-1/audio/page-008-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.35,
+      "end": 11.96,
+      "text": "القيمة الاحتمالية (p-value): بافتراض صحة الفرض الصفري، احتمال الحصول على نتيجة مماثلة أو أكثر تطرفًا من البيانات المتاحة."
+     },
+     {
+      "start": 12.74,
+      "end": 18.94,
+      "text": "كلما صغرت القيمة الاحتمالية، كان الحصول على البيانات تحت الفرض الصفري أقل احتمالًا."
+     },
+     {
+      "start": 19.74,
+      "end": 24.19,
+      "text": "مستوى الدلالة: الحد الفاصل الذي نقرر به رفض الفرض الصفري."
+     },
+     {
+      "start": 24.98,
+      "end": 34.45,
+      "text": "إذا كانت p أصغر من مستوى الدلالة، نرفض H0 ونتبنى H1 وتكون النتيجة دالة إحصائيًا؛ وإلا فلا نرفض H0."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-1/audio/page-008-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.84,
+      "end": 10.04,
+      "text": "p-value: assuming the null hypothesis is correct, the chance of getting a result as extreme as, or more extreme than, the data at hand."
+     },
+     {
+      "start": 10.9,
+      "end": 15.69,
+      "text": "The smaller the p-value, the less likely it is to get the data under the null hypothesis."
+     },
+     {
+      "start": 16.55,
+      "end": 21.51,
+      "text": "Significance level: the threshold used to decide whether to reject the null hypothesis."
+     },
+     {
+      "start": 22.38,
+      "end": 32.52,
+      "text": "If p is below the significance level, reject H0 and adopt H1: the result is statistically significant. Otherwise, do not reject H0."
+     }
+    ]
    },
    {
     "no": 9,
@@ -85,7 +387,41 @@
     "arHtml": "<h3>t-test واختبار كاي تربيع</h3><p>يختلف اختبار الفروض حسب الغرض ونوع البيانات.</p><p>اختبار t: يفحص هل يوجد فرق بين متوسطي مجموعتين، مثل متوسط الدرجات بطريقة تعلم جديدة وأخرى تقليدية.</p><p>اختبار كاي تربيع: يفحص هل توجد علاقة بين متغيرين فئويين مثل النوع والتفضيل الدراسي.</p>",
     "enHtml": "<h3>Major Hypothesis Testing Methods</h3><p>The test used depends on the purpose of the analysis and the type of data.</p><p>t-test: examines whether the means of two groups differ, such as average scores with a new learning method versus the conventional one.</p><p>Chi-squared test: examines whether two categorical variables are related, such as gender and subject preference.</p>",
     "audioAr": "/learn/interactive/6-1/audio/page-009-ar.mp3",
-    "audioEn": "/learn/interactive/6-1/audio/page-009-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.52,
+      "end": 4.82,
+      "text": "يختلف اختبار الفروض حسب الغرض ونوع البيانات."
+     },
+     {
+      "start": 5.61,
+      "end": 15.14,
+      "text": "اختبار t: يفحص هل يوجد فرق بين متوسطي مجموعتين، مثل متوسط الدرجات بطريقة تعلم جديدة وأخرى تقليدية."
+     },
+     {
+      "start": 15.93,
+      "end": 22.75,
+      "text": "اختبار كاي تربيع: يفحص هل توجد علاقة بين متغيرين فئويين مثل النوع والتفضيل الدراسي."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-1/audio/page-009-en.mp3",
+    "captionsEn": [
+     {
+      "start": 2.08,
+      "end": 5.8,
+      "text": "The test used depends on the purpose of the analysis and the type of data."
+     },
+     {
+      "start": 6.66,
+      "end": 13.91,
+      "text": "t-test: examines whether the means of two groups differ, such as average scores with a new learning method versus the conventional one."
+     },
+     {
+      "start": 14.78,
+      "end": 21.4,
+      "text": "Chi-squared test: examines whether two categorical variables are related, such as gender and subject preference."
+     }
+    ]
    },
    {
     "no": 10,
@@ -94,7 +430,41 @@
     "arHtml": "<h3>أخطاء النوع الأول والثاني</h3><p>خطأ النوع الأول: رفض الفرض الصفري وهو صحيح فعلًا، مثل إنذار كاذب.</p><p>خطأ النوع الثاني: عدم رفض الفرض الصفري وهو خاطئ فعلًا، مثل تفويت أثر حقيقي.</p><p>خفض مستوى الدلالة يقلل خطأ النوع الأول، لكنه يزيد خطأ النوع الثاني عادةً؛ بينهما علاقة مقايضة.</p>",
     "enHtml": "<h3>Type I and Type II Errors</h3><p>Type I error: rejecting the null hypothesis when it is actually correct, like a false alarm.</p><p>Type II error: not rejecting the null hypothesis when it is actually wrong, like a miss.</p><p>Lowering the significance level reduces Type I error but tends to raise Type II error; the two have a trade-off.</p>",
     "audioAr": "/learn/interactive/6-1/audio/page-010-ar.mp3",
-    "audioEn": "/learn/interactive/6-1/audio/page-010-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.74,
+      "end": 7.25,
+      "text": "خطأ النوع الأول: رفض الفرض الصفري وهو صحيح فعلًا، مثل إنذار كاذب."
+     },
+     {
+      "start": 8.05,
+      "end": 14.5,
+      "text": "خطأ النوع الثاني: عدم رفض الفرض الصفري وهو خاطئ فعلًا، مثل تفويت أثر حقيقي."
+     },
+     {
+      "start": 15.3,
+      "end": 23.15,
+      "text": "خفض مستوى الدلالة يقلل خطأ النوع الأول، لكنه يزيد خطأ النوع الثاني عادةً؛ بينهما علاقة مقايضة."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-1/audio/page-010-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.69,
+      "end": 7.11,
+      "text": "Type I error: rejecting the null hypothesis when it is actually correct, like a false alarm."
+     },
+     {
+      "start": 7.97,
+      "end": 13.2,
+      "text": "Type II error: not rejecting the null hypothesis when it is actually wrong, like a miss."
+     },
+     {
+      "start": 14.06,
+      "end": 20.16,
+      "text": "Lowering the significance level reduces Type I error but tends to raise Type II error; the two have a trade-off."
+     }
+    ]
    },
    {
     "no": 11,
@@ -103,7 +473,51 @@
     "arHtml": "<h3>تحذيرات في تفسير النتائج</h3><p>القيمة الاحتمالية ليست «احتمال أن يكون الفرض الصفري صحيحًا».</p><p>القيمة الاحتمالية الصغيرة لا تعني أن الأثر كبير.</p><p>مقارنة p بمستوى الدلالة ليست معيارًا مطلقًا للصحة، بل دليلًا للحكم.</p><p>مثال: مع 100 ألف زائر، فرق 0.1% في نسبة النقر قد يكون دالًا إحصائيًا، لكن أهميته العملية تحتاج حكمًا منفصلًا.</p>",
     "enHtml": "<h3>Cautions Regarding Inference</h3><p>The p-value is not &quot;the chance that the null hypothesis is correct.&quot;</p><p>A small p-value does not mean that the effect is large.</p><p>Comparing p with the significance level is a guide for judgment, not an absolute test of truth.</p><p>Example: with 100,000 visitors, a 0.1-point difference in click rate may be statistically significant, but its practical value is a separate judgment.</p>",
     "audioAr": "/learn/interactive/6-1/audio/page-011-ar.mp3",
-    "audioEn": "/learn/interactive/6-1/audio/page-011-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.88,
+      "end": 6.53,
+      "text": "القيمة الاحتمالية ليست «احتمال أن يكون الفرض الصفري صحيحًا»."
+     },
+     {
+      "start": 7.32,
+      "end": 11.05,
+      "text": "القيمة الاحتمالية الصغيرة لا تعني أن الأثر كبير."
+     },
+     {
+      "start": 11.84,
+      "end": 17.25,
+      "text": "مقارنة p بمستوى الدلالة ليست معيارًا مطلقًا للصحة، بل دليلًا للحكم."
+     },
+     {
+      "start": 18.05,
+      "end": 28.93,
+      "text": "مثال: مع 100 ألف زائر، فرق 0.1% في نسبة النقر قد يكون دالًا إحصائيًا، لكن أهميته العملية تحتاج حكمًا منفصلًا."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-1/audio/page-011-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.46,
+      "end": 5.05,
+      "text": "The p-value is not \"the chance that the null hypothesis is correct.\""
+     },
+     {
+      "start": 5.91,
+      "end": 8.91,
+      "text": "A small p-value does not mean that the effect is large."
+     },
+     {
+      "start": 9.78,
+      "end": 15.38,
+      "text": "Comparing p with the significance level is a guide for judgment, not an absolute test of truth."
+     },
+     {
+      "start": 16.24,
+      "end": 26.2,
+      "text": "Example: with 100,000 visitors, a 0.1-point difference in click rate may be statistically significant, but its practical value is a separate judgment."
+     }
+    ]
    },
    {
     "no": 12,
@@ -112,7 +526,51 @@
     "arHtml": "<h3>سؤال على نمط الامتحان</h3><p>لماذا يختبر الباحث فرض العدم الذي يتمنى نفيه بدلًا من إثبات الأثر مباشرة؟ (6 درجات)</p><p>إثبات وجود أثر مباشرة صعب منطقيًا.</p><p>نفترض «لا يوجد أثر» ونحسب احتمال ظهور البيانات.</p><p>القيمة الاحتمالية الصغيرة تعني أن البيانات نادرة جدًا لو كان فرض العدم صحيحًا.</p>",
     "enHtml": "<h3>Exam-Style Question</h3><p>Why do researchers test the null hypothesis they hope to disprove, instead of proving the effect directly? (6 marks)</p><p>Showing an effect directly is logically hard.</p><p>We assume &quot;no effect&quot; and compute the chance of the data.</p><p>A small p-value shows the data is very unlikely if the null were true.</p>",
     "audioAr": "/learn/interactive/6-1/audio/page-012-ar.mp3",
-    "audioEn": "/learn/interactive/6-1/audio/page-012-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.93,
+      "end": 9.07,
+      "text": "لماذا يختبر الباحث فرض العدم الذي يتمنى نفيه بدلًا من إثبات الأثر مباشرة؟ (6 درجات)"
+     },
+     {
+      "start": 9.23,
+      "end": 12.35,
+      "text": "إثبات وجود أثر مباشرة صعب منطقيًا."
+     },
+     {
+      "start": 13.14,
+      "end": 17.47,
+      "text": "نفترض «لا يوجد أثر» ونحسب احتمال ظهور البيانات."
+     },
+     {
+      "start": 18.25,
+      "end": 24.36,
+      "text": "القيمة الاحتمالية الصغيرة تعني أن البيانات نادرة جدًا لو كان فرض العدم صحيحًا."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-1/audio/page-012-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.26,
+      "end": 8.43,
+      "text": "Why do researchers test the null hypothesis they hope to disprove, instead of proving the effect directly? (6 marks)"
+     },
+     {
+      "start": 8.54,
+      "end": 11.01,
+      "text": "Showing an effect directly is logically hard."
+     },
+     {
+      "start": 11.88,
+      "end": 14.49,
+      "text": "We assume \"no effect\" and compute the chance of the data."
+     },
+     {
+      "start": 15.35,
+      "end": 19.15,
+      "text": "A small p-value shows the data is very unlikely if the null were true."
+     }
+    ]
    }
   ]
  },

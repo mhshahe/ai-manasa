@@ -13,7 +13,41 @@
     "arHtml": "<h3>تمثيل البيانات المرئي والتواصل</h3><p>الوحدة السادسة: التحليل والتواصل. الدرس الثالث من الوحدة السادسة.</p><p>جدول الأرقام قد يخفي ما نحتاج رؤيته، لكن الصورة المناسبة تجعل النمط يظهر فورًا.</p><p>تمثيل البيانات يساعدك على فهم بياناتك، ويساعدك على شرحها للآخرين.</p>",
     "enHtml": "<h3>Data Visualization and Communication</h3><p>Unit 6: Analysis and Communication. Lesson 6-3.</p><p>A table of numbers can hide what you most need to see; the right picture makes the pattern jump out.</p><p>Visualization helps you understand your own data, and helps you explain it to others.</p>",
     "audioAr": "/learn/interactive/6-3/audio/page-001-ar.mp3",
-    "audioEn": "/learn/interactive/6-3/audio/page-001-en.mp3"
+    "captionsAr": [
+     {
+      "start": 0.1,
+      "end": 6.24,
+      "text": "الوحدة السادسة: التحليل والتواصل. الدرس الثالث من الوحدة السادسة."
+     },
+     {
+      "start": 7.02,
+      "end": 13.66,
+      "text": "جدول الأرقام قد يخفي ما نحتاج رؤيته، لكن الصورة المناسبة تجعل النمط يظهر فورًا."
+     },
+     {
+      "start": 14.44,
+      "end": 20.08,
+      "text": "تمثيل البيانات يساعدك على فهم بياناتك، ويساعدك على شرحها للآخرين."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-3/audio/page-001-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.1,
+      "end": 4.97,
+      "text": "Unit 6: Analysis and Communication. Lesson 6-3."
+     },
+     {
+      "start": 5.84,
+      "end": 11.09,
+      "text": "A table of numbers can hide what you most need to see; the right picture makes the pattern jump out."
+     },
+     {
+      "start": 11.95,
+      "end": 16.45,
+      "text": "Visualization helps you understand your own data, and helps you explain it to others."
+     }
+    ]
    },
    {
     "no": 2,
@@ -22,7 +56,51 @@
     "arHtml": "<h3>دور تمثيل البيانات المرئي</h3><p>تمثيل البيانات المرئي: عرض البيانات في صورة رسوم أو أشكال بحيث تُدرك الخصائص بصريًا.</p><p>الدور الأول: تعميق فهم المحلل للتوزيع والاتجاهات والقيم الشاذة.</p><p>الدور الثاني: توصيل نتائج التحليل للآخرين بطريقة سهلة الفهم، فيقارن من يراه للمرة الأولى بين الفئات بلمحة.</p><p>المهم اختيار رسم يناسب المحتوى ولا يسبب سوء فهم.</p>",
     "enHtml": "<h3>The Role of Data Visualization</h3><p>Data visualization: showing data as graphs or figures so features hard to read from numbers alone can be grasped visually.</p><p>Role one: deepening the analyst&#x27;s understanding of distribution, trends, and outliers.</p><p>Role two: communicating results to others in an easy way, so a first-time viewer can compare groups at a glance.</p><p>It is important to choose a graph that fits the content and does not invite misunderstanding.</p>",
     "audioAr": "/learn/interactive/6-3/audio/page-002-ar.mp3",
-    "audioEn": "/learn/interactive/6-3/audio/page-002-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.88,
+      "end": 8.54,
+      "text": "تمثيل البيانات المرئي: عرض البيانات في صورة رسوم أو أشكال بحيث تُدرك الخصائص بصريًا."
+     },
+     {
+      "start": 9.33,
+      "end": 14.33,
+      "text": "الدور الأول: تعميق فهم المحلل للتوزيع والاتجاهات والقيم الشاذة."
+     },
+     {
+      "start": 15.11,
+      "end": 23.85,
+      "text": "الدور الثاني: توصيل نتائج التحليل للآخرين بطريقة سهلة الفهم، فيقارن من يراه للمرة الأولى بين الفئات بلمحة."
+     },
+     {
+      "start": 24.64,
+      "end": 28.75,
+      "text": "المهم اختيار رسم يناسب المحتوى ولا يسبب سوء فهم."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-3/audio/page-002-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.66,
+      "end": 8.49,
+      "text": "Data visualization: showing data as graphs or figures so features hard to read from numbers alone can be grasped visually."
+     },
+     {
+      "start": 9.35,
+      "end": 14.57,
+      "text": "Role one: deepening the analyst's understanding of distribution, trends, and outliers."
+     },
+     {
+      "start": 15.44,
+      "end": 21.89,
+      "text": "Role two: communicating results to others in an easy way, so a first-time viewer can compare groups at a glance."
+     },
+     {
+      "start": 22.75,
+      "end": 27.14,
+      "text": "It is important to choose a graph that fits the content and does not invite misunderstanding."
+     }
+    ]
    },
    {
     "no": 3,
@@ -31,7 +109,51 @@
     "arHtml": "<h3>الرسوم الشائعة وتراكب النقاط</h3><p>الرسوم الشائعة مثل الأعمدة والخطوط والمبعثر تصلح لمتغير أو متغيرين.</p><p>عندما تكثر النقاط في المبعثر تتراكب ويصعب رؤية كثافة البيانات، وهذه المشكلة تسمى تراكب النقاط.</p><p>المبعثر لا يصلح أيضًا لخلط المتغيرات الفئوية.</p><p>عند وجود ثلاثة متغيرات أو أكثر نستخدم تقنيات أعلى مثل الخريطة الحرارية ومخطط الفسيفساء.</p>",
     "enHtml": "<h3>Common Graphs and Overplotting</h3><p>Common graphs such as bar, line, and scatter plots suit one or two variables.</p><p>When a scatter plot has many points, they overlap and the density becomes hard to see: this is overplotting.</p><p>A scatter plot is also not suited to combinations of categorical variables.</p><p>With three or more variables or many combinations, advanced methods such as heatmaps and mosaic plots are used.</p>",
     "audioAr": "/learn/interactive/6-3/audio/page-003-ar.mp3",
-    "audioEn": "/learn/interactive/6-3/audio/page-003-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.11,
+      "end": 8.22,
+      "text": "الرسوم الشائعة مثل الأعمدة والخطوط والمبعثر تصلح لمتغير أو متغيرين."
+     },
+     {
+      "start": 9.0,
+      "end": 16.65,
+      "text": "عندما تكثر النقاط في المبعثر تتراكب ويصعب رؤية كثافة البيانات، وهذه المشكلة تسمى تراكب النقاط."
+     },
+     {
+      "start": 17.43,
+      "end": 21.02,
+      "text": "المبعثر لا يصلح أيضًا لخلط المتغيرات الفئوية."
+     },
+     {
+      "start": 21.82,
+      "end": 29.5,
+      "text": "عند وجود ثلاثة متغيرات أو أكثر نستخدم تقنيات أعلى مثل الخريطة الحرارية ومخطط الفسيفساء."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-3/audio/page-003-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.65,
+      "end": 6.62,
+      "text": "Common graphs such as bar, line, and scatter plots suit one or two variables."
+     },
+     {
+      "start": 7.49,
+      "end": 13.51,
+      "text": "When a scatter plot has many points, they overlap and the density becomes hard to see: this is overplotting."
+     },
+     {
+      "start": 14.38,
+      "end": 18.65,
+      "text": "A scatter plot is also not suited to combinations of categorical variables."
+     },
+     {
+      "start": 19.51,
+      "end": 25.93,
+      "text": "With three or more variables or many combinations, advanced methods such as heatmaps and mosaic plots are used."
+     }
+    ]
    },
    {
     "no": 4,
@@ -40,7 +162,41 @@
     "arHtml": "<h3>الخريطة الحرارية Heatmap</h3><p>الخريطة الحرارية: عناصر مرتبة على محورين، وقيمة ثالثة لكل تركيب يظهر حجمها بتدرج اللون أو اختلاف درجته.</p><p>مثال: عدد الزبائن حسب يوم الأسبوع × وقت اليوم، أو متوسط الحرارة حسب المدينة × الشهر.</p><p>ميزتها: إظهار كثافة البيانات وأنماطها بنظرة واحدة حتى مع كثرة النقاط.</p>",
     "enHtml": "<h3>Heatmap</h3><p>Heatmap: items arranged on two axes, with a third value shown by the gradation of color or hue.</p><p>Examples: visitors by day of week × time slot, or average temperature by city × month.</p><p>Its strength: density and patterns of data become clear at a glance, even when points are many.</p>",
     "audioAr": "/learn/interactive/6-3/audio/page-004-ar.mp3",
-    "audioEn": "/learn/interactive/6-3/audio/page-004-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.96,
+      "end": 11.27,
+      "text": "الخريطة الحرارية: عناصر مرتبة على محورين، وقيمة ثالثة لكل تركيب يظهر حجمها بتدرج اللون أو اختلاف درجته."
+     },
+     {
+      "start": 12.05,
+      "end": 19.28,
+      "text": "مثال: عدد الزبائن حسب يوم الأسبوع × وقت اليوم، أو متوسط الحرارة حسب المدينة × الشهر."
+     },
+     {
+      "start": 20.07,
+      "end": 26.22,
+      "text": "ميزتها: إظهار كثافة البيانات وأنماطها بنظرة واحدة حتى مع كثرة النقاط."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-3/audio/page-004-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.6,
+      "end": 6.47,
+      "text": "Heatmap: items arranged on two axes, with a third value shown by the gradation of color or hue."
+     },
+     {
+      "start": 7.34,
+      "end": 13.11,
+      "text": "Examples: visitors by day of week × time slot, or average temperature by city × month."
+     },
+     {
+      "start": 13.97,
+      "end": 19.24,
+      "text": "Its strength: density and patterns of data become clear at a glance, even when points are many."
+     }
+    ]
    },
    {
     "no": 5,
@@ -49,7 +205,51 @@
     "arHtml": "<h3>مخطط الفسيفساء Mosaic plot</h3><p>مخطط الفسيفساء: يمثل العلاقة بين متغيرين فئويين بمساحات المستطيلات.</p><p>مثال: توزيع النوع × المادة المفضلة، أو نسب الشراء حسب الفئة العمرية × فئة المنتج.</p><p>عرض الأعمدة والصفوف يعبّر عن النسب، ومساحة كل مستطيل تمثل نسبة تكرار ذلك التركيب.</p><p>حتى لو صعب فهم الجدول التبادلي، يُظهر المخطط الفروق في النسب بشكل حدسي.</p>",
     "enHtml": "<h3>Mosaic Plot</h3><p>Mosaic plot: represents the relationship between two categorical variables by the areas of rectangles.</p><p>Examples: gender × subject preference, or purchase ratios for age group × product category.</p><p>The widths and heights of divisions show proportions, and each rectangle&#x27;s area is the share of that combination.</p><p>Even when a cross-tabulation is hard to read, the plot shows differences in proportions intuitively.</p>",
     "audioAr": "/learn/interactive/6-3/audio/page-005-ar.mp3",
-    "audioEn": "/learn/interactive/6-3/audio/page-005-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.35,
+      "end": 8.53,
+      "text": "مخطط الفسيفساء: يمثل العلاقة بين متغيرين فئويين بمساحات المستطيلات."
+     },
+     {
+      "start": 9.31,
+      "end": 15.83,
+      "text": "مثال: توزيع النوع × المادة المفضلة، أو نسب الشراء حسب الفئة العمرية × فئة المنتج."
+     },
+     {
+      "start": 16.62,
+      "end": 23.72,
+      "text": "عرض الأعمدة والصفوف يعبّر عن النسب، ومساحة كل مستطيل تمثل نسبة تكرار ذلك التركيب."
+     },
+     {
+      "start": 24.5,
+      "end": 30.18,
+      "text": "حتى لو صعب فهم الجدول التبادلي، يُظهر المخطط الفروق في النسب بشكل حدسي."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-3/audio/page-005-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.9,
+      "end": 6.9,
+      "text": "Mosaic plot: represents the relationship between two categorical variables by the areas of rectangles."
+     },
+     {
+      "start": 7.76,
+      "end": 13.88,
+      "text": "Examples: gender × subject preference, or purchase ratios for age group × product category."
+     },
+     {
+      "start": 14.74,
+      "end": 20.51,
+      "text": "The widths and heights of divisions show proportions, and each rectangle's area is the share of that combination."
+     },
+     {
+      "start": 21.38,
+      "end": 26.71,
+      "text": "Even when a cross-tabulation is hard to read, the plot shows differences in proportions intuitively."
+     }
+    ]
    },
    {
     "no": 6,
@@ -58,7 +258,41 @@
     "arHtml": "<h3>سرد البيانات</h3><p>سرد البيانات: استخدام البيانات والتمثيل المرئي لتوصيل رسالة محددة، منظمة كالقصة.</p><p>عمق فهم الجمهور يتغير كثيرًا حسب طريقة عرض نتيجة التحليل نفسها.</p><p>بعد التمثيل المرئي ضع نفسك مكان الجمهور وتحقق أن الرسالة وصلت.</p>",
     "enHtml": "<h3>Data Storytelling</h3><p>Data storytelling: using data and visualization to convey a message, structured like a story.</p><p>How deeply an audience understands can change greatly with how the same result is conveyed.</p><p>After visualizing, put yourself in the audience&#x27;s position and check that the message arrives.</p>",
     "audioAr": "/learn/interactive/6-3/audio/page-006-ar.mp3",
-    "audioEn": "/learn/interactive/6-3/audio/page-006-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.07,
+      "end": 7.89,
+      "text": "سرد البيانات: استخدام البيانات والتمثيل المرئي لتوصيل رسالة محددة، منظمة كالقصة."
+     },
+     {
+      "start": 8.68,
+      "end": 13.92,
+      "text": "عمق فهم الجمهور يتغير كثيرًا حسب طريقة عرض نتيجة التحليل نفسها."
+     },
+     {
+      "start": 14.72,
+      "end": 19.93,
+      "text": "بعد التمثيل المرئي ضع نفسك مكان الجمهور وتحقق أن الرسالة وصلت."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-3/audio/page-006-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.11,
+      "end": 6.6,
+      "text": "Data storytelling: using data and visualization to convey a message, structured like a story."
+     },
+     {
+      "start": 7.46,
+      "end": 12.04,
+      "text": "How deeply an audience understands can change greatly with how the same result is conveyed."
+     },
+     {
+      "start": 12.9,
+      "end": 17.89,
+      "text": "After visualizing, put yourself in the audience's position and check that the message arrives."
+     }
+    ]
    },
    {
     "no": 7,
@@ -67,7 +301,41 @@
     "arHtml": "<h3>عناصر السرد الثلاثة</h3><p>توضيح الرسالة: اجعل عنوان الرسم يحمل الخلاصة، مثل «الطلاب حققوا درجات عالية في الرياضيات».</p><p>اختيار العناصر: أزل ما لا يخدم الرسالة، وأبرز الجزء المهم باللون وأخفت الباقي.</p><p>المعلومات المساندة: رتب العنوان وتسميات المحاور والوحدات والملاحظات بوضوح.</p>",
     "enHtml": "<h3>The Three Elements of Storytelling</h3><p>Clarify the message: let the title of the graph carry the claim, such as &quot;the class scored highly on the math test&quot;.</p><p>Select elements: remove what does not serve the message, emphasize the key part in color, and fade the rest.</p><p>Provide supporting information: arrange the title, axis labels, units, and notes clearly.</p>",
     "audioAr": "/learn/interactive/6-3/audio/page-007-ar.mp3",
-    "audioEn": "/learn/interactive/6-3/audio/page-007-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.58,
+      "end": 9.0,
+      "text": "توضيح الرسالة: اجعل عنوان الرسم يحمل الخلاصة، مثل «الطلاب حققوا درجات عالية في الرياضيات»."
+     },
+     {
+      "start": 9.78,
+      "end": 16.0,
+      "text": "اختيار العناصر: أزل ما لا يخدم الرسالة، وأبرز الجزء المهم باللون وأخفت الباقي."
+     },
+     {
+      "start": 16.8,
+      "end": 22.84,
+      "text": "المعلومات المساندة: رتب العنوان وتسميات المحاور والوحدات والملاحظات بوضوح."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-3/audio/page-007-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.79,
+      "end": 8.25,
+      "text": "Clarify the message: let the title of the graph carry the claim, such as \"the class scored highly on the math test\"."
+     },
+     {
+      "start": 9.11,
+      "end": 15.38,
+      "text": "Select elements: remove what does not serve the message, emphasize the key part in color, and fade the rest."
+     },
+     {
+      "start": 16.24,
+      "end": 21.93,
+      "text": "Provide supporting information: arrange the title, axis labels, units, and notes clearly."
+     }
+    ]
    },
    {
     "no": 8,
@@ -76,7 +344,51 @@
     "arHtml": "<h3>سؤال على نمط الامتحان</h3><p>لماذا يمكن لاختيار رسم خاطئ أو إخفاء تسميات الرسم أن يضلل الجمهور رغم صحة البيانات؟ (6 درجات)</p><p>الرسم الخاطئ لا يناسب نوع البيانات أو عدد المتغيرات.</p><p>حذف التسميات والوحدات يخفي معنى المحاور.</p><p>الحل: رسم مناسب، ورسالة واضحة، ومعلومات مساندة صادقة.</p>",
     "enHtml": "<h3>Exam-Style Question</h3><p>Why can choosing the wrong graph or hiding labels mislead an audience even when the data is correct? (6 marks)</p><p>The wrong graph does not match the data type or number of variables.</p><p>Missing labels and units hide what the axes mean.</p><p>The fix: a suitable graph, a clear message, and honest supporting information.</p>",
     "audioAr": "/learn/interactive/6-3/audio/page-008-ar.mp3",
-    "audioEn": "/learn/interactive/6-3/audio/page-008-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.96,
+      "end": 10.43,
+      "text": "لماذا يمكن لاختيار رسم خاطئ أو إخفاء تسميات الرسم أن يضلل الجمهور رغم صحة البيانات؟ (6 درجات)"
+     },
+     {
+      "start": 10.64,
+      "end": 14.73,
+      "text": "الرسم الخاطئ لا يناسب نوع البيانات أو عدد المتغيرات."
+     },
+     {
+      "start": 15.51,
+      "end": 18.56,
+      "text": "حذف التسميات والوحدات يخفي معنى المحاور."
+     },
+     {
+      "start": 19.35,
+      "end": 25.17,
+      "text": "الحل: رسم مناسب، ورسالة واضحة، ومعلومات مساندة صادقة."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-3/audio/page-008-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.27,
+      "end": 7.84,
+      "text": "Why can choosing the wrong graph or hiding labels mislead an audience even when the data is correct? (6 marks)"
+     },
+     {
+      "start": 7.96,
+      "end": 11.44,
+      "text": "The wrong graph does not match the data type or number of variables."
+     },
+     {
+      "start": 12.3,
+      "end": 14.97,
+      "text": "Missing labels and units hide what the axes mean."
+     },
+     {
+      "start": 15.84,
+      "end": 20.5,
+      "text": "The fix: a suitable graph, a clear message, and honest supporting information."
+     }
+    ]
    }
   ]
  },

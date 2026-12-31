@@ -13,7 +13,41 @@
     "arHtml": "<h3>الشبكات العصبية والتعلم العميق</h3><p>الوحدة السابعة: التعلم الآلي والذكاء الاصطناعي. الدرس الثاني من الوحدة السابعة.</p><p>كيف يميز الحاسوب بين كلب وقطة، أو يحوّل الكلام إلى نص؟ الإجابة شبكة عصبية مستوحاة من الدماغ: طبقات من وحدات بسيطة تتبادل الإشارات.</p><p>الخلية العصبية تضرب المدخلات في أوزان وتجمعها، وبطبقات كثيرة تتعلم الشبكة أنماطًا معقدة.</p>",
     "enHtml": "<h3>Neural Networks and Deep Learning</h3><p>Unit 7: Machine Learning and Artificial Intelligence. Lesson 7-2.</p><p>How does a machine tell a dog from a cat, or turn speech into text? The answer is a neural network: layers of simple units passing signals to each other.</p><p>A neuron multiplies its inputs by weights and sums them; stacked across many layers, the network learns complex patterns.</p>",
     "audioAr": "/learn/interactive/7-2/audio/page-001-ar.mp3",
-    "audioEn": "/learn/interactive/7-2/audio/page-001-en.mp3"
+    "captionsAr": [
+     {
+      "start": 0.1,
+      "end": 7.11,
+      "text": "الوحدة السابعة: التعلم الآلي والذكاء الاصطناعي. الدرس الثاني من الوحدة السابعة."
+     },
+     {
+      "start": 7.9,
+      "end": 20.09,
+      "text": "كيف يميز الحاسوب بين كلب وقطة، أو يحوّل الكلام إلى نص؟ الإجابة شبكة عصبية مستوحاة من الدماغ: طبقات من وحدات بسيطة تتبادل الإشارات."
+     },
+     {
+      "start": 20.88,
+      "end": 28.78,
+      "text": "الخلية العصبية تضرب المدخلات في أوزان وتجمعها، وبطبقات كثيرة تتعلم الشبكة أنماطًا معقدة."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-2/audio/page-001-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.1,
+      "end": 5.55,
+      "text": "Unit 7: Machine Learning and Artificial Intelligence. Lesson 7-2."
+     },
+     {
+      "start": 6.41,
+      "end": 15.64,
+      "text": "How does a machine tell a dog from a cat, or turn speech into text? The answer is a neural network: layers of simple units passing signals to each other."
+     },
+     {
+      "start": 16.5,
+      "end": 23.57,
+      "text": "A neuron multiplies its inputs by weights and sums them; stacked across many layers, the network learns complex patterns."
+     }
+    ]
    },
    {
     "no": 2,
@@ -22,7 +56,51 @@
     "arHtml": "<h3>بنية الشبكة العصبية</h3><p>الشبكة العصبية: بنية ترتبط فيها عقد كثيرة، تسمى خلايا عصبية، في طبقات، وتتصل عقد الطبقات المتجاورة ببعضها.</p><p>التقسيم حسب الدور: طبقة المدخلات، والطبقة الخفية (الوسطى)، وطبقة المخرجات.</p><p>البيانات تدخل من طبقة المدخلات، وتُعالج في الطبقات الخفية، وتصل إلى طبقة المخرجات.</p><p>عدد الطبقات الخفية وعدد العقد فيها يُصمم حسب صعوبة المشكلة؛ المشكلة الأعقد تحتاج طبقات وعقدًا أكثر.</p>",
     "enHtml": "<h3>The Structure of Neural Networks</h3><p>A neural network has many nodes, also called neurons, connected and arranged in layers; nodes of adjacent layers are linked.</p><p>By role, layers are the input layer, the hidden layer (middle), and the output layer.</p><p>Data enters at the input layer, is processed through the hidden layers, and reaches the output layer.</p><p>The number of hidden layers and nodes is designed for the difficulty of the problem; more complex problems need more layers and nodes.</p>",
     "audioAr": "/learn/interactive/7-2/audio/page-002-ar.mp3",
-    "audioEn": "/learn/interactive/7-2/audio/page-002-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.6,
+      "end": 11.67,
+      "text": "الشبكة العصبية: بنية ترتبط فيها عقد كثيرة، تسمى خلايا عصبية، في طبقات، وتتصل عقد الطبقات المتجاورة ببعضها."
+     },
+     {
+      "start": 12.47,
+      "end": 19.18,
+      "text": "التقسيم حسب الدور: طبقة المدخلات، والطبقة الخفية (الوسطى)، وطبقة المخرجات."
+     },
+     {
+      "start": 19.97,
+      "end": 27.01,
+      "text": "البيانات تدخل من طبقة المدخلات، وتُعالج في الطبقات الخفية، وتصل إلى طبقة المخرجات."
+     },
+     {
+      "start": 27.8,
+      "end": 36.18,
+      "text": "عدد الطبقات الخفية وعدد العقد فيها يُصمم حسب صعوبة المشكلة؛ المشكلة الأعقد تحتاج طبقات وعقدًا أكثر."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-2/audio/page-002-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.61,
+      "end": 8.71,
+      "text": "A neural network has many nodes, also called neurons, connected and arranged in layers; nodes of adjacent layers are linked."
+     },
+     {
+      "start": 9.57,
+      "end": 14.65,
+      "text": "By role, layers are the input layer, the hidden layer (middle), and the output layer."
+     },
+     {
+      "start": 15.51,
+      "end": 20.85,
+      "text": "Data enters at the input layer, is processed through the hidden layers, and reaches the output layer."
+     },
+     {
+      "start": 21.71,
+      "end": 28.57,
+      "text": "The number of hidden layers and nodes is designed for the difficulty of the problem; more complex problems need more layers and nodes."
+     }
+    ]
    },
    {
     "no": 3,
@@ -31,7 +109,51 @@
     "arHtml": "<h3>طبقات الشبكة الثلاث</h3><p>طبقة المدخلات: تستقبل البيانات من الخارج.</p><p>الطبقة الخفية: تعالج المعلومات وتستخرج السمات.</p><p>طبقة المخرجات: تخرج نتيجة المعالجة كإجابة.</p><p>مثال: في شبكة تميز الكلب من القطة، تستقبل المدخلات بكسلات الصورة، وتستخرج الخفية سمات مثل الشكل والنمط، وتخرج الإجابة «كلب» أو «قطة».</p>",
     "enHtml": "<h3>The Three Types of Layers</h3><p>The input layer receives data from outside.</p><p>The hidden layer processes information and extracts features.</p><p>The output layer outputs the result of processing as an answer.</p><p>Example: in a dog-or-cat network, the input layer takes pixel values, hidden layers extract shape and pattern, and the output layer says &quot;dog&quot; or &quot;cat&quot;.</p>",
     "audioAr": "/learn/interactive/7-2/audio/page-003-ar.mp3",
-    "audioEn": "/learn/interactive/7-2/audio/page-003-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.57,
+      "end": 5.03,
+      "text": "طبقة المدخلات: تستقبل البيانات من الخارج."
+     },
+     {
+      "start": 5.82,
+      "end": 9.82,
+      "text": "الطبقة الخفية: تعالج المعلومات وتستخرج السمات."
+     },
+     {
+      "start": 10.6,
+      "end": 14.82,
+      "text": "طبقة المخرجات: تخرج نتيجة المعالجة كإجابة."
+     },
+     {
+      "start": 15.6,
+      "end": 27.3,
+      "text": "مثال: في شبكة تميز الكلب من القطة، تستقبل المدخلات بكسلات الصورة، وتستخرج الخفية سمات مثل الشكل والنمط، وتخرج الإجابة «كلب» أو «قطة»."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-2/audio/page-003-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.29,
+      "end": 3.59,
+      "text": "The input layer receives data from outside."
+     },
+     {
+      "start": 4.45,
+      "end": 7.86,
+      "text": "The hidden layer processes information and extracts features."
+     },
+     {
+      "start": 8.72,
+      "end": 12.06,
+      "text": "The output layer outputs the result of processing as an answer."
+     },
+     {
+      "start": 12.93,
+      "end": 22.25,
+      "text": "Example: in a dog-or-cat network, the input layer takes pixel values, hidden layers extract shape and pattern, and the output layer says \"dog\" or \"cat\"."
+     }
+    ]
    },
    {
     "no": 4,
@@ -40,7 +162,41 @@
     "arHtml": "<h3>كيف تعمل الخلية العصبية؟</h3><p>كل خلية تستقبل مدخلات متعددة، وتضربها في أوزان وتجمعها، ثم تمرر المجموع في دالة تنشيط قبل تمريره للطبقة التالية.</p><p>الوزن: قيمة رقمية تعبّر عن مدى أهمية كل مدخل، وقد يكون سالبًا أو موجبًا، وكلما كبر تأثيره قوي.</p><p>دالة التنشيط تتيح للشبكة تعلم علاقات ليست تناسبية ببساطة.</p>",
     "enHtml": "<h3>How a Neuron Works</h3><p>Each neuron receives multiple inputs, multiplies them by weights and sums them, then passes the sum through an activation function to the next layer.</p><p>Weight: a number that shows how much each input is emphasized; it can be negative or positive, and larger means stronger influence.</p><p>The activation function lets the network learn relationships that are not simply proportional.</p>",
     "audioAr": "/learn/interactive/7-2/audio/page-004-ar.mp3",
-    "audioEn": "/learn/interactive/7-2/audio/page-004-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.81,
+      "end": 12.75,
+      "text": "كل خلية تستقبل مدخلات متعددة، وتضربها في أوزان وتجمعها، ثم تمرر المجموع في دالة تنشيط قبل تمريره للطبقة التالية."
+     },
+     {
+      "start": 13.53,
+      "end": 22.45,
+      "text": "الوزن: قيمة رقمية تعبّر عن مدى أهمية كل مدخل، وقد يكون سالبًا أو موجبًا، وكلما كبر تأثيره قوي."
+     },
+     {
+      "start": 23.24,
+      "end": 28.33,
+      "text": "دالة التنشيط تتيح للشبكة تعلم علاقات ليست تناسبية ببساطة."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-2/audio/page-004-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.1,
+      "end": 9.14,
+      "text": "Each neuron receives multiple inputs, multiplies them by weights and sums them, then passes the sum through an activation function to the next layer."
+     },
+     {
+      "start": 10.0,
+      "end": 17.14,
+      "text": "Weight: a number that shows how much each input is emphasized; it can be negative or positive, and larger means stronger influence."
+     },
+     {
+      "start": 18.0,
+      "end": 22.73,
+      "text": "The activation function lets the network learn relationships that are not simply proportional."
+     }
+    ]
    },
    {
     "no": 5,
@@ -49,7 +205,41 @@
     "arHtml": "<h3>تدريب الشبكة العصبية</h3><p>التدريب: عملية تعديل الأوزان بين الخلايا العصبية تدريجيًا باستخدام كميات كبيرة من البيانات.</p><p>قبل التدريب تُضبط الأوزان قيمًا عشوائية فلا تصح التوقعات، وأثناء التدريب تُعدل حسب الفرق بين التوقع والإجابة الصحيحة.</p><p>رغم بساطة وظيفة كل خلية، تجتمع الخلايا الكثيرة فتُتيح أحكامًا معقدة.</p>",
     "enHtml": "<h3>Training the Network</h3><p>Training: gradually adjusting the weights between neurons using large amounts of data.</p><p>Before training, weights are arbitrary and predictions fail; during training they are adjusted by the gap between prediction and correct answer.</p><p>Though each neuron is simple, combining many neurons makes complex judgments possible.</p>",
     "audioAr": "/learn/interactive/7-2/audio/page-005-ar.mp3",
-    "audioEn": "/learn/interactive/7-2/audio/page-005-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.63,
+      "end": 8.79,
+      "text": "التدريب: عملية تعديل الأوزان بين الخلايا العصبية تدريجيًا باستخدام كميات كبيرة من البيانات."
+     },
+     {
+      "start": 9.58,
+      "end": 18.91,
+      "text": "قبل التدريب تُضبط الأوزان قيمًا عشوائية فلا تصح التوقعات، وأثناء التدريب تُعدل حسب الفرق بين التوقع والإجابة الصحيحة."
+     },
+     {
+      "start": 19.7,
+      "end": 25.49,
+      "text": "رغم بساطة وظيفة كل خلية، تجتمع الخلايا الكثيرة فتُتيح أحكامًا معقدة."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-2/audio/page-005-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.99,
+      "end": 5.35,
+      "text": "Training: gradually adjusting the weights between neurons using large amounts of data."
+     },
+     {
+      "start": 6.21,
+      "end": 13.88,
+      "text": "Before training, weights are arbitrary and predictions fail; during training they are adjusted by the gap between prediction and correct answer."
+     },
+     {
+      "start": 14.74,
+      "end": 19.54,
+      "text": "Though each neuron is simple, combining many neurons makes complex judgments possible."
+     }
+    ]
    },
    {
     "no": 6,
@@ -58,7 +248,51 @@
     "arHtml": "<h3>التعلم العميق</h3><p>التعلم العميق: تقنية تستخدم شبكات عصبية بطبقات خفية كثيرة ومكدسة بعمق؛ «عميق» تعني كثرة الطبقات الخفية.</p><p>مع زيادة العمق تُبنى سمات البيانات خطوة بخطوة وتُلتقط.</p><p>في تمييز الصور: الطبقات السطحية تلتقط خطوطًا وتغيرات لون، والوسطى أشكال الأجزاء كالعيون والأنف، والعميقة بنية الوجه أو الجسم كاملًا.</p><p>بهذا البناء الهرمي للسمات يتعرف التعلم العميق على أنماط معقدة بدقة عالية.</p>",
     "enHtml": "<h3>Deep Learning</h3><p>Deep learning: a technology that uses neural networks with many hidden layers stacked deeply; &quot;deep&quot; means many hidden layers.</p><p>As hidden layers get deeper, features of the data are built up step by step.</p><p>In image recognition: shallow layers catch lines and color changes, middle layers catch parts such as eyes and nose, deep layers catch the whole face or object.</p><p>Through this hierarchical building of features, deep learning recognizes complex patterns with high accuracy.</p>",
     "audioAr": "/learn/interactive/7-2/audio/page-006-ar.mp3",
-    "audioEn": "/learn/interactive/7-2/audio/page-006-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.13,
+      "end": 10.92,
+      "text": "التعلم العميق: تقنية تستخدم شبكات عصبية بطبقات خفية كثيرة ومكدسة بعمق؛ «عميق» تعني كثرة الطبقات الخفية."
+     },
+     {
+      "start": 11.72,
+      "end": 16.24,
+      "text": "مع زيادة العمق تُبنى سمات البيانات خطوة بخطوة وتُلتقط."
+     },
+     {
+      "start": 17.03,
+      "end": 27.9,
+      "text": "في تمييز الصور: الطبقات السطحية تلتقط خطوطًا وتغيرات لون، والوسطى أشكال الأجزاء كالعيون والأنف، والعميقة بنية الوجه أو الجسم كاملًا."
+     },
+     {
+      "start": 28.68,
+      "end": 34.67,
+      "text": "بهذا البناء الهرمي للسمات يتعرف التعلم العميق على أنماط معقدة بدقة عالية."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-2/audio/page-006-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.74,
+      "end": 7.76,
+      "text": "Deep learning: a technology that uses neural networks with many hidden layers stacked deeply; \"deep\" means many hidden layers."
+     },
+     {
+      "start": 8.62,
+      "end": 12.82,
+      "text": "As hidden layers get deeper, features of the data are built up step by step."
+     },
+     {
+      "start": 13.69,
+      "end": 23.36,
+      "text": "In image recognition: shallow layers catch lines and color changes, middle layers catch parts such as eyes and nose, deep layers catch the whole face or object."
+     },
+     {
+      "start": 24.23,
+      "end": 30.06,
+      "text": "Through this hierarchical building of features, deep learning recognizes complex patterns with high accuracy."
+     }
+    ]
    },
    {
     "no": 7,
@@ -67,7 +301,41 @@
     "arHtml": "<h3>لماذا أصبح التعلم العميق عمليًا؟</h3><p>أصبح التعلم العميق عمليًا بعد توفر كميات ضخمة من البيانات وقدرة حسابية عالية.</p><p>من أهم المعالجات المتخصصة في حسابات الذكاء الاصطناعي: GPU وTPU.</p><p>قبل ذلك كان من الصعب تقنيًا تطوير التعلم بما يكفي حتى مع زيادة الطبقات.</p>",
     "enHtml": "<h3>Why Deep Learning Became Practical</h3><p>Deep learning became practical as large amounts of data and high computing power became available.</p><p>Specialized processors well suited to AI computation include GPUs and TPUs.</p><p>Before that, it was technically hard to advance learning enough even with deeper layers.</p>",
     "audioAr": "/learn/interactive/7-2/audio/page-007-ar.mp3",
-    "audioEn": "/learn/interactive/7-2/audio/page-007-en.mp3"
+    "captionsAr": [
+     {
+      "start": 3.43,
+      "end": 10.01,
+      "text": "أصبح التعلم العميق عمليًا بعد توفر كميات ضخمة من البيانات وقدرة حسابية عالية."
+     },
+     {
+      "start": 10.81,
+      "end": 16.27,
+      "text": "من أهم المعالجات المتخصصة في حسابات الذكاء الاصطناعي: GPU وTPU."
+     },
+     {
+      "start": 17.07,
+      "end": 22.68,
+      "text": "قبل ذلك كان من الصعب تقنيًا تطوير التعلم بما يكفي حتى مع زيادة الطبقات."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-2/audio/page-007-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.86,
+      "end": 7.14,
+      "text": "Deep learning became practical as large amounts of data and high computing power became available."
+     },
+     {
+      "start": 8.0,
+      "end": 13.24,
+      "text": "Specialized processors well suited to AI computation include GPUs and TPUs."
+     },
+     {
+      "start": 14.1,
+      "end": 18.62,
+      "text": "Before that, it was technically hard to advance learning enough even with deeper layers."
+     }
+    ]
    },
    {
     "no": 8,
@@ -76,7 +344,51 @@
     "arHtml": "<h3>قفزة الذكاء الاصطناعي</h3><p>مع التعلم العميق أصبحت دقة تقترب من البشر أو تتجاوزها في مهام كثيرة.</p><p>قبل التعلم العميق كان البشر يصممون السمات واحدًا واحدًا ويعطونها للحاسوب.</p><p>الآن تُتعلم السمات تلقائيًا من البيانات، فتتجاوز حدود التصميم البشري.</p><p>وهذا مهّد الأساس لذكاء اصطناعي ينتج نصوصًا وصورًا جديدة.</p>",
     "enHtml": "<h3>A Leap in AI</h3><p>With deep learning, accuracy close to or beyond humans became achievable in many tasks.</p><p>Before deep learning, humans designed features one by one and gave them to the computer.</p><p>Now features are learned automatically from data, exceeding the limits of human design.</p><p>This laid the foundation for AI that newly creates text and images.</p>",
     "audioAr": "/learn/interactive/7-2/audio/page-008-ar.mp3",
-    "audioEn": "/learn/interactive/7-2/audio/page-008-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.58,
+      "end": 7.35,
+      "text": "مع التعلم العميق أصبحت دقة تقترب من البشر أو تتجاوزها في مهام كثيرة."
+     },
+     {
+      "start": 8.14,
+      "end": 13.56,
+      "text": "قبل التعلم العميق كان البشر يصممون السمات واحدًا واحدًا ويعطونها للحاسوب."
+     },
+     {
+      "start": 14.35,
+      "end": 19.87,
+      "text": "الآن تُتعلم السمات تلقائيًا من البيانات، فتتجاوز حدود التصميم البشري."
+     },
+     {
+      "start": 20.66,
+      "end": 25.37,
+      "text": "وهذا مهّد الأساس لذكاء اصطناعي ينتج نصوصًا وصورًا جديدة."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-2/audio/page-008-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.91,
+      "end": 6.06,
+      "text": "With deep learning, accuracy close to or beyond humans became achievable in many tasks."
+     },
+     {
+      "start": 6.92,
+      "end": 11.66,
+      "text": "Before deep learning, humans designed features one by one and gave them to the computer."
+     },
+     {
+      "start": 12.53,
+      "end": 17.04,
+      "text": "Now features are learned automatically from data, exceeding the limits of human design."
+     },
+     {
+      "start": 17.9,
+      "end": 21.71,
+      "text": "This laid the foundation for AI that newly creates text and images."
+     }
+    ]
    },
    {
     "no": 9,
@@ -85,7 +397,51 @@
     "arHtml": "<h3>سؤال على نمط الامتحان</h3><p>اشرح كيف تستطيع شبكة بخلايا بسيطة إصدار أحكام معقدة، مع ذكر الأوزان والتدريب. (6 درجات)</p><p>كل خلية تضرب المدخلات في أوزان وتجمعها ثم تمرر الناتج.</p><p>التدريب يعدل الأوزان تدريجيًا على البيانات حتى تصح الإجابات.</p><p>طبقات كثيرة من خلايا بسيطة تجتمع فتنتج أحكامًا معقدة.</p>",
     "enHtml": "<h3>Exam-Style Question</h3><p>Explain how a neural network with simple neurons can make complex judgments, referring to weights and training. (6 marks)</p><p>Each neuron weights its inputs, sums them, and passes the result on.</p><p>Training gradually adjusts weights on data until answers are correct.</p><p>Many layers of simple neurons combine to make complex judgments.</p>",
     "audioAr": "/learn/interactive/7-2/audio/page-009-ar.mp3",
-    "audioEn": "/learn/interactive/7-2/audio/page-009-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.94,
+      "end": 10.34,
+      "text": "اشرح كيف تستطيع شبكة بخلايا بسيطة إصدار أحكام معقدة، مع ذكر الأوزان والتدريب. (6 درجات)"
+     },
+     {
+      "start": 10.51,
+      "end": 15.18,
+      "text": "كل خلية تضرب المدخلات في أوزان وتجمعها ثم تمرر الناتج."
+     },
+     {
+      "start": 15.98,
+      "end": 20.58,
+      "text": "التدريب يعدل الأوزان تدريجيًا على البيانات حتى تصح الإجابات."
+     },
+     {
+      "start": 21.36,
+      "end": 26.17,
+      "text": "طبقات كثيرة من خلايا بسيطة تجتمع فتنتج أحكامًا معقدة."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-2/audio/page-009-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.25,
+      "end": 8.84,
+      "text": "Explain how a neural network with simple neurons can make complex judgments, referring to weights and training. (6 marks)"
+     },
+     {
+      "start": 9.03,
+      "end": 12.97,
+      "text": "Each neuron weights its inputs, sums them, and passes the result on."
+     },
+     {
+      "start": 13.84,
+      "end": 17.46,
+      "text": "Training gradually adjusts weights on data until answers are correct."
+     },
+     {
+      "start": 18.32,
+      "end": 21.95,
+      "text": "Many layers of simple neurons combine to make complex judgments."
+     }
+    ]
    }
   ]
  },

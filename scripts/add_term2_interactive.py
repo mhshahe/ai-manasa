@@ -8,6 +8,8 @@ For every lesson 5-1 … 7-3 it:
   1. copies page SVGs and ar/en MP3 audio to web/public/learn/interactive/<code>/
   2. fills "interactive.pages" in web/src/generated/lessons/<code>.json
      (explanationHtml, quiz and all other fields are kept untouched)
+  3. adds "captionsAr" / "captionsEn" (timed lines from audio/timeline-*.json)
+     so the viewer shows captions synced with the audio
 
 Run:  python3 scripts/add_term2_interactive.py [path/to/term-2-site.zip]
 """
@@ -60,6 +62,15 @@ def build(zip_path: str) -> None:
         os.makedirs(pages_dir, exist_ok=True)
         os.makedirs(audio_dir, exist_ok=True)
 
+        timelines = {}
+        for tl_lang in ("ar", "en"):
+            tl_path = asset_base + f"audio/timeline-{tl_lang}.json"
+            timelines[tl_lang] = (
+                json.loads(zf.read(tl_path).decode("utf-8")).get("pages", {})
+                if tl_path in names
+                else {}
+            )
+
         pages = []
         audio_count = 0
         for i, pg in enumerate(data["pages"], start=1):
@@ -90,7 +101,10 @@ def build(zip_path: str) -> None:
                 "arHtml": ar_html,
                 "enHtml": en_html,
             }
-            for lang, key in (("ar", "audioAr"), ("en", "audioEn")):
+            for lang, key, cap_key in (
+                ("ar", "audioAr", "captionsAr"),
+                ("en", "audioEn", "captionsEn"),
+            ):
                 mp3_name = f"page-{no:03d}-{lang}.mp3"
                 src_mp3 = asset_base + "audio/" + mp3_name
                 if src_mp3 in names:
@@ -98,6 +112,23 @@ def build(zip_path: str) -> None:
                         fh.write(zf.read(src_mp3))
                     page[key] = f"/learn/interactive/{code}/audio/{mp3_name}"
                     audio_count += 1
+
+                tl = timelines[lang].get(str(no))
+                texts = [
+                    (ln.get(lang) or "").strip()
+                    for ln in pg.get("lines", [])
+                    if (ln.get(lang) or "").strip()
+                ]
+                if tl and tl.get("lines") and len(tl["lines"]) == len(texts):
+                    page[cap_key] = [
+                        {"start": round(float(w[0]), 2), "end": round(float(w[1]), 2), "text": txt}
+                        for w, txt in zip(tl["lines"], texts)
+                    ]
+                elif tl and tl.get("lines"):
+                    raise SystemExit(
+                        f"timeline/text mismatch in {code} page {no} ({lang}): "
+                        f"{len(tl['lines'])} vs {len(texts)}"
+                    )
             pages.append(page)
 
         gen_path = os.path.join(GEN, f"{code}.json")

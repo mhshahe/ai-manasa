@@ -13,7 +13,41 @@
     "arHtml": "<h3>تنقية البيانات وتحويلها</h3><p>الوحدة الخامسة: جمع البيانات وتنقيتها. الدرس الثاني من الوحدة الخامسة.</p><p>البيانات الحقيقية تصل غير مرتبة: خلايا فارغة، وقيمة أكبر عشر مرات، وصف مكرر، وتواريخ مكتوبة بثلاث طرق.</p><p>قبل أن نثق في أي تحليل، يجب تنظيف البيانات وتحويلها لتلائم السؤال.</p>",
     "enHtml": "<h3>Data Cleaning and Transformation</h3><p>Unit 5: Data Collection and Cleaning. Lesson 5-2.</p><p>Real data arrives messy: blank cells, a value ten times too large, the same row twice, and dates written three different ways.</p><p>Before any analysis can be trusted, the data must be cleaned and transformed to fit the question.</p>",
     "audioAr": "/learn/interactive/5-2/audio/page-001-ar.mp3",
-    "audioEn": "/learn/interactive/5-2/audio/page-001-en.mp3"
+    "captionsAr": [
+     {
+      "start": 0.1,
+      "end": 6.69,
+      "text": "الوحدة الخامسة: جمع البيانات وتنقيتها. الدرس الثاني من الوحدة الخامسة."
+     },
+     {
+      "start": 7.48,
+      "end": 17.49,
+      "text": "البيانات الحقيقية تصل غير مرتبة: خلايا فارغة، وقيمة أكبر عشر مرات، وصف مكرر، وتواريخ مكتوبة بثلاث طرق."
+     },
+     {
+      "start": 18.27,
+      "end": 23.83,
+      "text": "قبل أن نثق في أي تحليل، يجب تنظيف البيانات وتحويلها لتلائم السؤال."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-2/audio/page-001-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.1,
+      "end": 4.65,
+      "text": "Unit 5: Data Collection and Cleaning. Lesson 5-2."
+     },
+     {
+      "start": 5.51,
+      "end": 13.44,
+      "text": "Real data arrives messy: blank cells, a value ten times too large, the same row twice, and dates written three different ways."
+     },
+     {
+      "start": 14.3,
+      "end": 19.55,
+      "text": "Before any analysis can be trusted, the data must be cleaned and transformed to fit the question."
+     }
+    ]
    },
    {
     "no": 2,
@@ -22,7 +56,51 @@
     "arHtml": "<h3>لماذا ننظف البيانات ونحوّلها؟</h3><p>البيانات المجمعة لا تصلح للتحليل كما هي في الغالب.</p><p>تنقية البيانات: معالجة القيم المفقودة والقيم الشاذة والبيانات المكررة.</p><p>تحويل البيانات: ترتيب البيانات في صورة تناسب غرض التحليل.</p><p>في الحوسبة قاعدة مشهورة: «نفايات داخلة، نفايات خارجة». فالحساب الدقيق على بيانات معيبة يعطي نتيجة معيبة.</p>",
     "enHtml": "<h3>Why Clean and Transform Data?</h3><p>Collected data is often not usable for analysis as it is.</p><p>Data cleaning: fixing missing values, outliers, and duplicate records.</p><p>Data transformation: arranging the data into a form that fits the purpose of the analysis.</p><p>There is a rule in computing: &quot;garbage in, garbage out.&quot; Careful calculation on flawed data still gives a flawed answer.</p>",
     "audioAr": "/learn/interactive/5-2/audio/page-002-ar.mp3",
-    "audioEn": "/learn/interactive/5-2/audio/page-002-en.mp3"
+    "captionsAr": [
+     {
+      "start": 3.36,
+      "end": 7.24,
+      "text": "البيانات المجمعة لا تصلح للتحليل كما هي في الغالب."
+     },
+     {
+      "start": 8.03,
+      "end": 13.52,
+      "text": "تنقية البيانات: معالجة القيم المفقودة والقيم الشاذة والبيانات المكررة."
+     },
+     {
+      "start": 14.31,
+      "end": 19.05,
+      "text": "تحويل البيانات: ترتيب البيانات في صورة تناسب غرض التحليل."
+     },
+     {
+      "start": 19.83,
+      "end": 29.77,
+      "text": "في الحوسبة قاعدة مشهورة: «نفايات داخلة، نفايات خارجة». فالحساب الدقيق على بيانات معيبة يعطي نتيجة معيبة."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-2/audio/page-002-en.mp3",
+    "captionsEn": [
+     {
+      "start": 2.54,
+      "end": 6.0,
+      "text": "Collected data is often not usable for analysis as it is."
+     },
+     {
+      "start": 6.86,
+      "end": 11.43,
+      "text": "Data cleaning: fixing missing values, outliers, and duplicate records."
+     },
+     {
+      "start": 12.29,
+      "end": 17.34,
+      "text": "Data transformation: arranging the data into a form that fits the purpose of the analysis."
+     },
+     {
+      "start": 18.2,
+      "end": 25.68,
+      "text": "There is a rule in computing: \"garbage in, garbage out.\" Careful calculation on flawed data still gives a flawed answer."
+     }
+    ]
    },
    {
     "no": 3,
@@ -31,7 +109,51 @@
     "arHtml": "<h3>التعامل مع القيم المفقودة</h3><p>القيمة المفقودة: قيمة غير موجودة في البيانات. استخدامها مباشرة قد يمنع الحساب أو يعطي نتائج متحيزة.</p><p>الحذف: إزالة الصفوف أو الأعمدة التي تحتوي على قيم مفقودة.</p><p>التعبئة: وضع قيمة مكان الناقص مثل المتوسط أو الوسيط أو القيم المجاورة.</p><p>الإشارة: ترك علامة تدل على أن القيمة كانت مفقودة، ثم تحليل البيانات كما هي.</p>",
     "enHtml": "<h3>Handling Missing Values</h3><p>A missing value is a value that is absent. Using it directly can block calculations or give biased results.</p><p>Deletion: remove the rows or columns that contain missing values.</p><p>Imputation: fill the gap with a value such as the mean, the median, or nearby values.</p><p>Flagging: leave a marker that the value was missing, and analyze the data as it is.</p>",
     "audioAr": "/learn/interactive/5-2/audio/page-003-ar.mp3",
-    "audioEn": "/learn/interactive/5-2/audio/page-003-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.91,
+      "end": 11.06,
+      "text": "القيمة المفقودة: قيمة غير موجودة في البيانات. استخدامها مباشرة قد يمنع الحساب أو يعطي نتائج متحيزة."
+     },
+     {
+      "start": 11.84,
+      "end": 16.55,
+      "text": "الحذف: إزالة الصفوف أو الأعمدة التي تحتوي على قيم مفقودة."
+     },
+     {
+      "start": 17.34,
+      "end": 23.03,
+      "text": "التعبئة: وضع قيمة مكان الناقص مثل المتوسط أو الوسيط أو القيم المجاورة."
+     },
+     {
+      "start": 23.83,
+      "end": 30.12,
+      "text": "الإشارة: ترك علامة تدل على أن القيمة كانت مفقودة، ثم تحليل البيانات كما هي."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-2/audio/page-003-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.31,
+      "end": 8.41,
+      "text": "A missing value is a value that is absent. Using it directly can block calculations or give biased results."
+     },
+     {
+      "start": 9.28,
+      "end": 12.95,
+      "text": "Deletion: remove the rows or columns that contain missing values."
+     },
+     {
+      "start": 13.81,
+      "end": 19.01,
+      "text": "Imputation: fill the gap with a value such as the mean, the median, or nearby values."
+     },
+     {
+      "start": 19.88,
+      "end": 24.69,
+      "text": "Flagging: leave a marker that the value was missing, and analyze the data as it is."
+     }
+    ]
    },
    {
     "no": 4,
@@ -40,7 +162,51 @@
     "arHtml": "<h3>متى نختار كل حل؟</h3><p>الاختيار يعتمد على نسبة القيم المفقودة ونمطها وغرض التحليل.</p><p>تعبئة المتوسط في عمود معظمه فارغ قد تنتج قيمًا بعيدة عن الواقع.</p><p>إذا كان الغياب نفسه يحمل معنى، مثل رفض شخص الإجابة، فالإشارة هي الحل المناسب.</p><p>لا يوجد حل صحيح واحد دائمًا؛ الحكم يعتمد على الغرض.</p>",
     "enHtml": "<h3>When to Use Each Fix</h3><p>The choice depends on the proportion and pattern of missing values, and on the purpose of the analysis.</p><p>Imputing the mean for a column that is mostly empty may produce values far from reality.</p><p>If the missingness itself has meaning, such as someone refusing to answer, flagging is the right fix.</p><p>There is no single correct answer; judgment according to the purpose is required.</p>",
     "audioAr": "/learn/interactive/5-2/audio/page-004-ar.mp3",
-    "audioEn": "/learn/interactive/5-2/audio/page-004-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.43,
+      "end": 7.12,
+      "text": "الاختيار يعتمد على نسبة القيم المفقودة ونمطها وغرض التحليل."
+     },
+     {
+      "start": 7.91,
+      "end": 13.45,
+      "text": "تعبئة المتوسط في عمود معظمه فارغ قد تنتج قيمًا بعيدة عن الواقع."
+     },
+     {
+      "start": 14.25,
+      "end": 20.8,
+      "text": "إذا كان الغياب نفسه يحمل معنى، مثل رفض شخص الإجابة، فالإشارة هي الحل المناسب."
+     },
+     {
+      "start": 21.58,
+      "end": 26.1,
+      "text": "لا يوجد حل صحيح واحد دائمًا؛ الحكم يعتمد على الغرض."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-2/audio/page-004-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.18,
+      "end": 6.65,
+      "text": "The choice depends on the proportion and pattern of missing values, and on the purpose of the analysis."
+     },
+     {
+      "start": 7.51,
+      "end": 12.2,
+      "text": "Imputing the mean for a column that is mostly empty may produce values far from reality."
+     },
+     {
+      "start": 13.06,
+      "end": 18.55,
+      "text": "If the missingness itself has meaning, such as someone refusing to answer, flagging is the right fix."
+     },
+     {
+      "start": 19.41,
+      "end": 23.64,
+      "text": "There is no single correct answer; judgment according to the purpose is required."
+     }
+    ]
    },
    {
     "no": 5,
@@ -49,7 +215,61 @@
     "arHtml": "<h3>القيم الشاذة</h3><p>القيمة الشاذة: قيمة تبتعد كثيرًا عن بقية البيانات، وليست بالضرورة خطأ.</p><p>قد تكون قيمة شاذة ناتجة عن خطأ في الإدخال أو القياس.</p><p>وقد تعكس الواقع، مثل يوم فيه مبيعات مرتفعة فعلًا في متجر.</p><p>إذا كان السبب خطأ: صحّح القيمة أو احذفها.</p><p>إذا كانت تعكس الواقع: احتفظ بها في الأساس، وقرر كيف تتعامل معها حسب غرض التحليل.</p>",
     "enHtml": "<h3>Outliers</h3><p>An outlier is a value far from the others, and it is not necessarily an error.</p><p>It may be an abnormal value caused by an input or measurement error.</p><p>Or it may reflect reality, such as a day with genuinely high sales at a store.</p><p>If the cause is an error: correct the value or delete it.</p><p>If it reflects reality: keep it in principle, and decide how to handle it according to the purpose.</p>",
     "audioAr": "/learn/interactive/5-2/audio/page-005-ar.mp3",
-    "audioEn": "/learn/interactive/5-2/audio/page-005-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.06,
+      "end": 7.16,
+      "text": "القيمة الشاذة: قيمة تبتعد كثيرًا عن بقية البيانات، وليست بالضرورة خطأ."
+     },
+     {
+      "start": 7.95,
+      "end": 12.01,
+      "text": "قد تكون قيمة شاذة ناتجة عن خطأ في الإدخال أو القياس."
+     },
+     {
+      "start": 12.81,
+      "end": 17.83,
+      "text": "وقد تعكس الواقع، مثل يوم فيه مبيعات مرتفعة فعلًا في متجر."
+     },
+     {
+      "start": 18.62,
+      "end": 22.24,
+      "text": "إذا كان السبب خطأ: صحّح القيمة أو احذفها."
+     },
+     {
+      "start": 23.02,
+      "end": 29.86,
+      "text": "إذا كانت تعكس الواقع: احتفظ بها في الأساس، وقرر كيف تتعامل معها حسب غرض التحليل."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-2/audio/page-005-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.64,
+      "end": 5.03,
+      "text": "An outlier is a value far from the others, and it is not necessarily an error."
+     },
+     {
+      "start": 5.89,
+      "end": 9.5,
+      "text": "It may be an abnormal value caused by an input or measurement error."
+     },
+     {
+      "start": 10.36,
+      "end": 14.71,
+      "text": "Or it may reflect reality, such as a day with genuinely high sales at a store."
+     },
+     {
+      "start": 15.57,
+      "end": 18.71,
+      "text": "If the cause is an error: correct the value or delete it."
+     },
+     {
+      "start": 19.57,
+      "end": 24.77,
+      "text": "If it reflects reality: keep it in principle, and decide how to handle it according to the purpose."
+     }
+    ]
    },
    {
     "no": 6,
@@ -58,7 +278,51 @@
     "arHtml": "<h3>البيانات المكررة</h3><p>البيانات المكررة: وجود نفس المحتوى في أكثر من سجل، وهي تؤثر في نتائج التجميع.</p><p>القاعدة: احذف فقط السجلات المكررة فعلًا.</p><p>قد تبدو السجلات متطابقة، لكنها معاملات مختلفة يجب الاحتفاظ بها.</p><p>مثال: عميل اشترى نفس المنتج مرتين في نفس اليوم؛ دمجهما في سجل واحد يجعل تجميع المبيعات خاطئًا.</p>",
     "enHtml": "<h3>Duplicate Data</h3><p>Duplicate data means the same content exists in more than one record, and it affects aggregation results.</p><p>The rule: remove only records that are genuinely duplicated.</p><p>Records may look identical but be separate transactions that should be kept.</p><p>Example: the same customer buys the same product twice on the same day. Merging them makes the sales total wrong.</p>",
     "audioAr": "/learn/interactive/5-2/audio/page-006-ar.mp3",
-    "audioEn": "/learn/interactive/5-2/audio/page-006-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.37,
+      "end": 7.78,
+      "text": "البيانات المكررة: وجود نفس المحتوى في أكثر من سجل، وهي تؤثر في نتائج التجميع."
+     },
+     {
+      "start": 8.56,
+      "end": 12.18,
+      "text": "القاعدة: احذف فقط السجلات المكررة فعلًا."
+     },
+     {
+      "start": 12.98,
+      "end": 18.55,
+      "text": "قد تبدو السجلات متطابقة، لكنها معاملات مختلفة يجب الاحتفاظ بها."
+     },
+     {
+      "start": 19.34,
+      "end": 27.72,
+      "text": "مثال: عميل اشترى نفس المنتج مرتين في نفس اليوم؛ دمجهما في سجل واحد يجعل تجميع المبيعات خاطئًا."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-2/audio/page-006-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.99,
+      "end": 6.9,
+      "text": "Duplicate data means the same content exists in more than one record, and it affects aggregation results."
+     },
+     {
+      "start": 7.76,
+      "end": 11.14,
+      "text": "The rule: remove only records that are genuinely duplicated."
+     },
+     {
+      "start": 12.0,
+      "end": 15.91,
+      "text": "Records may look identical but be separate transactions that should be kept."
+     },
+     {
+      "start": 16.77,
+      "end": 23.95,
+      "text": "Example: the same customer buys the same product twice on the same day. Merging them makes the sales total wrong."
+     }
+    ]
    },
    {
     "no": 7,
@@ -67,7 +331,51 @@
     "arHtml": "<h3>تحويل نوع البيانات</h3><p>تحويل نوع البيانات: ترتيب الصيغة حتى تصبح البيانات صالحة للتحليل.</p><p>الأرقام المخزنة كنصوص لا يمكن جمعها أو حساب متوسطها.</p><p>إذا لم توحّد صيغ التواريخ، فبيانات اليوم نفسه ستُعامل كأيام مختلفة.</p><p>توحيد المصطلحات: دمج القيم التي لها نفس المعنى في صيغة واحدة.</p>",
     "enHtml": "<h3>Data Type Conversion</h3><p>Data type conversion: arranging the format so the data becomes usable for analysis.</p><p>Numbers stored as strings cannot be summed or averaged.</p><p>If date formats are not unified, data from the same day is treated as different days.</p><p>Unifying notation: combine values with the same meaning into one notation.</p>",
     "audioAr": "/learn/interactive/5-2/audio/page-007-ar.mp3",
-    "audioEn": "/learn/interactive/5-2/audio/page-007-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.45,
+      "end": 6.79,
+      "text": "تحويل نوع البيانات: ترتيب الصيغة حتى تصبح البيانات صالحة للتحليل."
+     },
+     {
+      "start": 7.57,
+      "end": 12.64,
+      "text": "الأرقام المخزنة كنصوص لا يمكن جمعها أو حساب متوسطها."
+     },
+     {
+      "start": 13.43,
+      "end": 18.97,
+      "text": "إذا لم توحّد صيغ التواريخ، فبيانات اليوم نفسه ستُعامل كأيام مختلفة."
+     },
+     {
+      "start": 19.76,
+      "end": 24.59,
+      "text": "توحيد المصطلحات: دمج القيم التي لها نفس المعنى في صيغة واحدة."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-2/audio/page-007-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.25,
+      "end": 6.08,
+      "text": "Data type conversion: arranging the format so the data becomes usable for analysis."
+     },
+     {
+      "start": 6.94,
+      "end": 9.75,
+      "text": "Numbers stored as strings cannot be summed or averaged."
+     },
+     {
+      "start": 10.61,
+      "end": 15.3,
+      "text": "If date formats are not unified, data from the same day is treated as different days."
+     },
+     {
+      "start": 16.16,
+      "end": 20.52,
+      "text": "Unifying notation: combine values with the same meaning into one notation."
+     }
+    ]
    },
    {
     "no": 8,
@@ -76,7 +384,51 @@
     "arHtml": "<h3>التطبيع والتوحيد القياسي</h3><p>عندما تختلف وحدات المتغيرات ومداها كثيرًا، قد تسيطر المتغيرات ذات الأرقام الأكبر على النتائج.</p><p>التطبيع: تحويل البيانات إلى مدى من 0 إلى 1. مثال: 160 سم ← 0، و170 سم ← 0.5، و180 سم ← 1.</p><p>التوحيد القياسي: تحويل البيانات إلى صورة متوسطها 0 وانحرافها المعياري 1.</p><p>بتطبيع الطول والوزن يمكن مقارنتهما، وبتوحيد درجات المواد يمكن مقارنة موضع كل طالب.</p>",
     "enHtml": "<h3>Normalization and Standardization</h3><p>When variables differ greatly in units or range, those with larger numbers may dominate the results.</p><p>Normalization: convert data to a range from 0 to 1. Example: 160 cm → 0, 170 cm → 0.5, 180 cm → 1.</p><p>Standardization: convert data to a form with mean 0 and standard deviation 1.</p><p>Normalizing height and weight makes them comparable; standardizing subject scores compares each student&#x27;s position.</p>",
     "audioAr": "/learn/interactive/5-2/audio/page-008-ar.mp3",
-    "audioEn": "/learn/interactive/5-2/audio/page-008-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.83,
+      "end": 9.21,
+      "text": "عندما تختلف وحدات المتغيرات ومداها كثيرًا، قد تسيطر المتغيرات ذات الأرقام الأكبر على النتائج."
+     },
+     {
+      "start": 9.99,
+      "end": 23.5,
+      "text": "التطبيع: تحويل البيانات إلى مدى من 0 إلى 1. مثال: 160 سم ← 0، و170 سم ← 0.5، و180 سم ← 1."
+     },
+     {
+      "start": 24.28,
+      "end": 30.65,
+      "text": "التوحيد القياسي: تحويل البيانات إلى صورة متوسطها 0 وانحرافها المعياري 1."
+     },
+     {
+      "start": 31.44,
+      "end": 38.97,
+      "text": "بتطبيع الطول والوزن يمكن مقارنتهما، وبتوحيد درجات المواد يمكن مقارنة موضع كل طالب."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-2/audio/page-008-en.mp3",
+    "captionsEn": [
+     {
+      "start": 2.11,
+      "end": 7.45,
+      "text": "When variables differ greatly in units or range, those with larger numbers may dominate the results."
+     },
+     {
+      "start": 8.31,
+      "end": 20.86,
+      "text": "Normalization: convert data to a range from 0 to 1. Example: 160 cm → 0, 170 cm → 0.5, 180 cm → 1."
+     },
+     {
+      "start": 21.73,
+      "end": 26.66,
+      "text": "Standardization: convert data to a form with mean 0 and standard deviation 1."
+     },
+     {
+      "start": 27.52,
+      "end": 33.7,
+      "text": "Normalizing height and weight makes them comparable; standardizing subject scores compares each student's position."
+     }
+    ]
    },
    {
     "no": 9,
@@ -85,7 +437,51 @@
     "arHtml": "<h3>إعادة تشكيل البيانات</h3><p>إعادة التشكيل: تغيير ترتيب البيانات أو تجميعها حسب غرض التحليل.</p><p>التدوير: تحويل البيانات المرتبة رأسيًا إلى جدول صف × عمود، مثل جدول «تاريخ × منتج».</p><p>الربط: توصيل مجموعتين من البيانات عبر عنصر مشترك، مثل ربط كشف الطلاب بكشف الدرجات برقم الطالب.</p><p>التجميع: حساب المجاميع والمتوسطات لكل مجموعة، مثل تجميع مبيعات اليوم إلى إجمالي شهري.</p>",
     "enHtml": "<h3>Reshaping Data</h3><p>Reshaping: changing the arrangement or grouping of data to fit the purpose of the analysis.</p><p>Pivot: turn vertically arranged data into a row × column table, such as a &quot;date × product&quot; table.</p><p>Join: connect multiple datasets by a common item, such as linking a student roster and a grade sheet by student ID.</p><p>Aggregation: compute sums or means for each group, such as turning daily sales into monthly totals.</p>",
     "audioAr": "/learn/interactive/5-2/audio/page-009-ar.mp3",
-    "audioEn": "/learn/interactive/5-2/audio/page-009-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.64,
+      "end": 6.72,
+      "text": "إعادة التشكيل: تغيير ترتيب البيانات أو تجميعها حسب غرض التحليل."
+     },
+     {
+      "start": 7.5,
+      "end": 14.69,
+      "text": "التدوير: تحويل البيانات المرتبة رأسيًا إلى جدول صف × عمود، مثل جدول «تاريخ × منتج»."
+     },
+     {
+      "start": 15.48,
+      "end": 23.24,
+      "text": "الربط: توصيل مجموعتين من البيانات عبر عنصر مشترك، مثل ربط كشف الطلاب بكشف الدرجات برقم الطالب."
+     },
+     {
+      "start": 24.02,
+      "end": 31.39,
+      "text": "التجميع: حساب المجاميع والمتوسطات لكل مجموعة، مثل تجميع مبيعات اليوم إلى إجمالي شهري."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-2/audio/page-009-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.97,
+      "end": 5.79,
+      "text": "Reshaping: changing the arrangement or grouping of data to fit the purpose of the analysis."
+     },
+     {
+      "start": 6.65,
+      "end": 12.84,
+      "text": "Pivot: turn vertically arranged data into a row × column table, such as a \"date × product\" table."
+     },
+     {
+      "start": 13.7,
+      "end": 20.44,
+      "text": "Join: connect multiple datasets by a common item, such as linking a student roster and a grade sheet by student ID."
+     },
+     {
+      "start": 21.3,
+      "end": 27.09,
+      "text": "Aggregation: compute sums or means for each group, such as turning daily sales into monthly totals."
+     }
+    ]
    },
    {
     "no": 10,
@@ -94,7 +490,51 @@
     "arHtml": "<h3>سؤال على نمط الامتحان</h3><p>اشرح بعبارة «نفايات داخلة، نفايات خارجة» أهمية إعداد البيانات. (6 درجات)</p><p>البيانات المعيبة تعطي نتائج معيبة مهما كان الحساب دقيقًا.</p><p>اذكر إصلاحًا واحدًا للتنقية مثل حذف القيم المفقودة.</p><p>واذكر تحويلًا واحدًا مثل التطبيع إلى المدى من 0 إلى 1.</p>",
     "enHtml": "<h3>Exam-Style Question</h3><p>Explain, using &quot;garbage in, garbage out&quot;, why data preparation matters. (6 marks)</p><p>Flawed data gives flawed conclusions, however careful the calculation.</p><p>Give one cleaning fix, such as deleting missing values.</p><p>And one transformation, such as normalization to the range 0 to 1.</p>",
     "audioAr": "/learn/interactive/5-2/audio/page-010-ar.mp3",
-    "audioEn": "/learn/interactive/5-2/audio/page-010-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.95,
+      "end": 9.26,
+      "text": "اشرح بعبارة «نفايات داخلة، نفايات خارجة» أهمية إعداد البيانات. (6 درجات)"
+     },
+     {
+      "start": 9.47,
+      "end": 14.05,
+      "text": "البيانات المعيبة تعطي نتائج معيبة مهما كان الحساب دقيقًا."
+     },
+     {
+      "start": 14.84,
+      "end": 18.62,
+      "text": "اذكر إصلاحًا واحدًا للتنقية مثل حذف القيم المفقودة."
+     },
+     {
+      "start": 19.42,
+      "end": 23.26,
+      "text": "واذكر تحويلًا واحدًا مثل التطبيع إلى المدى من 0 إلى 1."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-2/audio/page-010-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.21,
+      "end": 7.46,
+      "text": "Explain, using \"garbage in, garbage out\", why data preparation matters. (6 marks)"
+     },
+     {
+      "start": 7.6,
+      "end": 11.66,
+      "text": "Flawed data gives flawed conclusions, however careful the calculation."
+     },
+     {
+      "start": 12.53,
+      "end": 15.76,
+      "text": "Give one cleaning fix, such as deleting missing values."
+     },
+     {
+      "start": 16.62,
+      "end": 20.79,
+      "text": "And one transformation, such as normalization to the range 0 to 1."
+     }
+    ]
    }
   ]
  },

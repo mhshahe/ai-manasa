@@ -13,7 +13,41 @@
     "arHtml": "<h3>استخدام تحليل الانحدار وتقييمه</h3><p>الوحدة السادسة: التحليل والتواصل. الدرس الثاني من الوحدة السادسة.</p><p>البيانات تخفي علاقة يمكن تحويلها إلى توقع: كلما ارتفعت الحرارة زاد بيع الآيس كريم.</p><p>تحليل الانحدار يكتب هذه العلاقة معادلة، فندخل حرارة الغد ونتوقع مبيعات الغد.</p>",
     "enHtml": "<h3>Use and Evaluation of Regression Analysis</h3><p>Unit 6: Analysis and Communication. Lesson 6-2.</p><p>Data hides a relationship you can turn into a prediction: the warmer the day, the more ice cream sells.</p><p>Regression analysis writes that relationship as an equation, so we enter tomorrow&#x27;s temperature and predict tomorrow&#x27;s sales.</p>",
     "audioAr": "/learn/interactive/6-2/audio/page-001-ar.mp3",
-    "audioEn": "/learn/interactive/6-2/audio/page-001-en.mp3"
+    "captionsAr": [
+     {
+      "start": 0.1,
+      "end": 6.28,
+      "text": "الوحدة السادسة: التحليل والتواصل. الدرس الثاني من الوحدة السادسة."
+     },
+     {
+      "start": 7.07,
+      "end": 13.86,
+      "text": "البيانات تخفي علاقة يمكن تحويلها إلى توقع: كلما ارتفعت الحرارة زاد بيع الآيس كريم."
+     },
+     {
+      "start": 14.65,
+      "end": 20.94,
+      "text": "تحليل الانحدار يكتب هذه العلاقة معادلة، فندخل حرارة الغد ونتوقع مبيعات الغد."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-2/audio/page-001-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.1,
+      "end": 4.95,
+      "text": "Unit 6: Analysis and Communication. Lesson 6-2."
+     },
+     {
+      "start": 5.81,
+      "end": 11.41,
+      "text": "Data hides a relationship you can turn into a prediction: the warmer the day, the more ice cream sells."
+     },
+     {
+      "start": 12.28,
+      "end": 18.9,
+      "text": "Regression analysis writes that relationship as an equation, so we enter tomorrow's temperature and predict tomorrow's sales."
+     }
+    ]
    },
    {
     "no": 2,
@@ -22,7 +56,51 @@
     "arHtml": "<h3>ما هو تحليل الانحدار؟</h3><p>تحليل الانحدار: طريقة تعبّر عن العلاقة بين المتغيرات في البيانات بمعادلة، وتستخدم في التنبؤ والمحاكاة.</p><p>مثال: من بيانات الحرارة والمبيعات نعبّر عن تغير المبيعات مع ارتفاع الحرارة، ثم ندخل حرارة الغد للتنبؤ.</p><p>المعادلة الناتجة من البيانات تسمى النموذج، وهو صورة مبسطة من العلاقة الحقيقية.</p><p>إنشاء النموذج وتقييمه مهمان معًا؛ النموذج الذي لا نتحقق من دقته وحدوده لا يفيد عمليًا.</p>",
     "enHtml": "<h3>The Regression Analysis Stage</h3><p>Regression analysis: a method that expresses the relationship between variables as an equation, used for prediction and simulation.</p><p>Example: from temperature and sales data we express how sales change with temperature, then enter tomorrow&#x27;s forecast to predict.</p><p>The equation obtained from the data is called the model, a simplified picture of a real relationship.</p><p>Building a model and evaluating it are both important; a model whose accuracy and limits are not checked is not useful.</p>",
     "audioAr": "/learn/interactive/6-2/audio/page-002-ar.mp3",
-    "audioEn": "/learn/interactive/6-2/audio/page-002-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.49,
+      "end": 10.82,
+      "text": "تحليل الانحدار: طريقة تعبّر عن العلاقة بين المتغيرات في البيانات بمعادلة، وتستخدم في التنبؤ والمحاكاة."
+     },
+     {
+      "start": 11.61,
+      "end": 19.83,
+      "text": "مثال: من بيانات الحرارة والمبيعات نعبّر عن تغير المبيعات مع ارتفاع الحرارة، ثم ندخل حرارة الغد للتنبؤ."
+     },
+     {
+      "start": 20.61,
+      "end": 27.2,
+      "text": "المعادلة الناتجة من البيانات تسمى النموذج، وهو صورة مبسطة من العلاقة الحقيقية."
+     },
+     {
+      "start": 27.99,
+      "end": 35.49,
+      "text": "إنشاء النموذج وتقييمه مهمان معًا؛ النموذج الذي لا نتحقق من دقته وحدوده لا يفيد عمليًا."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-2/audio/page-002-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.7,
+      "end": 9.38,
+      "text": "Regression analysis: a method that expresses the relationship between variables as an equation, used for prediction and simulation."
+     },
+     {
+      "start": 10.24,
+      "end": 17.52,
+      "text": "Example: from temperature and sales data we express how sales change with temperature, then enter tomorrow's forecast to predict."
+     },
+     {
+      "start": 18.39,
+      "end": 23.6,
+      "text": "The equation obtained from the data is called the model, a simplified picture of a real relationship."
+     },
+     {
+      "start": 24.46,
+      "end": 30.81,
+      "text": "Building a model and evaluating it are both important; a model whose accuracy and limits are not checked is not useful."
+     }
+    ]
    },
    {
     "no": 3,
@@ -31,7 +109,41 @@
     "arHtml": "<h3>متغيرا الانحدار</h3><p>متغير الاستجابة (التابع): المتغير الذي يمثل النتيجة.</p><p>المتغير المفسر: المتغير المستخدم في تفسير النتيجة أو التنبؤ بها.</p><p>في مثال الحرارة والمبيعات: المبيعات هي متغير الاستجابة، والحرارة هي المتغير المفسر.</p>",
     "enHtml": "<h3>Response and Explanatory Variable</h3><p>The response variable (dependent): the variable that is the result.</p><p>The explanatory variable: the variable used to explain or predict the result.</p><p>In the temperature and sales example, sales are the response variable and temperature is the explanatory variable.</p>",
     "audioAr": "/learn/interactive/6-2/audio/page-003-ar.mp3",
-    "audioEn": "/learn/interactive/6-2/audio/page-003-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.49,
+      "end": 5.85,
+      "text": "متغير الاستجابة (التابع): المتغير الذي يمثل النتيجة."
+     },
+     {
+      "start": 6.62,
+      "end": 12.03,
+      "text": "المتغير المفسر: المتغير المستخدم في تفسير النتيجة أو التنبؤ بها."
+     },
+     {
+      "start": 12.83,
+      "end": 20.02,
+      "text": "في مثال الحرارة والمبيعات: المبيعات هي متغير الاستجابة، والحرارة هي المتغير المفسر."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-2/audio/page-003-en.mp3",
+    "captionsEn": [
+     {
+      "start": 2.09,
+      "end": 5.54,
+      "text": "The response variable (dependent): the variable that is the result."
+     },
+     {
+      "start": 6.4,
+      "end": 10.91,
+      "text": "The explanatory variable: the variable used to explain or predict the result."
+     },
+     {
+      "start": 11.78,
+      "end": 17.74,
+      "text": "In the temperature and sales example, sales are the response variable and temperature is the explanatory variable."
+     }
+    ]
    },
    {
     "no": 4,
@@ -40,7 +152,61 @@
     "arHtml": "<h3>الانحدار البسيط والمتعدد</h3><p>الانحدار البسيط: التنبؤ بمتغير الاستجابة من متغير مفسر واحد، مثل توقع مبيعات الآيس كريم من الحرارة وحدها.</p><p>معادلته خط مستقيم y = ax + b يسمى خط الانحدار، ويُحدد a وb بطريقة المربعات الصغرى.</p><p>المربعات الصغرى: اختيار الخط الذي يقلل مجموع مربعات الفروق بين القيم الفعلية والخط، وكل فرق يسمى الباقي.</p><p>الانحدار المتعدد: التنبؤ من عدة متغيرات مفسرة، مثل توقع سعر منزل من مساحته وعمره وبعده عن المحطة.</p><p>معادلته مجموع المتغيرات المفسرة مضروبة في معاملات، زائد الحد الثابت b.</p>",
     "enHtml": "<h3>Simple and Multiple Regression</h3><p>Simple regression: predict the response variable from one explanatory variable, such as ice cream sales from temperature alone.</p><p>Its equation is the straight line y = ax + b, called the regression line; a and b are found by the least-squares method.</p><p>Least squares: choose the line that minimizes the sum of squared differences between actual values and the line; each difference is a residual.</p><p>Multiple regression: predict from several explanatory variables, such as house price from size, age, and distance from a station.</p><p>Its equation is the sum of explanatory variables times coefficients, plus the intercept b.</p>",
     "audioAr": "/learn/interactive/6-2/audio/page-004-ar.mp3",
-    "audioEn": "/learn/interactive/6-2/audio/page-004-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.94,
+      "end": 11.05,
+      "text": "الانحدار البسيط: التنبؤ بمتغير الاستجابة من متغير مفسر واحد، مثل توقع مبيعات الآيس كريم من الحرارة وحدها."
+     },
+     {
+      "start": 11.84,
+      "end": 19.89,
+      "text": "معادلته خط مستقيم y = ax + b يسمى خط الانحدار، ويُحدد a وb بطريقة المربعات الصغرى."
+     },
+     {
+      "start": 20.68,
+      "end": 29.33,
+      "text": "المربعات الصغرى: اختيار الخط الذي يقلل مجموع مربعات الفروق بين القيم الفعلية والخط، وكل فرق يسمى الباقي."
+     },
+     {
+      "start": 30.11,
+      "end": 39.43,
+      "text": "الانحدار المتعدد: التنبؤ من عدة متغيرات مفسرة، مثل توقع سعر منزل من مساحته وعمره وبعده عن المحطة."
+     },
+     {
+      "start": 40.22,
+      "end": 46.25,
+      "text": "معادلته مجموع المتغيرات المفسرة مضروبة في معاملات، زائد الحد الثابت b."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-2/audio/page-004-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.75,
+      "end": 8.86,
+      "text": "Simple regression: predict the response variable from one explanatory variable, such as ice cream sales from temperature alone."
+     },
+     {
+      "start": 9.72,
+      "end": 17.15,
+      "text": "Its equation is the straight line y = ax + b, called the regression line; a and b are found by the least-squares method."
+     },
+     {
+      "start": 18.01,
+      "end": 25.86,
+      "text": "Least squares: choose the line that minimizes the sum of squared differences between actual values and the line; each difference is a residual."
+     },
+     {
+      "start": 26.73,
+      "end": 34.62,
+      "text": "Multiple regression: predict from several explanatory variables, such as house price from size, age, and distance from a station."
+     },
+     {
+      "start": 35.49,
+      "end": 40.81,
+      "text": "Its equation is the sum of explanatory variables times coefficients, plus the intercept b."
+     }
+    ]
    },
    {
     "no": 5,
@@ -49,7 +215,41 @@
     "arHtml": "<h3>مقارنة بين البسيط والمتعدد</h3><p>عدد المتغيرات المفسرة: واحد في البسيط، واثنان أو أكثر في المتعدد.</p><p>خصائص النموذج: البسيط سهل التفسير، والمتعدد يعبّر عن علاقات معقدة.</p><p>الاستخدام: البسيط عندما نريد فهم العلاقة بين متغيرين بوضوح، والمتعدد عندما تتأثر النتيجة بعوامل كثيرة.</p>",
     "enHtml": "<h3>Simple vs Multiple Regression</h3><p>Number of explanatory variables: one in simple regression, two or more in multiple regression.</p><p>Model character: simple is easy to interpret; multiple can express complex relationships.</p><p>Use: simple to capture two variables concisely; multiple when the result is influenced by many factors.</p>",
     "audioAr": "/learn/interactive/6-2/audio/page-005-ar.mp3",
-    "audioEn": "/learn/interactive/6-2/audio/page-005-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.33,
+      "end": 7.73,
+      "text": "عدد المتغيرات المفسرة: واحد في البسيط، واثنان أو أكثر في المتعدد."
+     },
+     {
+      "start": 8.52,
+      "end": 14.62,
+      "text": "خصائص النموذج: البسيط سهل التفسير، والمتعدد يعبّر عن علاقات معقدة."
+     },
+     {
+      "start": 15.42,
+      "end": 24.5,
+      "text": "الاستخدام: البسيط عندما نريد فهم العلاقة بين متغيرين بوضوح، والمتعدد عندما تتأثر النتيجة بعوامل كثيرة."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-2/audio/page-005-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.9,
+      "end": 7.44,
+      "text": "Number of explanatory variables: one in simple regression, two or more in multiple regression."
+     },
+     {
+      "start": 8.3,
+      "end": 13.81,
+      "text": "Model character: simple is easy to interpret; multiple can express complex relationships."
+     },
+     {
+      "start": 14.68,
+      "end": 20.98,
+      "text": "Use: simple to capture two variables concisely; multiple when the result is influenced by many factors."
+     }
+    ]
    },
    {
     "no": 6,
@@ -58,7 +258,51 @@
     "arHtml": "<h3>مؤشرات تقييم النموذج</h3><p>لتقييم مدى فائدة النموذج نستخدم مؤشرات تقييم.</p><p>R²: يعبّر على مقياس من 0 إلى 1 عن مدى تفسير النموذج للتباين في البيانات، وكلما اقترب من 1 كان التفسير أفضل.</p><p>RMSE: الجذر التربيعي لمتوسط مربعات الفروق بين القيم المتنبأ بها والفعلية؛ كلما صغر ارتفعت الدقة، ويُقاس بوحدة متغير الاستجابة.</p><p>MAE: متوسط القيم المطلقة للفروق بين المتنبأ به والفعلية؛ كلما صغر ارتفعت الدقة، وهو أقل تأثرًا بالفروق الضخمة.</p>",
     "enHtml": "<h3>Evaluation Indicators for Models</h3><p>To judge how useful a regression model is, we use evaluation indicators.</p><p>R²: on a scale from 0 to 1, how well the model explains the variability in the data; closer to 1 is better.</p><p>RMSE: square root of the mean squared differences between predicted and actual values; smaller means higher accuracy, in the units of the response.</p><p>MAE: mean of the absolute differences between predicted and actual values; smaller means higher accuracy, and it is less affected by extreme differences.</p>",
     "audioAr": "/learn/interactive/6-2/audio/page-006-ar.mp3",
-    "audioEn": "/learn/interactive/6-2/audio/page-006-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.89,
+      "end": 6.82,
+      "text": "لتقييم مدى فائدة النموذج نستخدم مؤشرات تقييم."
+     },
+     {
+      "start": 6.83,
+      "end": 17.42,
+      "text": "R²: يعبّر على مقياس من 0 إلى 1 عن مدى تفسير النموذج للتباين في البيانات، وكلما اقترب من 1 كان التفسير أفضل."
+     },
+     {
+      "start": 17.43,
+      "end": 29.35,
+      "text": "RMSE: الجذر التربيعي لمتوسط مربعات الفروق بين القيم المتنبأ بها والفعلية؛ كلما صغر ارتفعت الدقة، ويُقاس بوحدة متغير الاستجابة."
+     },
+     {
+      "start": 29.36,
+      "end": 38.6,
+      "text": "MAE: متوسط القيم المطلقة للفروق بين المتنبأ به والفعلية؛ كلما صغر ارتفعت الدقة، وهو أقل تأثرًا بالفروق الضخمة."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-2/audio/page-006-en.mp3",
+    "captionsEn": [
+     {
+      "start": 2.09,
+      "end": 6.44,
+      "text": "To judge how useful a regression model is, we use evaluation indicators."
+     },
+     {
+      "start": 7.3,
+      "end": 14.72,
+      "text": "R²: on a scale from 0 to 1, how well the model explains the variability in the data; closer to 1 is better."
+     },
+     {
+      "start": 15.59,
+      "end": 24.44,
+      "text": "RMSE: square root of the mean squared differences between predicted and actual values; smaller means higher accuracy, in the units of the response."
+     },
+     {
+      "start": 25.3,
+      "end": 34.52,
+      "text": "MAE: mean of the absolute differences between predicted and actual values; smaller means higher accuracy, and it is less affected by extreme differences."
+     }
+    ]
    },
    {
     "no": 7,
@@ -67,7 +311,51 @@
     "arHtml": "<h3>RMSE أم MAE؟</h3><p>كلا المؤشرين يدل على حجم أخطاء التنبؤ، لكن بطريقة مختلفة.</p><p>RMSE يميل إلى إعطاء وزن أكبر للفروق الكبيرة.</p><p>MAE يقيس الفروق في المتوسط، لذلك يتأثر أقل بالقيم المتطرفة.</p><p>نختار بينهما حسب غرض التحليل.</p>",
     "enHtml": "<h3>RMSE vs MAE</h3><p>Both indicators show the size of prediction errors, but in different ways.</p><p>RMSE tends to weight large differences more heavily.</p><p>MAE evaluates differences on average, so it is less affected by outliers.</p><p>We choose between them according to the purpose of the analysis.</p>",
     "audioAr": "/learn/interactive/6-2/audio/page-007-ar.mp3",
-    "audioEn": "/learn/interactive/6-2/audio/page-007-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.93,
+      "end": 9.3,
+      "text": "كلا المؤشرين يدل على حجم أخطاء التنبؤ، لكن بطريقة مختلفة."
+     },
+     {
+      "start": 9.31,
+      "end": 13.75,
+      "text": "RMSE يميل إلى إعطاء وزن أكبر للفروق الكبيرة."
+     },
+     {
+      "start": 13.76,
+      "end": 18.62,
+      "text": "MAE يقيس الفروق في المتوسط، لذلك يتأثر أقل بالقيم المتطرفة."
+     },
+     {
+      "start": 19.41,
+      "end": 21.9,
+      "text": "نختار بينهما حسب غرض التحليل."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-2/audio/page-007-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.49,
+      "end": 5.36,
+      "text": "Both indicators show the size of prediction errors, but in different ways."
+     },
+     {
+      "start": 6.22,
+      "end": 9.19,
+      "text": "RMSE tends to weight large differences more heavily."
+     },
+     {
+      "start": 10.05,
+      "end": 14.65,
+      "text": "MAE evaluates differences on average, so it is less affected by outliers."
+     },
+     {
+      "start": 15.51,
+      "end": 18.5,
+      "text": "We choose between them according to the purpose of the analysis."
+     }
+    ]
    },
    {
     "no": 8,
@@ -76,7 +364,51 @@
     "arHtml": "<h3>تحذيرات عند استخدام النموذج</h3><p>لا تخلط الارتباط بالسببية: المعادلة الملائمة لا تثبت السببية.</p><p>السببية تحتاج سبقًا زمنيًا، واستبعاد تأثير العوامل الأخرى، ودعمًا نظريًا.</p><p>النموذج لا يكتمل بإنشائه: تحقق من دقته بالمؤشرات، ومن صلاحيته حسب الغرض، ولا تطبقه خارج مدى البيانات التي بُني عليها.</p><p>لا تحكم على النموذج بـ R² وحدها، بل مع المؤشرات الأخرى، وإضافة متغيرات أكثر لا تحسن النموذج بالضرورة.</p>",
     "enHtml": "<h3>Cautions When Using Regression Models</h3><p>Do not confuse correlation with causation: a well-fitting equation does not establish it.</p><p>Causation needs temporal precedence, exclusion of other factors&#x27; influence, and theoretical support.</p><p>A model is not finished when built: check its accuracy, verify its validity for the purpose, and do not apply it outside the range of its data.</p><p>Do not judge a model by R² alone, judge it with the other indicators; and adding more explanatory variables does not necessarily improve it.</p>",
     "audioAr": "/learn/interactive/6-2/audio/page-008-ar.mp3",
-    "audioEn": "/learn/interactive/6-2/audio/page-008-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.14,
+      "end": 7.21,
+      "text": "لا تخلط الارتباط بالسببية: المعادلة الملائمة لا تثبت السببية."
+     },
+     {
+      "start": 8.0,
+      "end": 14.19,
+      "text": "السببية تحتاج سبقًا زمنيًا، واستبعاد تأثير العوامل الأخرى، ودعمًا نظريًا."
+     },
+     {
+      "start": 14.98,
+      "end": 25.17,
+      "text": "النموذج لا يكتمل بإنشائه: تحقق من دقته بالمؤشرات، ومن صلاحيته حسب الغرض، ولا تطبقه خارج مدى البيانات التي بُني عليها."
+     },
+     {
+      "start": 25.97,
+      "end": 34.85,
+      "text": "لا تحكم على النموذج بـ R² وحدها، بل مع المؤشرات الأخرى، وإضافة متغيرات أكثر لا تحسن النموذج بالضرورة."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-2/audio/page-008-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.95,
+      "end": 6.83,
+      "text": "Do not confuse correlation with causation: a well-fitting equation does not establish it."
+     },
+     {
+      "start": 7.69,
+      "end": 13.4,
+      "text": "Causation needs temporal precedence, exclusion of other factors' influence, and theoretical support."
+     },
+     {
+      "start": 14.26,
+      "end": 22.27,
+      "text": "A model is not finished when built: check its accuracy, verify its validity for the purpose, and do not apply it outside the range of its data."
+     },
+     {
+      "start": 23.14,
+      "end": 31.57,
+      "text": "Do not judge a model by R² alone, judge it with the other indicators; and adding more explanatory variables does not necessarily improve it."
+     }
+    ]
    },
    {
     "no": 9,
@@ -85,7 +417,51 @@
     "arHtml": "<h3>سؤال على نمط الامتحان</h3><p>لماذا قد يكون نموذج انحدار بقيمة R² عالية أساسًا ضعيفًا لادعاء السببية؟ (6 درجات)</p><p>الارتباط لا يعني السببية: الخط الملائم يثبت العلاقة لا السبب.</p><p>قد يوجد عامل خفي ثالث يحرّك المتغيرين معًا.</p><p>السببية تحتاج سبقًا زمنيًا واستبعاد عوامل أخرى ودعمًا نظريًا.</p>",
     "enHtml": "<h3>Exam-Style Question</h3><p>Why can a regression model with a high R² still be a poor basis for claiming causation? (6 marks)</p><p>Correlation is not causation: a fitted line shows association, not cause.</p><p>A hidden third factor may drive both variables.</p><p>Causation needs temporal precedence, ruling out other factors, and theory.</p>",
     "audioAr": "/learn/interactive/6-2/audio/page-009-ar.mp3",
-    "audioEn": "/learn/interactive/6-2/audio/page-009-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.9,
+      "end": 9.67,
+      "text": "لماذا قد يكون نموذج انحدار بقيمة R² عالية أساسًا ضعيفًا لادعاء السببية؟ (6 درجات)"
+     },
+     {
+      "start": 9.86,
+      "end": 14.68,
+      "text": "الارتباط لا يعني السببية: الخط الملائم يثبت العلاقة لا السبب."
+     },
+     {
+      "start": 15.47,
+      "end": 19.34,
+      "text": "قد يوجد عامل خفي ثالث يحرّك المتغيرين معًا."
+     },
+     {
+      "start": 20.12,
+      "end": 25.3,
+      "text": "السببية تحتاج سبقًا زمنيًا واستبعاد عوامل أخرى ودعمًا نظريًا."
+     }
+    ],
+    "audioEn": "/learn/interactive/6-2/audio/page-009-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.27,
+      "end": 8.26,
+      "text": "Why can a regression model with a high R² still be a poor basis for claiming causation? (6 marks)"
+     },
+     {
+      "start": 8.41,
+      "end": 13.05,
+      "text": "Correlation is not causation: a fitted line shows association, not cause."
+     },
+     {
+      "start": 13.91,
+      "end": 16.56,
+      "text": "A hidden third factor may drive both variables."
+     },
+     {
+      "start": 17.43,
+      "end": 21.62,
+      "text": "Causation needs temporal precedence, ruling out other factors, and theory."
+     }
+    ]
    }
   ]
  },

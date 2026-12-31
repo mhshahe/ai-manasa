@@ -24,6 +24,9 @@ import l_7_1 from "./lessons/7-1.json";
 import l_7_2 from "./lessons/7-2.json";
 import l_7_3 from "./lessons/7-3.json";
 
+// سطر ترجمة متزامن مع الصوت: البداية والنهاية بالثواني.
+export type Caption = { start: number; end: number; text: string };
+
 export type InteractivePage = {
   no: number;
   title: string;
@@ -32,6 +35,8 @@ export type InteractivePage = {
   enHtml: string;
   audioAr?: string;
   audioEn?: string;
+  captionsAr?: Caption[];
+  captionsEn?: Caption[];
 };
 
 export type McqQuestion = { stem: string; options: string[]; answer: number; explain: string };

@@ -16,6 +16,7 @@ import { SITE } from "@/lib/site";
 const NAV = [
   { href: "/", label: "الرئيسية" },
   { href: "/units", label: "الوحدات" },
+  { href: "/experience", label: "الخبرة العملية" },
   { href: "/exams", label: "الاختبار الشامل" },
   { href: "/glossary", label: "المصطلحات" },
   { href: "/search", label: "بحث" },

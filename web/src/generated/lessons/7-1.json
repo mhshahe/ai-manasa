@@ -13,7 +13,41 @@
     "arHtml": "<h3>أساسيات التعلم الآلي</h3><p>الوحدة السابعة: التعلم الآلي والذكاء الاصطناعي. الدرس الأول من الوحدة السابعة.</p><p>كيف تعلم حاسوبًا يفرّق بين القطة والكلب ولا تستطيع كتابة قاعدة لذلك؟ لا تكتب القاعدة، بل اعرض عليه آلاف الأمثلة ليستخرجها بنفسه.</p><p>هذا هو التعلم الآلي، وهو المحرك وراء معظم تطبيقات الذكاء الاصطناعي اليوم.</p>",
     "enHtml": "<h3>The Basics of Machine Learning</h3><p>Unit 7: Machine Learning and Artificial Intelligence. Lesson 7-1.</p><p>How do you teach a computer to tell a cat from a dog when you cannot write a rule? Show it thousands of examples and let it find the rule.</p><p>That is machine learning, the engine behind most of today&#x27;s AI.</p>",
     "audioAr": "/learn/interactive/7-1/audio/page-001-ar.mp3",
-    "audioEn": "/learn/interactive/7-1/audio/page-001-en.mp3"
+    "captionsAr": [
+     {
+      "start": 0.1,
+      "end": 7.03,
+      "text": "الوحدة السابعة: التعلم الآلي والذكاء الاصطناعي. الدرس الأول من الوحدة السابعة."
+     },
+     {
+      "start": 7.82,
+      "end": 19.35,
+      "text": "كيف تعلم حاسوبًا يفرّق بين القطة والكلب ولا تستطيع كتابة قاعدة لذلك؟ لا تكتب القاعدة، بل اعرض عليه آلاف الأمثلة ليستخرجها بنفسه."
+     },
+     {
+      "start": 20.14,
+      "end": 25.7,
+      "text": "هذا هو التعلم الآلي، وهو المحرك وراء معظم تطبيقات الذكاء الاصطناعي اليوم."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-1/audio/page-001-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.1,
+      "end": 5.53,
+      "text": "Unit 7: Machine Learning and Artificial Intelligence. Lesson 7-1."
+     },
+     {
+      "start": 6.39,
+      "end": 13.85,
+      "text": "How do you teach a computer to tell a cat from a dog when you cannot write a rule? Show it thousands of examples and let it find the rule."
+     },
+     {
+      "start": 14.71,
+      "end": 18.2,
+      "text": "That is machine learning, the engine behind most of today's AI."
+     }
+    ]
    },
    {
     "no": 2,
@@ -22,7 +56,41 @@
     "arHtml": "<h3>فكرة التعلم الآلي</h3><p>التعلم الآلي: تقنية تتعلم الأنماط والقواعد من كميات كبيرة من البيانات، فتصدر أحكامًا وتوقعات على بيانات جديدة.</p><p>في البرمجة التقليدية يعطي الإنسان القواعد والحاسوب ينفذها، وفي التعلم الآلي يعطي الإنسان البيانات والحاسوب يكتشف القواعد بنفسه.</p><p>يُستخدم عندما يصعب على الإنسان التعبير عن القواعد بالكلمات: هل الصورة قطة أم كلب؟ هل البريد مزعج؟ تحويل الصوت إلى نص.</p>",
     "enHtml": "<h3>The Idea of Machine Learning</h3><p>Machine learning: a technology that learns patterns and regularities from large amounts of data to make judgments and predictions on new data.</p><p>In conventional programming, humans give the rules and the computer follows them; in machine learning, humans give the data and the computer finds the rules.</p><p>It is used when rules are hard to express in words: is the photo a cat or a dog? is the email spam? turning speech into text.</p>",
     "audioAr": "/learn/interactive/7-1/audio/page-002-ar.mp3",
-    "audioEn": "/learn/interactive/7-1/audio/page-002-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.37,
+      "end": 11.0,
+      "text": "التعلم الآلي: تقنية تتعلم الأنماط والقواعد من كميات كبيرة من البيانات، فتصدر أحكامًا وتوقعات على بيانات جديدة."
+     },
+     {
+      "start": 11.8,
+      "end": 21.32,
+      "text": "في البرمجة التقليدية يعطي الإنسان القواعد والحاسوب ينفذها، وفي التعلم الآلي يعطي الإنسان البيانات والحاسوب يكتشف القواعد بنفسه."
+     },
+     {
+      "start": 22.1,
+      "end": 33.52,
+      "text": "يُستخدم عندما يصعب على الإنسان التعبير عن القواعد بالكلمات: هل الصورة قطة أم كلب؟ هل البريد مزعج؟ تحويل الصوت إلى نص."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-1/audio/page-002-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.46,
+      "end": 8.84,
+      "text": "Machine learning: a technology that learns patterns and regularities from large amounts of data to make judgments and predictions on new data."
+     },
+     {
+      "start": 9.7,
+      "end": 18.02,
+      "text": "In conventional programming, humans give the rules and the computer follows them; in machine learning, humans give the data and the computer finds the rules."
+     },
+     {
+      "start": 18.89,
+      "end": 27.57,
+      "text": "It is used when rules are hard to express in words: is the photo a cat or a dog? is the email spam? turning speech into text."
+     }
+    ]
    },
    {
     "no": 3,
@@ -31,7 +99,31 @@
     "arHtml": "<h3>البرمجة التقليدية مقابل التعلم الآلي</h3><p>في البرمجة التقليدية يوفر الإنسان قواعد القرار والبيانات، والحاسوب ينتج الإجابات باتباع القواعد.</p><p>في التعلم الآلي يوفر الإنسان كميات كبيرة من البيانات مع الإجابات الصحيحة حين تتوفر، والحاسوب يستخرج قواعد القرار من البيانات.</p>",
     "enHtml": "<h3>Conventional Programming vs Machine Learning</h3><p>In conventional programming, humans provide decision rules and data; the computer produces answers by following the rules.</p><p>In machine learning, humans provide large amounts of data, with correct answers where available, and the computer finds the decision rules.</p>",
     "audioAr": "/learn/interactive/7-1/audio/page-003-ar.mp3",
-    "audioEn": "/learn/interactive/7-1/audio/page-003-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.96,
+      "end": 10.38,
+      "text": "في البرمجة التقليدية يوفر الإنسان قواعد القرار والبيانات، والحاسوب ينتج الإجابات باتباع القواعد."
+     },
+     {
+      "start": 11.16,
+      "end": 21.12,
+      "text": "في التعلم الآلي يوفر الإنسان كميات كبيرة من البيانات مع الإجابات الصحيحة حين تتوفر، والحاسوب يستخرج قواعد القرار من البيانات."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-1/audio/page-003-en.mp3",
+    "captionsEn": [
+     {
+      "start": 2.46,
+      "end": 9.18,
+      "text": "In conventional programming, humans provide decision rules and data; the computer produces answers by following the rules."
+     },
+     {
+      "start": 10.04,
+      "end": 17.45,
+      "text": "In machine learning, humans provide large amounts of data, with correct answers where available, and the computer finds the decision rules."
+     }
+    ]
    },
    {
     "no": 4,
@@ -40,7 +132,51 @@
     "arHtml": "<h3>حدود التعلم الآلي</h3><p>التعلم الآلي ليس حلًا لكل شيء: جودة بيانات التدريب وتحيزها يؤثران في النتائج.</p><p>البيانات المتحيزة تؤدي إلى أحكام متحيزة.</p><p>مشكلة الصندوق الأسود: يصبح أساس حكم النموذج صعبًا على البشر.</p><p>لذلك يُستخدم التعلم الآلي كأداة تدعم الحكم البشري ولا تحل محله.</p>",
     "enHtml": "<h3>The Limits of Machine Learning</h3><p>Machine learning is not a panacea: the quality and bias of training data affect the results.</p><p>Biased data leads to biased judgments.</p><p>The black-box problem: the basis of the model&#x27;s judgments becomes hard for humans to see.</p><p>So machine learning should support human judgment, not replace it.</p>",
     "audioAr": "/learn/interactive/7-1/audio/page-004-ar.mp3",
-    "audioEn": "/learn/interactive/7-1/audio/page-004-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.35,
+      "end": 7.97,
+      "text": "التعلم الآلي ليس حلًا لكل شيء: جودة بيانات التدريب وتحيزها يؤثران في النتائج."
+     },
+     {
+      "start": 8.76,
+      "end": 12.26,
+      "text": "البيانات المتحيزة تؤدي إلى أحكام متحيزة."
+     },
+     {
+      "start": 13.05,
+      "end": 17.84,
+      "text": "مشكلة الصندوق الأسود: يصبح أساس حكم النموذج صعبًا على البشر."
+     },
+     {
+      "start": 18.64,
+      "end": 23.95,
+      "text": "لذلك يُستخدم التعلم الآلي كأداة تدعم الحكم البشري ولا تحل محله."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-1/audio/page-004-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.41,
+      "end": 6.65,
+      "text": "Machine learning is not a panacea: the quality and bias of training data affect the results."
+     },
+     {
+      "start": 7.51,
+      "end": 9.64,
+      "text": "Biased data leads to biased judgments."
+     },
+     {
+      "start": 10.5,
+      "end": 15.49,
+      "text": "The black-box problem: the basis of the model's judgments becomes hard for humans to see."
+     },
+     {
+      "start": 16.35,
+      "end": 19.98,
+      "text": "So machine learning should support human judgment, not replace it."
+     }
+    ]
    },
    {
     "no": 5,
@@ -49,7 +185,41 @@
     "arHtml": "<h3>أنواع التعلم الثلاثة</h3><p>التعلم الموّجه: نعطي أزواجًا من المدخلات والإجابة الصحيحة (الوسم)، فيتعلم قواعد توقع الإجابة الصحيحة.</p><p>التعلم غير الموّجه: نعطي المدخلات فقط بلا إجابات صحيحة، فيكتشف بنية خفية أو مجموعات في البيانات.</p><p>التعلم المعزز: نعطي الإجراءات ونتائجها (المكافآت)، فيتعلم كيف يختار إجراءات تحقق نتائج أفضل.</p>",
     "enHtml": "<h3>Three Types of Learning Methods</h3><p>Supervised learning: pairs of inputs and the correct answer (label) are given, so it learns rules to predict the answer.</p><p>Unsupervised learning: only inputs are given with no correct answers, so it finds hidden structure or groups in the data.</p><p>Reinforcement learning: actions and their results (rewards) are given, so it learns to choose actions that get better results.</p>",
     "audioAr": "/learn/interactive/7-1/audio/page-005-ar.mp3",
-    "audioEn": "/learn/interactive/7-1/audio/page-005-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.48,
+      "end": 9.95,
+      "text": "التعلم الموّجه: نعطي أزواجًا من المدخلات والإجابة الصحيحة (الوسم)، فيتعلم قواعد توقع الإجابة الصحيحة."
+     },
+     {
+      "start": 10.73,
+      "end": 18.95,
+      "text": "التعلم غير الموّجه: نعطي المدخلات فقط بلا إجابات صحيحة، فيكتشف بنية خفية أو مجموعات في البيانات."
+     },
+     {
+      "start": 19.74,
+      "end": 28.27,
+      "text": "التعلم المعزز: نعطي الإجراءات ونتائجها (المكافآت)، فيتعلم كيف يختار إجراءات تحقق نتائج أفضل."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-1/audio/page-005-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.57,
+      "end": 8.5,
+      "text": "Supervised learning: pairs of inputs and the correct answer (label) are given, so it learns rules to predict the answer."
+     },
+     {
+      "start": 9.36,
+      "end": 15.85,
+      "text": "Unsupervised learning: only inputs are given with no correct answers, so it finds hidden structure or groups in the data."
+     },
+     {
+      "start": 16.71,
+      "end": 23.81,
+      "text": "Reinforcement learning: actions and their results (rewards) are given, so it learns to choose actions that get better results."
+     }
+    ]
    },
    {
     "no": 6,
@@ -58,7 +228,51 @@
     "arHtml": "<h3>أي نوع نختار؟</h3><p>نختار نوع التعلم حسب نوع البيانات المتاحة وطبيعة المشكلة.</p><p>إذا كانت البيانات بها إجابات صحيحة وتريد توقع الإجابة لبيانات جديدة: تعلم موّجه.</p><p>إذا كانت البيانات بلا إجابات صحيحة وتريد اكتشاف اتجاهات أو مجموعات: تعلم غير موّجه.</p><p>إذا أردت أن يتعلم النظام اختيار إجراءات لنتائج أفضل بالمحاولة والخطأ: تعلم معزز.</p>",
     "enHtml": "<h3>Which Learning Method to Use?</h3><p>The learning method is chosen by the type of data at hand and the nature of the problem.</p><p>If the data has correct answers and you want to predict answers for new data: supervised learning.</p><p>If the data has no correct answers and you want to find tendencies or groups: unsupervised learning.</p><p>If you want the system to learn actions for better results by trial and error: reinforcement learning.</p>",
     "audioAr": "/learn/interactive/7-1/audio/page-006-ar.mp3",
-    "audioEn": "/learn/interactive/7-1/audio/page-006-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.12,
+      "end": 6.5,
+      "text": "نختار نوع التعلم حسب نوع البيانات المتاحة وطبيعة المشكلة."
+     },
+     {
+      "start": 7.28,
+      "end": 14.25,
+      "text": "إذا كانت البيانات بها إجابات صحيحة وتريد توقع الإجابة لبيانات جديدة: تعلم موّجه."
+     },
+     {
+      "start": 15.05,
+      "end": 22.03,
+      "text": "إذا كانت البيانات بلا إجابات صحيحة وتريد اكتشاف اتجاهات أو مجموعات: تعلم غير موّجه."
+     },
+     {
+      "start": 22.83,
+      "end": 29.34,
+      "text": "إذا أردت أن يتعلم النظام اختيار إجراءات لنتائج أفضل بالمحاولة والخطأ: تعلم معزز."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-1/audio/page-006-en.mp3",
+    "captionsEn": [
+     {
+      "start": 2.51,
+      "end": 6.76,
+      "text": "The learning method is chosen by the type of data at hand and the nature of the problem."
+     },
+     {
+      "start": 7.62,
+      "end": 12.6,
+      "text": "If the data has correct answers and you want to predict answers for new data: supervised learning."
+     },
+     {
+      "start": 13.46,
+      "end": 18.66,
+      "text": "If the data has no correct answers and you want to find tendencies or groups: unsupervised learning."
+     },
+     {
+      "start": 19.52,
+      "end": 24.93,
+      "text": "If you want the system to learn actions for better results by trial and error: reinforcement learning."
+     }
+    ]
    },
    {
     "no": 7,
@@ -67,7 +281,61 @@
     "arHtml": "<h3>التصنيف Classification</h3><p>التصنيف: توقع الفئة (الصنف) التي تنتمي إليها البيانات، وهو مثال رئيسي للتعلم الموّجه.</p><p>أمثلة: فرز البريد إلى مزعج أو عادي، وتصنيف الصور الطبية إلى طبيعية أو غير طبيعية، وتحديد نوع الحيوان في الصورة.</p><p>في التدريب نعطي كميات كبيرة من البيانات مع الإجابات الصحيحة (الوسوم) ليتعلم قواعد التصنيف.</p><p>السمة (Feature): معلومة في البيانات تصلح دليلًا للتوقع، مثل كلمات البريد وعنوان المرسل وطول النص في تصنيف البريد المزعج.</p><p>اختيار السمات المناسبة يؤثر كثيرًا في دقة التصنيف.</p>",
     "enHtml": "<h3>Classification</h3><p>Classification: predicting which class the input data belongs to; a main example of supervised learning.</p><p>Examples: sorting email into spam or normal, classifying medical images as abnormal or normal, naming the animal in a photo.</p><p>In training, large amounts of data with correct answers (labels) are given so it learns classification rules.</p><p>Feature: information in the data that is a useful clue for prediction, such as the email&#x27;s words, sender address, and body length in spam filtering.</p><p>Choosing features that match the purpose greatly affects classification accuracy.</p>",
     "audioAr": "/learn/interactive/7-1/audio/page-007-ar.mp3",
-    "audioEn": "/learn/interactive/7-1/audio/page-007-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.54,
+      "end": 9.25,
+      "text": "التصنيف: توقع الفئة (الصنف) التي تنتمي إليها البيانات، وهو مثال رئيسي للتعلم الموّجه."
+     },
+     {
+      "start": 10.03,
+      "end": 19.16,
+      "text": "أمثلة: فرز البريد إلى مزعج أو عادي، وتصنيف الصور الطبية إلى طبيعية أو غير طبيعية، وتحديد نوع الحيوان في الصورة."
+     },
+     {
+      "start": 19.94,
+      "end": 27.25,
+      "text": "في التدريب نعطي كميات كبيرة من البيانات مع الإجابات الصحيحة (الوسوم) ليتعلم قواعد التصنيف."
+     },
+     {
+      "start": 28.03,
+      "end": 37.12,
+      "text": "السمة (Feature): معلومة في البيانات تصلح دليلًا للتوقع، مثل كلمات البريد وعنوان المرسل وطول النص في تصنيف البريد المزعج."
+     },
+     {
+      "start": 37.91,
+      "end": 41.7,
+      "text": "اختيار السمات المناسبة يؤثر كثيرًا في دقة التصنيف."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-1/audio/page-007-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.99,
+      "end": 7.1,
+      "text": "Classification: predicting which class the input data belongs to; a main example of supervised learning."
+     },
+     {
+      "start": 7.96,
+      "end": 15.75,
+      "text": "Examples: sorting email into spam or normal, classifying medical images as abnormal or normal, naming the animal in a photo."
+     },
+     {
+      "start": 16.61,
+      "end": 22.81,
+      "text": "In training, large amounts of data with correct answers (labels) are given so it learns classification rules."
+     },
+     {
+      "start": 23.68,
+      "end": 32.12,
+      "text": "Feature: information in the data that is a useful clue for prediction, such as the email's words, sender address, and body length in spam filtering."
+     },
+     {
+      "start": 32.99,
+      "end": 37.31,
+      "text": "Choosing features that match the purpose greatly affects classification accuracy."
+     }
+    ]
    },
    {
     "no": 8,
@@ -76,7 +344,51 @@
     "arHtml": "<h3>التجميع Clustering</h3><p>التجميع: تجميع العناصر المتشابهة معًا في مجموعات داخل البيانات، وهو مثال رئيسي للتعلم غير الموّجه.</p><p>أمثلة: تجميع مستخدمي متجر حسب سلوك الشراء، وتجميع المستمعين للتوصية بالموسيقى، وتجميع المقالات المتشابهة.</p><p>الفرق بين التصنيف والتجميع: هل الإجابات الصحيحة (الوسوم) معطاة مسبقًا أم لا.</p><p>في التجميع يكتشف الحاسوب «ما هو المتشابه» بنفسه، ثم يفسر البشر النتائج ويستخدمونها في التسويق وتطوير المنتجات.</p>",
     "enHtml": "<h3>Clustering</h3><p>Clustering: grouping similar items together into clusters within the data; a main example of unsupervised learning.</p><p>Examples: grouping online shop users by purchase habits, grouping listeners for music recommendations, grouping similar news articles.</p><p>The difference between classification and clustering: whether correct answers (labels) are given in advance.</p><p>In clustering, the computer itself finds what is similar; humans interpret the groups and use them in marketing and product development.</p>",
     "audioAr": "/learn/interactive/7-1/audio/page-008-ar.mp3",
-    "audioEn": "/learn/interactive/7-1/audio/page-008-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.33,
+      "end": 9.57,
+      "text": "التجميع: تجميع العناصر المتشابهة معًا في مجموعات داخل البيانات، وهو مثال رئيسي للتعلم غير الموّجه."
+     },
+     {
+      "start": 10.35,
+      "end": 19.14,
+      "text": "أمثلة: تجميع مستخدمي متجر حسب سلوك الشراء، وتجميع المستمعين للتوصية بالموسيقى، وتجميع المقالات المتشابهة."
+     },
+     {
+      "start": 19.93,
+      "end": 26.49,
+      "text": "الفرق بين التصنيف والتجميع: هل الإجابات الصحيحة (الوسوم) معطاة مسبقًا أم لا."
+     },
+     {
+      "start": 27.28,
+      "end": 36.18,
+      "text": "في التجميع يكتشف الحاسوب «ما هو المتشابه» بنفسه، ثم يفسر البشر النتائج ويستخدمونها في التسويق وتطوير المنتجات."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-1/audio/page-008-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.57,
+      "end": 7.05,
+      "text": "Clustering: grouping similar items together into clusters within the data; a main example of unsupervised learning."
+     },
+     {
+      "start": 7.91,
+      "end": 15.97,
+      "text": "Examples: grouping online shop users by purchase habits, grouping listeners for music recommendations, grouping similar news articles."
+     },
+     {
+      "start": 16.84,
+      "end": 22.93,
+      "text": "The difference between classification and clustering: whether correct answers (labels) are given in advance."
+     },
+     {
+      "start": 23.79,
+      "end": 31.06,
+      "text": "In clustering, the computer itself finds what is similar; humans interpret the groups and use them in marketing and product development."
+     }
+    ]
    },
    {
     "no": 9,
@@ -85,7 +397,51 @@
     "arHtml": "<h3>التعلم المعزز Reinforcement Learning</h3><p>التعلم المعزز: اختيار إجراءات في موقف معين، والتعلم من المكافأة الناتجة عن الإجراء كيف يختار إجراءات أفضل.</p><p>أمثلة: روبوت يتعلم المشي، وسيارات ذاتية تتعلم القيادة الآمنة، واللاعب يتعلم تحقيق درجات عالية.</p><p>عناصره: الحالة (موقف العامل)، والإجراء (الاختيارات المتاحة)، والمكافأة (تقييم نتيجة الإجراء).</p><p>يتميز بأنه يتعلم من نتائج أفعاله، بالمحاولة والخطأ المتكررة، مثل المحاكيات والألعاب.</p>",
     "enHtml": "<h3>Reinforcement Learning</h3><p>Reinforcement learning: choosing actions in a situation and learning from the resulting reward how to choose better actions.</p><p>Examples: a robot learning to walk, self-driving cars learning safe driving, a player learning to score high.</p><p>Its elements: state (the situation), action (the available choices), and reward (a score for the outcome).</p><p>It learns from the consequences of its own actions through repeated trial and error, as in simulators and games.</p>",
     "audioAr": "/learn/interactive/7-1/audio/page-009-ar.mp3",
-    "audioEn": "/learn/interactive/7-1/audio/page-009-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.89,
+      "end": 12.2,
+      "text": "التعلم المعزز: اختيار إجراءات في موقف معين، والتعلم من المكافأة الناتجة عن الإجراء كيف يختار إجراءات أفضل."
+     },
+     {
+      "start": 12.99,
+      "end": 21.69,
+      "text": "أمثلة: روبوت يتعلم المشي، وسيارات ذاتية تتعلم القيادة الآمنة، واللاعب يتعلم تحقيق درجات عالية."
+     },
+     {
+      "start": 22.48,
+      "end": 30.87,
+      "text": "عناصره: الحالة (موقف العامل)، والإجراء (الاختيارات المتاحة)، والمكافأة (تقييم نتيجة الإجراء)."
+     },
+     {
+      "start": 31.66,
+      "end": 38.99,
+      "text": "يتميز بأنه يتعلم من نتائج أفعاله، بالمحاولة والخطأ المتكررة، مثل المحاكيات والألعاب."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-1/audio/page-009-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.25,
+      "end": 7.59,
+      "text": "Reinforcement learning: choosing actions in a situation and learning from the resulting reward how to choose better actions."
+     },
+     {
+      "start": 8.45,
+      "end": 14.89,
+      "text": "Examples: a robot learning to walk, self-driving cars learning safe driving, a player learning to score high."
+     },
+     {
+      "start": 15.75,
+      "end": 22.48,
+      "text": "Its elements: state (the situation), action (the available choices), and reward (a score for the outcome)."
+     },
+     {
+      "start": 23.34,
+      "end": 29.26,
+      "text": "It learns from the consequences of its own actions through repeated trial and error, as in simulators and games."
+     }
+    ]
    },
    {
     "no": 10,
@@ -94,7 +450,51 @@
     "arHtml": "<h3>سؤال على نمط الامتحان</h3><p>لماذا ينبغي أن يدعم التعلم الآلي الحكم البشري بدلًا من أن يحل محله؟ (6 درجات)</p><p>بيانات التدريب المتحيزة تؤدي إلى أحكام متحيزة.</p><p>مشكلة الصندوق الأسود تجعل أساس الحكم صعبًا على البشر.</p><p>لذلك تبقى المراجعة البشرية مهمة في القرارات المهمة.</p>",
     "enHtml": "<h3>Exam-Style Question</h3><p>Explain why machine learning should support human judgment rather than replace it. (6 marks)</p><p>Biased training data leads to biased judgments.</p><p>The black-box problem makes the basis of a judgment hard to see.</p><p>So human review matters for important decisions.</p>",
     "audioAr": "/learn/interactive/7-1/audio/page-010-ar.mp3",
-    "audioEn": "/learn/interactive/7-1/audio/page-010-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.97,
+      "end": 8.94,
+      "text": "لماذا ينبغي أن يدعم التعلم الآلي الحكم البشري بدلًا من أن يحل محله؟ (6 درجات)"
+     },
+     {
+      "start": 9.14,
+      "end": 12.9,
+      "text": "بيانات التدريب المتحيزة تؤدي إلى أحكام متحيزة."
+     },
+     {
+      "start": 13.68,
+      "end": 17.66,
+      "text": "مشكلة الصندوق الأسود تجعل أساس الحكم صعبًا على البشر."
+     },
+     {
+      "start": 18.45,
+      "end": 22.6,
+      "text": "لذلك تبقى المراجعة البشرية مهمة في القرارات المهمة."
+     }
+    ],
+    "audioEn": "/learn/interactive/7-1/audio/page-010-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.29,
+      "end": 7.1,
+      "text": "Explain why machine learning should support human judgment rather than replace it. (6 marks)"
+     },
+     {
+      "start": 7.21,
+      "end": 9.68,
+      "text": "Biased training data leads to biased judgments."
+     },
+     {
+      "start": 10.54,
+      "end": 13.85,
+      "text": "The black-box problem makes the basis of a judgment hard to see."
+     },
+     {
+      "start": 14.71,
+      "end": 17.31,
+      "text": "So human review matters for important decisions."
+     }
+    ]
    }
   ]
  },

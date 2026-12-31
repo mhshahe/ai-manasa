@@ -13,7 +13,41 @@
     "arHtml": "<h3>البيانات المفتوحة وواجهات برمجة التطبيقات</h3><p>الوحدة الخامسة: جمع البيانات وتنقيتها. الدرس الثالث من الوحدة الخامسة.</p><p>بعض أقوى البيانات في العالم متاح للاستخدام مجانًا، مثل أرقام السكان من البنك الدولي وإحصاءات الأمم المتحدة.</p><p>لكن «مجاني» لا تعني «بلا قواعد»: يجب معرفة المصدر، وطريقة الحصول على البيانات، وحدود الاستخدام.</p>",
     "enHtml": "<h3>Open Data and APIs</h3><p>Unit 5: Data Collection and Cleaning. Lesson 5-3.</p><p>Some of the most powerful data is free to use, such as population figures from the World Bank and global statistics from the UN.</p><p>But &quot;free&quot; is not the same as &quot;no rules&quot;: you must know the source, how to fetch the data, and how you are allowed to use it.</p>",
     "audioAr": "/learn/interactive/5-3/audio/page-001-ar.mp3",
-    "audioEn": "/learn/interactive/5-3/audio/page-001-en.mp3"
+    "captionsAr": [
+     {
+      "start": 0.1,
+      "end": 6.67,
+      "text": "الوحدة الخامسة: جمع البيانات وتنقيتها. الدرس الثالث من الوحدة الخامسة."
+     },
+     {
+      "start": 7.45,
+      "end": 15.31,
+      "text": "بعض أقوى البيانات في العالم متاح للاستخدام مجانًا، مثل أرقام السكان من البنك الدولي وإحصاءات الأمم المتحدة."
+     },
+     {
+      "start": 16.1,
+      "end": 24.52,
+      "text": "لكن «مجاني» لا تعني «بلا قواعد»: يجب معرفة المصدر، وطريقة الحصول على البيانات، وحدود الاستخدام."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-3/audio/page-001-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.1,
+      "end": 4.67,
+      "text": "Unit 5: Data Collection and Cleaning. Lesson 5-3."
+     },
+     {
+      "start": 5.54,
+      "end": 12.4,
+      "text": "Some of the most powerful data is free to use, such as population figures from the World Bank and global statistics from the UN."
+     },
+     {
+      "start": 13.26,
+      "end": 19.68,
+      "text": "But \"free\" is not the same as \"no rules\": you must know the source, how to fetch the data, and how you are allowed to use it."
+     }
+    ]
    },
    {
     "no": 2,
@@ -22,7 +56,51 @@
     "arHtml": "<h3>ما هي البيانات المفتوحة؟</h3><p>البيانات المفتوحة: بيانات تنشر للعامة ليستخدمها أي شخص.</p><p>تأتي من مصادر متنوعة: منظمات دولية، وجهات حكومية، وباحثين وشركات.</p><p>لتحليل موثوق: افهم من أين تحصل عليها، وكيف، وكيف تستخدمها.</p><p>اختر دائمًا مصدرًا موثوقًا يناسب غرض التحليل.</p>",
     "enHtml": "<h3>What Is Open Data?</h3><p>Open data: data made public for anyone to use.</p><p>It comes from many sources: international organizations, government agencies, and researchers and companies.</p><p>For reliable analysis: understand where to obtain the data, how to obtain it, and how to use it.</p><p>Always choose a reliable source that matches the purpose of the analysis.</p>",
     "audioAr": "/learn/interactive/5-3/audio/page-002-ar.mp3",
-    "audioEn": "/learn/interactive/5-3/audio/page-002-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.57,
+      "end": 7.53,
+      "text": "البيانات المفتوحة: بيانات تنشر للعامة ليستخدمها أي شخص."
+     },
+     {
+      "start": 8.33,
+      "end": 14.97,
+      "text": "تأتي من مصادر متنوعة: منظمات دولية، وجهات حكومية، وباحثين وشركات."
+     },
+     {
+      "start": 15.75,
+      "end": 21.49,
+      "text": "لتحليل موثوق: افهم من أين تحصل عليها، وكيف، وكيف تستخدمها."
+     },
+     {
+      "start": 22.27,
+      "end": 25.67,
+      "text": "اختر دائمًا مصدرًا موثوقًا يناسب غرض التحليل."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-3/audio/page-002-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.98,
+      "end": 5.0,
+      "text": "Open data: data made public for anyone to use."
+     },
+     {
+      "start": 5.86,
+      "end": 12.28,
+      "text": "It comes from many sources: international organizations, government agencies, and researchers and companies."
+     },
+     {
+      "start": 13.14,
+      "end": 18.77,
+      "text": "For reliable analysis: understand where to obtain the data, how to obtain it, and how to use it."
+     },
+     {
+      "start": 19.64,
+      "end": 23.36,
+      "text": "Always choose a reliable source that matches the purpose of the analysis."
+     }
+    ]
    },
    {
     "no": 3,
@@ -31,7 +109,51 @@
     "arHtml": "<h3>أشهر مصادر البيانات المفتوحة</h3><p>البنك الدولي للبيانات المفتوحة: إحصاءات الاقتصاد والسكان والتعليم والصحة لدول العالم، وتُستخدم للمقارنات الدولية.</p><p>بيانات الأمم المتحدة: إحصاءات دولية تنشرها الأمم المتحدة ووكالاتها، وتُستخدم لتحليل قضايا عالمية مثل السكان والتنمية والبيئة.</p><p>Kaggle: منصة تدير مسابقات تحليل البيانات وتنشر مجموعات بيانات في مجالات متنوعة.</p><p>على هذه المنصات يمكن البحث عن البيانات وتحميلها من المتصفح، وفي حالات كثيرة عبر واجهة برمجة التطبيقات.</p>",
     "enHtml": "<h3>Major Open Data Sources</h3><p>World Bank Open Data: statistics on economy, population, education, and health for countries worldwide, used for international comparisons.</p><p>UN Data: international statistics published by the United Nations and its agencies, used for global issues such as population, development, and environment.</p><p>Kaggle: a platform that runs data analysis competitions and publishes datasets in many fields.</p><p>On these platforms, data can be searched and downloaded from a browser, and often also fetched through an API.</p>",
     "audioAr": "/learn/interactive/5-3/audio/page-003-ar.mp3",
-    "audioEn": "/learn/interactive/5-3/audio/page-003-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.1,
+      "end": 10.7,
+      "text": "البنك الدولي للبيانات المفتوحة: إحصاءات الاقتصاد والسكان والتعليم والصحة لدول العالم، وتُستخدم للمقارنات الدولية."
+     },
+     {
+      "start": 11.48,
+      "end": 21.93,
+      "text": "بيانات الأمم المتحدة: إحصاءات دولية تنشرها الأمم المتحدة ووكالاتها، وتُستخدم لتحليل قضايا عالمية مثل السكان والتنمية والبيئة."
+     },
+     {
+      "start": 22.73,
+      "end": 29.78,
+      "text": "Kaggle: منصة تدير مسابقات تحليل البيانات وتنشر مجموعات بيانات في مجالات متنوعة."
+     },
+     {
+      "start": 30.58,
+      "end": 39.03,
+      "text": "على هذه المنصات يمكن البحث عن البيانات وتحميلها من المتصفح، وفي حالات كثيرة عبر واجهة برمجة التطبيقات."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-3/audio/page-003-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.48,
+      "end": 10.14,
+      "text": "World Bank Open Data: statistics on economy, population, education, and health for countries worldwide, used for international comparisons."
+     },
+     {
+      "start": 11.0,
+      "end": 20.71,
+      "text": "UN Data: international statistics published by the United Nations and its agencies, used for global issues such as population, development, and environment."
+     },
+     {
+      "start": 21.57,
+      "end": 27.39,
+      "text": "Kaggle: a platform that runs data analysis competitions and publishes datasets in many fields."
+     },
+     {
+      "start": 28.25,
+      "end": 34.36,
+      "text": "On these platforms, data can be searched and downloaded from a browser, and often also fetched through an API."
+     }
+    ]
    },
    {
     "no": 4,
@@ -40,7 +162,51 @@
     "arHtml": "<h3>الحصول على البيانات عبر API</h3><p>واجهة برمجة التطبيقات (API): قواعد تفاعل البرامج مع بعضها، وتُستخدم في خدمات الويب للحصول على البيانات.</p><p>باستخدام API نحصل على البيانات مباشرة دون متصفح، ونتعامل مع كميات كبيرة بكفاءة.</p><p>نقطة النهاية (Endpoint): رابط URL الذي يُرسل إليه الطلب.</p><p>تنسيق JSON: أشهر تنسيق لعرض البيانات كأزواج «اسم وقيمة»، سهل القراءة للبشر ومعالجته بلغات البرمجة.</p>",
     "enHtml": "<h3>Obtaining Data via APIs</h3><p>API (Application Programming Interface): rules for how software interacts, widely used in web services to obtain data.</p><p>With an API, data is obtained directly without a browser, so large amounts of data can be handled efficiently.</p><p>Endpoint: the URL that a request is sent to.</p><p>JSON (JavaScript Object Notation): the common format that shows data as name and value pairs; easy for humans to read and for programs to handle.</p>",
     "audioAr": "/learn/interactive/5-3/audio/page-004-ar.mp3",
-    "audioEn": "/learn/interactive/5-3/audio/page-004-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.42,
+      "end": 11.08,
+      "text": "واجهة برمجة التطبيقات (API): قواعد تفاعل البرامج مع بعضها، وتُستخدم في خدمات الويب للحصول على البيانات."
+     },
+     {
+      "start": 11.88,
+      "end": 19.22,
+      "text": "باستخدام API نحصل على البيانات مباشرة دون متصفح، ونتعامل مع كميات كبيرة بكفاءة."
+     },
+     {
+      "start": 20.01,
+      "end": 24.98,
+      "text": "نقطة النهاية (Endpoint): رابط URL الذي يُرسل إليه الطلب."
+     },
+     {
+      "start": 25.77,
+      "end": 34.45,
+      "text": "تنسيق JSON: أشهر تنسيق لعرض البيانات كأزواج «اسم وقيمة»، سهل القراءة للبشر ومعالجته بلغات البرمجة."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-3/audio/page-004-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.84,
+      "end": 9.16,
+      "text": "API (Application Programming Interface): rules for how software interacts, widely used in web services to obtain data."
+     },
+     {
+      "start": 10.03,
+      "end": 16.36,
+      "text": "With an API, data is obtained directly without a browser, so large amounts of data can be handled efficiently."
+     },
+     {
+      "start": 17.23,
+      "end": 19.99,
+      "text": "Endpoint: the URL that a request is sent to."
+     },
+     {
+      "start": 20.86,
+      "end": 29.43,
+      "text": "JSON (JavaScript Object Notation): the common format that shows data as name and value pairs; easy for humans to read and for programs to handle."
+     }
+    ]
    },
    {
     "no": 5,
@@ -49,7 +215,51 @@
     "arHtml": "<h3>كيف تعمل واجهة برمجة التطبيقات؟</h3><p>العميل (برنامج المستخدم) يرسل طلبًا إلى نقطة النهاية الخاصة بواجهة API.</p><p>الخادم يعالج الطلب ويعيد البيانات المطلوبة بصيغة محددة، وغالبًا JSON.</p><p>العميل يستقبل الاستجابة ويستخرج الأجزاء التي يحتاجها ويستخدمها.</p><p>عند الاستخدام: التزم بشروط الاستخدام، ولا ترسل طلبات كثيرة في وقت قصير، وتأكد من حدود الاستخدام المسموح.</p>",
     "enHtml": "<h3>How an API Request Works</h3><p>The client (the user&#x27;s program) sends a request to the API endpoint.</p><p>The server processes the request and returns the requested data in a set format, most often JSON.</p><p>The client receives the response, extracts the needed parts, and uses them.</p><p>When using an API: follow the terms of use, do not send too many requests in a short time, and confirm the allowed scope of use.</p>",
     "audioAr": "/learn/interactive/5-3/audio/page-005-ar.mp3",
-    "audioEn": "/learn/interactive/5-3/audio/page-005-en.mp3"
+    "captionsAr": [
+     {
+      "start": 3.56,
+      "end": 10.43,
+      "text": "العميل (برنامج المستخدم) يرسل طلبًا إلى نقطة النهاية الخاصة بواجهة API."
+     },
+     {
+      "start": 11.23,
+      "end": 17.02,
+      "text": "الخادم يعالج الطلب ويعيد البيانات المطلوبة بصيغة محددة، وغالبًا JSON."
+     },
+     {
+      "start": 17.82,
+      "end": 22.98,
+      "text": "العميل يستقبل الاستجابة ويستخرج الأجزاء التي يحتاجها ويستخدمها."
+     },
+     {
+      "start": 23.77,
+      "end": 32.65,
+      "text": "عند الاستخدام: التزم بشروط الاستخدام، ولا ترسل طلبات كثيرة في وقت قصير، وتأكد من حدود الاستخدام المسموح."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-3/audio/page-005-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.74,
+      "end": 6.12,
+      "text": "The client (the user's program) sends a request to the API endpoint."
+     },
+     {
+      "start": 6.99,
+      "end": 12.82,
+      "text": "The server processes the request and returns the requested data in a set format, most often JSON."
+     },
+     {
+      "start": 13.69,
+      "end": 17.9,
+      "text": "The client receives the response, extracts the needed parts, and uses them."
+     },
+     {
+      "start": 18.76,
+      "end": 26.3,
+      "text": "When using an API: follow the terms of use, do not send too many requests in a short time, and confirm the allowed scope of use."
+     }
+    ]
    },
    {
     "no": 6,
@@ -58,7 +268,41 @@
     "arHtml": "<h3>شروط الاستخدام</h3><p>حتى البيانات المفتوحة لها حدود: لكل مجموعة بيانات نطاق محدد للاستخدام المجاني.</p><p>تحقق دائمًا من شروط الاستخدام قبل استخدام أي مجموعة بيانات.</p><p>عند استخدام API التزم بالشروط، ولا ترسل طلبات مفرطة، وتأكد من نطاق الاستخدام المسموح للبيانات.</p>",
     "enHtml": "<h3>Terms of Use</h3><p>Even open data has limits: each dataset sets its own scope of free use.</p><p>Always check the terms of use of a dataset before you use it.</p><p>With an API, follow the terms, avoid excessive requests, and confirm the allowed scope of use for the data.</p>",
     "audioAr": "/learn/interactive/5-3/audio/page-006-ar.mp3",
-    "audioEn": "/learn/interactive/5-3/audio/page-006-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.14,
+      "end": 7.36,
+      "text": "حتى البيانات المفتوحة لها حدود: لكل مجموعة بيانات نطاق محدد للاستخدام المجاني."
+     },
+     {
+      "start": 8.14,
+      "end": 12.67,
+      "text": "تحقق دائمًا من شروط الاستخدام قبل استخدام أي مجموعة بيانات."
+     },
+     {
+      "start": 13.47,
+      "end": 21.36,
+      "text": "عند استخدام API التزم بالشروط، ولا ترسل طلبات مفرطة، وتأكد من نطاق الاستخدام المسموح للبيانات."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-3/audio/page-006-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.75,
+      "end": 5.05,
+      "text": "Even open data has limits: each dataset sets its own scope of free use."
+     },
+     {
+      "start": 5.91,
+      "end": 9.03,
+      "text": "Always check the terms of use of a dataset before you use it."
+     },
+     {
+      "start": 9.89,
+      "end": 16.34,
+      "text": "With an API, follow the terms, avoid excessive requests, and confirm the allowed scope of use for the data."
+     }
+    ]
    },
    {
     "no": 7,
@@ -67,7 +311,41 @@
     "arHtml": "<h3>توثيق المصدر</h3><p>عند استخدام البيانات يجب ذكر المصدر (توثيق المصدر).</p><p>يشمل التوثيق عادة: جهة مقدمة البيانات، واسم البيانات، وتاريخ الحصول عليها، ورابط URL.</p><p>توثيق المصدر يدل على موثوقية البيانات، ويتيح للآخرين التحقق من التحليل.</p>",
     "enHtml": "<h3>Citing the Source</h3><p>When using data, the source must be cited.</p><p>A citation usually includes the provider, the name of the data, the date of acquisition, and the URL.</p><p>Citing the source shows the reliability of the data and lets others verify the analysis.</p>",
     "audioAr": "/learn/interactive/5-3/audio/page-007-ar.mp3",
-    "audioEn": "/learn/interactive/5-3/audio/page-007-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.03,
+      "end": 4.87,
+      "text": "عند استخدام البيانات يجب ذكر المصدر (توثيق المصدر)."
+     },
+     {
+      "start": 5.65,
+      "end": 13.62,
+      "text": "يشمل التوثيق عادة: جهة مقدمة البيانات، واسم البيانات، وتاريخ الحصول عليها، ورابط URL."
+     },
+     {
+      "start": 14.41,
+      "end": 20.31,
+      "text": "توثيق المصدر يدل على موثوقية البيانات، ويتيح للآخرين التحقق من التحليل."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-3/audio/page-007-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.0,
+      "end": 3.33,
+      "text": "When using data, the source must be cited."
+     },
+     {
+      "start": 4.19,
+      "end": 10.01,
+      "text": "A citation usually includes the provider, the name of the data, the date of acquisition, and the URL."
+     },
+     {
+      "start": 10.88,
+      "end": 15.6,
+      "text": "Citing the source shows the reliability of the data and lets others verify the analysis."
+     }
+    ]
    },
    {
     "no": 8,
@@ -76,7 +354,51 @@
     "arHtml": "<h3>سؤال على نمط الامتحان</h3><p>لماذا يتحقق المحلل من شروط الاستخدام ويذكر المصدر حتى لو كانت البيانات مجانية ومفتوحة؟ (6 درجات)</p><p>شروط الاستخدام تحدد حقك في استخدام البيانات.</p><p>توثيق المصدر يدل على موثوقية البيانات.</p><p>يتيح للآخرين التحقق من التحليل وإعادة فحصه.</p>",
     "enHtml": "<h3>Exam-Style Question</h3><p>Why must an analyst check the terms of use and cite the source even when data is free and open? (6 marks)</p><p>Terms of use define your right to use the data.</p><p>Citing the source signals the reliability of the data.</p><p>It lets others verify the analysis.</p>",
     "audioAr": "/learn/interactive/5-3/audio/page-008-ar.mp3",
-    "audioEn": "/learn/interactive/5-3/audio/page-008-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.91,
+      "end": 11.01,
+      "text": "لماذا يتحقق المحلل من شروط الاستخدام ويذكر المصدر حتى لو كانت البيانات مجانية ومفتوحة؟ (6 درجات)"
+     },
+     {
+      "start": 11.22,
+      "end": 14.61,
+      "text": "شروط الاستخدام تحدد حقك في استخدام البيانات."
+     },
+     {
+      "start": 15.4,
+      "end": 18.34,
+      "text": "توثيق المصدر يدل على موثوقية البيانات."
+     },
+     {
+      "start": 19.14,
+      "end": 22.78,
+      "text": "يتيح للآخرين التحقق من التحليل وإعادة فحصه."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-3/audio/page-008-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.25,
+      "end": 7.69,
+      "text": "Why must an analyst check the terms of use and cite the source even when data is free and open? (6 marks)"
+     },
+     {
+      "start": 7.83,
+      "end": 10.15,
+      "text": "Terms of use define your right to use the data."
+     },
+     {
+      "start": 11.01,
+      "end": 13.78,
+      "text": "Citing the source signals the reliability of the data."
+     },
+     {
+      "start": 14.64,
+      "end": 16.79,
+      "text": "It lets others verify the analysis."
+     }
+    ]
    }
   ]
  },

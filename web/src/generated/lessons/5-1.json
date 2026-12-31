@@ -13,7 +13,41 @@
     "arHtml": "<h3>طرق جمع البيانات</h3><p>الوحدة الخامسة: جمع البيانات وتنقيتها. الدرس الأول من الوحدة الخامسة.</p><p>قبل أن تثق في ما تقوله البيانات، يجب أن تثق في طريقة جمعها.</p><p>بعد هذا الدرس ستفرّق بين البيانات الأولية والثانوية، وتفهم أخذ العينات وتحيز أخذ العينات.</p>",
     "enHtml": "<h3>Methods of Data Collection</h3><p>Unit 5: Data Collection and Cleaning. Lesson 5-1.</p><p>Before you can trust what the data tells you, you must trust how it was gathered.</p><p>After this lesson you will tell primary data from secondary data, and understand sampling and sampling bias.</p>",
     "audioAr": "/learn/interactive/5-1/audio/page-001-ar.mp3",
-    "audioEn": "/learn/interactive/5-1/audio/page-001-en.mp3"
+    "captionsAr": [
+     {
+      "start": 0.1,
+      "end": 6.6,
+      "text": "الوحدة الخامسة: جمع البيانات وتنقيتها. الدرس الأول من الوحدة الخامسة."
+     },
+     {
+      "start": 7.39,
+      "end": 12.37,
+      "text": "قبل أن تثق في ما تقوله البيانات، يجب أن تثق في طريقة جمعها."
+     },
+     {
+      "start": 13.17,
+      "end": 20.65,
+      "text": "بعد هذا الدرس ستفرّق بين البيانات الأولية والثانوية، وتفهم أخذ العينات وتحيز أخذ العينات."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-1/audio/page-001-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.1,
+      "end": 4.62,
+      "text": "Unit 5: Data Collection and Cleaning. Lesson 5-1."
+     },
+     {
+      "start": 5.49,
+      "end": 9.55,
+      "text": "Before you can trust what the data tells you, you must trust how it was gathered."
+     },
+     {
+      "start": 10.41,
+      "end": 16.52,
+      "text": "After this lesson you will tell primary data from secondary data, and understand sampling and sampling bias."
+     }
+    ]
    },
    {
     "no": 2,
@@ -22,7 +56,51 @@
     "arHtml": "<h3>مراحل تحليل البيانات</h3><p>يمر تحليل البيانات بثلاث مراحل: الجمع، ثم التنظيم، ثم التحليل.</p><p>مرحلة الجمع هي الأولى: نخطط فيها لأي بيانات نجمع وكيف نجمعها.</p><p>إذا كانت البيانات غير مناسبة للسؤال، فالنتائج ستكون مضللة مهما كان التنظيم والتحليل دقيقين.</p><p>لذلك تُعد طريقة الجمع مرحلة مهمة تحدد جودة التحليل كله.</p>",
     "enHtml": "<h3>Stages of Data Analysis</h3><p>Data analysis moves through three stages: collection, then organization, then analysis.</p><p>Collection is the first stage: we plan what data to gather and how.</p><p>If the data does not suit the question, the results will mislead, however careful the later work is.</p><p>So the collection method is a key stage that shapes the quality of the whole analysis.</p>",
     "audioAr": "/learn/interactive/5-1/audio/page-002-ar.mp3",
-    "audioEn": "/learn/interactive/5-1/audio/page-002-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.64,
+      "end": 7.15,
+      "text": "يمر تحليل البيانات بثلاث مراحل: الجمع، ثم التنظيم، ثم التحليل."
+     },
+     {
+      "start": 7.93,
+      "end": 13.41,
+      "text": "مرحلة الجمع هي الأولى: نخطط فيها لأي بيانات نجمع وكيف نجمعها."
+     },
+     {
+      "start": 14.2,
+      "end": 21.68,
+      "text": "إذا كانت البيانات غير مناسبة للسؤال، فالنتائج ستكون مضللة مهما كان التنظيم والتحليل دقيقين."
+     },
+     {
+      "start": 22.47,
+      "end": 27.55,
+      "text": "لذلك تُعد طريقة الجمع مرحلة مهمة تحدد جودة التحليل كله."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-1/audio/page-002-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.6,
+      "end": 7.22,
+      "text": "Data analysis moves through three stages: collection, then organization, then analysis."
+     },
+     {
+      "start": 8.09,
+      "end": 11.85,
+      "text": "Collection is the first stage: we plan what data to gather and how."
+     },
+     {
+      "start": 12.71,
+      "end": 17.98,
+      "text": "If the data does not suit the question, the results will mislead, however careful the later work is."
+     },
+     {
+      "start": 18.84,
+      "end": 23.2,
+      "text": "So the collection method is a key stage that shapes the quality of the whole analysis."
+     }
+    ]
    },
    {
     "no": 3,
@@ -31,7 +109,61 @@
     "arHtml": "<h3>البيانات الأولية والبيانات الثانوية</h3><p>البيانات الأولية: بيانات جديدة نجمعها مباشرة لغرض محدد، مثل الاستبيانات والمقابلات والملاحظات والتجارب.</p><p>ميزتها أنها تناسب الغرض تمامًا، لكن جمعها يحتاج وقتًا وجهدًا وتكلفة.</p><p>البيانات الثانوية: بيانات موجودة مسبقًا جمعها آخرون ونشرت، مثل البيانات المفتوحة والإحصاءات الرسمية والتقارير.</p><p>نحصل منها على بيانات كثيرة بسرعة، لكنها قد لا تناسب غرضنا، أو قد يكون فيها تحيز أو نواقص.</p><p>في التحليل الحقيقي نجمع بين النوعين حسب الغرض والقيود.</p>",
     "enHtml": "<h3>Primary Data and Secondary Data</h3><p>Primary data: new data gathered directly for a specific purpose, such as surveys, interviews, observations, and experiments.</p><p>Its strength: it fits the purpose well. Its cost: collection takes time, effort, and money.</p><p>Secondary data: data already collected and published by others, such as open datasets, official statistics, and reports.</p><p>We get large amounts of it quickly, but it may not fit our purpose, and it may carry bias or gaps.</p><p>In real analysis, we combine the two types according to the purpose and the constraints.</p>",
     "audioAr": "/learn/interactive/5-1/audio/page-003-ar.mp3",
-    "audioEn": "/learn/interactive/5-1/audio/page-003-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.56,
+      "end": 11.41,
+      "text": "البيانات الأولية: بيانات جديدة نجمعها مباشرة لغرض محدد، مثل الاستبيانات والمقابلات والملاحظات والتجارب."
+     },
+     {
+      "start": 12.19,
+      "end": 18.17,
+      "text": "ميزتها أنها تناسب الغرض تمامًا، لكن جمعها يحتاج وقتًا وجهدًا وتكلفة."
+     },
+     {
+      "start": 18.95,
+      "end": 27.92,
+      "text": "البيانات الثانوية: بيانات موجودة مسبقًا جمعها آخرون ونشرت، مثل البيانات المفتوحة والإحصاءات الرسمية والتقارير."
+     },
+     {
+      "start": 28.7,
+      "end": 36.9,
+      "text": "نحصل منها على بيانات كثيرة بسرعة، لكنها قد لا تناسب غرضنا، أو قد يكون فيها تحيز أو نواقص."
+     },
+     {
+      "start": 37.68,
+      "end": 41.9,
+      "text": "في التحليل الحقيقي نجمع بين النوعين حسب الغرض والقيود."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-1/audio/page-003-en.mp3",
+    "captionsEn": [
+     {
+      "start": 2.01,
+      "end": 9.82,
+      "text": "Primary data: new data gathered directly for a specific purpose, such as surveys, interviews, observations, and experiments."
+     },
+     {
+      "start": 10.69,
+      "end": 17.14,
+      "text": "Its strength: it fits the purpose well. Its cost: collection takes time, effort, and money."
+     },
+     {
+      "start": 18.0,
+      "end": 25.54,
+      "text": "Secondary data: data already collected and published by others, such as open datasets, official statistics, and reports."
+     },
+     {
+      "start": 26.4,
+      "end": 31.77,
+      "text": "We get large amounts of it quickly, but it may not fit our purpose, and it may carry bias or gaps."
+     },
+     {
+      "start": 32.64,
+      "end": 37.35,
+      "text": "In real analysis, we combine the two types according to the purpose and the constraints."
+     }
+    ]
    },
    {
     "no": 4,
@@ -40,7 +172,51 @@
     "arHtml": "<h3>المجتمع الإحصائي والعينة</h3><p>المجتمع الإحصائي: كل الأفراد أو العناصر التي تنطبق عليها نتائج الدراسة.</p><p>العينة: الجزء من المجتمع الذي ندرسه فعليًا.</p><p>دراسة المجتمع كله تسمى حصرًا شاملًا، ودراسة عينة مختارة تسمى مسحًا بالعينة.</p><p>أخذ العينات: اختيار عينة من المجتمع. وتختلف موثوقية النتائج حسب طريقة الاختيار.</p>",
     "enHtml": "<h3>Population and Sample</h3><p>Population: the entire group of people or items that the study is about.</p><p>Sample: the part of the population that is actually studied.</p><p>Studying the whole population is a complete survey (census); studying a chosen part is a sample survey.</p><p>Sampling: selecting a sample from the population. How reliable the conclusions are depends on the sampling method.</p>",
     "audioAr": "/learn/interactive/5-1/audio/page-004-ar.mp3",
-    "audioEn": "/learn/interactive/5-1/audio/page-004-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.9,
+      "end": 7.41,
+      "text": "المجتمع الإحصائي: كل الأفراد أو العناصر التي تنطبق عليها نتائج الدراسة."
+     },
+     {
+      "start": 8.19,
+      "end": 12.18,
+      "text": "العينة: الجزء من المجتمع الذي ندرسه فعليًا."
+     },
+     {
+      "start": 12.98,
+      "end": 19.62,
+      "text": "دراسة المجتمع كله تسمى حصرًا شاملًا، ودراسة عينة مختارة تسمى مسحًا بالعينة."
+     },
+     {
+      "start": 20.41,
+      "end": 28.16,
+      "text": "أخذ العينات: اختيار عينة من المجتمع. وتختلف موثوقية النتائج حسب طريقة الاختيار."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-1/audio/page-004-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.4,
+      "end": 5.66,
+      "text": "Population: the entire group of people or items that the study is about."
+     },
+     {
+      "start": 6.53,
+      "end": 9.85,
+      "text": "Sample: the part of the population that is actually studied."
+     },
+     {
+      "start": 10.71,
+      "end": 16.71,
+      "text": "Studying the whole population is a complete survey (census); studying a chosen part is a sample survey."
+     },
+     {
+      "start": 17.57,
+      "end": 24.64,
+      "text": "Sampling: selecting a sample from the population. How reliable the conclusions are depends on the sampling method."
+     }
+    ]
    },
    {
     "no": 5,
@@ -49,7 +225,51 @@
     "arHtml": "<h3>أخذ العينات العشوائي</h3><p>العينة العشوائية البسيطة: اختيار أفراد العينة بالصدفة البحتة دون تحيز، ولكل فرد فرصة متساوية.</p><p>العينة الطبقية: تقسيم المجتمع إلى طبقات مثل النوع أو الفئة العمرية، ثم اختيار عينة عشوائية من كل طبقة.</p><p>البسيطة هي الطريقة الأساسية وتصلح عندما نعرف القليل عن المجتمع.</p><p>الطبقية تعكس تركيب المجتمع مثل نسب النوع والعمر، فتقلل التحيز عندما تختلف الطبقات.</p>",
     "enHtml": "<h3>Random Sampling</h3><p>Simple random sampling: pick the sample purely by chance, with no bias and an equal chance for every member.</p><p>Stratified sampling: divide the population into strata such as gender or age group, then pick a random sample from each stratum.</p><p>Simple random sampling is the basic method and works when little is known about the population.</p><p>Stratified sampling mirrors the make-up of the population, such as gender and age ratios, so it reduces bias when strata differ.</p>",
     "audioAr": "/learn/interactive/5-1/audio/page-005-ar.mp3",
-    "audioEn": "/learn/interactive/5-1/audio/page-005-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.48,
+      "end": 9.53,
+      "text": "العينة العشوائية البسيطة: اختيار أفراد العينة بالصدفة البحتة دون تحيز، ولكل فرد فرصة متساوية."
+     },
+     {
+      "start": 10.32,
+      "end": 19.11,
+      "text": "العينة الطبقية: تقسيم المجتمع إلى طبقات مثل النوع أو الفئة العمرية، ثم اختيار عينة عشوائية من كل طبقة."
+     },
+     {
+      "start": 19.91,
+      "end": 25.02,
+      "text": "البسيطة هي الطريقة الأساسية وتصلح عندما نعرف القليل عن المجتمع."
+     },
+     {
+      "start": 25.82,
+      "end": 32.89,
+      "text": "الطبقية تعكس تركيب المجتمع مثل نسب النوع والعمر، فتقلل التحيز عندما تختلف الطبقات."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-1/audio/page-005-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.02,
+      "end": 7.33,
+      "text": "Simple random sampling: pick the sample purely by chance, with no bias and an equal chance for every member."
+     },
+     {
+      "start": 8.19,
+      "end": 15.55,
+      "text": "Stratified sampling: divide the population into strata such as gender or age group, then pick a random sample from each stratum."
+     },
+     {
+      "start": 16.41,
+      "end": 21.3,
+      "text": "Simple random sampling is the basic method and works when little is known about the population."
+     },
+     {
+      "start": 22.16,
+      "end": 29.69,
+      "text": "Stratified sampling mirrors the make-up of the population, such as gender and age ratios, so it reduces bias when strata differ."
+     }
+    ]
    },
    {
     "no": 6,
@@ -58,7 +278,41 @@
     "arHtml": "<h3>تحيز أخذ العينات</h3><p>تحيز أخذ العينات: يحدث عندما تكون طريقة اختيار العينة منحازة فلا تعكس حال المجتمع الحقيقي.</p><p>عند وجود التحيز لا يمكن تعميم النتائج على المجتمع كله.</p><p>العينة المنحازة تعطي إجابة واثقة، لكنها خاطئة.</p>",
     "enHtml": "<h3>Sampling Bias</h3><p>Sampling bias: it happens when the way the sample is chosen is biased and does not reflect the real population.</p><p>When bias is present, the conclusions cannot be applied to the whole population.</p><p>A biased sample gives a confident answer that is simply wrong.</p>",
     "audioAr": "/learn/interactive/5-1/audio/page-006-ar.mp3",
-    "audioEn": "/learn/interactive/5-1/audio/page-006-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.43,
+      "end": 8.99,
+      "text": "تحيز أخذ العينات: يحدث عندما تكون طريقة اختيار العينة منحازة فلا تعكس حال المجتمع الحقيقي."
+     },
+     {
+      "start": 9.77,
+      "end": 13.93,
+      "text": "عند وجود التحيز لا يمكن تعميم النتائج على المجتمع كله."
+     },
+     {
+      "start": 14.72,
+      "end": 19.01,
+      "text": "العينة المنحازة تعطي إجابة واثقة، لكنها خاطئة."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-1/audio/page-006-en.mp3",
+    "captionsEn": [
+     {
+      "start": 0.96,
+      "end": 6.92,
+      "text": "Sampling bias: it happens when the way the sample is chosen is biased and does not reflect the real population."
+     },
+     {
+      "start": 7.79,
+      "end": 12.14,
+      "text": "When bias is present, the conclusions cannot be applied to the whole population."
+     },
+     {
+      "start": 13.0,
+      "end": 16.19,
+      "text": "A biased sample gives a confident answer that is simply wrong."
+     }
+    ]
    },
    {
     "no": 7,
@@ -67,7 +321,51 @@
     "arHtml": "<h3>أنواع التحيز في الاستطلاعات</h3><p>تحيز الاختيار الذاتي: ينتج عن استجابة من يرغبون في الاستجابة فقط، مثل استطلاع ويب يجيب عنه المهتمون فقط.</p><p>تحيز الاستجابة: المستجيبون يعطون إجابات تبدو مرغوبة أكثر من كونها دقيقة، مثل المبالغة في وقت الدراسة.</p><p>تحيز الوقت أو المكان: ينتج عن قصر وقت الاستطلاع أو مكانه، مثل السؤال أمام محطة في عصر يوم عمل، فلا يظهر الموظفون والطلاب.</p><p>تحيز الاختيار متعلق بمن نسأل، وتحيز الاستجابة متعلق بكيفية الإجابة.</p>",
     "enHtml": "<h3>Types of Bias in Surveys</h3><p>Self-selection bias: caused by only those who want to respond answering, such as a web poll where only interested people reply.</p><p>Response bias: people give answers that look desirable rather than accurate, such as overstating study time.</p><p>Time/location bias: caused by limiting when or where the survey runs, such as asking outside a station on a weekday afternoon, so workers and students are missing.</p><p>Selection bias is about who is asked; response bias is about how they answer.</p>",
     "audioAr": "/learn/interactive/5-1/audio/page-007-ar.mp3",
-    "audioEn": "/learn/interactive/5-1/audio/page-007-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.88,
+      "end": 10.47,
+      "text": "تحيز الاختيار الذاتي: ينتج عن استجابة من يرغبون في الاستجابة فقط، مثل استطلاع ويب يجيب عنه المهتمون فقط."
+     },
+     {
+      "start": 11.25,
+      "end": 19.61,
+      "text": "تحيز الاستجابة: المستجيبون يعطون إجابات تبدو مرغوبة أكثر من كونها دقيقة، مثل المبالغة في وقت الدراسة."
+     },
+     {
+      "start": 20.4,
+      "end": 30.53,
+      "text": "تحيز الوقت أو المكان: ينتج عن قصر وقت الاستطلاع أو مكانه، مثل السؤال أمام محطة في عصر يوم عمل، فلا يظهر الموظفون والطلاب."
+     },
+     {
+      "start": 31.33,
+      "end": 37.66,
+      "text": "تحيز الاختيار متعلق بمن نسأل، وتحيز الاستجابة متعلق بكيفية الإجابة."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-1/audio/page-007-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.49,
+      "end": 8.39,
+      "text": "Self-selection bias: caused by only those who want to respond answering, such as a web poll where only interested people reply."
+     },
+     {
+      "start": 9.25,
+      "end": 15.41,
+      "text": "Response bias: people give answers that look desirable rather than accurate, such as overstating study time."
+     },
+     {
+      "start": 16.27,
+      "end": 26.01,
+      "text": "Time/location bias: caused by limiting when or where the survey runs, such as asking outside a station on a weekday afternoon, so workers and students are missing."
+     },
+     {
+      "start": 26.88,
+      "end": 31.34,
+      "text": "Selection bias is about who is asked; response bias is about how they answer."
+     }
+    ]
    },
    {
     "no": 8,
@@ -76,7 +374,51 @@
     "arHtml": "<h3>كيف نقلل التحيز؟</h3><p>يصعب إزالة تحيز أخذ العينات تمامًا، لكن يمكن تقليله بتصميم جيد للاستطلاع.</p><p>اختر الأفراد بطريقة عشوائية عادلة، وراعِ الطبقات المهمة مثل العمر والنوع.</p><p>اكتب الأسئلة بوضوح حتى يستطيع المستجيب أن يجيب بصدق.</p><p>الخلاصة: ابدأ بجمع بيانات مناسبة، وادرس عينة عادلة، واستخدم العينات العشوائية، واحذر تحيز أخذ العينات.</p>",
     "enHtml": "<h3>How to Reduce Bias</h3><p>Sampling bias is hard to remove completely, but careful survey design can reduce it.</p><p>Choose people at random and fairly, and take key strata such as age and gender into account.</p><p>Word the questions clearly so people can answer truthfully.</p><p>Key takeaway: collect the right data, study a fair sample, use random sampling, and guard against sampling bias.</p>",
     "audioAr": "/learn/interactive/5-1/audio/page-008-ar.mp3",
-    "audioEn": "/learn/interactive/5-1/audio/page-008-en.mp3"
+    "captionsAr": [
+     {
+      "start": 2.39,
+      "end": 8.91,
+      "text": "يصعب إزالة تحيز أخذ العينات تمامًا، لكن يمكن تقليله بتصميم جيد للاستطلاع."
+     },
+     {
+      "start": 9.7,
+      "end": 15.64,
+      "text": "اختر الأفراد بطريقة عشوائية عادلة، وراعِ الطبقات المهمة مثل العمر والنوع."
+     },
+     {
+      "start": 16.43,
+      "end": 20.88,
+      "text": "اكتب الأسئلة بوضوح حتى يستطيع المستجيب أن يجيب بصدق."
+     },
+     {
+      "start": 21.67,
+      "end": 30.73,
+      "text": "الخلاصة: ابدأ بجمع بيانات مناسبة، وادرس عينة عادلة، واستخدم العينات العشوائية، واحذر تحيز أخذ العينات."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-1/audio/page-008-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.15,
+      "end": 5.95,
+      "text": "Sampling bias is hard to remove completely, but careful survey design can reduce it."
+     },
+     {
+      "start": 6.81,
+      "end": 11.71,
+      "text": "Choose people at random and fairly, and take key strata such as age and gender into account."
+     },
+     {
+      "start": 12.57,
+      "end": 15.71,
+      "text": "Word the questions clearly so people can answer truthfully."
+     },
+     {
+      "start": 16.57,
+      "end": 23.4,
+      "text": "Key takeaway: collect the right data, study a fair sample, use random sampling, and guard against sampling bias."
+     }
+    ]
    },
    {
     "no": 9,
@@ -85,7 +427,51 @@
     "arHtml": "<h3>سؤال على نمط الامتحان</h3><p>سؤال: اشرح لماذا يمكن لعينة متحيزة أن تجعل التحليل بلا قيمة حتى لو كانت الحسابات صحيحة. (6 درجات)</p><p>نقاط الإجابة: العينة وظيفتها أن تكون صورة مصغرة من المجتمع الإحصائي.</p><p>إذا كان الاختيار منحازًا، فالعينة لا تمثل المجتمع ولو كانت الحسابات دقيقة.</p><p>النتيجة تكون واثقة لكنها خاطئة، ولا يمكن تعميمها على المجتمع كله.</p>",
     "enHtml": "<h3>Exam-Style Question</h3><p>Question: Explain why a biased sample can make an analysis worthless even when the calculations are correct. (6 marks)</p><p>Answer points: the sample is meant to be a miniature of the population.</p><p>If the selection is biased, the sample does not represent the population, even if the calculations are correct.</p><p>The result is confident but wrong, and cannot be applied to the whole population.</p>",
     "audioAr": "/learn/interactive/5-1/audio/page-009-ar.mp3",
-    "audioEn": "/learn/interactive/5-1/audio/page-009-en.mp3"
+    "captionsAr": [
+     {
+      "start": 1.91,
+      "end": 11.65,
+      "text": "سؤال: اشرح لماذا يمكن لعينة متحيزة أن تجعل التحليل بلا قيمة حتى لو كانت الحسابات صحيحة. (6 درجات)"
+     },
+     {
+      "start": 11.85,
+      "end": 17.7,
+      "text": "نقاط الإجابة: العينة وظيفتها أن تكون صورة مصغرة من المجتمع الإحصائي."
+     },
+     {
+      "start": 18.5,
+      "end": 24.53,
+      "text": "إذا كان الاختيار منحازًا، فالعينة لا تمثل المجتمع ولو كانت الحسابات دقيقة."
+     },
+     {
+      "start": 25.32,
+      "end": 30.92,
+      "text": "النتيجة تكون واثقة لكنها خاطئة، ولا يمكن تعميمها على المجتمع كله."
+     }
+    ],
+    "audioEn": "/learn/interactive/5-1/audio/page-009-en.mp3",
+    "captionsEn": [
+     {
+      "start": 1.23,
+      "end": 9.04,
+      "text": "Question: Explain why a biased sample can make an analysis worthless even when the calculations are correct. (6 marks)"
+     },
+     {
+      "start": 9.2,
+      "end": 12.96,
+      "text": "Answer points: the sample is meant to be a miniature of the population."
+     },
+     {
+      "start": 13.82,
+      "end": 20.02,
+      "text": "If the selection is biased, the sample does not represent the population, even if the calculations are correct."
+     },
+     {
+      "start": 20.89,
+      "end": 25.1,
+      "text": "The result is confident but wrong, and cannot be applied to the whole population."
+     }
+    ]
    }
   ]
  },

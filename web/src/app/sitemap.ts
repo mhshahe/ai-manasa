@@ -8,6 +8,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPaths: { path: string; priority: number; freq: "daily" | "weekly" | "monthly" }[] = [
     { path: "", priority: 1, freq: "weekly" },
     { path: "/units", priority: 0.9, freq: "weekly" },
+    { path: "/experience", priority: 0.8, freq: "weekly" },
     { path: "/glossary", priority: 0.8, freq: "weekly" },
     { path: "/pricing", priority: 0.8, freq: "weekly" },
     { path: "/exams", priority: 0.7, freq: "weekly" },

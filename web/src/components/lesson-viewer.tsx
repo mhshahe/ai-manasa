@@ -1,11 +1,18 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useConvexAuth, useMutation, useQuery } from "convex/react";
 import { useAuthToken } from "@convex-dev/auth/react";
 import { api } from "../../convex/_generated/api";
 import { CONVEX_CONFIGURED } from "@/lib/convex-ready";
 import type { InteractivePage } from "@/generated/lessons";
+
+function fmtTime(t: number) {
+  if (!isFinite(t) || t < 0) t = 0;
+  const m = Math.floor(t / 60);
+  const s = Math.floor(t % 60);
+  return `${m}:${s < 10 ? "0" : ""}${s}`;
+}
 
 function PlayIcon() {
   return (
@@ -87,10 +94,13 @@ function Viewer({ pages, token, resumePage, onPageChange }: ViewerProps) {
   const [lang, setLang] = useState<"ar" | "en">("ar");
   const [showText, setShowText] = useState(true);
   const [playing, setPlaying] = useState(false);
+  const [activeCaption, setActiveCaption] = useState(-1);
   const [resumedFrom, setResumedFrom] = useState<number | null>(null);
   const wantPlay = useRef(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const resumeApplied = useRef(false);
+  const pendingSeek = useRef<number | null>(null);
+  const captionRefs = useRef<(HTMLButtonElement | null)[]>([]);
 
   // استكمال من آخر صفحة وصل إليها الطالب (مرة واحدة عند تحميل القيمة المحفوظة).
   useEffect(() => {
@@ -110,12 +120,71 @@ function Viewer({ pages, token, resumePage, onPageChange }: ViewerProps) {
   const audioSrc = withToken(lang === "ar" ? page.audioAr : page.audioEn);
   const imageSrc = withToken(page.image) ?? page.image;
   const textHtml = lang === "ar" ? page.arHtml : page.enHtml;
+  // الترجمة المتزامنة (إن وُجدت توقيتات للصفحة باللغة المختارة).
+  const captions = useMemo(
+    () => (lang === "ar" ? page.captionsAr : page.captionsEn) ?? [],
+    [lang, page],
+  );
+  const synced = captions.length > 0;
+  const lessonHasSync = pages.some(
+    (p) => (p.captionsAr?.length ?? 0) + (p.captionsEn?.length ?? 0) > 0,
+  );
+  const headingsHtml = synced ? (textHtml?.match(/<h3[\s\S]*?<\/h3>/g) ?? []).join("") : "";
   const total = pages.length;
+
+  // إبراز السطر الجاري مع الصوت.
+  useEffect(() => {
+    if (!playing || captions.length === 0) return;
+    let raf = 0;
+    const tick = () => {
+      const a = audioRef.current;
+      if (a) {
+        const t = a.currentTime;
+        let active = -1;
+        for (let i = 0; i < captions.length; i++) {
+          const c = captions[i];
+          if (t >= c.start - 0.05 && t <= c.end + 0.15) {
+            active = i;
+            break;
+          }
+        }
+        setActiveCaption((prev) => (prev === active ? prev : active));
+      }
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [playing, captions]);
+
+  // إبقاء السطر الجاري ظاهرًا داخل صندوق الترجمة.
+  useEffect(() => {
+    if (activeCaption < 0) return;
+    captionRefs.current[activeCaption]?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }, [activeCaption]);
+
+  // الانتقال إلى سطر عند الضغط عليه وتشغيل الصوت منه.
+  const playFrom = (i: number) => {
+    const a = audioRef.current;
+    const c = captions[i];
+    if (!a || !c) return;
+    wantPlay.current = true;
+    setActiveCaption(i);
+    if (a.readyState >= 1) {
+      a.currentTime = c.start;
+    } else {
+      pendingSeek.current = c.start;
+    }
+    a.play().catch(() => {
+      wantPlay.current = false;
+      setPlaying(false);
+    });
+  };
 
   const goto = (next: number, keepPlaying: boolean) => {
     if (next < 0 || next >= total) return;
     wantPlay.current = keepPlaying;
     if (next !== idx) onPageChange?.(next);
+    setActiveCaption(-1);
     setIdx(next);
   };
 
@@ -159,6 +228,7 @@ function Viewer({ pages, token, resumePage, onPageChange }: ViewerProps) {
 
   const switchLang = (l: "ar" | "en") => {
     wantPlay.current = playing;
+    setActiveCaption(-1);
     setLang(l);
   };
 
@@ -168,7 +238,9 @@ function Viewer({ pages, token, resumePage, onPageChange }: ViewerProps) {
         <div>
           <h3 className="text-base font-extrabold text-navy">الشرح التفاعلي المسموع</h3>
           <p className="text-xs text-muted">
-            {total} صفحة مصوّرة · تسجيل صوتي لكل صفحة (عربي / English) · نص مكتوب لكل صفحة
+            {total} صفحة مصوّرة · تسجيل صوتي لكل صفحة (عربي / English) · {
+              lessonHasSync ? "ترجمة نصية متزامنة مع الصوت" : "نص مكتوب لكل صفحة"
+            }
           </p>
         </div>
         <span className="rounded-full bg-cream px-3 py-1 text-xs font-bold text-navy">
@@ -277,7 +349,52 @@ function Viewer({ pages, token, resumePage, onPageChange }: ViewerProps) {
               lang={lang}
               className="lesson-prose lesson-prose-sm mt-4 max-h-[340px] overflow-y-auto rounded-xl border border-line bg-[#fdfcf9] p-4"
             >
-              {textHtml ? (
+              {synced ? (
+                <div>
+                  {headingsHtml ? (
+                    <div className="mb-2 flex items-center justify-between gap-2">
+                      <div dangerouslySetInnerHTML={{ __html: headingsHtml }} />
+                      <span className="shrink-0 rounded-full bg-gold/20 px-2 py-0.5 text-[10px] font-bold text-navy">
+                        ترجمة متزامنة مع الصوت
+                      </span>
+                    </div>
+                  ) : null}
+                  <ol className="list-none space-y-1.5 p-0">
+                    {captions.map((c, i) => {
+                      const active = i === activeCaption;
+                      return (
+                        <li key={i}>
+                          <button
+                            type="button"
+                            ref={(el) => {
+                              captionRefs.current[i] = el;
+                            }}
+                            onClick={() => playFrom(i)}
+                            aria-current={active ? "true" : undefined}
+                            className={
+                              "flex w-full items-start gap-2 rounded-lg border px-2.5 py-2 text-start text-sm leading-7 transition " +
+                              (active
+                                ? "border-gold bg-gold/15 font-bold text-navy"
+                                : "border-transparent text-ink hover:bg-cream")
+                            }
+                          >
+                            <span
+                              dir="ltr"
+                              className="mt-1 shrink-0 rounded bg-white/70 px-1 text-[10px] font-bold text-muted"
+                            >
+                              {fmtTime(c.start)}
+                            </span>
+                            <span className="min-w-0">{c.text}</span>
+                          </button>
+                        </li>
+                      );
+                    })}
+                  </ol>
+                  <p className="mt-2 text-[11px] text-muted">
+                    اضغط على أي سطر لسماع الشرح من بدايته.
+                  </p>
+                </div>
+              ) : textHtml ? (
                 <div dangerouslySetInnerHTML={{ __html: textHtml }} />
               ) : (
                 <p className="text-muted">لا يوجد نص لهذه الصفحة باللغة المختارة.</p>
@@ -286,15 +403,20 @@ function Viewer({ pages, token, resumePage, onPageChange }: ViewerProps) {
           ) : null}
 
           {audioSrc ? (
-            // eslint-disable-next-line jsx-a11y/media-has-caption
             <audio
               key={`${idx}-${lang}`}
               ref={audioRef}
               src={audioSrc}
-              preload="none"
+              preload="metadata"
               onEnded={onEnded}
               onPlay={() => setPlaying(true)}
               onPause={() => setPlaying(false)}
+              onLoadedMetadata={(e) => {
+                if (pendingSeek.current !== null) {
+                  e.currentTarget.currentTime = pendingSeek.current;
+                  pendingSeek.current = null;
+                }
+              }}
             />
           ) : null}
         </div>
