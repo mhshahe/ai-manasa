@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1080"
+     height="1350"
+     viewBox="0 0 1080 1350"
+     preserveAspectRatio="xMidYMid meet"
+     style="width:100%;height:auto;max-width:1080px;display:block;margin:0 auto;">
+  <title>الوحدة الأولى ـ الدرس الثاني</title>
+  <desc>الوحدة الأولى ـ الدرس الثاني</desc>
+<defs>
+  <linearGradient id="pmDesk" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#b07a45"/>
+    <stop offset="1" stop-color="#7d4f28"/>
+  </linearGradient>
+  <pattern id="pmRules" x="0" y="120" width="1080" height="40" patternUnits="userSpaceOnUse">
+    <line x1="0" y1="39.5" x2="1080" y2="39.5" stroke="#cfe0f0" stroke-width="1.4"/>
+  </pattern>
+  <linearGradient id="ilSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="1" stop-color="#dff1f7"/>
+  </linearGradient>
+  <radialGradient id="ilGlow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#ffd24a"/>
+    <stop offset="1" stop-color="#17457f"/>
+  </radialGradient>
+</defs>
+<rect x="0" y="0" width="1080" height="1350" fill="url(#pmDesk)"/>
+<path d="M0 420 C 300 380, 700 470, 1080 410" fill="none" stroke="#3a2411" stroke-width="3" opacity=".12"/>
+<path d="M0 980 C 350 940, 720 1030, 1080 960" fill="none" stroke="#3a2411" stroke-width="3" opacity=".12"/>
+<rect x="40" y="38" width="1012" height="1290" fill="#3a2411" opacity=".18"/>
+<rect x="34" y="30" width="1012" height="1290" fill="#fffdf7"/>
+<rect x="67" y="120" width="946" height="1152" fill="url(#pmRules)"/>
+<rect x="67" y="64" width="946" height="1222" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+
+<!-- Illustration zone -->
+<g>
+  <rect x="105" y="110" width="870" height="600" rx="28" fill="url(#ilSky)"/>
+  <circle cx="190" cy="170" r="6" fill="#ffd24a"/>
+  <circle cx="770" cy="185" r="5" fill="#4fc3e8"/>
+  <circle cx="930" cy="205" r="6" fill="#ffd24a"/>
+  <circle cx="150" cy="640" r="5" fill="#4fc3e8"/>
+  <circle cx="770" cy="650" r="6" fill="#ffd24a"/>
+
+  <!-- Rings -->
+  <circle cx="464" cy="416" r="285" fill="#22303f" opacity=".18"/>
+  <circle cx="460" cy="410" r="285" fill="#8fc9f2" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="460" cy="410" r="220" fill="#4fc3e8" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="460" cy="410" r="155" fill="#2f7fb5" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="460" cy="410" r="85" fill="#17457f" stroke="#22303f" stroke-width="2.5"/>
+
+  <!-- Outer ring: sound wave -->
+  <circle cx="460" cy="158" r="30" fill="#ffffff" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="432.5" y="151" width="7" height="14" rx="3" fill="#c96a1b"/>
+  <rect x="444.5" y="144" width="7" height="28" rx="3" fill="#c96a1b"/>
+  <rect x="456.5" y="138" width="7" height="40" rx="3" fill="#c96a1b"/>
+  <rect x="468.5" y="144" width="7" height="28" rx="3" fill="#c96a1b"/>
+  <rect x="480.5" y="151" width="7" height="14" rx="3" fill="#c96a1b"/>
+
+  <!-- Outer ring: picture with recognition square -->
+  <circle cx="678" cy="536" r="30" fill="#ffffff" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="660" y="522" width="36" height="28" rx="3" fill="#dff1f7" stroke="#22303f" stroke-width="2.5"/>
+  <polygon points="662,548 674,532 684,548" fill="#2e7d32"/>
+  <polygon points="676,548 686,537 694,548" fill="#a9dcbe"/>
+  <circle cx="688" cy="529" r="3.5" fill="#ffd24a"/>
+  <rect x="667" y="527" width="21" height="19" fill="none" stroke="#c0392b" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <!-- Outer ring: speech bubbles with two-way arrow -->
+  <circle cx="242" cy="536" r="30" fill="#ffffff" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="224" y="518" width="16" height="14" rx="5" fill="#8fc9f2" stroke="#22303f" stroke-width="2.5"/>
+  <polygon points="228,531 228,537 233,531" fill="#8fc9f2"/>
+  <rect x="244" y="518" width="16" height="14" rx="5" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/>
+  <polygon points="256,531 256,537 251,531" fill="#f0c48c"/>
+  <line x1="231" y1="547" x2="253" y2="547" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="225,547 232,542 232,552" fill="#22303f"/>
+  <polygon points="259,547 252,542 252,552" fill="#22303f"/>
+
+  <!-- Second ring: data stream along curved arrow -->
+  <path d="M267 340 Q370 186 517 252" fill="none" stroke="#17457f" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="524.3,255.3 508.6,255.9 514.4,243.1" fill="#17457f"/>
+  <rect x="279" y="302" width="18" height="18" rx="3" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="333" cy="267" r="5" fill="#ffffff"/>
+  <rect x="372" y="232" width="18" height="18" rx="3" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="433" cy="232" r="5" fill="#ffd24a"/>
+  <rect x="466" y="229" width="16" height="16" rx="3" fill="#c96a1b" stroke="#22303f" stroke-width="2.5"/>
+
+  <!-- Third ring: network -->
+  <g stroke="#ffffff" stroke-width="1.4">
+    <line x1="405" y1="280" x2="460" y2="270"/>
+    <line x1="405" y1="280" x2="460" y2="293"/>
+    <line x1="405" y1="280" x2="460" y2="316"/>
+    <line x1="405" y1="315" x2="460" y2="270"/>
+    <line x1="405" y1="315" x2="460" y2="293"/>
+    <line x1="405" y1="315" x2="460" y2="316"/>
+    <line x1="460" y1="270" x2="515" y2="280"/>
+    <line x1="460" y1="293" x2="515" y2="280"/>
+    <line x1="460" y1="316" x2="515" y2="280"/>
+    <line x1="460" y1="270" x2="515" y2="315"/>
+    <line x1="460" y1="293" x2="515" y2="315"/>
+    <line x1="460" y1="316" x2="515" y2="315"/>
+  </g>
+  <g fill="#ffffff" stroke="#22303f" stroke-width="2.5">
+    <circle cx="405" cy="280" r="6"/>
+    <circle cx="405" cy="315" r="6"/>
+    <circle cx="460" cy="270" r="6"/>
+    <circle cx="460" cy="293" r="6"/>
+    <circle cx="460" cy="316" r="6"/>
+    <circle cx="515" cy="280" r="6"/>
+    <circle cx="515" cy="315" r="6"/>
+  </g>
+
+  <!-- Innermost circle: glowing spark -->
+  <circle cx="460" cy="410" r="60" fill="url(#ilGlow)"/>
+  <path d="M460 380 Q464 406 490 410 Q464 414 460 440 Q456 414 430 410 Q456 406 460 380 Z" fill="#ffd24a" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Arrows from spark to outputs -->
+  <line x1="437" y1="433" x2="403" y2="467" stroke="#ffd24a" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="397.3,472.7 411.4,467 403,458.6" fill="#ffd24a"/>
+  <line x1="460" y1="442" x2="460" y2="488" stroke="#ffd24a" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="460,496 454,482 466,482" fill="#ffd24a"/>
+  <line x1="483" y1="433" x2="517" y2="467" stroke="#ffd24a" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="522.7,472.7 508.6,467 517,458.6" fill="#ffd24a"/>
+
+  <!-- Output: page with plain lines -->
+  <rect x="359" y="481" width="26" height="34" rx="3" fill="#ffffff" stroke="#22303f" stroke-width="2.5"/>
+  <line x1="364" y1="491" x2="380" y2="491" stroke="#7f95ab" stroke-width="2"/>
+  <line x1="364" y1="498" x2="380" y2="498" stroke="#7f95ab" stroke-width="2"/>
+  <line x1="364" y1="505" x2="376" y2="505" stroke="#7f95ab" stroke-width="2"/>
+
+  <!-- Output: picture frame with landscape -->
+  <rect x="440" y="504" width="40" height="32" rx="3" fill="#dff1f7" stroke="#22303f" stroke-width="2.5"/>
+  <polygon points="443,533 455,517 466,533" fill="#2e7d32"/>
+  <polygon points="458,533 468,522 477,533" fill="#a9dcbe"/>
+  <circle cx="472" cy="512" r="4" fill="#ffd24a"/>
+
+  <!-- Output: small sound wave -->
+  <rect x="531" y="493" width="6" height="10" rx="3" fill="#ffd24a"/>
+  <rect x="541" y="487" width="6" height="22" rx="3" fill="#ffd24a"/>
+  <rect x="551" y="482" width="6" height="32" rx="3" fill="#ffd24a"/>
+  <rect x="561" y="489" width="6" height="18" rx="3" fill="#ffd24a"/>
+
+  <!-- Dotted line phone to outer ring -->
+  <path d="M780 414 Q776 368 741 352" fill="none" stroke="#22303f" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="2 8"/>
+
+  <!-- Student -->
+  <ellipse cx="874" cy="710" rx="72" ry="8" fill="#22303f" opacity=".18"/>
+  <rect x="828" y="566" width="38" height="134" rx="8" fill="#17457f" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="874" y="566" width="38" height="134" rx="8" fill="#17457f" stroke="#22303f" stroke-width="2.5"/>
+  <ellipse cx="846" cy="703" rx="22" ry="8" fill="#22303f"/>
+  <ellipse cx="894" cy="703" rx="22" ry="8" fill="#22303f"/>
+  <path d="M912 392 Q944 460 934 545 L916 545 Q922 470 900 400 Z" fill="#2f7fb5" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="925" cy="550" r="9" fill="#d59f6f" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M815 400 Q815 378 840 376 L900 376 Q925 378 925 400 L925 570 L815 570 Z" fill="#2f7fb5" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="852,376 870,398 888,376" fill="#ffffff" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="862" y="358" width="16" height="18" fill="#d59f6f"/>
+  <circle cx="870" cy="330" r="34" fill="#d59f6f" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M836 326 Q838 288 872 288 Q906 290 904 326 Q896 306 872 304 Q850 304 836 326 Z" fill="#2b211c" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="855" cy="330" r="3.5" fill="#22303f"/>
+  <circle cx="872" cy="330" r="3.5" fill="#22303f"/>
+  <path d="M854 344 Q862 351 870 344" fill="none" stroke="#22303f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M830 392 Q790 420 800 455 L815 452 Q808 428 842 410 Z" fill="#2f7fb5" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="772" y="416" width="24" height="42" rx="5" fill="#22303f"/>
+  <rect x="776" y="421" width="16" height="30" rx="2" fill="#4fc3e8"/>
+  <circle cx="795" cy="447" r="9" fill="#d59f6f" stroke="#22303f" stroke-width="2.5"/>
+</g>
+
+<!-- Title panel -->
+<rect x="111" y="726" width="870" height="320" rx="28" fill="#22303f" opacity=".18"/>
+<rect x="105" y="720" width="870" height="320" rx="28" fill="#17457f"/>
+
+<text x="935" y="785" direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="36" font-weight="bold" fill="#ffd24a">الوحدة الأولى ـ الدرس الثاني</text>
+<text x="935" y="850" direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="48" font-weight="bold" fill="#ffffff">كيف يعمل الذكاء الاصطناعي</text>
+<text x="935" y="965" direction="ltr" unicode-bidi="plaintext" text-anchor="end" font-family="Segoe Print, Comic Sans MS, Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffd24a">Lesson 1-2</text>
+<text x="935" y="1008" direction="ltr" unicode-bidi="plaintext" text-anchor="end" font-family="Segoe Print, Comic Sans MS, Arial, sans-serif" font-size="34" font-weight="normal" fill="#ffffff">How AI Works</text>
+
+<!-- Icon row -->
+<g transform="translate(272 1122)">
+  <rect x="16" y="6" width="28" height="36" rx="4" fill="#ffffff" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="10" y="14" width="28" height="36" rx="4" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/>
+  <line x1="16" y1="25" x2="32" y2="25" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="16" y1="33" x2="32" y2="33" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="16" y1="41" x2="26" y2="41" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<g transform="translate(392 1122)">
+  <line x1="14" y1="40" x2="42" y2="40" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="14" y1="40" x2="28" y2="14" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="42" y1="40" x2="28" y2="14" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="28" cy="14" r="8" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="14" cy="40" r="8" fill="#8fc9f2" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="42" cy="40" r="8" fill="#a9dcbe" stroke="#22303f" stroke-width="2.5"/>
+</g>
+<g transform="translate(512 1122)">
+  <g stroke="#22303f" stroke-width="2.5" stroke-linecap="round">
+    <line x1="20" y1="3" x2="20" y2="10"/>
+    <line x1="28" y1="3" x2="28" y2="10"/>
+    <line x1="36" y1="3" x2="36" y2="10"/>
+    <line x1="20" y1="46" x2="20" y2="53"/>
+    <line x1="28" y1="46" x2="28" y2="53"/>
+    <line x1="36" y1="46" x2="36" y2="53"/>
+    <line x1="3" y1="20" x2="10" y2="20"/>
+    <line x1="3" y1="28" x2="10" y2="28"/>
+    <line x1="3" y1="36" x2="10" y2="36"/>
+    <line x1="46" y1="20" x2="53" y2="20"/>
+    <line x1="46" y1="28" x2="53" y2="28"/>
+    <line x1="46" y1="36" x2="53" y2="36"/>
+  </g>
+  <rect x="10" y="10" width="36" height="36" rx="6" fill="#2f7fb5" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="20" y="20" width="16" height="16" rx="3" fill="#4fc3e8" stroke="#22303f" stroke-width="2.5"/>
+</g>
+<g transform="translate(632 1122)">
+  <circle cx="28" cy="22" r="16" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="21" y="37" width="14" height="12" rx="3" fill="#7f95ab" stroke="#22303f" stroke-width="2.5"/>
+  <line x1="24" y1="53" x2="32" y2="53" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<g transform="translate(752 1122)">
+  <polygon points="28,4 33.9,19.9 50.8,20.6 37.5,31.1 42.1,47.4 28,38 13.9,47.4 18.5,31.1 5.2,20.6 22.1,19.9" fill="#ffd24a" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+</svg>

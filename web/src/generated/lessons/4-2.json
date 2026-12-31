@@ -1,0 +1,773 @@
+{
+ "code": "4-2",
+ "unit": 4,
+ "title": "تصميم المعلومات وتجربة المستخدم",
+ "bookPages": "75–81",
+ "explanationHtml": "<p>موقع مفهوم بالنسبة لمصمّمه ممكن يلخبط زواره تمامًا. عشان كده التصميم الكويس بيبدأ من <strong>المستخدم</strong>، مش من صاحب الموقع.</p>\n<p>الدرس ده بيمشي على أربع خطوات: تتخيّل مستخدم حقيقي (<strong>بيرسونا</strong>)، ترسم مكان المعلومات قبل أي لون (<strong>إطار سلكي</strong>)، تطبّق <strong>أربع مبادئ</strong> تخلي الصفحة واضحة بنظرة، وكل ده تحت مظلة <strong>التصميم المتمركز حول المستخدم</strong>.</p>\n<p>ده تاني درس في الفصل الرابع من منهج البرمجة والذكاء الاصطناعي.</p>\n<h2>أهداف الدرس</h2>\n<ul>\n<li>تشرح إزاي البيرسونا والإطار السلكي بيُستخدموا في تخطيط الموقع قبل تصميم شكله.</li>\n<li>تطبّق مبادئ التصميم الأربعة (التباين، التكرار، المحاذاة، التقارب) وتشرح فكرة التصميم المتمركز حول المستخدم.</li>\n</ul>\n<h2>أولًا: البيرسونا</h2>\n<p><strong>البيرسونا</strong> صورة نمطية للمستخدمين المتوقّعين للموقع، متحدّدة <strong>كشخص ملموس</strong>. بيتم اختيار تفاصيل زي السن والمهنة والغرض والتحديات.</p>\n<p><strong>الفايدة:</strong> المصمّم يفكّر بشكل محدّد في «المستخدم ده محتاج إيه»، فاتجاه التصميم ما يتوهش.</p>\n<p><strong>مثال من الكتاب:</strong> شخص في التلاتينات، موظف، عايز يقارن منتجات على الموبايل وهو رايح شغله، وعايز يوصل للمعلومة في وقت قصير.</p>\n<h2>ثانيًا: الإطار السلكي</h2>\n<p><strong>الإطار السلكي</strong> مخطّط أوّلي لتخطيط صفحة الويب. <strong>مافيهوش لون ولا زخرفة تصميمية</strong>؛ بيتعمل عشان يحدّد <strong>مكان المعلومات وأولويتها</strong>.</p>\n<div class=\"notice\"><strong>ليه من غير ألوان؟</strong> عشان تفكّر في «أنهي معلومة تتحط فين» <strong>بمعزل عن التصميم البصري</strong>.<br />ولو الألوان والخطوط اتحدّدت الأول، النقاش بيميل ناحية <strong>الأذواق الشخصية في الشكل</strong>. فتحديد المكان والأولوية الأول بيخلي أصحاب المصلحة <strong>يتفقوا أسهل</strong>.</div>\n<h2>ثالثًا: مبادئ التصميم الأربعة (CRAP)</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المبدأ</th>\n<th>English</th>\n<th>الغرض</th>\n<th>أمثلة تطبيقية</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>التباين</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Contrast</td>\n<td>توضيح أولوية المعلومات وإبراز أهم العناصر فورًا</td>\n<td>عناوين كبيرة وعريضة تتميّز عن المتن · لون مميّز لزرار الشراء</td>\n</tr>\n<tr>\n<td><strong>التكرار</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Repetition</td>\n<td>تكرار خصائص معيّنة فيبقى التصميم كله متسق، فالمستخدم يتنقّل من غير ما يتوه</td>\n<td>توحيد لون وحجم وخط العناوين في كل الصفحات · توحيد شكل أيقونات النقاط</td>\n</tr>\n<tr>\n<td><strong>المحاذاة</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Alignment</td>\n<td>محاذاة موضع كل عنصر لخط أساس مشترك، فيبقى في نظام في الشاشة</td>\n<td>محاذاة حواف النصوص والصور بدقة · قاعدة ثابتة للمحاذاة</td>\n</tr>\n<tr>\n<td><strong>التقارب</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Proximity</td>\n<td>وضع المعلومات المترابطة قريبة من بعض فتتشاف كمجموعة واحدة بنظرة</td>\n<td>تجميع صورة المنتج واسمه وسعره · مسافات مناسبة بين العناصر</td>\n</tr>\n</tbody>\n</table></div><figcaption>الاختصار CRAP بيساعد على الحفظ، بس الامتحان بيسأل عن <strong>الغرض</strong> مش الاسم.</figcaption>\n<div class=\"notice\"><strong>أكتر مبدأين بيتلخبطوا: التباين والتقارب.</strong><br /><strong>التباين</strong> بيشتغل بالـ<em>اختلاف</em> — حجم أكبر، لون مختلف.<br /><strong>التقارب</strong> بيشتغل بالـ<em>مسافة</em> — قرّب المترابط، وبعّد اللي مش مترابط.<br />سؤال واحد يفصل بينهم: «هو بيخلي حاجة تبان؟ ← تباين. ولا بيخلي حاجات تبان مع بعض؟ ← تقارب».</div>\n<h2>رابعًا: التصميم المتمركز حول المستخدم</h2>\n<p><strong>التصميم المتمركز حول المستخدم (UCD)</strong> منهج بيصمّم المواقع والخدمات <strong>من منظور المستخدم</strong>، مش من منظور راحة صاحب الموقع.</p>\n<p>في الـUCD، التصميم بيبدأ من سؤالين: <strong>«المستخدم محتاج إيه؟»</strong> و<strong>«هيستخدمه في أي موقف؟»</strong></p>\n<p>وتحديد البيرسونا <strong>واحدة من طرق تطبيق UCD</strong> — بتوضيح صورة المستخدم، قرارات التصميم بتفضل متماشية مع منظوره.</p>\n<p class=\"note\">لاحظ العلاقة: <strong>UCD هو المنهج</strong>، و<strong>البيرسونا أداة من أدواته</strong>. مش نفس الحاجة، وده سؤال ممكن ييجي.</p>\n<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المصطلح</th>\n<th>English</th>\n<th>المعنى</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>البيرسونا</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Persona</td>\n<td>صورة نمطية للمستخدم المتوقّع، متحدّدة كشخص ملموس بسن ومهنة وهدف وتحديات.</td>\n</tr>\n<tr>\n<td><strong>الإطار السلكي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Wireframe</td>\n<td>مخطّط أوّلي لتخطيط الصفحة، <strong>من غير ألوان ولا زخرفة</strong>، غرضه تحديد مكان المعلومات وأولويتها.</td>\n</tr>\n<tr>\n<td><strong>التباين</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Contrast</td>\n<td>توضيح أولوية المعلومات وإبراز الأهم فورًا.</td>\n</tr>\n<tr>\n<td><strong>التكرار</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Repetition</td>\n<td>تكرار خصائص معيّنة فيبقى التصميم متسق، فالمستخدم ما يتوهش.</td>\n</tr>\n<tr>\n<td><strong>المحاذاة</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Alignment</td>\n<td>محاذاة العناصر لخط أساس مشترك، فيبقى في نظام في الشاشة.</td>\n</tr>\n<tr>\n<td><strong>التقارب</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Proximity</td>\n<td>وضع المعلومات المترابطة قريبة من بعض، فتتشاف كمجموعة واحدة بنظرة.</td>\n</tr>\n<tr>\n<td><strong>التصميم المتمركز حول المستخدم</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">User-Centered Design (UCD)</td>\n<td>منهج تصميم بيصمّم من <strong>منظور المستخدم</strong>، مش من منظور راحة صاحب الموقع.</td>\n</tr>\n<tr>\n<td><strong>قابلية الاستخدام</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Usability</td>\n<td>سهولة استخدام الموقع وتحقيق المستخدم لهدفه منه.</td>\n</tr>\n</tbody>\n</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>\n<h2>حل أسئلة الكتاب</h2>\n<h3>1) إيه اسم الصورة النمطية للمستخدم المتوقّع لما تتحدّد كشخص ملموس؟</h3>\n<p><strong>البيرسونا (Persona)</strong>.</p>\n<h3>2) إيه اسم المخطّط الأوّلي لتخطيط الصفحة اللي مافيهوش ألوان ولا زخرفة؟</h3>\n<p><strong>الإطار السلكي (Wireframe)</strong>.</p>\n<h3>3) إيه هي مبادئ التصميم الأربعة؟</h3>\n<p><strong>التباين · التكرار · المحاذاة · التقارب</strong> — واختصارها بالإنجليزي <strong>CRAP</strong> (Contrast, Repetition, Alignment, Proximity).</p>\n<h3>4) إيه اسم منهج التصميم اللي بيصمّم من منظور المستخدم مش صاحب الموقع؟</h3>\n<p><strong>التصميم المتمركز حول المستخدم (UCD)</strong>.</p>\n<h3>5) أنهي مبدأ بيجمّع العناصر المترابطة مع بعض، وأنهي مبدأ بيخلي الأهم يبان أكتر؟</h3>\n<p><strong>التجميع ← التقارب (Proximity)</strong>.</p>\n<p><strong>إبراز الأهم ← التباين (Contrast)</strong>.</p>\n<p class=\"note\">الاتنين دول بيتلخبطوا مع بعض في الامتحان. الفرق: التقارب عن <strong>المسافة</strong> بين العناصر، والتباين عن <strong>الاختلاف</strong> في الحجم أو اللون.</p>\n<h3>6) ليه بنحدّد مكان المعلومات (الإطار السلكي) قبل ما نختار الألوان والخطوط؟</h3>\n<p>لأن لو الزخرفة اتحدّدت الأول، النقاش بيروح ناحية <strong>الأذواق الشخصية في الشكل</strong> — «اللون ده وحش»، «الخط ده أحلى» — والكلام ده مالوش آخر.</p>\n<p>لكن لما تحدّد <strong>مكان المعلومات وأولويتها</strong> الأول، يبقى النقاش عن حاجة موضوعية: «إيه أهم حاجة المستخدم محتاج يشوفها؟» — وده بيخلي <strong>أصحاب المصلحة يتفقوا أسهل</strong>.</p>\n<p class=\"note\">دي الإجابة اللي الكتاب عايزها بالظبط: السبب مش «عشان نرتّب شغلنا» — السبب إن <strong>فصل المحتوى عن الشكل بيمنع الخلاف على الذوق</strong>.</p>\n<h3>7) اذكر مثال عملي على كل مبدأ من المبادئ الأربعة.</h3>\n<ul>\n<li><strong>التباين:</strong> تخلي العناوين كبيرة وعريضة عشان تتميّز عن نص المتن · تستخدم لون مميّز لزرار مهم زي «شراء».</li>\n<li><strong>التكرار:</strong> توحّد لون وحجم وخط العناوين في كل الصفحات · توحّد شكل أيقونات النقاط.</li>\n<li><strong>المحاذاة:</strong> تحاذي الحواف اليمنى للنص والصور بدقة · تحطّ قاعدة ثابتة للمحاذاة في النص أو على الجنب.</li>\n<li><strong>التقارب:</strong> تجمّع صورة المنتج واسمه وسعره مع بعض · تسيب مسافات مناسبة بين العناصر.</li>\n</ul>\n<h3>8) البيرسونا ليها فايدة إيه في التصميم؟</h3>\n<p>بتخلي المصمّم يفكّر بشكل محدّد في <strong>«المستخدم ده محتاج إيه»</strong>، فاتجاه التصميم <strong>ما يتوهش</strong>.</p>\n<p><strong>مثال من الكتاب:</strong> شخص في التلاتينات، موظف، عايز يقارن منتجات على الموبايل وهو رايح شغله، وعايز يوصل للمعلومة في وقت قصير.</p>\n<p class=\"note\">لاحظ إن البيرسونا فيها <strong>موقف الاستخدام</strong> مش بس صفات الشخص. «على الموبايل وهو رايح شغله» دي اللي بتحدّد قرارات التصميم فعلًا.</p>\n<h2>الترتيب اللي الدرس بيعلّمه</h2>\n<p>لو حفظت الترتيب ده، تكون فهمت الدرس كله:</p>\n<ol>\n<li><strong>مين المستخدم؟</strong> ← البيرسونا</li>\n<li><strong>إيه اللي هيتحط فين؟</strong> ← الإطار السلكي</li>\n<li><strong>إزاي يبان واضح؟</strong> ← المبادئ الأربعة</li>\n<li><strong>وكل ده ليه؟</strong> ← لأن التصميم متمركز حول المستخدم</li>\n</ol>\n<p>ولاحظ إن الترتيب ده <strong>بيأجّل الشكل للآخر</strong> — وهي أهم فكرة في الدرس.</p>\n<h2>تحميل الكتاب</h2>\n<ul>\n<li>كتاب البرمجة والذكاء الاصطناعي — الجزء الأول (عربي) — الدرس من صفحة 74</li>\n<li>Programming &amp; AI — Part 1 (English) — الدرس من صفحة 81</li>\n</ul>\n<h2>باقي الدروس</h2>\n<p>→ الدرس السابق 4-1 &nbsp;·&nbsp; كل دروس المنهج &nbsp;·&nbsp; الدرس التالي 4-3 ←</p>\n<p class=\"ebc-subject-refs\"><strong>مراجع البرمجة:</strong> <strong>قاموس مصطلحات البرمجة</strong> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <strong>توزيع المنهج</strong> — خطة أسبوعية بصفحات الكتاب</p>\n<h2>جرّب نفسك في الفصل الرابع</h2>\n<p><strong>25 سؤال اختيار من متعدد</strong> على الجزء ده — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>\n<h2>المصدر</h2>\n<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من المكتبة الإلكترونية. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في سياسة التصحيح.</p>",
+ "interactive": {
+  "pages": [
+   {
+    "no": 1,
+    "title": "الوحدة الرابعة ـ الدرس الثاني",
+    "image": "/learn/interactive/4-2/pages/page-001.svg",
+    "arHtml": "<h3>الوحدة الرابعة ـ الدرس الثاني</h3><h3>تصميم المعلومات وتجربة المستخدم للمواقع الإلكترونية</h3>",
+    "enHtml": "<h3>Lesson 4-2</h3><h3>Information Design and User Experience for Websites</h3>",
+    "audioAr": "/learn/interactive/4-2/audio/page-001-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-001-en.m4a"
+   },
+   {
+    "no": 2,
+    "title": "قبل أن نبدأ",
+    "image": "/learn/interactive/4-2/pages/page-002.svg",
+    "arHtml": "<h3>قبل أن نبدأ</h3><p>الموقع مش ليك… الموقع للي هيستخدمه.</p><p>تخيّل أن والدتك متعبة، وتحتاج رقم الطبيب الآن.</p><p>تفتح موقع العيادة فتجد عشرة ألوان وخطوطًا مختلفة، وزر الحجز صغيرًا في الركن، ورقم الهاتف في آخر الصفحة.</p>",
+    "enHtml": "<h3>Before We Begin</h3><p>The website is not for you… it is for the person who will use it.</p><p>Imagine your mother is unwell and you need the doctor&#x27;s number right now.</p><p>You open the clinic&#x27;s website and find ten colors, different fonts, a tiny booking button in the corner, and the phone number at the very bottom.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-002-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-002-en.m4a"
+   },
+   {
+    "no": 3,
+    "title": "تابع: قبل أن نبدأ",
+    "image": "/learn/interactive/4-2/pages/page-003.svg",
+    "arHtml": "<h3>توقّف وفكّر</h3><p>هل وصلت إلى رقم الطبيب بسرعة؟ ما الذي أخّرك؟</p><p>صاحب هذا الموقع كان يراه جميلًا؛ المشكلة ليست في الألوان، بل في أنه صمّمه لنفسه، لا لمن سيستخدمه.</p><p>في هذا الدرس ستغيّر سؤالك من «ماذا أريد أنا؟» إلى «من سيستخدم هذا؟ وماذا يحتاج؟ وفي أي ظروف؟».</p>",
+    "enHtml": "<h3>PAUSE &amp; THINK</h3><p>Did you reach the doctor&#x27;s number quickly? What slowed you down?</p><p>The owner thought it was beautiful; the problem is not the colors, but that he designed it for himself, not for its users.</p><p>In this lesson, you will change your question from “What do I want?” to “Who will use this? What do they need? In what situation?”</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-003-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-003-en.m4a"
+   },
+   {
+    "no": 4,
+    "title": "الشقة التي تشرح الدرس كله",
+    "image": "/learn/interactive/4-2/pages/page-004.svg",
+    "arHtml": "<h3>الشقة التي تشرح الدرس كله</h3><p>قبل أن تبني شقة، لا تبدأ باختيار لون الستائر.</p><p>تبدأ بسؤال: من سيسكن هنا؟ ثم ترسم أماكن الغرف، ثم تفرش بنظام، ثم تسأل السكان عن رأيهم.</p><p>من سيسكن؟</p><p>رسم الغرف</p><p>الفرش بنظام</p><p>سؤال السكان</p>",
+    "enHtml": "<h3>The Apartment That Explains the Whole Lesson</h3><p>Before you build an apartment, you do not start by choosing the curtain color.</p><p>You start by asking: Who will live here? Then you draw where the rooms go, furnish with order, and ask the residents what they think.</p><p>Who will live here?</p><p>Drawing the rooms</p><p>Furnishing with order</p><p>Asking the residents</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-004-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-004-en.m4a"
+   },
+   {
+    "no": 5,
+    "title": "تابع: الشقة التي تشرح الدرس كله",
+    "image": "/learn/interactive/4-2/pages/page-005.svg",
+    "arHtml": "<h3>في الشقة</h3><p>في الموقع</p><p>المصطلح</p><p>من سيسكن هنا؟</p><p>من سيستخدم الموقع؟</p><p>شخصية المستخدم</p><p>رسم أماكن الغرف</p><p>أين يوضع كل عنصر؟</p><p>المخطط الهيكلي</p>",
+    "enHtml": "<h3>In the apartment</h3><p>On the website</p><p>The term</p><p>Who will live here?</p><p>Who will use the site?</p><p>Persona</p><p>Drawing where rooms go</p><p>Where does each element go?</p><p>Wireframe</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-005-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-005-en.m4a"
+   },
+   {
+    "no": 6,
+    "title": "تابع: الشقة التي تشرح الدرس كله",
+    "image": "/learn/interactive/4-2/pages/page-006.svg",
+    "arHtml": "<h3>في الشقة</h3><p>في الموقع</p><p>المصطلح</p><p>فرش بذوق ونظام</p><p>كيف تبدو الصفحة واضحة؟</p><p>مبادئ CRAP</p><p>سؤال السكان ثم الإصلاح</p><p>هل القرار لصالح المستخدم؟</p><p>التصميم المتمحور حول المستخدم</p>",
+    "enHtml": "<h3>In the apartment</h3><p>On the website</p><p>The term</p><p>Furnishing with taste and order</p><p>How does the page look clear?</p><p>CRAP principles</p><p>Asking residents, then fixing</p><p>Is the decision for the user?</p><p>User-centered design</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-006-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-006-en.m4a"
+   },
+   {
+    "no": 7,
+    "title": "تابع: الشقة التي تشرح الدرس كله",
+    "image": "/learn/interactive/4-2/pages/page-007.svg",
+    "arHtml": "<h3>في الشقة</h3><p>في الموقع</p><p>المصطلح</p><p>هل يدخل الجد الحمّام بكرسيه؟</p><p>هل يستطيع الجميع استخدامه؟</p><p>إمكانية الوصول</p>",
+    "enHtml": "<h3>In the apartment</h3><p>On the website</p><p>The term</p><p>Can grandpa enter the bathroom in his wheelchair?</p><p>Can everyone use it?</p><p>Accessibility</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-007-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-007-en.m4a"
+   },
+   {
+    "no": 8,
+    "title": "مفتاح الحفظ: مين، فين، إزاي، لمين",
+    "image": "/learn/interactive/4-2/pages/page-008.svg",
+    "arHtml": "<h3>مفتاح الحفظ: مين، فين، إزاي، لمين</h3><p>مين؟ ← شخصية المستخدم Persona: من هو المستخدم؟</p><p>فين؟ ← المخطط الهيكلي Wireframe: أين يوضع كل عنصر، وما الأهم؟</p><p>إزاي؟ ← مبادئ CRAP: كيف نجعل الصفحة واضحة؟</p><p>لمين؟ ← التصميم المتمحور حول المستخدم UCD: لصالح من نقرر؟ للمستخدم دائمًا.</p>",
+    "enHtml": "<h3>The Memory Key: Who, Where, How, For Whom</h3><p>Who? → Persona: Who is the user?</p><p>Where? → Wireframe: Where does each element go, and what matters most?</p><p>How? → CRAP: How do we make the page clear?</p><p>For whom? → UCD: Who do we decide for? Always the user.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-008-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-008-en.m4a"
+   },
+   {
+    "no": 9,
+    "title": "تابع: مفتاح الحفظ: مين، فين، إزاي، لمين",
+    "image": "/learn/interactive/4-2/pages/page-009.svg",
+    "arHtml": "<h3>نصيحة</h3><p>في الامتحان، أي سؤال مقالي في هذا الدرس تستطيع أن تجيب عنه بهذه السلسلة.</p><p>قلها بإيقاع ثلاث مرات: «مين، فين، إزاي، لمين».</p><p>توقّف وفكّر</p><p>قبل أن تكمل: هل تستطيع أن تقول الأسئلة الأربعة دون النظر؟</p>",
+    "enHtml": "<h3>Tip</h3><p>In the exam, you can answer any essay question in this lesson with this chain.</p><p>Say it in rhythm three times: “Who, where, how, for whom.”</p><p>PAUSE &amp; THINK</p><p>Before you go on: can you say the four questions without looking?</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-009-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-009-en.m4a"
+   },
+   {
+    "no": 10,
+    "title": "عالم المستخدم: كلمات تحتاج أن تعرفها",
+    "image": "/learn/interactive/4-2/pages/page-010.svg",
+    "arHtml": "<h3>عالم المستخدم: كلمات تحتاج أن تعرفها</h3><p>المستخدم User: الشخص الذي يتعامل فعليًا مع الموقع ليحقق هدفًا.</p><p>يعني: من سيفتح الموقع، لا من صنعه.</p><p>مثال: في موقع نتائج المدرسة، المستخدم هو وليّ الأمر والطالب، لا مبرمج الموقع.</p>",
+    "enHtml": "<h3>The User&#x27;s World: Words You Need to Know</h3><p>User: the person who actually interacts with the website to achieve a goal.</p><p>In other words: the one who opens the site, not the one who made it.</p><p>Example: On a school results website, the users are parents and students, not the site&#x27;s programmer.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-010-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-010-en.m4a"
+   },
+   {
+    "no": 11,
+    "title": "تابع: عالم المستخدم: كلمات تحتاج أن تعرفها",
+    "image": "/learn/interactive/4-2/pages/page-011.svg",
+    "arHtml": "<h3>تجربة المستخدم UX – User Experience: كل ما يمر به المستخدم ويشعر به أثناء استخدام الموقع وبعده.</h3><p>هل وصل إلى ما يريد؟ في كم من الوقت؟ هل ارتبك؟ هل خرج راضيًا؟</p><p>مثال: موقع جميل لكن زر الدفع مختفٍ، شكله جيد وتجربته سيئة.</p>",
+    "enHtml": "<h3>User experience (UX): everything the user goes through and feels while using the website and afterwards.</h3><p>Did they reach what they wanted? How long did it take? Were they confused? Did they leave satisfied?</p><p>Example: A beautiful website with a hidden payment button looks good but gives a bad experience.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-011-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-011-en.m4a"
+   },
+   {
+    "no": 12,
+    "title": "تابع: عالم المستخدم: كلمات تحتاج أن تعرفها",
+    "image": "/learn/interactive/4-2/pages/page-012.svg",
+    "arHtml": "<h3>واجهة المستخدم UI – User Interface: الجزء الذي يراه المستخدم ويلمسه: الأزرار والقوائم والألوان والخطوط.</h3><p>لاحظ الفرق</p><p>‏UI هي شكل السيارة من الخارج، وUX هي إحساسك وأنت تقودها.</p><p>الواجهة جزء من التجربة.</p><p>الواجهة: الشكل من الخارج</p><p>التجربة: إحساس القيادة</p>",
+    "enHtml": "<h3>User interface (UI): the part the user sees and touches: buttons, menus, colors, and fonts.</h3><p>Notice the difference</p><p>UI is how the car looks from outside; UX is how it feels to drive it.</p><p>The interface is part of the experience.</p><p>UI: the look outside</p><p>UX: the driving feel</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-012-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-012-en.m4a"
+   },
+   {
+    "no": 13,
+    "title": "تابع: عالم المستخدم: كلمات تحتاج أن تعرفها",
+    "image": "/learn/interactive/4-2/pages/page-013.svg",
+    "arHtml": "<h3>تصميم المعلومات Information Design: تنظيم المعلومات وترتيبها وعرضها حتى يفهمها المستخدم بسرعة ويصل إليها بسهولة.</h3><p>القاعدة: ليس المهم أن تكون عندك معلومات كثيرة، بل أن يجد القارئ ما يريده.</p><p>مثال: جدول بمواعيد العيادة بالأيام والساعات أوضح من فقرة طويلة تحكي المواعيد.</p>",
+    "enHtml": "<h3>Information design: organizing, arranging, and presenting information so the user understands it quickly and reaches it easily.</h3><p>The rule: having a lot of information is not what matters; what matters is that the reader finds what they want.</p><p>Example: A table of the clinic&#x27;s days and hours is clearer than a long paragraph describing them.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-013-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-013-en.m4a"
+   },
+   {
+    "no": 14,
+    "title": "تابع: عالم المستخدم: كلمات تحتاج أن تعرفها",
+    "image": "/learn/interactive/4-2/pages/page-014.svg",
+    "arHtml": "<h3>الجمهور المستهدف Target Audience: الفئة التي صُمم الموقع من أجلها.</h3><p>مثال: موقع لتعليم الأطفال القراءة جمهوره الأطفال وأولياء أمورهم، فيحتاج أزرارًا كبيرة وكلامًا قليلًا.</p><p>توقّف وفكّر</p><p>من الجمهور المستهدف لموقع نتائج مدرستك؟ وماذا يحتاج كل منهم؟</p>",
+    "enHtml": "<h3>Target audience: the group the website is designed for.</h3><p>Example: A website that teaches children to read is for children and their parents, so it needs big buttons and few words.</p><p>PAUSE &amp; THINK</p><p>Who is the target audience of your school&#x27;s results website? What does each of them need?</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-014-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-014-en.m4a"
+   },
+   {
+    "no": 15,
+    "title": "شخصية المستخدم",
+    "image": "/learn/interactive/4-2/pages/page-015.svg",
+    "arHtml": "<h3>شخصية المستخدم</h3><p>شخصية المستخدم Persona: تمثيل لنمط أو فئة من المستخدمين في صورة شخص واحد محدد.</p><p>لها اسم وهدف واحتياجات وسلوك وسياق استخدام وتحديات.</p><p>وتُبنى قدر الإمكان على بحث أو بيانات حقيقية، لا على الخيال وحده.</p>",
+    "enHtml": "<h3>The Persona</h3><p>Persona: a representation of a type or group of users as one specific person.</p><p>It has a name, a goal, needs, behavior, a context of use, and challenges.</p><p>It is built, as far as possible, on real research or data, not on imagination alone.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-015-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-015-en.m4a"
+   },
+   {
+    "no": 16,
+    "title": "تابع: شخصية المستخدم",
+    "image": "/learn/interactive/4-2/pages/page-016.svg",
+    "arHtml": "<h3>مثال: شخصية مستخدم</h3><p>الحاجة فاطمة، 68 سنة، على المعاش.</p><p>هدفها: أن تعرف موعد طبيب العظام بسرعة.</p><p>احتياجها وسياقها: نظرها ضعيف، وتستخدم هاتف ابنها، ولا تحب القوائم الكثيرة.</p><p>تحديها: الخط الصغير والأزرار المتلاصقة.</p>",
+    "enHtml": "<h3>Example: A Persona</h3><p>Hajja Fatma, 68, retired.</p><p>Her goal: to find the bone doctor&#x27;s schedule quickly.</p><p>Needs and context: her eyesight is weak, she uses her son&#x27;s phone, and she dislikes long menus.</p><p>Her challenge: small text and buttons placed too close together.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-016-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-016-en.m4a"
+   },
+   {
+    "no": 17,
+    "title": "تابع: شخصية المستخدم",
+    "image": "/learn/interactive/4-2/pages/page-017.svg",
+    "arHtml": "<h3>بدل أن تقول «المستخدمون يريدون…»، قل: «الحاجة فاطمة تريد…».</h3><p>تنبيهان مهمان</p><p>1 العمر والمهنة لا يُكتبان إلا إذا كانا يؤثران في التصميم؛ فعمر الحاجة فاطمة مهم لأنه يفسر ضعف نظرها.</p><p>2 شخصية المستخدم ليست عميلًا حقيقيًا بعينه، بل ممثل لمجموعة من المستخدمين.</p>",
+    "enHtml": "<h3>Instead of saying “Users want…”, say: “Hajja Fatma wants…”</h3><p>Two Important Warnings</p><p>1 Age and occupation are written only if they affect the design; Hajja Fatma&#x27;s age matters because it explains her weak eyesight.</p><p>2 A persona is not one specific real customer; it represents a group of users.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-017-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-017-en.m4a"
+   },
+   {
+    "no": 18,
+    "title": "تابع: شخصية المستخدم",
+    "image": "/learn/interactive/4-2/pages/page-018.svg",
+    "arHtml": "<h3>وأداء الخادم مثلًا لا علاقة له بشخصية المستخدم، لأنه صفة في الموقع لا في المستخدم.</h3><p>البحث والبيانات Research / Data: معلومات نجمعها من المستخدمين الحقيقيين بالاستبيان أو المقابلة أو الملاحظة أو إحصاءات الاستخدام.</p><p>أهميتها أنها تمنع المصمم من أن يصمم على مزاجه.</p>",
+    "enHtml": "<h3>Server performance, for example, has nothing to do with a persona, because it describes the website, not the user.</h3><p>Research / Data: information collected from real users through surveys, interviews, observation, or usage statistics.</p><p>It matters because it stops the designer from designing by personal taste.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-018-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-018-en.m4a"
+   },
+   {
+    "no": 19,
+    "title": "تابع: شخصية المستخدم",
+    "image": "/learn/interactive/4-2/pages/page-019.svg",
+    "arHtml": "<h3>سياق الاستخدام Context of Use: الظروف التي يُستخدم فيها الموقع: الجهاز، والمكان، والوقت المتاح، وحالة المستخدم.</h3><p>مثال: موظف يقارن المنتجات من هاتفه في المواصلات؛ فهو مستعجل، والشاشة صغيرة، والإنترنت قد يكون ضعيفًا.</p><p>السياق نفسه يغيّر التصميم.</p>",
+    "enHtml": "<h3>Context of use: the conditions in which the website is used: the device, the place, the time available, and the user&#x27;s situation.</h3><p>Example: An office worker compares products on his phone while commuting; he is in a hurry, the screen is small, and the Internet may be weak.</p><p>The context itself changes the design.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-019-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-019-en.m4a"
+   },
+   {
+    "no": 20,
+    "title": "تابع: شخصية المستخدم",
+    "image": "/learn/interactive/4-2/pages/page-020.svg",
+    "arHtml": "<h3>الافتراضات الشخصية Assumptions: ما يظنه المصمم عن المستخدم دون دليل، مثل: «أنا أرى أن الناس يحبون هذا».</h3><p>وشخصية المستخدم المبنية على البيانات هي علاج هذه الافتراضات.</p><p>دورك الآن</p><p>اكتب شخصية مستخدم لزميل يبحث عن نتيجته من الهاتف في الحافلة والإنترنت ضعيف.</p><p>اذكر: الاسم، والهدف، والاحتياج، والسياق، والتحدي.</p>",
+    "enHtml": "<h3>Assumptions: what the designer believes about the user without evidence, such as “I think people like this.”</h3><p>A persona built on data is the cure for these assumptions.</p><p>YOUR TURN</p><p>Write a persona for a classmate who looks for his result on his phone on the bus with a weak Internet connection.</p><p>Include: the name, the goal, the need, the context, and the challenge.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-020-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-020-en.m4a"
+   },
+   {
+    "no": 21,
+    "title": "المخطط الهيكلي",
+    "image": "/learn/interactive/4-2/pages/page-021.svg",
+    "arHtml": "<h3>المخطط الهيكلي</h3><p>المخطط الهيكلي Wireframe: رسم أولي مبسط لصفحة الويب يحدد مكان كل عنصر وأولويته.</p><p>ويستخدم مربعات وخطوطًا، وغالبًا دون ألوان أو زخارف، حتى يركز الفريق على البنية قبل الشكل.</p><p>يعني: هو «الكروكي» الخاص بالصفحة.</p>",
+    "enHtml": "<h3>The Wireframe</h3><p>Wireframe: a simple first drawing of a web page that sets where each element goes and how important it is.</p><p>It uses boxes and lines, usually without colors or decoration, so the team focuses on structure before appearance.</p><p>In other words: it is the page&#x27;s “sketch plan.”</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-021-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-021-en.m4a"
+   },
+   {
+    "no": 22,
+    "title": "تابع: المخطط الهيكلي",
+    "image": "/learn/interactive/4-2/pages/page-022.svg",
+    "arHtml": "<h3>كيف تقرأ المخطط الهيكلي؟</h3><p>المربع الذي بداخله علامة × يعني: هنا صورة.</p><p>الخطوط الأفقية تعني: هنا نص.</p><p>المستطيل الصغير ذو الأطراف المستديرة يعني: هنا زر.</p><p>صورة</p><p>نص</p><p>زر</p>",
+    "enHtml": "<h3>How to Read a Wireframe</h3><p>A box with an × inside means: an image goes here.</p><p>Horizontal lines mean: text goes here.</p><p>A small rounded rectangle means: a button goes here.</p><p>Image</p><p>Text</p><p>Button</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-022-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-022-en.m4a"
+   },
+   {
+    "no": 23,
+    "title": "تابع: المخطط الهيكلي",
+    "image": "/learn/interactive/4-2/pages/page-023.svg",
+    "arHtml": "<h3>أصحاب المصلحة Stakeholders: كل من يهمه المشروع ويؤثر في قراراته.</h3><p>مثل: صاحب العيادة، والأطباء، والمبرمج، والمصمم، وأحيانًا المرضى أنفسهم.</p><p>الطبيب يريد صورته كبيرة، والمدير يريد اللون الأحمر، والمصمم يريد الأزرق.</p><p>توقّف وفكّر</p><p>في مشروع موقع لمدرستك، من هم أصحاب المصلحة؟ اذكر ثلاثة منهم على الأقل.</p>",
+    "enHtml": "<h3>Stakeholders: everyone who cares about the project and affects its decisions.</h3><p>For example: the clinic owner, the doctors, the programmer, the designer, and sometimes the patients themselves.</p><p>The doctor wants his photo big, the manager wants red, and the designer wants blue.</p><p>PAUSE &amp; THINK</p><p>In a website project for your school, who are the stakeholders? Name at least three.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-023-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-023-en.m4a"
+   },
+   {
+    "no": 24,
+    "title": "تابع: المخطط الهيكلي",
+    "image": "/learn/interactive/4-2/pages/page-024.svg",
+    "arHtml": "<h3>لهذا نبدأ بالمخطط الهيكلي: نتفق على البنية أولًا، قبل أن نختلف على الألوان.</h3><p>تخيّل مهندسًا يدهن الشقة قبل أن يعرف أين الحيطان! هذا ما يحدث حين تختار الألوان قبل المخطط الهيكلي.</p>",
+    "enHtml": "<h3>That is why we start with the wireframe: we agree on the structure first, before we disagree about colors.</h3><p>Imagine an engineer painting the apartment before knowing where the walls are! That is what happens when you choose colors before the wireframe.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-024-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-024-en.m4a"
+   },
+   {
+    "no": 25,
+    "title": "تابع: المخطط الهيكلي",
+    "image": "/learn/interactive/4-2/pages/page-025.svg",
+    "arHtml": "<h3>دقة المخطط Fidelity: درجة التفاصيل في المخطط الهيكلي.</h3><p>منخفض الدقة Low-fidelity: رسم سريع بالقلم على ورقة.</p><p>عالي الدقة High-fidelity: أقرب إلى الشكل الحقيقي، وفيه نصوص فعلية ومقاسات.</p>",
+    "enHtml": "<h3>Fidelity: the level of detail in a wireframe.</h3><p>Low-fidelity: a quick pencil sketch on paper.</p><p>High-fidelity: closer to the real look, with actual text and measurements.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-025-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-025-en.m4a"
+   },
+   {
+    "no": 26,
+    "title": "تابع: المخطط الهيكلي",
+    "image": "/learn/interactive/4-2/pages/page-026.svg",
+    "arHtml": "<h3>لماذا يقول الكتاب «غالبًا»؟</h3><p>لأن بعض المخططات الهيكلية عالية الدقة، فليست كلها خالية تمامًا من التفاصيل البصرية.</p><p>ثلاث كلمات يخلطها الطلاب</p><p>المخطط الهيكلي، ثم النموذج البصري، ثم النموذج الأولي التفاعلي: ثلاث مراحل مختلفة.</p><p>المخطط الهيكلي</p><p>النموذج البصري</p><p>النموذج الأولي التفاعلي</p>",
+    "enHtml": "<h3>Why does the book say “usually”?</h3><p>Because some wireframes are high-fidelity, so not all of them are completely free of visual detail.</p><p>Three Words Students Mix Up</p><p>Wireframe, then mockup, then prototype: three different stages.</p><p>Wireframe</p><p>Mockup</p><p>Prototype</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-026-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-026-en.m4a"
+   },
+   {
+    "no": 27,
+    "title": "تابع: المخطط الهيكلي",
+    "image": "/learn/interactive/4-2/pages/page-027.svg",
+    "arHtml": "<h3>الفرق في جدول واحد</h3><p>النوع</p><p>ماذا يوضح؟</p><p>في الشقة</p><p>المخطط الهيكلي Wireframe</p><p>الهيكل فقط: أين؟</p><p>كروكي الشقة</p><p>النموذج البصري Mockup</p><p>الشكل النهائي في صورة ثابتة</p><p>صورة الشقة في الكتالوج</p><p>النموذج الأولي التفاعلي Prototype</p><p>نسخة تجرّبها وتضغط عليها</p><p>شقة نموذجية تدخلها</p>",
+    "enHtml": "<h3>The Difference in One Table</h3><p>Type</p><p>What does it show?</p><p>In the apartment</p><p>Structure only: where?</p><p>The apartment&#x27;s sketch plan</p><p>The final look as a still image</p><p>The apartment in a catalog photo</p><p>A version you can click and try</p><p>A model apartment you can walk into</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-027-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-027-en.m4a"
+   },
+   {
+    "no": 28,
+    "title": "تابع: المخطط الهيكلي",
+    "image": "/learn/interactive/4-2/pages/page-028.svg",
+    "arHtml": "<h3>بنية المعلومات Information Architecture: طريقة تقسيم محتوى الموقع كله وتسميته وربط أجزائه.</h3><p>مثال: صفحة رئيسية تتفرع منها: الخدمات، والأطباء، والمواعيد، والعنوان.</p><p>التخطيط Layout: ترتيب العناصر داخل صفحة واحدة، والمخطط الهيكلي هو رسم هذا التخطيط.</p><p>الصفحة الرئيسية</p><p>الخدمات</p><p>الأطباء</p><p>المواعيد</p><p>العنوان</p>",
+    "enHtml": "<h3>Information architecture: how the whole site&#x27;s content is divided, named, and linked together.</h3><p>Example: a home page that branches into services, doctors, schedules, and address.</p><p>Layout: the arrangement of elements inside one page; a wireframe is a drawing of this layout.</p><p>Home</p><p>Services</p><p>Doctors</p><p>Schedules</p><p>Address</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-028-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-028-en.m4a"
+   },
+   {
+    "no": 29,
+    "title": "تابع: المخطط الهيكلي",
+    "image": "/learn/interactive/4-2/pages/page-029.svg",
+    "arHtml": "<h3>أجزاء الصفحة</h3><p>الترويسة</p><p>شريط التنقل</p><p>المحتوى الرئيسي</p><p>الشريط الجانبي</p><p>التذييل</p><p>الترويسة Header: أعلى الصفحة، وفيها الشعار أو اسم الموقع، مثل لافتة المحل.</p><p>شريط التنقل Navigation: القائمة التي تنقلك بين الصفحات، مثل لوحة الأزرار في المصعد.</p><p>المحتوى الرئيسي Main Content: المكان الذي يحمل المعلومة التي جاء المستخدم من أجلها.</p>",
+    "enHtml": "<h3>Parts of a Page</h3><p>Header</p><p>Navigation</p><p>Main Content</p><p>Sidebar</p><p>Footer</p><p>Header: the top of the page, with the logo or site name, like a shop sign.</p><p>Navigation: the menu that moves you between pages, like the button panel in an elevator.</p><p>Main content: the area that holds the information the user came for.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-029-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-029-en.m4a"
+   },
+   {
+    "no": 30,
+    "title": "تابع: المخطط الهيكلي",
+    "image": "/learn/interactive/4-2/pages/page-030.svg",
+    "arHtml": "<h3>الشريط الجانبي Sidebar: معلومات إضافية أو مرتبطة أو إعلانات، وهي أقل أهمية.</h3><p>التذييل Footer: أسفل الصفحة، وفيه حقوق النشر وبيانات التواصل والروابط.</p><p>دورك الآن</p><p>افتح أي موقع تحبه: أين ترويسته؟ وأين شريط التنقل؟ وماذا يوجد في التذييل؟</p>",
+    "enHtml": "<h3>Sidebar: extra or related information or ads, which are less important.</h3><p>Footer: the bottom of the page, with copyright, contact details, and links.</p><p>YOUR TURN</p><p>Open any website you like: where is its header? Its navigation? What is in its footer?</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-030-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-030-en.m4a"
+   },
+   {
+    "no": 31,
+    "title": "تابع: المخطط الهيكلي",
+    "image": "/learn/interactive/4-2/pages/page-031.svg",
+    "arHtml": "<h3>التسلسل البصري Visual Hierarchy: ترتيب العناصر بحيث ترى العين الأهم أولًا، ثم الأقل أهمية.</h3><p>مثال: في موقع العيادة، المواعيد ورقم الحجز في الأعلى وبحجم كبير، وتاريخ تأسيس العيادة في الأسفل.</p>",
+    "enHtml": "<h3>Visual hierarchy: arranging elements so the eye sees the most important first, then the less important.</h3><p>Example: on the clinic site, the schedule and booking number are at the top and large, and the clinic&#x27;s founding date is at the bottom.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-031-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-031-en.m4a"
+   },
+   {
+    "no": 32,
+    "title": "تابع: المخطط الهيكلي",
+    "image": "/learn/interactive/4-2/pages/page-032.svg",
+    "arHtml": "<h3>شبكة التصميم Grid: خطوط وهمية غير مرئية تقسم الصفحة إلى أعمدة وصفوف، وتُحاذى عليها العناصر.</h3><p>تشبه سطور الكراسة: لا تراها في الكتاب المطبوع، لكن الكلام مكتوب عليها.</p><p>وستحتاج الشبكة بعد قليل في مبدأ المحاذاة.</p>",
+    "enHtml": "<h3>Grid: invisible guide lines that divide the page into columns and rows, and elements are aligned to them.</h3><p>It is like the lines in a notebook: you don&#x27;t see them in a printed book, but the text sits on them.</p><p>You will need the grid soon in the alignment principle.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-032-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-032-en.m4a"
+   },
+   {
+    "no": 33,
+    "title": "مبادئ CRAP",
+    "image": "/learn/interactive/4-2/pages/page-033.svg",
+    "arHtml": "<h3>مبادئ CRAP</h3><p>مبادئ CRAP أربعة مبادئ بصرية تنظم شكل الصفحة وتجعلها أسهل للفهم.</p><p>«تعالَ تتعلّم معانا تصميم»: تباين، تكرار، محاذاة، تقارب.</p><p>التباين</p><p>التكرار</p><p>المحاذاة</p><p>التقارب</p>",
+    "enHtml": "<h3>The CRAP Principles</h3><p>The CRAP principles are four visual principles that organize the page&#x27;s look and make it easier to understand.</p><p>Memory sentence from the Arabic initials: Contrast, Repetition, Alignment, Proximity.</p><p>Contrast</p><p>Repetition</p><p>Alignment</p><p>Proximity</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-033-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-033-en.m4a"
+   },
+   {
+    "no": 34,
+    "title": "تابع: مبادئ CRAP",
+    "image": "/learn/interactive/4-2/pages/page-034.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>اشتهرت هذه المبادئ الأربعة بهذا الاسم من كتاب المصممة روبن ويليامز «كتاب التصميم لغير المصممين».</p><p>وCRAP بالإنجليزية كلمة عامية تعني «شيء رديء»، ولهذا لا تُنسى.</p>",
+    "enHtml": "<h3>Did You Know?</h3><p>These four principles became famous under this name through designer Robin Williams&#x27;s book The Non-Designer&#x27;s Design Book.</p><p>In English slang, crap means “rubbish,” which is why it is never forgotten.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-034-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-034-en.m4a"
+   },
+   {
+    "no": 35,
+    "title": "تابع: مبادئ CRAP",
+    "image": "/learn/interactive/4-2/pages/page-035.svg",
+    "arHtml": "<h3>لكل مبدأ فعل واحد يكشفه:</h3><p>المبدأ</p><p>فعله</p><p>التباين</p><p>يُبرِز</p><p>التكرار</p><p>يُوحِّد</p><p>المحاذاة</p><p>يُنظِّم</p><p>التقارب</p><p>يُجمِّع</p><p>اختبر نفسك</p><p>غطِّ عمود «فعله» واختبر نفسك.</p>",
+    "enHtml": "<h3>Each principle has one action that reveals it:</h3><p>Principle</p><p>Its action</p><p>Contrast</p><p>Highlights</p><p>Repetition</p><p>Unifies</p><p>Alignment</p><p>Orders</p><p>Proximity</p><p>Groups</p><p>TEST YOURSELF</p><p>Cover the “Its action” column and test yourself.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-035-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-035-en.m4a"
+   },
+   {
+    "no": 36,
+    "title": "تابع: مبادئ CRAP",
+    "image": "/learn/interactive/4-2/pages/page-036.svg",
+    "arHtml": "<h3>1. التباين Contrast</h3><p>التباين Contrast: إظهار فرق واضح بين العناصر المختلفة في الأهمية، بالحجم أو السُّمك أو اللون أو المسافة، حتى ترى العين الأهم فورًا.</p><p>القاعدة الذهبية: إذا فرّقت، ففرّق بوضوح.</p>",
+    "enHtml": "<h3>1. Contrast</h3><p>Contrast: showing a clear difference between elements of different importance, through size, weight, color, or space, so the eye sees the most important one at once.</p><p>The golden rule: if you make things different, make them clearly different.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-036-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-036-en.m4a"
+   },
+   {
+    "no": 37,
+    "title": "تابع: مبادئ CRAP",
+    "image": "/learn/interactive/4-2/pages/page-037.svg",
+    "arHtml": "<h3>تنبيه مهم</h3><p>لا تعتمد على اللون وحده لتمييز العنصر المهم، لأن بعض الناس لا يميّزون بعض الألوان.</p><p>أضف إلى اللون الحجمَ أو الأيقونة أو النص.</p>",
+    "enHtml": "<h3>Important Warning</h3><p>Do not rely on color alone to mark the important element, because some people cannot tell certain colors apart.</p><p>Add size, an icon, or text to the color.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-037-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-037-en.m4a"
+   },
+   {
+    "no": 38,
+    "title": "تابع: مبادئ CRAP",
+    "image": "/learn/interactive/4-2/pages/page-038.svg",
+    "arHtml": "<h3>2. التكرار Repetition</h3><p>التكرار Repetition: استخدام العناصر البصرية نفسها (اللون، والخط، والحجم، وشكل الأزرار والأيقونات) بالطريقة نفسها في كل الموقع.</p><p>يشبه الزي المدرسي: تعرف طلاب المدرسة الواحدة من زيّهم.</p>",
+    "enHtml": "<h3>2. Repetition</h3><p>Repetition: using the same visual elements (color, font, size, and the shape of buttons and icons) in the same way across the whole site.</p><p>It is like a school uniform: you recognize students of one school by their uniform.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-038-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-038-en.m4a"
+   },
+   {
+    "no": 39,
+    "title": "تابع: مبادئ CRAP",
+    "image": "/learn/interactive/4-2/pages/page-039.svg",
+    "arHtml": "<h3>مثال: كل العناوين باللون الأزرق وبالخط نفسه في كل الصفحات، فلا يشعر المستخدم أنه انتقل إلى موقع آخر.</h3><p>مصطلح مرتبط</p><p>الاتساق Consistency: أن يبدو كل عنصر متشابه ويتصرف بالطريقة نفسها في كل مكان من الموقع.</p>",
+    "enHtml": "<h3>Example: all headings are blue and in the same font on every page, so the user never feels they moved to another site.</h3><p>Related Term</p><p>Consistency: similar elements look and behave the same way everywhere on the site.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-039-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-039-en.m4a"
+   },
+   {
+    "no": 40,
+    "title": "تابع: مبادئ CRAP",
+    "image": "/learn/interactive/4-2/pages/page-040.svg",
+    "arHtml": "<h3>3. المحاذاة Alignment</h3><p>المحاذاة Alignment: وضع العناصر على خط أساس مشترك، فلا يوضع أي عنصر في الصفحة بشكل عشوائي.</p><p>تشبه طابور الصباح: كل طالب يقف على الخط نفسه.</p><p>مثال: كل النصوص والصور تبدأ من الحافة نفسها.</p>",
+    "enHtml": "<h3>3. Alignment</h3><p>Alignment: placing elements on a shared baseline, so nothing on the page is placed randomly.</p><p>It is like the morning line-up: every student stands on the same line.</p><p>Example: all text and images start from the same edge.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-040-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-040-en.m4a"
+   },
+   {
+    "no": 41,
+    "title": "تابع: مبادئ CRAP",
+    "image": "/learn/interactive/4-2/pages/page-041.svg",
+    "arHtml": "<h3>في العربية والإنجليزية</h3><p>في الصفحات العربية تكون المحاذاة الأساسية إلى اليمين، لأن القراءة من اليمين إلى اليسار؛ وفي الإنجليزية إلى اليسار.</p><p>الكتاب الإنجليزي ذكر «الحواف اليسرى»، والمبدأ واحد: خط ثابت حسب اتجاه اللغة.</p>",
+    "enHtml": "<h3>In Arabic and English</h3><p>On Arabic pages, the main alignment is to the right, because reading goes right to left; in English, it is to the left.</p><p>The English book mentions “left edges”; the principle is the same: one fixed line that follows the language&#x27;s direction.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-041-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-041-en.m4a"
+   },
+   {
+    "no": 42,
+    "title": "تابع: مبادئ CRAP",
+    "image": "/learn/interactive/4-2/pages/page-042.svg",
+    "arHtml": "<h3>4. التقارب Proximity</h3><p>التقارب Proximity: وضع العناصر المرتبطة قريبة من بعضها، والعناصر غير المرتبطة بعيدة، فتفهم العين المجموعات من أول نظرة.</p><p>يعني: اللي مع بعض يقفوا جنب بعض.</p>",
+    "enHtml": "<h3>4. Proximity</h3><p>Proximity: placing related elements close together and unrelated ones apart, so the eye understands the groups at first glance.</p><p>In other words: things that belong together stand together.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-042-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-042-en.m4a"
+   },
+   {
+    "no": 43,
+    "title": "تابع: مبادئ CRAP",
+    "image": "/learn/interactive/4-2/pages/page-043.svg",
+    "arHtml": "<h3>مثال: صورة المنتج واسمه وسعره متقاربة، وبين كل منتج والآخر مسافة واضحة.</h3><p>ماذا لو أخطأنا؟</p><p>لو اقترب سعر منتج من صورة منتج آخر، سيظن المستخدم أنه سعره.</p>",
+    "enHtml": "<h3>Example: a product&#x27;s image, name, and price sit close together, with clear space between one product and the next.</h3><p>What If We Get It Wrong?</p><p>If one product&#x27;s price sits closer to another product&#x27;s image, the user will think it is that product&#x27;s price.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-043-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-043-en.m4a"
+   },
+   {
+    "no": 44,
+    "title": "تابع: مبادئ CRAP",
+    "image": "/learn/interactive/4-2/pages/page-044.svg",
+    "arHtml": "<h3>المسافة البيضاء White Space</h3><p>المسافة البيضاء والهوامش White Space / Margins: المساحات الفارغة حول العناصر وبينها.</p><p>ليست مكانًا ضائعًا، بل هي التي تصنع التقارب والتباين، وتريح العين.</p><p>الصفحة محتاجة تتنفّس.</p>",
+    "enHtml": "<h3>White Space</h3><p>White space / margins: the empty areas around and between elements.</p><p>It is not wasted space; it creates proximity and contrast, and rests the eye.</p><p>The page needs to breathe.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-044-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-044-en.m4a"
+   },
+   {
+    "no": 45,
+    "title": "تابع: مبادئ CRAP",
+    "image": "/learn/interactive/4-2/pages/page-045.svg",
+    "arHtml": "<h3>جرّبها مع أصحابك: الفصل يصمّم نفسه</h3><p>العبوا هذه اللعبة في الفصل؛ فالجسم يتذكر ما فعله أكثر مما قرأه.</p><p>التباين: يقف طالب واحد وكل زملائه جالسون. من أول شخص رأيتموه؟</p><p>التكرار: يصفق الفصل كله الإيقاع نفسه ثلاث مرات.</p>",
+    "enHtml": "<h3>Try It with Your Friends: The Class Designs Itself</h3><p>Play this game in class; your body remembers what it did more than what it read.</p><p>Contrast: one student stands while everyone else sits. Who did you see first?</p><p>Repetition: the whole class claps the same rhythm three times.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-045-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-045-en.m4a"
+   },
+   {
+    "no": 46,
+    "title": "تابع: مبادئ CRAP",
+    "image": "/learn/interactive/4-2/pages/page-046.svg",
+    "arHtml": "<h3>المحاذاة: يقف خمسة طلاب عشوائيًا، ثم في صف مستقيم. أيهما يبدو أنظف؟</h3><p>التقارب: يتجمع الطلاب في مجموعات حسب لون القميص؛ والمسافة بين المجموعات تقول للعين: هذا فريق، وذاك فريق آخر.</p>",
+    "enHtml": "<h3>Alignment: five students stand randomly, then in a straight line. Which looks neater?</h3><p>Proximity: students gather into groups by shirt color; the space between groups tells the eye: this is one team, and that is another.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-046-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-046-en.m4a"
+   },
+   {
+    "no": 47,
+    "title": "تابع: مبادئ CRAP",
+    "image": "/learn/interactive/4-2/pages/page-047.svg",
+    "arHtml": "<h3>قاعدة حل أسئلة المطابقة</h3><p>ابحث عن الفعل أو الكلمة المفتاحية في العبارة:</p><p>يُبرز، يميّز، أكبر وأغمق ← التباين.</p><p>يوحّد، في كل الصفحات، نفس ← التكرار.</p><p>حواف، خط، يحاذي ← المحاذاة.</p><p>قريبة، معًا، يجمّع ← التقارب.</p><p>اختبر نفسك</p><p>توحيد لون الأزرار في كل الصفحات: أي مبدأ؟</p>",
+    "enHtml": "<h3>Rule for Matching Questions</h3><p>Look for the action or key word in the statement:</p><p>Highlights, distinguishes, bigger and bolder → Contrast.</p><p>Unifies, on every page, the same → Repetition.</p><p>Edges, line, aligns → Alignment.</p><p>Close, together, groups → Proximity.</p><p>TEST YOURSELF</p><p>Same button color on every page: which principle?</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-047-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-047-en.m4a"
+   },
+   {
+    "no": 48,
+    "title": "التصميم المتمحور حول المستخدم",
+    "image": "/learn/interactive/4-2/pages/page-048.svg",
+    "arHtml": "<h3>التصميم المتمحور حول المستخدم</h3><p>التصميم المتمحور حول المستخدم UCD – User-Centered Design: نهج يجعل فهم المستخدمين واحتياجاتهم ومهامهم وسياق استخدامهم أساسًا لكل قرار تصميمي.</p><p>وهو عكس التصميم من أجل راحة المُنشئ أو ذوقه.</p>",
+    "enHtml": "<h3>User-Centered Design (UCD)</h3><p>User-centered design (UCD): an approach that makes understanding users, their needs, their tasks, and their context of use the basis of every design decision.</p><p>It is the opposite of designing for the creator&#x27;s convenience or taste.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-048-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-048-en.m4a"
+   },
+   {
+    "no": 49,
+    "title": "تابع: التصميم المتمحور حول المستخدم",
+    "image": "/learn/interactive/4-2/pages/page-049.svg",
+    "arHtml": "<h3>ويتطور الحل في دورة متكررة من خمس خطوات، ثم يعود إلى البداية:</h3><p>افهم ← نظّم ← صمّم ← اختبر ← حسّن ← (ارجع)</p><p>افهم</p><p>نظّم</p><p>صمّم</p><p>اختبر</p><p>حسّن</p><p>توقّف وفكّر</p><p>في أي خطوة من الدورة تدخل شخصية المستخدم؟</p>",
+    "enHtml": "<h3>The solution develops in a repeating cycle of five steps, then returns to the start:</h3><p>Understand → Organize → Design → Test → Improve → (Repeat)</p><p>Understand</p><p>Organize</p><p>Design</p><p>Test</p><p>Improve</p><p>PAUSE &amp; THINK</p><p>At which step of the cycle does the persona come in?</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-049-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-049-en.m4a"
+   },
+   {
+    "no": 50,
+    "title": "تابع: التصميم المتمحور حول المستخدم",
+    "image": "/learn/interactive/4-2/pages/page-050.svg",
+    "arHtml": "<h3>خطأ يقع فيه الطلاب</h3><p>التصميم المتمحور حول المستخدم لا يعني أن المستخدم هو من يصمم.</p><p>المصمم هو من يصمم، لكن قراره يُحسم بسؤال: «هل هذا لصالح المستخدم؟»</p><p>تذكّر</p><p>شخصية المستخدم أداة من أدوات هذا النهج، وليست شرطًا دائمًا.</p>",
+    "enHtml": "<h3>A Common Student Mistake</h3><p>User-centered design does not mean that the user does the designing.</p><p>The designer designs, but each decision is settled by asking: “Is this for the user&#x27;s benefit?”</p><p>Remember</p><p>A persona is one tool of this approach, not a permanent requirement.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-050-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-050-en.m4a"
+   },
+   {
+    "no": 51,
+    "title": "تابع: التصميم المتمحور حول المستخدم",
+    "image": "/learn/interactive/4-2/pages/page-051.svg",
+    "arHtml": "<h3>التكرار التحسيني Iteration</h3><p>التكرار التحسيني Iteration: تحسين التصميم على جولات متتالية، تستفيد كل جولة من نتائج الاختبار السابق.</p><p>انتبه للفرق</p><p>«التكرار» في CRAP تكرار للشكل، أما التكرار التحسيني فتكرار لدورة التحسين؛ فانتبه في الامتحان.</p>",
+    "enHtml": "<h3>Iteration</h3><p>Iteration: improving the design in successive rounds, each round learning from the results of the previous test.</p><p>Watch the Difference</p><p>“Repetition” in CRAP repeats the look; iteration repeats the improvement cycle. Watch for this in the exam.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-051-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-051-en.m4a"
+   },
+   {
+    "no": 52,
+    "title": "تابع: التصميم المتمحور حول المستخدم",
+    "image": "/learn/interactive/4-2/pages/page-052.svg",
+    "arHtml": "<h3>اختبار المستخدم User Testing: أن تعطي مستخدمين حقيقيين مهمة وتراقبهم دون مساعدة، لتكتشف أين يرتبكون.</h3><p>المستخدم لا يخطئ؛ التصميم هو الذي يحتاج إلى إصلاح.</p><p>دورك الآن</p><p>اطلب من أحد أفراد أسرتك أن يجد رقم مدرستك على موقعها، وراقبه دون مساعدة.</p>",
+    "enHtml": "<h3>User testing: giving real users a task and watching them without helping, to find where they get confused.</h3><p>The user is not wrong; the design is what needs fixing.</p><p>YOUR TURN</p><p>Ask a family member to find your school&#x27;s number on its website; watch without helping.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-052-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-052-en.m4a"
+   },
+   {
+    "no": 53,
+    "title": "قابلية الاستخدام وإمكانية الوصول",
+    "image": "/learn/interactive/4-2/pages/page-053.svg",
+    "arHtml": "<h3>قابلية الاستخدام وإمكانية الوصول</h3><p>قابلية الاستخدام Usability: مدى قدرة مستخدمين محددين على إنجاز مهمة محددة في سياق محدد.</p><p>وتُقاس بثلاثة معايير:</p><p>الفاعلية Effectiveness: هل أنجز المهمة؟</p><p>الكفاءة Efficiency: في كم من الوقت والجهد؟</p><p>الرضا Satisfaction: هل كانت التجربة مريحة؟</p>",
+    "enHtml": "<h3>Usability and Accessibility</h3><p>Usability: how well specific users can complete a specific task in a specific context.</p><p>It is measured by three criteria:</p><p>Effectiveness: did they complete the task?</p><p>Efficiency: how much time and effort did it take?</p><p>Satisfaction: was the experience comfortable?</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-053-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-053-en.m4a"
+   },
+   {
+    "no": 54,
+    "title": "تابع: قابلية الاستخدام وإمكانية الوصول",
+    "image": "/learn/interactive/4-2/pages/page-054.svg",
+    "arHtml": "<h3>يعني: وصلت؟ بسرعة؟ ومبسوط؟</h3><p>الفاعلية</p><p>الكفاءة</p><p>الرضا</p><p>إمكانية الوصول Accessibility</p><p>إمكانية الوصول Accessibility: تصميم المحتوى والواجهة بحيث يستطيع الناس على اختلاف قدراتهم واحتياجاتهم استخدامهما، ومنهم ذوو الإعاقة البصرية أو السمعية أو الحركية أو الإدراكية.</p>",
+    "enHtml": "<h3>In other words: Did you get there? Quickly? Happily?</h3><p>Effectiveness</p><p>Efficiency</p><p>Satisfaction</p><p>Accessibility</p><p>Accessibility: designing content and interfaces so that people of all abilities and needs can use them, including people with visual, hearing, motor, or cognitive disabilities.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-054-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-054-en.m4a"
+   },
+   {
+    "no": 55,
+    "title": "تابع: قابلية الاستخدام وإمكانية الوصول",
+    "image": "/learn/interactive/4-2/pages/page-055.svg",
+    "arHtml": "<h3>يعني: المنحدر بجانب السلم.</h3><p>الكرسي المتحرك يحتاج المنحدر، لكن الأم مع عربة الطفل والعامل مع الحقيبة الثقيلة يستفيدون منه أيضًا.</p><p>التصميم الذي يسهّل على ذوي الإعاقة يسهّل على الجميع.</p>",
+    "enHtml": "<h3>In other words: the ramp beside the stairs.</h3><p>A wheelchair needs the ramp, but a mother with a stroller and a worker with a heavy bag also benefit from it.</p><p>Design that is easier for people with disabilities is easier for everyone.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-055-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-055-en.m4a"
+   },
+   {
+    "no": 56,
+    "title": "تابع: قابلية الاستخدام وإمكانية الوصول",
+    "image": "/learn/interactive/4-2/pages/page-056.svg",
+    "arHtml": "<h3>لاحظ الفرق</h3><p>قابلية الاستخدام: هل الموقع سهل؟</p><p>إمكانية الوصول: هل يستطيع الجميع استخدامه؟</p><p>قد يكون الموقع سهلًا لمعظم الناس، لكن ضعيف البصر لا يستطيع قراءة خطه الباهت؛ فهو سهل لكنه ليس متاحًا للجميع.</p><p>توقّف وفكّر</p><p>هل تكفي مبادئ CRAP وحدها لتحقيق قابلية الاستخدام وإمكانية الوصول؟ ولماذا؟</p>",
+    "enHtml": "<h3>Notice the difference</h3><p>Usability: Is the site easy?</p><p>Accessibility: Can everyone use it?</p><p>A site can be easy for most people, yet a low-vision user cannot read its faint text: easy, but not accessible to everyone.</p><p>PAUSE &amp; THINK</p><p>Are the CRAP principles alone enough to achieve usability and accessibility? Why?</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-056-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-056-en.m4a"
+   },
+   {
+    "no": 57,
+    "title": "تابع: قابلية الاستخدام وإمكانية الوصول",
+    "image": "/learn/interactive/4-2/pages/page-057.svg",
+    "arHtml": "<h3>حواجز الوصول الشائعة وحلولها</h3><p>حاجز الوصول: أي شيء في التصميم يمنع بعض الناس من استخدام الموقع.</p><p>1. ضعف التباين</p><p>المشكلة: نص رمادي فاتح على خلفية بيضاء.</p><p>الحل: تباين قوي بين لون النص ولون الخلفية.</p>",
+    "enHtml": "<h3>Common Access Barriers and Their Solutions</h3><p>Access barrier: anything in the design that stops some people from using the site.</p><p>1. Poor contrast</p><p>Problem: light gray text on a white background.</p><p>Solution: strong contrast between the text color and the background color.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-057-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-057-en.m4a"
+   },
+   {
+    "no": 58,
+    "title": "تابع: قابلية الاستخدام وإمكانية الوصول",
+    "image": "/learn/interactive/4-2/pages/page-058.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>توصي الإرشادات الدولية لإمكانية الوصول إلى محتوى الويب WCAG بنسبة تباين 4.5:1 على الأقل للنص العادي.</p><p>2. صعوبة استخدام لوحة المفاتيح</p><p>المشكلة: بعض الناس لا يستخدمون الفأرة، بل لوحة المفاتيح فقط.</p><p>الحل: أن يمكن الوصول إلى كل زر بمفتاح Tab، وأن يظهر بوضوح أين يقف المستخدم.</p>",
+    "enHtml": "<h3>Did You Know?</h3><p>The international Web Content Accessibility Guidelines (WCAG) recommend a contrast ratio of at least 4.5:1 for normal text.</p><p>2. Difficulty using the keyboard</p><p>Problem: some people do not use a mouse, only the keyboard.</p><p>Solution: every button can be reached with the Tab key, and it is clear where the user is.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-058-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-058-en.m4a"
+   },
+   {
+    "no": 59,
+    "title": "تابع: قابلية الاستخدام وإمكانية الوصول",
+    "image": "/learn/interactive/4-2/pages/page-059.svg",
+    "arHtml": "<h3>3. غياب النص البديل</h3><p>النص البديل Alt Text: وصف نصي قصير للصورة يقرؤه قارئ الشاشة للمكفوفين وضعاف البصر.</p><p>مثال: «خريطة توضح موقع العيادة بجوار مسجد النور».</p><p>قارئ الشاشة Screen Reader: برنامج يقرأ محتوى الشاشة بصوت مسموع لضعاف البصر والمكفوفين.</p>",
+    "enHtml": "<h3>3. Missing alternative text</h3><p>Alt text: a short text description of an image that a screen reader reads aloud for blind and low-vision users.</p><p>Example: “A map showing the clinic&#x27;s location next to Al-Nour Mosque.”</p><p>Screen reader: a program that reads the screen&#x27;s content aloud for low-vision and blind users.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-059-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-059-en.m4a"
+   },
+   {
+    "no": 60,
+    "title": "تابع: قابلية الاستخدام وإمكانية الوصول",
+    "image": "/learn/interactive/4-2/pages/page-060.svg",
+    "arHtml": "<h3>النفاذ الرقمي Digital Access</h3><p>النفاذ الرقمي Digital Access: قدرة الناس على الوصول إلى الإنترنت والأجهزة أصلًا.</p><p>لا تخلط بينهما</p><p>إمكانية الوصول: هل يستطيع استخدام الموقع؟ مشكلة في التصميم.</p><p>النفاذ الرقمي: هل لديه جهاز وإنترنت أصلًا؟ مشكلة في الظروف.</p>",
+    "enHtml": "<h3>Digital Access</h3><p>Digital access: people&#x27;s ability to reach the Internet and devices in the first place.</p><p>Don&#x27;t Mix Them Up</p><p>Accessibility: Can they use the website? A design problem.</p><p>Digital access: Do they have a device and Internet at all? A problem of circumstances.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-060-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-060-en.m4a"
+   },
+   {
+    "no": 61,
+    "title": "تابع: قابلية الاستخدام وإمكانية الوصول",
+    "image": "/learn/interactive/4-2/pages/page-061.svg",
+    "arHtml": "<h3>مثال: من يستخدم حاسوب المكتبة بلا إنترنت منزلي يحتاج موقعًا خفيفًا سريع التحميل، والمعلومة الأساسية (الهاتف والمواعيد) في أول الصفحة.</h3><p>دورك الآن</p><p>لعيادة مجتمعية: اختر حاجز وصول واحدًا، واقترح حلًّا يخدم الحاجة فاطمة.</p>",
+    "enHtml": "<h3>Example: someone on a library computer with no home Internet needs a light, fast-loading site, with the key information (phone and hours) at the top.</h3><p>YOUR TURN</p><p>For a community clinic: choose one access barrier and suggest a solution that serves Hajja Fatma.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-061-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-061-en.m4a"
+   },
+   {
+    "no": 62,
+    "title": "فخاخ الامتحان",
+    "image": "/learn/interactive/4-2/pages/page-062.svg",
+    "arHtml": "<h3>فخاخ الامتحان</h3><p>الفخ</p><p>الصحيح</p><p>المخطط الهيكلي تصميم نهائي بالألوان</p><p>خطأ: هيكل أولي للأماكن والأولويات</p><p>«الكروكي مش الشقة»</p><p>‏UCD يعني راحة المُنشئ أو المطوّر</p><p>خطأ: يعني منظور المستخدم</p><p>«لمين؟ للمستخدم»</p>",
+    "enHtml": "<h3>Exam Traps</h3><p>The trap</p><p>Correct</p><p>Wireframe = a final colored design</p><p>Wrong: it plans place and priority</p><p>“The sketch is not the apartment”</p><p>UCD means the creator&#x27;s comfort</p><p>Wrong: it means the user&#x27;s view</p><p>“For whom? For the user.”</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-062-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-062-en.m4a"
+   },
+   {
+    "no": 63,
+    "title": "تابع: فخاخ الامتحان",
+    "image": "/learn/interactive/4-2/pages/page-063.svg",
+    "arHtml": "<h3>الفخ</h3><p>الصحيح</p><p>أداء الخادم من بيانات شخصية المستخدم</p><p>خطأ: الشخصية تصف إنسانًا لا جهازًا</p><p>«إنسان مش سيرفر»</p><p>التشفير من مبادئ CRAP</p><p>خطأ: لا تشفير في المبادئ الأربعة</p><p>«تعالَ تتعلّم معانا تصميم»</p>",
+    "enHtml": "<h3>The trap</h3><p>Correct</p><p>Server speed belongs in a persona</p><p>Wrong: a persona describes a human</p><p>“A human, not a server”</p><p>Encryption is a CRAP principle</p><p>Wrong: no encryption in the four</p><p>Arabic memory sentence: C, R, A, P</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-063-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-063-en.m4a"
+   },
+   {
+    "no": 64,
+    "title": "تابع: فخاخ الامتحان",
+    "image": "/learn/interactive/4-2/pages/page-064.svg",
+    "arHtml": "<h3>الفخ</h3><p>الصحيح</p><p>التقارب والمحاذاة شيء واحد</p><p>خطأ: التقارب يجمّع، والمحاذاة تنظّم</p><p>«جنب بعض» ≠ «على خط واحد»</p><p>التكرار والتباين متشابهان</p><p>خطأ: التكرار يوحّد، والتباين يُبرز</p><p>«زي بعض» ≠ «مختلف عن الكل»</p>",
+    "enHtml": "<h3>The trap</h3><p>Correct</p><p>Proximity = alignment</p><p>Wrong: proximity groups, alignment orders</p><p>“Side by side” ≠ “on one line”</p><p>Repetition and contrast are alike</p><p>Wrong: repetition unifies, contrast highlights</p><p>“Alike” ≠ “different from all”</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-064-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-064-en.m4a"
+   },
+   {
+    "no": 65,
+    "title": "تابع: فخاخ الامتحان",
+    "image": "/learn/interactive/4-2/pages/page-065.svg",
+    "arHtml": "<h3>الفخ</h3><p>الصحيح</p><p>قابلية الاستخدام = إمكانية الوصول</p><p>خطأ: الأولى سهولة، والثانية للجميع</p><p>«سهل؟» ≠ «للكل؟»</p><p>مبادئ CRAP وحدها تكفي للهدفين</p><p>خطأ: يحتاجان اختبارًا ومعايير</p><p>«الشكل الحلو مش ضمان»</p>",
+    "enHtml": "<h3>The trap</h3><p>Correct</p><p>Usability = accessibility</p><p>Wrong: ease vs. use by everyone</p><p>“Easy?” ≠ “For all?”</p><p>CRAP alone achieves both goals</p><p>Wrong: testing and standards needed</p><p>“A nice look is no guarantee”</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-065-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-065-en.m4a"
+   },
+   {
+    "no": 66,
+    "title": "تابع: فخاخ الامتحان",
+    "image": "/learn/interactive/4-2/pages/page-066.svg",
+    "arHtml": "<h3>الفخ</h3><p>الصحيح</p><p>شخصية المستخدم إلزامية دائمًا</p><p>خطأ: أداة مفيدة وليست شرطًا دائمًا</p><p>«أداة، مش قانون»</p>",
+    "enHtml": "<h3>The trap</h3><p>Correct</p><p>A persona is always required</p><p>Wrong: a useful tool, not a must</p><p>“A tool, not a law”</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-066-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-066-en.m4a"
+   },
+   {
+    "no": 67,
+    "title": "إجابة نموذجية لسؤال الست درجات",
+    "image": "/learn/interactive/4-2/pages/page-067.svg",
+    "arHtml": "<h3>إجابة نموذجية لسؤال الست درجات</h3><p>سؤال على نمط الامتحان</p><p>اشرح لماذا يُنشئ المصمم شخصية نموذجية وإطارًا هيكليًا قبل اختيار الألوان والخطوط. [6 درجات]</p><p>6 درجات = 6 نقاط: 3 لشخصية المستخدم و3 للمخطط الهيكلي.</p>",
+    "enHtml": "<h3>Model Answer for the 6-Mark Question</h3><p>EXAM-STYLE QUESTION</p><p>Explain why a designer creates a persona and a wireframe before choosing colors and fonts. [6 marks]</p><p>6 marks = 6 points: 3 for the persona and 3 for the wireframe.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-067-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-067-en.m4a"
+   },
+   {
+    "no": 68,
+    "title": "تابع: إجابة نموذجية لسؤال الست درجات",
+    "image": "/learn/interactive/4-2/pages/page-068.svg",
+    "arHtml": "<h3>1 شخصية المستخدم تمثل نمطًا من المستخدمين بناءً على بحث أو بيانات عن أهدافهم واحتياجاتهم. (تعريف)</h3><p>2 فهي تجعل المصمم يفكر في «ما يحتاجه هذا المستخدم» بدل الاعتماد على ذوقه أو افتراضاته. (الفائدة)</p><p>3 فلا ينحرف اتجاه التصميم عن المستخدم. (النتيجة)</p><p>4 المخطط الهيكلي يحدد مكان المعلومات وأولويتها قبل أي لون أو زخرفة. (تعريف)</p>",
+    "enHtml": "<h3>1 A persona represents a type of users based on research or data about their goals and needs. (Definition)</h3><p>2 It makes the designer think about “what this user needs” instead of relying on taste or assumptions. (Benefit)</p><p>3 So the direction of the design does not drift away from the user. (Result)</p><p>4 A wireframe sets the placement and priority of information before any color or decoration. (Definition)</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-068-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-068-en.m4a"
+   },
+   {
+    "no": 69,
+    "title": "تابع: إجابة نموذجية لسؤال الست درجات",
+    "image": "/learn/interactive/4-2/pages/page-069.svg",
+    "arHtml": "<h3>5 لو اختيرت الألوان والخطوط أولًا، ينشغل النقاش بالتفضيلات الشخصية في المظهر. (المشكلة)</h3><p>6 أما تحديد البنية أولًا فيسهّل وصول أصحاب المصلحة إلى اتفاق. (النتيجة)</p><p>جملة الختام</p><p>لذلك يبدأ التصميم من المستخدم إلى الداخل: مين، ثم فين، ثم إزاي.</p>",
+    "enHtml": "<h3>5 If colors and fonts are chosen first, discussion gets stuck on personal preferences about appearance. (Problem)</h3><p>6 Deciding the structure first makes it easier for stakeholders to reach agreement. (Result)</p><p>Closing Sentence</p><p>So design starts from the user inward: who, then where, then how.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-069-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-069-en.m4a"
+   },
+   {
+    "no": 70,
+    "title": "ملخص ليلة الامتحان",
+    "image": "/learn/interactive/4-2/pages/page-070.svg",
+    "arHtml": "<h3>ملخص ليلة الامتحان</h3><p>الفكرة: الموقع للي هيستخدمه، مش للي عمله.</p><p>مين، فين، إزاي، لمين</p><p>مين؟ Persona: ممثل لفئة من المستخدمين، مبني على بيانات: هدف، واحتياج، وسياق، وتحدٍّ.</p><p>فين؟ Wireframe: كروكي الصفحة، مكان وأولوية، بلا ألوان غالبًا، ويسهّل الاتفاق.</p>",
+    "enHtml": "<h3>The Night-Before-the-Exam Summary</h3><p>The idea: the site is for the one who uses it, not the one who made it.</p><p>Who, Where, How, For Whom</p><p>Who? Persona: represents a group of users, built on data: goal, need, context, challenge.</p><p>Where? Wireframe: the page&#x27;s sketch plan: place and priority, usually no colors, easier agreement.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-070-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-070-en.m4a"
+   },
+   {
+    "no": 71,
+    "title": "تابع: ملخص ليلة الامتحان",
+    "image": "/learn/interactive/4-2/pages/page-071.svg",
+    "arHtml": "<h3>إزاي؟ CRAP «تعالَ تتعلّم معانا تصميم»: تباين يُبرز، وتكرار يوحّد، ومحاذاة تنظّم، وتقارب يجمّع.</h3><p>لمين؟ UCD: للمستخدم دائمًا، في دائرة: افهم، ثم نظّم، ثم صمّم، ثم اختبر، ثم حسّن.</p><p>الهدفان</p><p>قابلية الاستخدام = «سهل؟». إمكانية الوصول = «للكل؟».</p>",
+    "enHtml": "<h3>How? CRAP: contrast highlights, repetition unifies, alignment orders, proximity groups.</h3><p>For whom? UCD: always the user, in a cycle: understand, organize, design, test, improve.</p><p>The Two Goals</p><p>Usability = “Easy?”. Accessibility = “For all?”.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-071-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-071-en.m4a"
+   },
+   {
+    "no": 72,
+    "title": "تابع: ملخص ليلة الامتحان",
+    "image": "/learn/interactive/4-2/pages/page-072.svg",
+    "arHtml": "<h3>لا تنسَ</h3><p>المنحدر بجانب السلم يخدم الجميع.</p><p>التحدي الأخير</p><p>أغلق المذكرة، وقل الأسئلة الأربعة وأدواتها ومبادئ CRAP بالترتيب.</p>",
+    "enHtml": "<h3>Don&#x27;t Forget</h3><p>The ramp beside the stairs serves everyone.</p><p>FINAL CHALLENGE</p><p>Close the notes and say the four questions, their tools, and the CRAP principles in order.</p>",
+    "audioAr": "/learn/interactive/4-2/audio/page-072-ar.m4a",
+    "audioEn": "/learn/interactive/4-2/audio/page-072-en.m4a"
+   }
+  ],
+  "audioCount": 72
+ },
+ "quiz": {
+  "mcq": [
+   {
+    "stem": "ما الغرض الأساسي من الإطار السلكي للصفحة؟",
+    "options": [
+     "تحديد أماكن المعلومات وأولوياتها قبل التصميم",
+     "اختيار الألوان والخطوط الجميلة للصفحة",
+     "كتابة رموز الجافاسكريبت للتأثيرات",
+     "قياس معدل تحويل الزوار إلى مشترين"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو تحديد أماكن المعلومات وأولوياتها قبل التصميم البصري؛ فالإطار السلكي بلا ألوان ولا زخرفة، وقياس التحويل من التقييم الكمي."
+   },
+   {
+    "stem": "ما أول خطوة عملية في منهج التصميم المتمركز حول المستخدم؟",
+    "options": [
+     "فهم حاجة المستخدم والسياق الذي يستخدم فيه الموقع",
+     "اختيار لوحة الألوان المناسبة للشركة",
+     "كتابة تقرير عن ميزانية الموقع السنوية",
+     "تحديد عدد الصفحات المطلوبة مسبقًا"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو فهم حاجة المستخدم وسياق الاستخدام لأن المنهج يبدأ من سؤال المستخدم محتاج إيه وفي أي موقف؛ أما الألوان والميزانية وعدد الصفحات فقرارات لاحقة."
+   },
+   {
+    "stem": "لماذا يبدأ المصممون بالإطار السلكي قبل الألوان والخطوط؟",
+    "options": [
+     "لأن الإطار السلكي يزيد سرعة تحميل الصفحة",
+     "لأن الألوان لا تؤثر في تجربة المستخدم",
+     "لأن الإطار السلكي يحتاج كودًا برمجيًا معقدًا",
+     "لأنه يحدد أماكن المعلومات أولًا فتبتعد المناقشة عن الأذواق"
+    ],
+    "answer": 3,
+    "explain": "الخيار الصحيح هو أن الإطار السلكي يحدد أماكن المعلومات وأولوياتها أولًا؛ ولو بدأ النقاش بالألوان انحرف إلى الأذواق الشخصية قبل الاتفاق على المكان."
+   },
+   {
+    "stem": "أي مبدأ تصميم يهتم بالمسافة بين العناصر المترابطة؟",
+    "options": [
+     "التباين",
+     "التكرار",
+     "التقارب",
+     "المحاذاة"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو التقارب لأنه يعمل بالمسافة فيضع المترابط قريبًا وبعضّه من بعض؛ أما التباين فيعمل بالاختلاف في الحجم أو اللون."
+   },
+   {
+    "stem": "ما المبدأ الذي يظهر في توحيد شكل العناوين ولونها في كل صفحات الموقع؟",
+    "options": [
+     "التباين",
+     "التكرار",
+     "التقارب",
+     "المحاذاة"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو التكرار لأن تكرار خصائص العناوين نفسها يجعل التصميم متسقًا؛ والتباين للإبراز والتقارب للمسافة والمحاذاة لخط الأساس."
+   }
+  ],
+  "tf": [
+   {
+    "text": "يعتمد الإطار السلكي على الألوان والزخرفة لعرض أفكار التصميم.",
+    "answer": false,
+    "correction": "الإطار السلكي بلا ألوان ولا زخرفة؛ غرضه تحديد مكان المعلومات وأولويتها قبل النظر في الشكل."
+   },
+   {
+    "text": "البيرسونا أداة من أدوات منهج التصميم المتمركز حول المستخدم وليست المنهج نفسه.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ UCD هو المنهج، والبيرسونا أداة من أدواته لتوضيح صورة المستخدم."
+   },
+   {
+    "text": "التباين يعمل بالمسافة بين العناصر بينما التقارب يعمل بالاختلاف في الحجم أو اللون.",
+    "answer": false,
+    "correction": "التباين يعمل بالاختلاف في الحجم أو اللون، والتقارب يعمل بالمسافة بين العناصر المترابطة."
+   },
+   {
+    "text": "المحاذاة تعني وضع المعلومات المترابطة قريبة من بعضها فتظهر كمجموعة واحدة.",
+    "answer": false,
+    "correction": "المحاذاة ربط مواضع العناصر بخط أساس مشترك، أما وضع المعلومات المترابطة قريبة فهو التقارب."
+   }
+  ],
+  "fill": [
+   {
+    "text": "تُحدد ......... السن والمهنة والهدف والتحديات لتمثيل المستخدم المتوقع.",
+    "answer": "البيرسونا"
+   },
+   {
+    "text": "المبدأ الذي يبرز العنصر الأهم ويوضح أولوية المعلومات يسمى .........",
+    "answer": "التباين"
+   },
+   {
+    "text": "المبدأ الذي يجعل تصميم الصفحات متسقًا بتكرار لون وحجم العناوين يسمى .........",
+    "answer": "التكرار"
+   },
+   {
+    "text": "المخطط الأول الذي يُرسم قبل الألوان لتحديد أماكن المعلومات هو الإطار .........",
+    "answer": "السلكي"
+   }
+  ],
+  "essay": [
+   {
+    "prompt": "قارن بين التباين والتقارب، ووضّح كيف يستخدم كل منهما في صفحة منتج.",
+    "model": "التباين يعني إبراز الفروق بين العناصر لتوضيح الأولوية، كعنوان كبير عريض ولون مميز لزر الشراء بعيدًا عن بقية العناصر. والتقارب يعني تجميع العناصر المترابطة قريبًا من بعضها وترك مسافة بين المجموعات، كوضع الصورة والاسم والسعر معًا في بطاقة واحدة. وفي صفحة منتج: يُستخدم التباين لإبراز زر «أضف إلى السلة» كأهم عنصر، ويُستخدم التقارب لوضع المواصفات مع المنتج ووضع الشحن والإرجاع في مجموعة منفصلة، فيفهم المستخدم البنية بسرعة."
+   },
+   {
+    "prompt": "اشرح كيف يساعد الإطار السلكي والبيرسونا على تقليل إعادة العمل المكلفة في تصميم الموقع.",
+    "model": "البيرسونا تمثيل لنمط مستخدم حقيقي بأهدافه واحتياجاته وسياق استخدامه، فتجعل الفريق يسأل «هذا المستخدم يحتاج ماذا؟» فيوجّه القرارات كلها إليه بدل الذوق الشخصي. والإطار السلكي مخطط أولي للصفحة بلا ألوان ولا زخرفة، وظيفته تحديد أماكن المعلومات وأولوياتها، فيتفق أصحاب المصلحة على الهيكل سريعًا وبتكلفة قليلة. وبذلك تُكشف مشكلات مكان المعلومات وترتيبها مبكرًا قبل كتابة الشيفرة والتصميم البصري، فيقل عدد التعديلات المكلفة في المراحل المتأخرة."
+   },
+   {
+    "prompt": "طالب يقترح تصميم الموقع من منظور راحة صاحب الشركة. قيّم هذا المنهج واقترح بديلًا مع مثال.",
+    "model": "المنهج المقترح يجعل راحة صاحب الشركة مرجع القرار، فيفترض أن المستخدم يشبهه ويعرف ما يريده، وقد يضع ما يريده هو لا ما يبحث عنه الزائر، فتتعثر المهمة الأهم. والبديل هو التصميم المتمحور حول المستخدم: البحث عن المستخدمين وبناء بيرسونا وتحديد مهامهم ثم اختيار الهيكل والتصميم واختباره معهم. ومثال: صاحب متجر يضع قائمة طويلة عن الشركة في الصفحة الرئيسية بينما المستخدم يريد الوصول إلى البحث والسلة بسرعة؛ فالتصميم المتمركز حول المستخدم يجعل البحث والمنتجات في الواجهة ويختبرها مع زوار حقيقيين."
+   }
+  ]
+ }
+}

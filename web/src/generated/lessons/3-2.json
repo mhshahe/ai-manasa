@@ -1,0 +1,535 @@
+{
+ "code": "3-2",
+ "unit": 3,
+ "title": "طرق الاتصال في تطبيقات الويب",
+ "bookPages": "57–62",
+ "explanationHtml": "<p>لما تدوس على لينك أو تضغط «بحث»، جهازك مش شايل الموقع كله — هو بيسأل كمبيوتر بعيد. متصفحك هو <strong>العميل</strong> اللي بيطلب، و<strong>الخادم</strong> في مكان ما بيرد.</p>\n<p>الدرس ده بيفكّ اللي بيحصل <strong>بين ضغطتك والصفحة اللي بتشوفها</strong>.</p>\n<p>ده تاني درس في الفصل التالت من منهج البرمجة والذكاء الاصطناعي، وبيكمّل على الدرس 3-1: الأول قال <em>مين الطبقات</em>، وده بيقول <em>بيتكلموا إزاي</em>.</p>\n<h2>أهداف الدرس</h2>\n<ul>\n<li>تشرح نموذج العميل والخادم والفرق بين HTTP و HTTPS.</li>\n<li>توصف إزاي بتشتغل طلبات وردود HTTP، وتشرح دور الـAPI في تبادل البيانات.</li>\n</ul>\n<h2>أولًا: العميل والخادم</h2>\n<ul>\n<li><strong>العميل (Client)</strong> — الطرف اللي بيطلب بيانات أو معالجة من الخادم. متصفحات الويب وتطبيقات الموبايل بتقع في الفئة دي.</li>\n<li><strong>الخادم (Server)</strong> — الطرف اللي بيستقبل الطلبات من العملاء، يعالجها، ويرجّع الردود.</li>\n</ul>\n<div class=\"notice\">تطبيق الويب بيشتغل بإن <strong>العميل يبعت طلب (request) والخادم يرجّع رد (response)</strong>. الجملة دي هي الدرس كله في سطر.</div>\n<h2>ثانيًا: HTTP و HTTPS</h2>\n<ul>\n<li><strong>HTTP</strong> — بروتوكول اتصال لتبادل البيانات بين العملاء (المتصفحات والتطبيقات) والخوادم.</li>\n<li><strong>HTTPS</strong> — بروتوكول بيضيف <strong>تشفير TLS</strong> على HTTP. وعشان المحتوى بيتشفّر، خطر إن أطراف تالتة تقراه بيقل.</li>\n</ul>\n<p>والمواقع اللي عناوينها بتبدأ بـ<code dir=\"ltr\">https://</code> بتستخدم اتصال HTTPS.</p>\n<h2>ثالثًا: طرق HTTP</h2>\n<p>الطلب اللي بيتبعت من العميل للخادم فيه معلومة اسمها <strong>طريقة HTTP</strong> بتوضّح «عايز عملية من أي نوع».</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>الطريقة</th>\n<th>الدور</th>\n<th>أمثلة</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td dir=\"ltr\" style=\"text-align:left\"><strong>GET</strong></td>\n<td>استرجاع بيانات من الخادم</td>\n<td>عرض صفحة ويب، جلب نتائج بحث</td>\n</tr>\n<tr>\n<td dir=\"ltr\" style=\"text-align:left\"><strong>POST</strong></td>\n<td>إرسال بيانات للخادم</td>\n<td>إرسال بيانات تسجيل الدخول، إرسال محتوى نموذج</td>\n</tr>\n</tbody>\n</table></div><figcaption>get = هات · post = ابعت. المعنى الحرفي هو الإجابة، وده أكتر سؤال بيتلخبط فيه الطلبة.</figcaption>\n<h2>رابعًا: رموز الحالة</h2>\n<p>الرد اللي بيرجع من الخادم للعميل فيه رقم بيوضّح نتيجة المعالجة، اسمه <strong>رمز الحالة (status code)</strong>.</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>الرمز</th>\n<th>المعنى</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td dir=\"ltr\" style=\"text-align:left\"><strong>200</strong></td>\n<td>نجاح — تمت معالجة الطلب بنجاح</td>\n</tr>\n<tr>\n<td dir=\"ltr\" style=\"text-align:left\"><strong>404</strong></td>\n<td>الصفحة غير موجودة — العنوان المحدّد مش موجود</td>\n</tr>\n<tr>\n<td dir=\"ltr\" style=\"text-align:left\"><strong>500</strong></td>\n<td>خطأ في الخادم — حصلت مشكلة في جانب الخادم</td>\n</tr>\n</tbody>\n</table></div><figcaption>القاعدة العامة: 2xx تمام · 4xx غلطة من ناحية العميل · 5xx غلطة من ناحية الخادم.</figcaption>\n<h2>خامسًا: الـAPI و JSON</h2>\n<p><strong>واجهة برمجة التطبيقات (API)</strong> نظام بيسمح لبرمجيات مختلفة إنها <strong>تتبادل البيانات مع بعض</strong>.</p>\n<p>يعني بدل ما البرنامج يقرا صفحة ويب مصمّمة للبشر، بيطلب البيانات نفسها بصيغة منظّمة — وغالبًا الصيغة دي <strong>JSON</strong>، وهي صيغة سهلة القراءة.</p>\n<p class=\"note\"><strong>مثال يقرّب الفكرة:</strong> تطبيق طقس على موبايلك مش بيفتح موقع الأرصاد ويقرا الصفحة. هو بينادي <strong>API</strong> بتاع الأرصاد، وبيرجعله الأرقام في <strong>JSON</strong>، وهو بيعرضها بشكله هو.</p>\n<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المصطلح</th>\n<th>English</th>\n<th>المعنى</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>العميل</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Client</td>\n<td>الطرف اللي بيطلب بيانات أو معالجة من الخادم — زي المتصفح وتطبيقات الموبايل.</td>\n</tr>\n<tr>\n<td><strong>الخادم</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Server</td>\n<td>الطرف اللي بيستقبل الطلبات، يعالجها، ويرجّع الردود.</td>\n</tr>\n<tr>\n<td><strong>HTTP</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">HyperText Transfer Protocol</td>\n<td>بروتوكول اتصال لتبادل البيانات بين العملاء والخوادم.</td>\n</tr>\n<tr>\n<td><strong>HTTPS</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">HTTP Secure</td>\n<td>بروتوكول بيضيف تشفير TLS على HTTP، فبيقلّل خطر إن أطراف تالتة تقرا المحتوى.</td>\n</tr>\n<tr>\n<td><strong>طريقة HTTP</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">HTTP method</td>\n<td>معلومة في الطلب بتوضّح «عايز عملية من أي نوع» — زي GET و POST.</td>\n</tr>\n<tr>\n<td><strong>GET</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">GET</td>\n<td>استرجاع بيانات من الخادم — عرض صفحة، جلب نتائج بحث.</td>\n</tr>\n<tr>\n<td><strong>POST</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">POST</td>\n<td>إرسال بيانات للخادم — بيانات تسجيل الدخول، محتوى نموذج.</td>\n</tr>\n<tr>\n<td><strong>رمز الحالة</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Status code</td>\n<td>رقم في الرد بيوضّح نتيجة المعالجة — 200 و404 و500.</td>\n</tr>\n<tr>\n<td><strong>واجهة برمجة التطبيقات</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">API — Application Programming Interface</td>\n<td>نظام بيسمح لبرمجيات مختلفة إنها تتبادل البيانات مع بعض.</td>\n</tr>\n<tr>\n<td><strong>JSON</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">JSON</td>\n<td>صيغة بيانات سهلة القراءة بتُستخدم كتير في تبادل البيانات عبر الـAPI.</td>\n</tr>\n</tbody>\n</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>\n<h2>حل أسئلة الكتاب</h2>\n<h3>1) إيه اسم الطرف اللي بيطلب بيانات أو معالجة من الخادم؟</h3>\n<p><strong>العميل (Client)</strong> — زي متصفح الويب.</p>\n<h3>2) إيه اسم الطرف اللي بيستقبل الطلبات ويعالجها ويرجّع الردود؟</h3>\n<p><strong>الخادم (Server)</strong>.</p>\n<h3>3) إيه اسم البروتوكول اللي بيضيف التشفير على HTTP؟</h3>\n<p><strong>HTTPS</strong>.</p>\n<h3>4) إيه اسم طريقة HTTP المستخدمة لاسترجاع بيانات من الخادم؟</h3>\n<p><strong>GET</strong>.</p>\n<h3>5) إيه اسم النظام اللي بيسمح لبرمجيات مختلفة إنها تتبادل بيانات؟</h3>\n<p><strong>واجهة برمجة التطبيقات (API)</strong>.</p>\n<h3>6) أنهي جمع بين رمز الحالة ومعناه <strong>غير</strong> صحيح؟<br />أ) 200 — تمت معالجة الطلب بنجاح<br />ب) 404 — الصفحة غير موجودة<br />ج) 500 — تمت معالجة الطلب بنجاح<br />د) 500 — حصلت مشكلة في جانب الخادم</h3>\n<p><strong>الإجابة: ج</strong> — رمز 500 معناه <strong>خطأ في الخادم</strong>، مش نجاح.</p>\n<p class=\"note\">طريقة سريعة تفتكر بيها: <strong>2xx = تمام</strong> · <strong>4xx = غلطة من ناحيتك</strong> (طلبت حاجة مش موجودة) · <strong>5xx = غلطة من ناحية السيرفر</strong>.</p>\n<h3>7) صح ولا غلط: «طريقة GET لإرسال البيانات للخادم وطريقة POST لاسترجاع البيانات».</h3>\n<p><strong>غلط ✗</strong> — العكس. <strong>GET للاسترجاع</strong> و<strong>POST للإرسال</strong>.</p>\n<p class=\"note\">اربطها بمعنى الكلمة نفسها: <em>get</em> يعني «هات»، و<em>post</em> يعني «ابعت/انشر». المعنى الحرفي هو الإجابة.</p>\n<h3>8) صح ولا غلط: «HTTPS بيضيف تشفير SSL/TLS على HTTP».</h3>\n<p><strong>صح ✓</strong>.</p>\n<h3>9) صح ولا غلط: «404 رمز حالة معناه إن الصفحة غير موجودة».</h3>\n<p><strong>صح ✓</strong>.</p>\n<h3>10) وصّل: (أ) بروتوكول اتصال الويب · (ب) تبادل البيانات بين برمجيات مختلفة · (ج) HTTP مضاف له تشفير.</h3>\n<p><strong>أ ← HTTP</strong> · <strong>ب ← API</strong> · <strong>ج ← HTTPS</strong>.</p>\n<h3>11) ليه صفحة تسجيل الدخول لازم تستخدم HTTPS مش HTTP العادي؟</h3>\n<p>لأن صفحة تسجيل الدخول بتبعت <strong>اسم المستخدم وكلمة السر</strong>. مع HTTP العادي المحتوى بيتبعت <strong>من غير تشفير</strong>، فأي حد بيتنصّت على الشبكة — خصوصًا على واي فاي عام — يقدر يقراهم.</p>\n<p>ومع HTTPS المحتوى بيتشفّر، فحتى لو حد اعترض الاتصال مش هيقدر يستفيد بيه.</p>\n<p class=\"note\">اربط ده بـالدرس 2-1: ده بالظبط التهديد اللي اسمه <strong>التنصّت</strong>، والحل هو <strong>التشفير</strong>.</p>\n<h2>سؤال المقال المتوقّع</h2>\n<p>«اشرح خطوة بخطوة اللي بيحصل لما متصفح يطلب صفحة ويب والخادم يرد» — ستة درجات. والسؤال بيطلب صراحةً إنك تذكر: <strong>العميل · الطلب · طريقة HTTP · الرد · رمز الحالة</strong>.</p>\n<ol>\n<li><strong>العميل</strong> (المتصفح) بيبدأ الاتصال بالخادم.</li>\n<li>بيبعت <strong>طلب HTTP</strong> فيه <strong>طريقة GET</strong> — لأنه عايز يسترجع صفحة.</li>\n<li><strong>الخادم</strong> بيستقبل الطلب ويعالجه (وممكن يرجع لقاعدة البيانات).</li>\n<li>بيرجّع <strong>رد</strong> فيه محتوى الصفحة.</li>\n<li>وفي الرد <strong>رمز حالة</strong> — <strong>200</strong> لو نجح، أو <strong>404</strong> لو الصفحة مش موجودة، أو <strong>500</strong> لو حصلت مشكلة عند الخادم.</li>\n<li>المتصفح بيعرض الصفحة للمستخدم.</li>\n</ol>\n<p class=\"note\">لما السؤال يسمّي المصطلحات المطلوبة، <strong>استخدمها بنصّها</strong>. الدرجات بتتحسب على وجود المصطلح مش على الوصف العام.</p>\n<h2>أكتر تلات غلطات في الدرس ده</h2>\n<ol>\n<li><strong>عكس GET و POST.</strong> ارجع للمعنى الحرفي.</li>\n<li><strong>اعتبار 500 نجاح.</strong> 5xx كلها أخطاء خادم.</li>\n<li><strong>الخلط بين API و HTTP.</strong> HTTP هو <em>البروتوكول</em> اللي بينقل، والـAPI هو <em>الاتفاق</em> على شكل البيانات المتبادلة.</li>\n</ol>\n<h2>تحميل الكتاب</h2>\n<ul>\n<li>كتاب البرمجة والذكاء الاصطناعي — الجزء الأول (عربي) — الدرس من صفحة 56</li>\n<li>Programming &amp; AI — Part 1 (English) — الدرس من صفحة 62</li>\n</ul>\n<h2>باقي الدروس</h2>\n<p>→ الدرس السابق 3-1 &nbsp;·&nbsp; كل دروس المنهج &nbsp;·&nbsp; الدرس التالي 3-3 ←</p>\n<p class=\"ebc-subject-refs\"><strong>مراجع البرمجة:</strong> <strong>قاموس مصطلحات البرمجة</strong> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <strong>توزيع المنهج</strong> — خطة أسبوعية بصفحات الكتاب</p>\n<h2>جرّب نفسك في الفصل الثالث</h2>\n<p><strong>20 سؤال اختيار من متعدد</strong> على الجزء ده — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>\n<h2>المصدر</h2>\n<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من المكتبة الإلكترونية. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في سياسة التصحيح.</p>",
+ "interactive": {
+  "pages": [
+   {
+    "no": 1,
+    "title": "الوحدة الثالثة ـ الدرس الثاني",
+    "image": "/learn/interactive/3-2/pages/page-001.svg",
+    "arHtml": "<h3>الوحدة الثالثة ـ الدرس الثاني</h3><h3>طرق اتصال تطبيقات الويب</h3>",
+    "enHtml": "<h3>Lesson 3-2</h3><h3>Web Application Communication Methods</h3>",
+    "audioAr": "/learn/interactive/3-2/audio/page-001-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-001-en.m4a"
+   },
+   {
+    "no": 2,
+    "title": "الفكرة الكبرى",
+    "image": "/learn/interactive/3-2/pages/page-002.svg",
+    "arHtml": "<h3>الفكرة الكبرى</h3><p>سؤال سريع: بتكتب اسم موقع وتدوس Enter. الصفحة كانت فين؟</p><p>لم تكن على جهازك، بل على جهاز بعيد، وجهازك طلبها.</p><p>الويب محادثة منظمة: طرف يسأل، وطرف يجيب، بلغة متفق عليها.</p>",
+    "enHtml": "<h3>The Big Idea</h3><p>Quick question: you type a site name and press Enter. Where was the page?</p><p>It was not on your device. It was on a distant computer, and your device asked for it.</p><p>The web is an organized conversation: one side asks, one side answers, in an agreed language.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-002-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-002-en.m4a"
+   },
+   {
+    "no": 3,
+    "title": "تابع: الفكرة الكبرى",
+    "image": "/learn/interactive/3-2/pages/page-003.svg",
+    "arHtml": "<h3>الدرس كله سبعة أسئلة</h3><p>مَن يتكلم؟ العميل والخادم</p><p>بأي لغة؟ HTTP</p><p>هل الكلام سري؟ HTTPS</p><p>ماذا يريد العميل؟ GET أو POST</p><p>ماذا حدث؟ رمز الحالة</p><p>من أي نافذة؟ API</p><p>بأي شكل تأتي البيانات؟ JSON</p>",
+    "enHtml": "<h3>The whole lesson is seven questions</h3><p>Who is talking? The client and the server</p><p>In what language? HTTP</p><p>Is the talk private? HTTPS</p><p>What does the client want? GET or POST</p><p>What happened? The status code</p><p>Through which window? An API</p><p>In what shape does the data come? JSON</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-003-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-003-en.m4a"
+   },
+   {
+    "no": 4,
+    "title": "قصة مطعم الويب",
+    "image": "/learn/interactive/3-2/pages/page-004.svg",
+    "arHtml": "<h3>قصة مطعم الويب</h3><p>هنفهم الدرس كله من خلال قصة واحدة: مطعم.</p><p>الزبون</p><p>الجرسون</p><p>المطبخ</p><p>الأوردر</p><p>الطبق</p><p>إنت عمرك ما دخلت مطبخ المطعم، ومع ذلك أكلت. وكذلك لا ترى الخادم أبدًا، ومع ذلك تصلك الصفحة.</p>",
+    "enHtml": "<h3>The Web Restaurant Story</h3><p>We will understand the whole lesson through one story: a restaurant.</p><p>Customer</p><p>Waiter</p><p>Kitchen</p><p>Order</p><p>Dish</p><p>You never enter the restaurant kitchen, yet you eat. Likewise, you never see the server, yet the page reaches you.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-004-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-004-en.m4a"
+   },
+   {
+    "no": 5,
+    "title": "تابع: قصة مطعم الويب",
+    "image": "/learn/interactive/3-2/pages/page-005.svg",
+    "arHtml": "<h3>في الدرس</h3><p>في المطعم</p><p>العميل</p><p>الزبون</p><p>الخادم</p><p>المطبخ</p><p>الطلب</p><p>ورقة الأوردر</p><p>الاستجابة</p><p>الطبق الذي يصلك</p><p>قواعد كتابة الأوردر</p><p>أوردر في ظرف مختوم</p><p>«هات لي المنيو»</p>",
+    "enHtml": "<h3>In the lesson</h3><p>In the restaurant</p><p>Client</p><p>The customer</p><p>Server</p><p>The kitchen</p><p>Request</p><p>The order slip</p><p>Response</p><p>The dish you get</p><p>HTTP</p><p>Rules for orders</p><p>HTTPS</p><p>A sealed order</p><p>GET</p><p>“Bring the menu”</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-005-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-005-en.m4a"
+   },
+   {
+    "no": 6,
+    "title": "تابع: قصة مطعم الويب",
+    "image": "/learn/interactive/3-2/pages/page-006.svg",
+    "arHtml": "<h3>في الدرس</h3><p>في المطعم</p><p>«سجّل حجزي»</p><p>رمز الحالة</p><p>رد الجرسون</p><p>الجرسون والمنيو</p><p>أوردر مكتوب بترتيب</p>",
+    "enHtml": "<h3>In the lesson</h3><p>In the restaurant</p><p>POST</p><p>“Book my table”</p><p>Status code</p><p>The waiter&#x27;s word</p><p>API</p><p>Waiter and menu</p><p>JSON</p><p>A neat order slip</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-006-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-006-en.m4a"
+   },
+   {
+    "no": 7,
+    "title": "1. أطراف المحادثة: العميل والخادم",
+    "image": "/learn/interactive/3-2/pages/page-007.svg",
+    "arHtml": "<h3>1. أطراف المحادثة: العميل والخادم</h3><p>العميل Client: برنامج يبدأ الاتصال بإرسال طلب إلى برنامج آخر ينتظر الطلبات، مثل المتصفح وتطبيق الهاتف، ويُطلق الاسم أحيانًا على الجهاز نفسه.</p><p>الخادم Server: برنامج يعمل باستمرار، ينتظر طلبات العملاء، ويعالجها، ويرد عليها. ويُطلق الاسم أيضًا على الحاسوب الذي يشغّله.</p>",
+    "enHtml": "<h3>1. The Talkers: Client and Server</h3><p>Client: a program that starts the communication by sending a request to another program that waits for requests, such as a browser or a phone app; the name is sometimes used for the device itself.</p><p>Server: a program that runs all the time, waits for clients&#x27; requests, processes them, and replies. The name also refers to the computer that runs it.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-007-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-007-en.m4a"
+   },
+   {
+    "no": 8,
+    "title": "تابع: 1. أطراف المحادثة: العميل والخادم",
+    "image": "/learn/interactive/3-2/pages/page-008.svg",
+    "arHtml": "<h3>للتذكر: العميل هو اللي بيبدأ الكلام، والخادم عمره ما بيبدأ؛ دايمًا بيستنى ويرد.</h3><p>معلومة تميزك</p><p>«العميل» اسم دور، لا نوع جهاز. فالجهاز نفسه قد يكون عميلًا في موقف، وخادمًا في موقف آخر.</p><p>عميل هنا</p><p>خادم هنا</p>",
+    "enHtml": "<h3>To remember: the client starts the talk; the server never starts, it always waits and replies.</h3><p>EXTRA INSIGHT</p><p>“Client” is a role, not a type of device. The same device can be a client in one case and a server in another.</p><p>Client here</p><p>Server here</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-008-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-008-en.m4a"
+   },
+   {
+    "no": 9,
+    "title": "تابع: 1. أطراف المحادثة: العميل والخادم",
+    "image": "/learn/interactive/3-2/pages/page-009.svg",
+    "arHtml": "<h3>والعميل هو البرنامج (المتصفح أو التطبيق)، لا الإنسان الذي يستخدمه.</h3><p>شخصيات أخرى في القصة</p><p>المتصفح Browser: برنامج عميل يطلب صفحات الويب ويعرضها لك.</p><p>خادم الويب Web server: يستقبل طلبات HTTP ويرسل الصفحات والملفات.</p><p>خادم التطبيقات App server: يشغّل منطق التطبيق، مثل التحقق من كلمة المرور.</p>",
+    "enHtml": "<h3>The client is the program (the browser or app), not the person using it.</h3><p>Other characters in the story</p><p>Browser: a client program that requests web pages and displays them for you.</p><p>Web server: receives HTTP requests and sends pages and files.</p><p>App server: runs the application&#x27;s logic, such as checking a password.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-009-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-009-en.m4a"
+   },
+   {
+    "no": 10,
+    "title": "تابع: 1. أطراف المحادثة: العميل والخادم",
+    "image": "/learn/interactive/3-2/pages/page-010.svg",
+    "arHtml": "<h3>الواجهة الأمامية Frontend: الجزء الذي تراه وتتعامل معه على جهاز العميل.</h3><p>الواجهة الخلفية Backend: الجزء الذي يعمل على الخادم ويعالج الطلبات.</p><p>الشبكة Network: أجهزة متصلة تنقل الرسائل بين العميل والخادم.</p><p>الواجهة الأمامية</p><p>الشبكة</p><p>الواجهة الخلفية</p>",
+    "enHtml": "<h3>Frontend: the part you see and use on the client&#x27;s device.</h3><p>Backend: the part that runs on the server and processes requests.</p><p>Network: connected devices that carry messages between the client and the server.</p><p>Frontend</p><p>Network</p><p>Backend</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-010-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-010-en.m4a"
+   },
+   {
+    "no": 11,
+    "title": "2. الرسائل: الطلب والاستجابة",
+    "image": "/learn/interactive/3-2/pages/page-011.svg",
+    "arHtml": "<h3>2. الرسائل: الطلب والاستجابة</h3><p>الطلب Request: رسالة من العميل إلى الخادم</p><p>طريقة الطلب: ماذا يريد العميل، مثل GET.</p><p>عنوان المورد المطلوب URL.</p><p>الرؤوس Headers: معلومات إضافية عن الطلب.</p><p>الجسم Body أحيانًا: البيانات المرسلة، مثل بيانات نموذج.</p><p>الطريقة</p><p>العنوان</p><p>الرؤوس</p><p>الجسم</p>",
+    "enHtml": "<h3>2. The Messages: Request and Response</h3><p>Request: a message from the client to the server</p><p>The method: what the client wants, such as GET.</p><p>The URL of the requested resource.</p><p>Headers: extra information about the request.</p><p>Sometimes a body: the data being sent, such as form data.</p><p>Method</p><p>URL</p><p>Headers</p><p>Body</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-011-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-011-en.m4a"
+   },
+   {
+    "no": 12,
+    "title": "تابع: 2. الرسائل: الطلب والاستجابة",
+    "image": "/learn/interactive/3-2/pages/page-012.svg",
+    "arHtml": "<h3>الاستجابة Response: رسالة من الخادم ردًا على الطلب</h3><p>رمز الحالة: نتيجة الطلب، مثل 200.</p><p>الرؤوس: معلومات إضافية عن الاستجابة.</p><p>الجسم غالبًا: المحتوى المطلوب، مثل صفحة HTML أو صورة أو بيانات JSON.</p><p>القاعدة الذهبية</p><p>لكل طلب استجابة واحدة تقابله.</p>",
+    "enHtml": "<h3>Response: the server&#x27;s message replying to a request</h3><p>The status code: the result, such as 200.</p><p>Headers: extra information about the response.</p><p>Usually a body: the requested content, such as an HTML page, an image, or JSON data.</p><p>Golden Rule</p><p>Every request gets one matching response.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-012-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-012-en.m4a"
+   },
+   {
+    "no": 13,
+    "title": "تابع: 2. الرسائل: الطلب والاستجابة",
+    "image": "/learn/interactive/3-2/pages/page-013.svg",
+    "arHtml": "<h3>المورد Resource: أي شيء تطلبه من الخادم: صفحة، أو صورة، أو ملف، أو بيانات.</h3><p>العنوان URL: العنوان الكامل للمورد على الويب، مثل عنوان البيت بالضبط.</p><p>https: البروتوكول.</p><p>www.example.com: اسم الخادم (النطاق).</p><p>/lessons/<bdi>3-2</bdi>: مسار المورد داخل الخادم.</p><p>?lang=ar: معلومات إضافية مع الطلب.</p>",
+    "enHtml": "<h3>Resource: anything you request from the server: a page, an image, a file, or data.</h3><p>URL (Uniform Resource Locator): the full address of a resource on the web, just like a home address.</p><p>URL https://www.example.com/lessons/3-2?lang=ar</p><p>https: the protocol.</p><p>www.example.com: the server name (domain).</p><p>/lessons/3-2: the path to the resource on the server.</p><p>?lang=ar: extra information sent with the request.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-013-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-013-en.m4a"
+   },
+   {
+    "no": 14,
+    "title": "3. لغة المحادثة: HTTP",
+    "image": "/learn/interactive/3-2/pages/page-014.svg",
+    "arHtml": "<h3>3. لغة المحادثة: HTTP</h3><p>البروتوكول Protocol: مجموعة قواعد متفق عليها تحدد شكل الرسائل وترتيبها، وكيف يفهمها كل طرف.</p><p>من غير بروتوكول مشترك، يبقى الطرفان مثل شخصين يتكلمان لغتين مختلفتين.</p><p>النص التشعبي Hypertext: نص فيه روابط تنقلك إلى نصوص أخرى، ومنه جاء اسم HTTP.</p>",
+    "enHtml": "<h3>3. The Language: HTTP</h3><p>Protocol: a set of agreed rules that sets the form and order of messages and how each side understands them.</p><p>Without a shared protocol, the two sides are like two people speaking different languages.</p><p>Hypertext: text with links that take you to other texts; HTTP gets its name from it.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-014-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-014-en.m4a"
+   },
+   {
+    "no": 15,
+    "title": "تابع: 3. لغة المحادثة: HTTP",
+    "image": "/learn/interactive/3-2/pages/page-015.svg",
+    "arHtml": "<h3>‏HTTP (HyperText Transfer Protocol)‎ بروتوكول نقل النص التشعبي: يحدد كيف يكتب العميل طلبه والخادم استجابته على الويب.</h3><p>صفتان مهمتان في HTTP</p><p>الرسائل تنتقل مكشوفة؛ فمن يعترضها في الطريق يستطيع قراءتها.</p><p>عديم الحالة Stateless: كل طلب مستقل، والخادم لا يتذكر الطلب السابق بنفسه.</p>",
+    "enHtml": "<h3>HTTP (HyperText Transfer Protocol): the protocol that sets how the client writes requests and the server writes responses on the web.</h3><p>Two important features of HTTP</p><p>Messages travel in plain text, so anyone who intercepts them on the way can read them.</p><p>Stateless: each request stands alone, and the server does not remember the previous request by itself.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-015-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-015-en.m4a"
+   },
+   {
+    "no": 16,
+    "title": "4. هل الكلام سري؟ HTTPS وTLS",
+    "image": "/learn/interactive/3-2/pages/page-016.svg",
+    "arHtml": "<h3>4. هل الكلام سري؟ HTTPS وTLS</h3><p>‏HTTPS (HTTP Secure)‎: هو HTTP نفسه، بالطلبات والاستجابات نفسها، لكنها تمر داخل نفق آمن يصنعه TLS.</p><p>علامته: يبدأ العنوان بـ https://‎، وتعرض بعض المتصفحات رمز قفل.</p><p>‏HTTP: مكشوف</p><p>‏HTTPS: نفق آمن</p>",
+    "enHtml": "<h3>4. Is the Talk Private? HTTPS and TLS</h3><p>HTTPS (HTTP Secure): the same HTTP, with the same requests and responses, but they pass through a secure tunnel made by TLS.</p><p>Its sign: the address begins with https://, and some browsers show a padlock icon.</p><p>HTTP: open</p><p>HTTPS: secure tunnel</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-016-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-016-en.m4a"
+   },
+   {
+    "no": 17,
+    "title": "تابع: 4. هل الكلام سري؟ HTTPS وTLS",
+    "image": "/learn/interactive/3-2/pages/page-017.svg",
+    "arHtml": "<h3>‏TLS (Transport Layer Security)‎ أمان طبقة النقل: بروتوكول أمان يقدم ثلاث حمايات:</h3><p>السرية Confidentiality: تُشفَّر البيانات، فلا يقرؤها المتجسس.</p><p>السلامة Integrity: إذا عدّل أحد البيانات في الطريق، يُكتشف التعديل.</p><p>المصادقة Authentication: تتأكد أنك تتصل بالخادم الحقيقي، عن طريق الشهادة الرقمية التي يقدمها.</p>",
+    "enHtml": "<h3>TLS (Transport Layer Security): a security protocol that gives three protections:</h3><p>Confidentiality: the data is encrypted, so an eavesdropper cannot read it.</p><p>Integrity: if someone changes the data on the way, the change is detected.</p><p>Authentication: you make sure you are talking to the real server, through the digital certificate it presents.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-017-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-017-en.m4a"
+   },
+   {
+    "no": 18,
+    "title": "تابع: 4. هل الكلام سري؟ HTTPS وTLS",
+    "image": "/learn/interactive/3-2/pages/page-018.svg",
+    "arHtml": "<h3>التشفير Encryption: تحويل البيانات إلى صورة غير مفهومة، لا يعيدها إلى أصلها إلا من يملك المفتاح.</h3><p>المتجسس Eavesdropper: أي طرف في الطريق يحاول قراءة الرسائل أو تعديلها، مثل شبكة Wi-Fi عامة غير آمنة.</p><p>معلومة تميزك</p><p>‏SSL اسم قديم لبروتوكول سبق TLS وأُلغي لثغراته. الناس ما زالوا يقولون «شهادة SSL»، لكن الصحيح اليوم TLS.</p>",
+    "enHtml": "<h3>Encryption: turning data into an unreadable form that only someone with the key can turn back.</h3><p>Eavesdropper: any party on the way that tries to read or change the messages, such as an unsafe public Wi-Fi network.</p><p>EXTRA INSIGHT</p><p>SSL is an old protocol before TLS, retired for its weaknesses. People still say “SSL certificate,” but today it is TLS.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-018-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-018-en.m4a"
+   },
+   {
+    "no": 19,
+    "title": "تابع: 4. هل الكلام سري؟ HTTPS وTLS",
+    "image": "/learn/interactive/3-2/pages/page-019.svg",
+    "arHtml": "<h3>جرّب مع زمايلك: لعبة البوستجي</h3><p>ثلاثة منكم: عميل، وخادم، وزميل في المنتصف هو «الشبكة».</p><p>مرّر ورقة مكشوفة فتقرؤها الشبكة بصوت عالٍ: هذا HTTP. ثم مرّرها في ظرف مغلق فلا تُقرأ: هذا HTTPS.</p><p>العميل</p><p>الشبكة</p><p>الخادم</p>",
+    "enHtml": "<h3>TRY WITH CLASSMATES: THE POSTMAN GAME</h3><p>Three of you: a client, a server, and a classmate in the middle as “the network.”</p><p>Pass an open note and the network can read it aloud: that is HTTP. Then pass it in a sealed envelope, and it cannot be read: that is HTTPS.</p><p>Client</p><p>Network</p><p>Server</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-019-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-019-en.m4a"
+   },
+   {
+    "no": 20,
+    "title": "5. ماذا يريد العميل؟ GET وPOST",
+    "image": "/learn/interactive/3-2/pages/page-020.svg",
+    "arHtml": "<h3>5. ماذا يريد العميل؟ GET وPOST</h3><p>طريقة طلب HTTP (HTTP Method): كلمة في أول كل طلب تحدد نوع العملية المطلوبة؛ إنها «الفعل» في جملة الطلب.</p><p>‏GET: لطلب مورد أو بيانات من الخادم، ولا يُفترض أن يغيّر شيئًا عليه. وأي معلومات إضافية تُكتب في العنوان URL نفسه، فتظهر في شريط العنوان.</p>",
+    "enHtml": "<h3>5. What Does the Client Want? GET and POST</h3><p>HTTP method: a word at the start of every request that sets the kind of operation wanted; it is the “verb” of the request.</p><p>GET: requests a resource or data from the server and is not meant to change anything on it. Any extra information is written in the URL itself, so it shows in the address bar.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-020-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-020-en.m4a"
+   },
+   {
+    "no": 21,
+    "title": "تابع: 5. ماذا يريد العميل؟ GET وPOST",
+    "image": "/learn/interactive/3-2/pages/page-021.svg",
+    "arHtml": "<h3>‏POST: لإرسال بيانات إلى الخادم ليعالجها، وغالبًا يتغير بسببها شيء عليه، مثل إنشاء حساب. والبيانات تُرسل في جسم الطلب، لا في العنوان.</h3><p>الطريقة</p><p>الاتجاه</p><p>مثال</p><p>هات حاجة</p><p>عرض نتائج بحث</p><p>ابعت حاجة</p><p>إرسال نموذج تسجيل الدخول</p>",
+    "enHtml": "<h3>POST: sends data to the server to process, which often changes something on it, such as creating an account. The data goes in the request body, not in the URL.</h3><p>Method</p><p>Direction</p><p>Example</p><p>‏GET</p><p>Bring something</p><p>Showing search results</p><p>‏POST</p><p>Send something</p><p>Submitting a login form</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-021-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-021-en.m4a"
+   },
+   {
+    "no": 22,
+    "title": "تابع: 5. ماذا يريد العميل؟ GET وPOST",
+    "image": "/learn/interactive/3-2/pages/page-022.svg",
+    "arHtml": "<h3>للمعلومة فقط: توجد طرق أخرى، مثل PUT للتحديث و DELETE للحذف.</h3><p>فخ امتحان</p><p>‏«POST آمن لأن بياناته لا تظهر في العنوان» خطأ. بيانات POST تنتقل مكشوفة إذا كان الاتصال HTTP؛ الحماية تأتي من HTTPS، لا من الطريقة.</p>",
+    "enHtml": "<h3>Just so you know: there are other methods, such as PUT to update and DELETE to delete.</h3><p>EXAM TRAP</p><p>“POST is safe because its data is not in the URL” is wrong. POST data travels in plain text over HTTP; protection comes from HTTPS, not from the method.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-022-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-022-en.m4a"
+   },
+   {
+    "no": 23,
+    "title": "6. ماذا حدث؟ رموز الحالة",
+    "image": "/learn/interactive/3-2/pages/page-023.svg",
+    "arHtml": "<h3>6. ماذا حدث؟ رموز الحالة</h3><p>رمز حالة HTTP (Status code): رقم من ثلاثة أرقام في أول الاستجابة يبلغ عن نتيجة الطلب.</p><p>الرقم الأول هو المفتاح: هو الذي يحدد العائلة.</p>",
+    "enHtml": "<h3>6. What Happened? Status Codes</h3><p>Status code: a three-digit number at the start of the response that reports the result of the request.</p><p>The first digit is the key: it tells you the family.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-023-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-023-en.m4a"
+   },
+   {
+    "no": 24,
+    "title": "تابع: 6. ماذا حدث؟ رموز الحالة",
+    "image": "/learn/interactive/3-2/pages/page-024.svg",
+    "arHtml": "<h3>العائلة</h3><p>المعنى</p><p>أين المشكلة؟</p><p>نجاح</p><p>لا توجد</p><p>إعادة توجيه</p><p>لا توجد</p><p>خطأ في الطلب</p><p>جهة العميل</p><p>خطأ في الخادم</p><p>جهة الخادم</p>",
+    "enHtml": "<h3>Family</h3><p>Meaning</p><p>Where is the problem?</p><p>2xx</p><p>Success</p><p>None</p><p>3xx</p><p>Redirect</p><p>None</p><p>4xx</p><p>Request error</p><p>Client side</p><p>5xx</p><p>Server error</p><p>Server side</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-024-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-024-en.m4a"
+   },
+   {
+    "no": 25,
+    "title": "تابع: 6. ماذا حدث؟ رموز الحالة",
+    "image": "/learn/interactive/3-2/pages/page-025.svg",
+    "arHtml": "<h3>‏200‎ OK: تمت معالجة الطلب بنجاح.</h3><p>‏404‎ Not Found: المورد المطلوب غير موجود بهذا العنوان، مثل عنوان مكتوب خطأ أو صفحة محذوفة. والخادم سليم، وهو الذي ردّ عليك.</p><p>‏500‎ Internal Server Error: خطأ داخل الخادم منعه من إكمال الطلب. قد يكون طلبك سليمًا، والرمز وحده لا يحدد السبب.</p>",
+    "enHtml": "<h3>200 OK: the request was processed successfully.</h3><p>404 Not Found: the requested resource is not at this URL, such as a mistyped address or a deleted page. The server is working; it is the one that replied.</p><p>500 Internal Server Error: an error inside the server stopped it from completing the request. Your request may be fine; the code alone does not give the cause.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-025-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-025-en.m4a"
+   },
+   {
+    "no": 26,
+    "title": "7. من أي نافذة؟ واجهة برمجة التطبيقات (API)",
+    "image": "/learn/interactive/3-2/pages/page-026.svg",
+    "arHtml": "<h3>7. من أي نافذة؟ واجهة برمجة التطبيقات (API)</h3><p>واجهة برمجة التطبيقات API (Application Programming Interface): عقد أو مجموعة قواعد محددة تسمح لبرنامج أن يطلب بيانات أو خدمات من برنامج آخر، دون أن يعرف كيف يعمل من الداخل. وهي تحدد:</p><p>ما الطلبات المسموحة.</p><p>بأي شكل تُكتب.</p><p>ماذا سيعود في الرد.</p>",
+    "enHtml": "<h3>7. Through Which Window? The API</h3><p>API (Application Programming Interface): a contract or set of defined rules that lets one program request data or services from another, without knowing how it works inside. It defines:</p><p>Which requests are allowed.</p><p>How they must be written.</p><p>What comes back in the reply.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-026-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-026-en.m4a"
+   },
+   {
+    "no": 27,
+    "title": "تابع: 7. من أي نافذة؟ واجهة برمجة التطبيقات (API)",
+    "image": "/learn/interactive/3-2/pages/page-027.svg",
+    "arHtml": "<h3>مثال: تطبيق الطقس على موبايلك لا يقيس الحرارة بنفسه، بل يطلبها من API لخدمة طقس.</h3><p>للتذكر: الـ API هو الجرسون: إنت مش بتدخل المطبخ، بتطلب من المنيو.</p>",
+    "enHtml": "<h3>Example: the weather app on your phone does not measure the temperature itself; it asks a weather service&#x27;s API for it.</h3><p>To remember: the API is the waiter: you don&#x27;t enter the kitchen; you order from the menu.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-027-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-027-en.m4a"
+   },
+   {
+    "no": 28,
+    "title": "8. بأي شكل تأتي البيانات؟ JSON",
+    "image": "/learn/interactive/3-2/pages/page-028.svg",
+    "arHtml": "<h3>8. بأي شكل تأتي البيانات؟ JSON</h3><p>‏JSON (JavaScript Object Notation): صيغة نصية لكتابة البيانات بشكل منظم، يسهل على الإنسان قراءتها وعلى الحاسوب معالجتها.</p><p>معلومة تميزك</p><p>رغم أن اسمها فيه JavaScript، فـ JSON ليست لغة برمجة، وتستخدمها لغات كثيرة جدًا.</p>",
+    "enHtml": "<h3>8. In What Shape Does Data Come? JSON</h3><p>JSON (JavaScript Object Notation): a text format for writing data in an organized way that is easy for people to read and for computers to process.</p><p>EXTRA INSIGHT</p><p>Even though its name contains JavaScript, JSON is not a programming language, and many languages use it.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-028-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-028-en.m4a"
+   },
+   {
+    "no": 29,
+    "title": "تابع: 8. بأي شكل تأتي البيانات؟ JSON",
+    "image": "/learn/interactive/3-2/pages/page-029.svg",
+    "arHtml": "<h3>الكائن Object: بين قوسين متعرجين { }، وفيه أزواج من مفتاح وقيمة.</h3><p>المفتاح Key: اسم الخانة، ويُكتب دائمًا بين علامتي تنصيص مزدوجتين، مثل &quot;city&quot;.</p><p>القيمة Value: محتوى الخانة: نص مثل &quot;Cairo&quot;، أو رقم مثل 31، أو true/false، أو null، أو كائن آخر، أو مصفوفة.</p><p>المصفوفة Array: قائمة قيم بين قوسين مربعين، مثل [&quot;math&quot;, &quot;physics&quot;].</p><p>النقطتان : بين المفتاح والقيمة، والفاصلة , بين كل زوج والذي يليه.</p>",
+    "enHtml": "<h3>Object: inside curly braces { }, holding key-value pairs.</h3><p>Key: the name of the field, always written in double quotes, such as &quot;city&quot;.</p><p>Value: the field&#x27;s content: text such as &quot;Cairo&quot;, a number such as 31, true/false, null, another object, or an array.</p><p>Array: a list of values inside square brackets, such as [&quot;math&quot;, &quot;physics&quot;].</p><p>A colon : goes between a key and its value, and a comma , goes between one pair and the next.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-029-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-029-en.m4a"
+   },
+   {
+    "no": 30,
+    "title": "تابع: 8. بأي شكل تأتي البيانات؟ JSON",
+    "image": "/learn/interactive/3-2/pages/page-030.svg",
+    "arHtml": "<h3>جرّب بنفسك</h3><p>كم زوجًا من مفتاح وقيمة هنا؟ وما نوع قيمة كل مفتاح؟</p><p>تحقق من إجابتك</p><p>ثلاثة أزواج: &quot;name&quot; قيمته نص، و&quot;grade&quot; قيمته رقم، و&quot;subjects&quot; قيمته مصفوفة.</p>",
+    "enHtml": "<h3>JSON { &quot;name&quot;: &quot;Mona&quot;, &quot;grade&quot;: 11, &quot;subjects&quot;: [&quot;math&quot;, &quot;physics&quot;] }</h3><p>TRY IT YOURSELF</p><p>How many key-value pairs are here? And what type is each key&#x27;s value?</p><p>CHECK YOUR ANSWER</p><p>Three pairs: &quot;name&quot; has a text value, &quot;grade&quot; a number, and &quot;subjects&quot; an array.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-030-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-030-en.m4a"
+   },
+   {
+    "no": 31,
+    "title": "رحلة نقرة واحدة",
+    "image": "/learn/interactive/3-2/pages/page-031.svg",
+    "arHtml": "<h3>رحلة نقرة واحدة</h3><p>كل ما تعلمته يحدث في أقل من ثانية. تابع الرحلة؛ فهي نفسها إجابة سؤال «اشرح خطوة بخطوة»، وكل خطوة درجة.</p><p>1 المتصفح هو العميل، ويبدأ الاتصال حين تكتب العنوان أو تنقر رابطًا.</p><p>2 يرسل العميل طلب HTTP إلى الخادم عبر الشبكة.</p>",
+    "enHtml": "<h3>The Journey of One Click</h3><p>All you learned happens in under a second. Follow the journey; it is your answer to “explain step by step,” and each step is one mark.</p><p>1 The browser is the client; it starts the communication when you type an address or click a link.</p><p>2 The client sends an HTTP request to the server across the network.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-031-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-031-en.m4a"
+   },
+   {
+    "no": 32,
+    "title": "تابع: رحلة نقرة واحدة",
+    "image": "/learn/interactive/3-2/pages/page-032.svg",
+    "arHtml": "<h3>3 يحتوي الطلب على الطريقة GET، لأن المطلوب استرجاع صفحة، ومعها عنوان المورد.</h3><p>4 يستقبل الخادم الطلب، ويعالجه، ويبحث عن الصفحة.</p><p>5 يعيد الخادم استجابة تحتوي على محتوى الصفحة، مثل HTML.</p><p>6 تحمل الاستجابة رمز حالة: 200 إذا نجح الطلب، أو 404 إذا لم يوجد المورد. ثم يعرض المتصفح الصفحة.</p><p>لتميّز إجابتك: لو الاتصال HTTPS، تنتقل الرسائل مشفرة عبر TLS.</p>",
+    "enHtml": "<h3>3 The request carries the GET method, since a page is wanted, plus the resource&#x27;s URL.</h3><p>4 The server receives the request, processes it, and looks for the page.</p><p>5 The server returns a response containing the page content, such as HTML.</p><p>6 The response carries a status code: 200 for success or 404 for not found. Then the browser shows the page.</p><p>To stand out: if the connection is HTTPS, the messages travel encrypted through TLS.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-032-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-032-en.m4a"
+   },
+   {
+    "no": 33,
+    "title": "حيل التذكر",
+    "image": "/learn/interactive/3-2/pages/page-033.svg",
+    "arHtml": "<h3>حيل التذكر</h3><p>‏GET = «جيب»: يعني هات حاجة. POST = «بوسطة»: يعني ابعت حاجة.</p><p>حرف S في HTTPS = Secure = سرّ. «حرف S بيقفل الظرف».</p><p>الأرقام: «2 تمام، 4 غلطتك، 5 غلطتي». والمتكلم هنا هو الخادم.</p>",
+    "enHtml": "<h3>Memory Tricks</h3><p>GET = “bring”: get me something. POST = “post”: send something, like mail.</p><p>The S in HTTPS = Secure. “The S seals the envelope.”</p><p>The codes: “2 all good, 4 your mistake, 5 my mistake”; the server is the one speaking.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-033-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-033-en.m4a"
+   },
+   {
+    "no": 34,
+    "title": "تابع: حيل التذكر",
+    "image": "/learn/interactive/3-2/pages/page-034.svg",
+    "arHtml": "<h3>404: «الشقة رقم 404 مش موجودة في العمارة. العمارة سليمة، بس العنوان اللي طلبته غلط».</h3><p>500: «المطبخ فيه عطل. طلبك سليم، بس المطبخ مش قادر يطبخ».</p><p>الـ API هو الجرسون، والـ JSON ورقة الأوردر المرتبة: «خانة: والمكتوب فيها».</p>",
+    "enHtml": "<h3>404: “Flat 404 is not in the building. The building is fine; the address you asked for is wrong.”</h3><p>500: “The kitchen has broken down. Your order is fine, but the kitchen can&#x27;t cook.”</p><p>The API is the waiter, and JSON is the neat order slip: “field: what&#x27;s written in it.”</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-034-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-034-en.m4a"
+   },
+   {
+    "no": 35,
+    "title": "تابع: حيل التذكر",
+    "image": "/learn/interactive/3-2/pages/page-035.svg",
+    "arHtml": "<h3>نشيد الدرس</h3><p>العميل يطلب، والخادم يجاوب،</p><p>بالـ HTTP بيتكلموا، والـ S بتقفل الباب،</p><p>‏GET جيب، وPOST بوسطة،</p><p>والرقم يقول اللي حصل،</p><p>والـ API جرسون، والـ JSON ورقة مرتبة.</p>",
+    "enHtml": "<h3>Lesson Chant</h3><p>The client asks, the server answers,</p><p>They talk in HTTP, and the S locks the door,</p><p>GET brings, POST sends,</p><p>The number tells what happened,</p><p>The API is the waiter, JSON the neat slip.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-035-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-035-en.m4a"
+   },
+   {
+    "no": 36,
+    "title": "فخاخ الامتحان",
+    "image": "/learn/interactive/3-2/pages/page-036.svg",
+    "arHtml": "<h3>فخاخ الامتحان</h3><p>هذه أشهر سبعة أخطاء يقع فيها الطلاب. اعرفها مرة، ولن تقع فيها أبدًا.</p><p>فخ امتحان</p><p>‏1 «POST آمن لأنه لا يظهر في العنوان» خطأ؛ الحماية تأتي من HTTPS، لا من الطريقة.</p>",
+    "enHtml": "<h3>Exam Traps</h3><p>These are the seven most common student mistakes. Know them once, and you will never fall for them.</p><p>EXAM TRAP</p><p>1 “POST is safe because it is not in the URL” is wrong; protection comes from HTTPS, not the method.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-036-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-036-en.m4a"
+   },
+   {
+    "no": 37,
+    "title": "تابع: فخاخ الامتحان",
+    "image": "/learn/interactive/3-2/pages/page-037.svg",
+    "arHtml": "<h3>فخ امتحان</h3><p>‏2 «404 معناها أن الخادم معطل» خطأ؛ الخادم يعمل وهو الذي ردّ عليك، والمشكلة في الطلب.</p><p>فخ امتحان</p><p>‏3 «HTTPS بروتوكول مختلف تمامًا عن HTTP» خطأ؛ هو HTTP نفسه عبر اتصال TLS آمن.</p><p>فخ امتحان</p><p>‏4 «JSON لغة برمجة» خطأ؛ هي صيغة بيانات نصية.</p>",
+    "enHtml": "<h3>EXAM TRAP</h3><p>2 “404 means the server is down” is wrong; the server is working and replied to you; the problem is in the request.</p><p>EXAM TRAP</p><p>3 “HTTPS is a completely different protocol from HTTP” is wrong; it is the same HTTP over a secure TLS connection.</p><p>EXAM TRAP</p><p>4 “JSON is a programming language” is wrong; it is a text data format.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-037-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-037-en.m4a"
+   },
+   {
+    "no": 38,
+    "title": "تابع: فخاخ الامتحان",
+    "image": "/learn/interactive/3-2/pages/page-038.svg",
+    "arHtml": "<h3>فخ امتحان</h3><p>‏5 «API برنامج أو لغة» خطأ؛ هي واجهة، أي مجموعة قواعد للتواصل بين البرامج.</p><p>فخ امتحان</p><p>‏6 «العميل هو الإنسان المستخدم» خطأ؛ العميل هو البرنامج، أي المتصفح أو التطبيق.</p><p>فخ امتحان</p><p>‏7 «GET لإرسال البيانات» خطأ؛ GET لطلب البيانات، وPOST لإرسالها لتُعالج.</p>",
+    "enHtml": "<h3>EXAM TRAP</h3><p>5 “An API is a program or a language” is wrong; it is an interface, a set of rules for programs to communicate.</p><p>EXAM TRAP</p><p>6 “The client is the human user” is wrong; the client is the program, the browser or app.</p><p>EXAM TRAP</p><p>7 “GET is for sending data” is wrong; GET requests data, and POST sends data to be processed.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-038-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-038-en.m4a"
+   },
+   {
+    "no": 39,
+    "title": "قبل أن تغلق المذكرة",
+    "image": "/learn/interactive/3-2/pages/page-039.svg",
+    "arHtml": "<h3>قبل أن تغلق المذكرة</h3><p>تذكرة الخروج: ثلاثة أسئلة في دقيقتين. أجب أولًا، ثم اقلب الصفحة.</p><p>تذكرة الخروج</p><p>1 تسجيل الدخول: GET أم POST؟ وHTTP أم HTTPS؟ ولماذا؟</p><p>2 ظهر لك رقم 500: هل المشكلة عندك أم عند الخادم؟</p><p>3 في ‎&quot;temperature&quot;: 31، ما المفتاح وما القيمة؟</p>",
+    "enHtml": "<h3>Before You Close Your Notes</h3><p>Exit ticket: three questions in two minutes. Answer first, then turn the page.</p><p>EXIT TICKET</p><p>1 Logging in: GET or POST? HTTP or HTTPS? Why?</p><p>2 You got code 500: is the problem on your side or the server&#x27;s?</p><p>3 In &quot;temperature&quot;: 31, what is the key and what is the value?</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-039-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-039-en.m4a"
+   },
+   {
+    "no": 40,
+    "title": "تابع: قبل أن تغلق المذكرة",
+    "image": "/learn/interactive/3-2/pages/page-040.svg",
+    "arHtml": "<h3>تحقق من إجابتك</h3><p>‏1 POST، لأنك ترسل بيانات ليعالجها الخادم، وHTTPS لتُشفَّر كلمة المرور فلا تُعترض بسهولة.</p><p>2 عند الخادم؛ فعائلة 5xx تعني خطأ في الخادم.</p><p>3 المفتاح &quot;temperature&quot;، والقيمة 31.</p><p>اتصال الويب محادثة منظمة لها أطراف، ولغة، وحماية، وأفعال، ونتائج، وشكل بيانات.</p>",
+    "enHtml": "<h3>CHECK YOUR ANSWER</h3><p>1 POST, because you send data for the server to process, and HTTPS so the password is encrypted and not easily intercepted.</p><p>2 The server&#x27;s side; the 5xx family means a server error.</p><p>3 The key is &quot;temperature&quot;, and the value is 31.</p><p>Web communication is an organized conversation with talkers, a language, protection, verbs, results, and a data shape.</p>",
+    "audioAr": "/learn/interactive/3-2/audio/page-040-ar.m4a",
+    "audioEn": "/learn/interactive/3-2/audio/page-040-en.m4a"
+   }
+  ],
+  "audioCount": 40
+ },
+ "quiz": {
+  "mcq": [
+   {
+    "stem": "ما الفرق الأساسي بين HTTP و HTTPS؟",
+    "options": [
+     "يضيف HTTPS تشفير TLS على HTTP فيحمي المحتوى",
+     "يستخدم HTTP تشفير TLS بينما HTTPS بلا تشفير",
+     "يرسل HTTPS الطلبات فقط ويستقبل HTTP الردود",
+     "يعمل HTTP على المتصفح فقط بينما HTTPS على الخادم"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو أن HTTPS يضيف تشفير TLS على HTTP فيقل خطر قراءة المحتوى من أطراف ثالثة؛ أما العكس أو تقسيم الأدوار بينهما فغير صحيح."
+   },
+   {
+    "stem": "مستخدم يطلب صفحة غير موجودة على الموقع. أي رمز حالة يتوقع أن يرجع له الخادم؟",
+    "options": [
+     "200",
+     "500",
+     "404",
+     "301"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو 404 لأنها تعني أن الصفحة أو العنوان المطلوب غير موجود؛ و200 تعني النجاح و500 خطأ في الخادم و301 تحويل دائم."
+   },
+   {
+    "stem": "ما وظيفة الخادم في نموذج العميل والخادم؟",
+    "options": [
+     "استقبال الطلبات ومعالجتها وإرجاع الردود للعميل",
+     "عرض الصفحات للمستخدم وتلوين العناوين فيها",
+     "تحديد مقاس الشاشة وتكبير الخطوط تلقائيًا",
+     "حفظ كلمة السر في ملف نصي داخل المتصفح"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو استقبال الطلبات ومعالجتها وإرجاع الردود؛ أما العرض والتخطيط فمن مهام الواجهة الأمامية، وحفظ كلمة السر في المتصفح ليس عمل الخادم."
+   },
+   {
+    "stem": "تطبيق طقس يحتاج بيانات درجات الحرارة من موقع الأرصاد. ما الطريقة المناسبة؟",
+    "options": [
+     "قراءة صفحة موقع الأرصاد يدويًا ولصقها في التطبيق",
+     "طلبها عبر API يرجع البيانات بصيغة JSON",
+     "إرسال نموذج POST بدون انتظار أي رد",
+     "تحميل الصفحة كاملة داخل الوسم header"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو طلب البيانات عبر API ترجع JSON لأنها طريقة منظمة تتبادل بها البرمجيات البيانات؛ أما قراءة الصفحة يدويًا أو إرسال POST بلا رد فطرق غير مناسبة."
+   },
+   {
+    "stem": "أي مما يلي يمثل استخدام طريقة POST؟",
+    "options": [
+     "عرض صفحة منتج من الموقع",
+     "جلب نتائج البحث عن كتاب",
+     "إرسال بيانات تسجيل الدخول إلى الخادم",
+     "فتح الصفحة الرئيسة للموقع"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو إرسال بيانات تسجيل الدخول لأن POST ترسل بيانات إلى الخادم؛ أما عرض الصفحات وجلب النتائج فيتم بطلب GET."
+   },
+   {
+    "stem": "خلال اختبار تطبيق ويب كان الرد يعرض صفحة خطأ في جانب الخادم. أي رمز حالة يناسب ذلك؟",
+    "options": [
+     "200",
+     "500",
+     "404",
+     "301"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو 500 لأنها تعني خطأ في جانب الخادم؛ و200 للنجاح و404 لعدم وجود الصفحة و301 للتحويل الدائم."
+   },
+   {
+    "stem": "ما الفرق بين الطلب والرد في نموذج العميل والخادم؟",
+    "options": [
+     "الرد يرسله العميل والطلب يرسله الخادم",
+     "الطلب يرسله العميل والرد يرجعه الخادم",
+     "كلاهما يرسله الخادم إلى قاعدة البيانات",
+     "كلاهما يرسله المتصفح إلى المستخدم"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو أن الطلب يرسله العميل إلى الخادم والرد يرجعه الخادم إليه؛ والعكس غير صحيح."
+   },
+   {
+    "stem": "تطبيق ويب يرسل كلمة السر عبر HTTP غير المشفر إلى الخادم. ما التصرف الصحيح؟",
+    "options": [
+     "تحويل الطلب إلى GET وإرسال كلمة السر في العنوان",
+     "إضافة CSS لتشفير الحقول في الواجهة",
+     "استخدام HTTPS ليُشفَّر الاتصال عبر TLS",
+     "تخزين كلمة السر في المتصفح لتقليل الإرسال"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو استخدام HTTPS لأن TLS يشفّر الاتصال ويحمي البيانات أثناء النقل؛ وإرسال كلمة السر في العنوان أو تخزينها في المتصفح أو تنسيق الحقول لا يحمي النقل."
+   }
+  ],
+  "tf": [
+   {
+    "text": "طريقة GET تُستخدم لإرسال بيانات تسجيل الدخول إلى الخادم.",
+    "answer": false,
+    "correction": "GET تسترجع بيانات من الخادم مثل عرض صفحة أو نتائج بحث، أما إرسال بيانات الدخول فيتم بطريقة POST."
+   },
+   {
+    "text": "رمز الحالة 500 يعني أن خطأ قد حدث في جانب الخادم.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ الرموز 5xx تدل على مشكلة في جانب الخادم، و500 أشهر مثال عليها."
+   },
+   {
+    "text": "رمز الحالة 404 يدل على خطأ في جانب الخادم.",
+    "answer": false,
+    "correction": "404 يعني أن الصفحة أو العنوان المحدد غير موجود، أما أخطاء الخادم فرموزها 5xx مثل 500."
+   },
+   {
+    "text": "تفيد واجهة برمجة التطبيقات التطبيق في الحصول على البيانات المنظمة مباشرة بدل قراءة صفحة الويب.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ التطبيق يطلب البيانات من الـAPI فترجع بصيغة منظمة مثل JSON ويستخدمها بشكله الخاص."
+   },
+   {
+    "text": "تقلل HTTPS خطر قراءة أطراف ثالثة للمحتوى لأن TLS يشفّر الاتصال.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ تشفير TLS يجعل محتوى الاتصال غير مقروء لأطراف ثالثة، كما يكشف التلاعب ويتحقق من الطرف الآخر."
+   }
+  ],
+  "fill": [
+   {
+    "text": "الرمز ......... يعني أن الخادم عالج الطلب بنجاح وأرجعه إلى العميل.",
+    "answer": "200"
+   },
+   {
+    "text": "تستخدم طريقة ......... لاسترجاع عرض صفحة ويب أو جلب نتائج بحث من الخادم.",
+    "answer": "GET"
+   },
+   {
+    "text": "يطلب تطبيق الطقس بياناته من واجهة برمجة التطبيقات فترجع له بصيغة .........",
+    "answer": "JSON"
+   },
+   {
+    "text": "رمز الحالة ......... يدل على أن الصفحة أو العنوان المحدد غير موجود.",
+    "answer": "404"
+   },
+   {
+    "text": "الجهة التي تطلب البيانات أو المعالجة من الخادم تسمى .........",
+    "answer": "العميل"
+   },
+   {
+    "text": "الصيغة سهلة القراءة التي ترجع بها واجهة برمجة التطبيقات بياناتها غالبًا هي .........",
+    "answer": "JSON"
+   }
+  ],
+  "essay": [
+   {
+    "prompt": "قارن بين طريقتي GET وPOST، واختر الأنسب لصفحة تسجيل دخول مع التبرير.",
+    "model": "GET طريقة لاسترجاع بيانات من الخادم وعرض صفحة أو جلب نتائج بحث، وتوضع معاملاتها في عنوان URL فتكون ظاهرة وقابلة للحفظ في السجل. POST طريقة لإرسال بيانات إلى الخادم كبيانات تسجيل الدخول ومحتوى النماذج، فتبقى في جسم الطلب لا في العنوان. وتسجيل الدخول يستخدم POST لأن كلمة السر لا يجب أن تظهر في شريط العنوان ولا في سجل المتصفح ولا في سجلات الخادم، مع HTTPS لحماية النقل."
+   },
+   {
+    "prompt": "حلّل رحلة طلب المستخدم من المتصفح إلى الخادم ورجوع الرد، موضحًا دور رمز الحالة والـAPI.",
+    "model": "المستخدم يطلب صفحة فيرسل المتصفح (العميل) طلب HTTP إلى الخادم عبر الشبكة. يعالج الخادم الطلب، وقد يستدعي قاعدة البيانات أو API، ثم يعيد ردًا يحتوي البيانات ورمز الحالة. ورمز الحالة يبيّن نتيجة المعالجة: 200 نجاح، و404 المورد غير موجود، و500 خطأ في الخادم، فيعرف المتصفح كيف يتعامل مع الرد. والـAPI واجهة برمجية تتيح للخادم أو التطبيقات تبادل البيانات بصيغة منظمة مثل JSON، فتستهلكها الواجهة الأمامية وتعرضها."
+   },
+   {
+    "prompt": "قارن بين رمزي الحالة 404 و500 من حيث مسؤولية الخطأ، وبيّن كيف يستفيد المطور من التمييز بينهما في التشخيص.",
+    "model": "رمز 404 يعني أن الخادم لم يجد المورد المطلوب، فالخطأ من ناحية العميل: عنوان خاطئ أو صفحة حُذفت أو رابط قديم. ورمز 500 يعني أن الخادم واجه خطأ داخليًا أثناء المعالجة، كخلل في الشيفرة أو في الاتصال بقاعدة البيانات، فالخطأ من ناحيته. والتمييز يفيد المطور في التشخيص: 404 يراجعه من الرابط والتنقل، و500 يراجعه في سجلات الخادم والشيفرة وقاعدة البيانات، فلا يضيع الوقت في بحث الخطأ في الجهة الخطأ."
+   },
+   {
+    "prompt": "حلّل كيف تحمي HTTPS الاتصال، ولماذا لا يكفي الحصول على رمز حالة 200 للدلالة على نجاح العملية أمنيًا.",
+    "model": "HTTPS يضيف TLS فوق HTTP فيشفّر الاتصال بين المتصفح والخادم، ويحمي الرسالة من القراءة أو التعديل أثناء النقل، ويتحقق من شهادة الخادم. لكن رمز 200 يعني فقط أن الخادم أنهى معالجة الطلب بنجاح، لا أن العملية آمنة: فقد يكون الموقع مزيفًا، أو أُرسلت البيانات إلى خادم مخترق، أو كلمة السر ضعيفة. لذلك يلزم التحقق من الشهادة واسم النطاق قبل إدخال البيانات الحساسة، ولا يصح اعتبار 200 دليل أمان."
+   }
+  ]
+ }
+}

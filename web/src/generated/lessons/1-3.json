@@ -1,0 +1,495 @@
+{
+ "code": "1-3",
+ "unit": 1,
+ "title": "الذكاء الاصطناعي في الحياة اليومية والصناعة",
+ "bookPages": "18–23",
+ "explanationHtml": "<p>بعد ما عرفنا في الدرس 1-2 إيه هو الذكاء الاصطناعي، الدرس ده بيسأل سؤال عملي: <strong>هو بيُستخدم فين فعلًا، وفي إيه هو شاطر، وفين لازم ناخد بالنا؟</strong></p>\n<p>ده تالت درس في منهج البرمجة والذكاء الاصطناعي، ولسه مفاهيمي — مفيش كود.</p>\n<h2>أهداف الدرس</h2>\n<ul>\n<li>تدّي أمثلة على استخدام الذكاء الاصطناعي في الحياة اليومية وفي الصناعات المختلفة.</li>\n<li>تشرح في إيه الذكاء الاصطناعي شاطر، وإيه اللي بيحتاج حذر عند استخدامه.</li>\n</ul>\n<h2>أولًا: في الحياة اليومية</h2>\n<p>أربع خدمات الكتاب بيركّز عليها، وكل واحدة ليها تعريف ممكن ييجي في الامتحان:</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>الخدمة</th>\n<th>دور الذكاء الاصطناعي</th>\n<th>أمثلة</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>نظام التوصية</strong></td>\n<td>يتوقّع تفضيلاتك من بيانات سلوكك السابق ويعرض ترشيحات</td>\n<td dir=\"ltr\" style=\"text-align:left\">YouTube · Amazon · Spotify</td>\n</tr>\n<tr>\n<td><strong>المساعد الصوتي</strong></td>\n<td>يتعرّف على الصوت، يفهم الأمر، وينفّذه</td>\n<td dir=\"ltr\" style=\"text-align:left\">Siri · Google Assistant</td>\n</tr>\n<tr>\n<td><strong>الترجمة الآلية</strong></td>\n<td>يترجم النص تلقائيًا للغات مختلفة</td>\n<td dir=\"ltr\" style=\"text-align:left\">Google Translate · DeepL</td>\n</tr>\n<tr>\n<td><strong>التعرّف على الوجوه</strong></td>\n<td>يكتشف ويحدّد وجوه البشر في الصور تلقائيًا</td>\n<td>فتح قفل الموبايل</td>\n</tr>\n</tbody>\n</table></div>\n<h2>ثانيًا: في الصناعة</h2>\n<ul>\n<li><strong>الطب</strong> — تحليل الصور الطبية زي الأشعة للمساعدة في اكتشاف الأمراض.</li>\n<li><strong>التصنيع</strong> — <strong>الصيانة التنبؤية</strong>: التنبؤ بعطل الماكينة قبل ما يحصل.</li>\n<li><strong>النقل واللوجستيات</strong> — تخطيط مسارات التوصيل.</li>\n</ul>\n<p class=\"note\">لاحظ الخيط المشترك: في كل الحالات دي، النظام <strong>بيلاقي أنماط في كمية بيانات كبيرة</strong> أكبر من إن إنسان يراجعها كلها. دي وظيفته الحقيقية.</p>\n<h2>ثالثًا: في إيه هو شاطر؟</h2>\n<ul>\n<li><strong>الاستدلال الاحتمالي والتنبؤ</strong> المبني على البيانات.</li>\n<li><strong>التعرّف</strong> على الصور والصوت والنصوص.</li>\n<li><strong>اكتشاف الأنماط</strong> في بيانات ضخمة.</li>\n</ul>\n<h2>رابعًا: فين لازم تاخد بالك؟</h2>\n<div class=\"notice\"><strong>القاعدة اللي بتحل نص أسئلة الدرس:</strong> الذكاء الاصطناعي شاطر في إيجاد الأنماط في البيانات، لكن <strong>الحكم البشري لسه مطلوب</strong> في أي حاجة فيها أخلاقيات أو خصوصية أو مسؤولية.</div>\n<ul>\n<li><strong>الأحكام الأخلاقية</strong> — ماينفعش تتساب للنظام لوحده، لأنها ممكن توصل لتمييز.</li>\n<li><strong>الخصوصية</strong> — الخدمات دي بتستخدم بياناتك الشخصية: بتتفرج على إيه، بتشتري إيه، بتقول إيه.</li>\n<li><strong>التحيّز</strong> — لو بيانات التدريب متحيّزة، الأحكام هتبقى غير دقيقة.</li>\n<li><strong>الصندوق الأسود</strong> — مش دايمًا واضح إزاي النظام وصل لحكمه.</li>\n<li><strong>القرار النهائي</strong> — يفضل للإنسان في المجالات الحساسة.</li>\n</ul>\n<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المصطلح</th>\n<th>English</th>\n<th>المعنى</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>نظام التوصية</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Recommendation system</td>\n<td>نظام بيتوقّع تفضيلاتك من بيانات سلوكك السابق ويعرض ترشيحات.</td>\n</tr>\n<tr>\n<td><strong>المساعد الصوتي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Voice assistant</td>\n<td>بيتعرّف على الصوت، يفهم الأوامر، وينفّذها.</td>\n</tr>\n<tr>\n<td><strong>الترجمة الآلية</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Machine translation</td>\n<td>ترجمة النصوص تلقائيًا بين اللغات.</td>\n</tr>\n<tr>\n<td><strong>التعرّف على الوجوه</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Face recognition</td>\n<td>اكتشاف وتحديد وجوه البشر في الصور تلقائيًا.</td>\n</tr>\n<tr>\n<td><strong>الذكاء الاصطناعي التشخيصي بالصور</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Image-diagnosis AI</td>\n<td>تحليل الصور الطبية (زي الأشعة) للمساعدة في اكتشاف الأمراض.</td>\n</tr>\n<tr>\n<td><strong>الصيانة التنبؤية</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Predictive maintenance</td>\n<td>التنبؤ بعطل الماكينة أو المنتج قبل ما يحصل، عشان تتصلّح في وقتها.</td>\n</tr>\n<tr>\n<td><strong>مشكلة الصندوق الأسود</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Black-box problem</td>\n<td>لما يبقى مش واضح إزاي الذكاء الاصطناعي وصل للحكم بتاعه.</td>\n</tr>\n<tr>\n<td><strong>التحيّز</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Bias</td>\n<td>انحياز في بيانات التدريب بيأثر على دقة أحكام النظام وممكن يوصل لتمييز.</td>\n</tr>\n<tr>\n<td><strong>الهلوسة</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Hallucination</td>\n<td>مخرجات شكلها مقنع لكنها غلط — بتيجي كتير من الأنظمة التوليدية.</td>\n</tr>\n</tbody>\n</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>\n<h2>حل أسئلة الكتاب</h2>\n<h3>1) إيه اسم النظام اللي بيتوقّع تفضيلاتك من سلوكك السابق ويعرض ترشيحات؟</h3>\n<p><strong>نظام التوصية (Recommendation system)</strong> — زي ترشيحات يوتيوب وأمازون وسبوتيفاي.</p>\n<h3>2) إيه اسم التقنية اللي بتتعرّف على الصوت وتفهم الأوامر وتنفّذها؟</h3>\n<p><strong>المساعد الصوتي (Voice assistant)</strong> — زي Siri و<span dir=\"ltr\">Google Assistant</span>.</p>\n<h3>3) الذكاء الاصطناعي التشخيصي بالصور بيُستخدم في أنهي مجال؟</h3>\n<p><strong>المجال الطبي / الرعاية الصحية</strong> — بيحلّل الصور الطبية زي الأشعة عشان يساعد في اكتشاف الأمراض.</p>\n<h3>4) في التصنيع، إيه اسم النظام اللي بيتنبأ بأعطال المنتجات مقدمًا؟</h3>\n<p><strong>الصيانة التنبؤية (Predictive maintenance)</strong>.</p>\n<h3>5) وصّل: (أ) ترشيحات على مقاسك · (ب) التشغيل بالكلام · (ج) ترجمة لغة أجنبية للغتك · (د) اكتشاف وش شخص.</h3>\n<p><strong>أ ← نظام التوصية</strong> · <strong>ب ← المساعد الصوتي</strong> · <strong>ج ← الترجمة الآلية</strong> · <strong>د ← التعرّف على الوجوه</strong>.</p>\n<h3>6) صح ولا غلط: «الذكاء الاصطناعي شاطر في الاستدلال الاحتمالي والتنبؤ المبني على البيانات».</h3>\n<p><strong>صح ✓</strong> — دي بالظبط نقطة قوته الأساسية.</p>\n<h3>7) صح ولا غلط: «مفيش مشكلة إننا نسيب الأحكام الأخلاقية للذكاء الاصطناعي بالكامل».</h3>\n<p><strong>غلط ✗</strong> — أحكام الذكاء الاصطناعي ممكن توصل <strong>لتمييز أو تحيّز</strong>، فالأحكام الأخلاقية <strong>ماينفعش</strong> تتساب له لوحده.</p>\n<p class=\"note\">السؤال ده أو واحد يشبهه بييجي في كل امتحان تقريبًا. القاعدة: الذكاء الاصطناعي <strong>يساعد</strong>، والإنسان <strong>يقرر</strong>.</p>\n<h3>8) صح ولا غلط: «أحكام الذكاء الاصطناعي ممكن تبقى غير دقيقة لو بيانات التدريب متحيّزة».</h3>\n<p><strong>صح ✓</strong> — التحيّز في بيانات التدريب بيأثر مباشرة على دقة الأحكام.</p>\n<h3>9) مستشفى بيفكّر يستخدم ذكاء اصطناعي لتشخيص الأمراض من صور الأشعة. ليه لازم الطبيب هو اللي يأكّد التشخيص النهائي؟</h3>\n<p>لتلات أسباب بيذكرها الدرس:</p>\n<ol>\n<li><strong>الصندوق الأسود</strong> — مش واضح إزاي النظام وصل لحكمه، فمينفعش نبني عليه قرار طبي من غير مراجعة.</li>\n<li><strong>التحيّز في البيانات</strong> — لو النظام اتدرّب على حالات من فئة معينة، دقته بتقل على غيرها.</li>\n<li><strong>المسؤولية</strong> — القرار الطبي ليه تبعات على حياة إنسان، والمسؤولية لازم تفضل على إنسان.</li>\n</ol>\n<p class=\"note\">الصياغة اللي بتجيب الدرجة كاملة بتذكر <strong>نقاط القوة والحذر مع بعض</strong>: النظام كويس في اكتشاف الأنماط اللي ممكن الطبيب ياخد باله منها، بس القرار النهائي للطبيب.</p>\n<h2>سؤال المقال المتوقّع</h2>\n<p>«حلّل ليه الذكاء الاصطناعي مناسب لبعض المهام ومحتاج حذر في غيرها» — ده سؤال بستة درجات في الكتاب. الإجابة الكاملة لازم تلمس <strong>الجانبين</strong>:</p>\n<ul>\n<li><strong>نقاط القوة:</strong> إيجاد الأنماط، التعرّف على الصور والصوت، التنبؤ من البيانات.</li>\n<li><strong>مواضع الحذر:</strong> الأحكام الأخلاقية، الخصوصية، واتخاذ القرار النهائي.</li>\n</ul>\n<p class=\"note\">إجابة بتتكلم عن جانب واحد بس بتاخد نص الدرجة مهما كانت طويلة.</p>\n<h2>تحميل الكتاب</h2>\n<ul>\n<li>كتاب البرمجة والذكاء الاصطناعي — الجزء الأول (عربي) — الدرس من صفحة 18</li>\n<li>Programming &amp; AI — Part 1 (English) — الدرس من صفحة 19</li>\n</ul>\n<h2>باقي الدروس</h2>\n<p>→ الدرس السابق 1-2 &nbsp;·&nbsp; كل دروس المنهج &nbsp;·&nbsp; الدرس التالي 1-4 ←</p>\n<p class=\"ebc-subject-refs\"><strong>مراجع البرمجة:</strong> <strong>قاموس مصطلحات البرمجة</strong> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <strong>توزيع المنهج</strong> — خطة أسبوعية بصفحات الكتاب</p>\n<h2>جرّب نفسك في الفصل الأول</h2>\n<p><strong>25 سؤال اختيار من متعدد</strong> على الجزء ده — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>\n<h2>المصدر</h2>\n<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من المكتبة الإلكترونية. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في سياسة التصحيح.</p>",
+ "interactive": {
+  "pages": [
+   {
+    "no": 1,
+    "title": "الوحدة الأولى ـ الدرس الثالث",
+    "image": "/learn/interactive/1-3/pages/page-001.svg",
+    "arHtml": "<h3>الوحدة الأولى ـ الدرس الثالث</h3><h3>الذكاء الاصطناعي في الحياة اليومية والصناعة</h3>",
+    "enHtml": "<h3>Lesson 1-3</h3><h3>AI in Daily Life and Industry</h3>",
+    "audioAr": "/learn/interactive/1-3/audio/page-001-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-001-en.m4a"
+   },
+   {
+    "no": 2,
+    "title": "الدرس في جملة واحدة",
+    "image": "/learn/interactive/1-3/pages/page-002.svg",
+    "arHtml": "<h3>الدرس في جملة واحدة</h3><p>اعترف! استخدمته كام مرة النهارده؟</p><p>قبل أن نبدأ، عُدّ على أصابعك: كم مرة استخدمت الذكاء الاصطناعي اليوم؟</p><p>إذا فتحت هاتفك بوجهك، أو شاهدت فيديو اقترحه التطبيق، فقد استخدمته دون أن تنتبه.</p><p>الذكاء الاصطناعي يلاحظ، والإنسان يقرّر.</p>",
+    "enHtml": "<h3>The Whole Lesson in One Sentence</h3><p>Be honest! How many times did you use it today?</p><p>Before we start, count on your fingers: how many times did you use AI today?</p><p>If your phone unlocked with your face or an app suggested a video, you already used AI.</p><p>AI notices; the human decides.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-002-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-002-en.m4a"
+   },
+   {
+    "no": 3,
+    "title": "تابع: الدرس في جملة واحدة",
+    "image": "/learn/interactive/1-3/pages/page-003.svg",
+    "arHtml": "<h3>تخيّل جهاز أشعة يلمح كسرًا صغيرًا في العظم بسرعة.</h3><p>الجهاز يرى، لكن الطبيب هو الذي يكتب التشخيص ويتحمل مسؤوليته.</p><p>الجهاز يلاحظ</p><p>الطبيب يقرّر</p><p>فكّر لحظة</p><p>لو أخطأ الجهاز، فمن يُحاسَب: الجهاز أم الطبيب؟ ولماذا؟</p>",
+    "enHtml": "<h3>Imagine an X-ray machine that quickly spots a small crack in a bone.</h3><p>The machine sees; the doctor writes the diagnosis and is responsible.</p><p>The machine notices</p><p>The doctor decides</p><p>THINK FOR A MOMENT</p><p>If the machine is wrong, who is held responsible: the machine or the doctor? Why?</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-003-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-003-en.m4a"
+   },
+   {
+    "no": 4,
+    "title": "عُدّة الرحلة: كلمات لازم تعرفها",
+    "image": "/learn/interactive/1-3/pages/page-004.svg",
+    "arHtml": "<h3>عُدّة الرحلة: كلمات لازم تعرفها</h3><p>الذكاء الاصطناعي (AI)</p><p>مجال في علوم الكمبيوتر يبني أنظمة تؤدي مهامًا تحتاج إلى ذكاء الإنسان، مثل التعرف على الصور وفهم الكلام والتنبؤ.</p><p>انتبه: هو ليس عقلًا بشريًا ولا سحرًا، بل حسابات رياضية تبحث عن الأنماط في البيانات.</p>",
+    "enHtml": "<h3>Your Toolkit: Words You Need to Know</h3><p>Artificial Intelligence (AI)</p><p>A field of computer science that builds systems to do tasks that need human intelligence, like recognizing images, understanding speech, and predicting.</p><p>Careful: it is not a human mind or magic, but math that searches for patterns in data.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-004-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-004-en.m4a"
+   },
+   {
+    "no": 5,
+    "title": "تابع: عُدّة الرحلة: كلمات لازم تعرفها",
+    "image": "/learn/interactive/1-3/pages/page-005.svg",
+    "arHtml": "<h3>التعلم الآلي</h3><p>فرع من الذكاء الاصطناعي يتعلم فيه الكمبيوتر من الأمثلة والبيانات، بدل أن نكتب له كل قاعدة بأيدينا.</p><p>مثال: نعطيه آلاف الرسائل المصنفة إلى «مزعجة» و«سليمة»، فيستنتج الفرق بينهما وحده.</p><p>مزعجة</p><p>سليمة</p><p>رسالة جديدة</p>",
+    "enHtml": "<h3>Machine Learning (ML)</h3><p>A branch of AI in which the computer learns from examples and data, instead of us writing every rule by hand.</p><p>Example: we give it thousands of emails labeled &quot;spam&quot; or &quot;safe,&quot; and it works out the difference by itself.</p><p>Spam</p><p>Safe</p><p>New email</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-005-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-005-en.m4a"
+   },
+   {
+    "no": 6,
+    "title": "تابع: عُدّة الرحلة: كلمات لازم تعرفها",
+    "image": "/learn/interactive/1-3/pages/page-006.svg",
+    "arHtml": "<h3>التعلم العميق</h3><p>نوع من التعلم الآلي يستخدم شبكات عصبية اصطناعية من طبقات كثيرة، وكل طبقة تفهم مستوى أعمق من التي قبلها.</p><p>في صورة وجه: طبقة ترى الخطوط، ثم طبقة ترى الأشكال، ثم طبقة ترى الوجه كاملًا.</p><p>خطوط</p><p>أشكال</p><p>وجه</p>",
+    "enHtml": "<h3>Deep Learning</h3><p>A type of machine learning that uses artificial neural networks with many layers; each layer understands a deeper level than the one before.</p><p>In a face photo: one layer sees lines, the next sees shapes, and a later one sees the whole face.</p><p>Lines</p><p>Shapes</p><p>Face</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-006-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-006-en.m4a"
+   },
+   {
+    "no": 7,
+    "title": "تابع: عُدّة الرحلة: كلمات لازم تعرفها",
+    "image": "/learn/interactive/1-3/pages/page-007.svg",
+    "arHtml": "<h3>الذكاء الاصطناعي التوليدي</h3><p>نوع من الذكاء الاصطناعي يصنع محتوى جديدًا، مثل نص أو صورة أو صوت، بدل أن يصنّف فقط.</p><p>الفرق ببساطة: نموذج التصنيف يقول «هذه صورة قطة»، والنموذج التوليدي يرسم لك قطة جديدة.</p><p>يصنّف</p><p>يولّد</p>",
+    "enHtml": "<h3>Generative AI</h3><p>A type of AI that creates new content, such as text, images, or audio, instead of only classifying.</p><p>Simply put: a classifier says &quot;this is a photo of a cat,&quot; while a generative model draws you a new cat.</p><p>Classifies</p><p>Generates</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-007-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-007-en.m4a"
+   },
+   {
+    "no": 8,
+    "title": "تابع: عُدّة الرحلة: كلمات لازم تعرفها",
+    "image": "/learn/interactive/1-3/pages/page-008.svg",
+    "arHtml": "<h3>البيانات وبيانات التدريب</h3><p>البيانات هي أي معلومات يتعامل معها الكمبيوتر: أرقام، أو صور، أو أصوات، أو نصوص.</p><p>بيانات التدريب هي الأمثلة التي تعلّم منها الذكاء الاصطناعي.</p><p>القاعدة الذهبية: ما يدخل فاسدًا يخرج فاسدًا.</p>",
+    "enHtml": "<h3>Data and Training Data</h3><p>Data is any information a computer works with: numbers, images, sounds, or text.</p><p>Training data is the set of examples an AI learned from.</p><p>The golden rule: Garbage In, Garbage Out.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-008-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-008-en.m4a"
+   },
+   {
+    "no": 9,
+    "title": "تابع: عُدّة الرحلة: كلمات لازم تعرفها",
+    "image": "/learn/interactive/1-3/pages/page-009.svg",
+    "arHtml": "<h3>النمط</h3><p>تكرار أو علاقة ثابتة في البيانات، مثل: من يشاهد مباراة كرة يبحث بعدها غالبًا عن ملخصها.</p><p>التصنيف</p><p>وضع كل عنصر في فئة: هل الرسالة مزعجة أم سليمة؟ هل الصورة سليمة أم فيها مرض؟</p><p>نمط</p><p>تصنيف</p>",
+    "enHtml": "<h3>Pattern</h3><p>A repeated relationship in data, like: people who watch a football match often look for its highlights afterward.</p><p>Classification</p><p>Putting each item into a group: is the email spam or safe? Is the scan healthy or showing disease?</p><p>Pattern</p><p>Classification</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-009-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-009-en.m4a"
+   },
+   {
+    "no": 10,
+    "title": "تابع: عُدّة الرحلة: كلمات لازم تعرفها",
+    "image": "/learn/interactive/1-3/pages/page-010.svg",
+    "arHtml": "<h3>الاستدلال الاحتمالي والتنبؤ</h3><p>الذكاء الاصطناعي لا يقول «أكيد»، بل «غالبًا»: احتمال <bdi>85%</bdi> أن يعجبك هذا الفيلم. هذا تخمين ذكي، لا ضمان.</p><p>جرّب بنفسك</p><p>توقّعات الطقس تقول: «احتمال المطر <bdi>70%</bdi>». هل هذا وعد بأن السماء ستمطر؟</p>",
+    "enHtml": "<h3>Probabilistic Reasoning and Prediction</h3><p>AI says &quot;probably,&quot; not &quot;certainly&quot;: an 85% chance you&#x27;ll like this film. A smart guess, not a guarantee.</p><p>TRY IT</p><p>The weather forecast says: &quot;70% chance of rain.&quot; Is that a promise that it will rain?</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-010-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-010-en.m4a"
+   },
+   {
+    "no": 11,
+    "title": "يومك من الصبح: الذكاء الاصطناعي في حياتك",
+    "image": "/learn/interactive/1-3/pages/page-011.svg",
+    "arHtml": "<h3>يومك من الصبح: الذكاء الاصطناعي في حياتك</h3><p>تعال نتتبع يومًا عاديًا من حياتك، ونكتشف أين يختبئ الذكاء الاصطناعي.</p><p>الساعة 7:00 صباحًا — التعرف على الوجه</p><p>تستيقظ، فتنظر إلى هاتفك، فيُفتح فورًا.</p><p>التعرف على الوجه تقنية تكتشف الوجه في الصورة، ثم تتعرف على صاحبه.</p>",
+    "enHtml": "<h3>Your Day from the Morning: AI in Your Life</h3><p>Let&#x27;s follow an ordinary day in your life and discover where AI is hiding.</p><p>7:00 a.m. — Face Recognition</p><p>You wake up, look at your phone, and it unlocks right away.</p><p>Face recognition is a technology that detects a face in an image, then identifies whose face it is.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-011-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-011-en.m4a"
+   },
+   {
+    "no": 12,
+    "title": "تابع: يومك من الصبح: الذكاء الاصطناعي في حياتك",
+    "image": "/learn/interactive/1-3/pages/page-012.svg",
+    "arHtml": "<h3>الاكتشاف (Detection) يجيب: «هل يوجد وجه؟»، والتعرف (Recognition) يجيب: «وجه مَن هذا؟».</h3><p>وفتح هاتفك يحتاج إلى الخطوتين معًا.</p><p>اكتشاف</p><p>تعرّف</p><p>خلي بالك</p><p>الوجه بيانات حساسة، والتطابق الخاطئ قد يظلم إنسانًا بريئًا.</p>",
+    "enHtml": "<h3>Detection answers &quot;Is there a face?&quot;; recognition answers &quot;Whose face is it?&quot;</h3><p>Unlocking your phone needs both steps.</p><p>Detection</p><p>Recognition</p><p>ITS CAUTION</p><p>A face is sensitive data, and a false match can harm an innocent person.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-012-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-012-en.m4a"
+   },
+   {
+    "no": 13,
+    "title": "تابع: يومك من الصبح: الذكاء الاصطناعي في حياتك",
+    "image": "/learn/interactive/1-3/pages/page-013.svg",
+    "arHtml": "<h3>الساعة 7:05 صباحًا — المساعد الصوتي</h3><p>تسأل هاتفك: «الجو عامل إيه النهارده؟» فيرد عليك.</p><p>المساعد الصوتي يعمل في ثلاث خطوات: يتعرف على صوتك ويحوّله إلى نص، ثم يفهم المطلوب، ثم ينفّذه.</p><p>احفظها: يسمع، يفهم، ينفّذ.</p><p>يسمع</p><p>يفهم</p><p>ينفّذ</p>",
+    "enHtml": "<h3>7:05 a.m. — Voice Assistant</h3><p>You ask your phone, &quot;What&#x27;s the weather like today?&quot; and it answers you.</p><p>A voice assistant works in three steps: it recognizes your voice and turns it into text, understands the request, then carries it out.</p><p>Remember: it listens, understands, acts.</p><p>Listens</p><p>Understands</p><p>Acts</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-013-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-013-en.m4a"
+   },
+   {
+    "no": 14,
+    "title": "تابع: يومك من الصبح: الذكاء الاصطناعي في حياتك",
+    "image": "/learn/interactive/1-3/pages/page-014.svg",
+    "arHtml": "<h3>الساعة 4:00 عصرًا — الترجمة الآلية</h3><p>قائمة طعام بلغة لا تعرفها؟ وجّه إليها كاميرا هاتفك فتظهر الترجمة.</p><p>الترجمة الآلية هي ترجمة النص من لغة إلى أخرى تلقائيًا بالكمبيوتر، دون مترجم بشري.</p><p>فخ امتحان</p><p>«يترجم فيها البشر يدويًا» عبارة خاطئة.</p>",
+    "enHtml": "<h3>4:00 p.m. — Machine Translation</h3><p>A menu in a language you don&#x27;t know? Point your phone camera at it and the translation appears.</p><p>Machine translation is translating text between languages automatically by computer, without a human translator.</p><p>EXAM TRAP</p><p>&quot;Humans translate it by hand&quot; is a false statement.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-014-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-014-en.m4a"
+   },
+   {
+    "no": 15,
+    "title": "تابع: يومك من الصبح: الذكاء الاصطناعي في حياتك",
+    "image": "/learn/interactive/1-3/pages/page-015.svg",
+    "arHtml": "<h3>الساعة 10:00 مساءً — نظام التوصية</h3><p>تفتح فيديو واحدًا، فيقترح عليك التطبيق غيره، فتجد الساعة صارت 1:00!</p><p>نظام التوصية يتوقع ما قد يعجبك من سلوكك السابق: ما شاهدته، أو اشتريته، أو سمعته.</p>",
+    "enHtml": "<h3>10:00 p.m. — Recommendation System</h3><p>You open one video, the app suggests another, and suddenly it&#x27;s 1:00 a.m.!</p><p>A recommendation system predicts what you may like from your past behavior: what you watched, bought, or listened to.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-015-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-015-en.m4a"
+   },
+   {
+    "no": 16,
+    "title": "تابع: يومك من الصبح: الذكاء الاصطناعي في حياتك",
+    "image": "/learn/interactive/1-3/pages/page-016.svg",
+    "arHtml": "<h3>كيف يعرف ما يعجبك؟</h3><p>يقارن اختياراتك باختيارات أشخاص يشبهونك.</p><p>أو يقارن العناصر الجديدة بما أحببته من قبل.</p><p>خلي بالك</p><p>يستخدم بياناتك الشخصية، وقد يحبسك في نوع واحد من المحتوى.</p><p>أشخاص يشبهونك</p><p>ما أحببته</p>",
+    "enHtml": "<h3>How Does It Know What You Like?</h3><p>It compares your choices with those of people like you.</p><p>Or it compares new items with things you liked before.</p><p>ITS CAUTION</p><p>It uses your personal data, and it can trap you in one type of content.</p><p>People like you</p><p>What you liked</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-016-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-016-en.m4a"
+   },
+   {
+    "no": 17,
+    "title": "رحلة حبة الطماطم: الذكاء الاصطناعي في الصناعة",
+    "image": "/learn/interactive/1-3/pages/page-017.svg",
+    "arHtml": "<h3>رحلة حبة الطماطم: الذكاء الاصطناعي في الصناعة</h3><p>تابع حبة طماطم واحدة في رحلتها، وستمر على أربع صناعات تستخدم الذكاء الاصطناعي.</p><p>المحطة 1: الحقل (الزراعة)</p><p>طائرة مسيّرة صغيرة تصوّر الزرع من أعلى، والذكاء الاصطناعي يحلل الصور.</p><p>فيكتشف الآفات والأمراض مبكرًا، ويتنبأ بموعد الحصاد المناسب.</p>",
+    "enHtml": "<h3>A Tomato&#x27;s Journey: AI in Industry</h3><p>Follow one tomato&#x27;s journey: it passes through four industries that use AI.</p><p>Stop 1: The Field (Agriculture)</p><p>A small drone photographs the crops from above, and AI analyzes the images.</p><p>It detects pests and diseases early and predicts the right time to harvest.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-017-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-017-en.m4a"
+   },
+   {
+    "no": 18,
+    "title": "تابع: رحلة حبة الطماطم: الذكاء الاصطناعي في الصناعة",
+    "image": "/learn/interactive/1-3/pages/page-018.svg",
+    "arHtml": "<h3>المحطة 2: المصنع (التصنيع)</h3><p>تتحول الطماطم إلى صلصة في علب تمر بسرعة على خط الإنتاج.</p><p>أتمتة فحص الجودة</p><p>الأتمتة تعني أن تؤدي الآلة العمل وحدها. هنا تفحص كاميرا مع الذكاء الاصطناعي كل علبة وتُخرج المعيبة.</p>",
+    "enHtml": "<h3>Stop 2: The Factory (Manufacturing)</h3><p>The tomatoes become sauce in cans that move fast along the production line.</p><p>Automated Quality Inspection</p><p>Automation means a machine does the work by itself. Here, a camera with AI checks every can and removes the faulty ones.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-018-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-018-en.m4a"
+   },
+   {
+    "no": 19,
+    "title": "تابع: رحلة حبة الطماطم: الذكاء الاصطناعي في الصناعة",
+    "image": "/learn/interactive/1-3/pages/page-019.svg",
+    "arHtml": "<h3>الصيانة التنبؤية</h3><p>حساسات تجمع بيانات الماكينة، مثل الاهتزاز والحرارة، فيتوقع الذكاء الاصطناعي عطلها قبل أن يحدث، ليصلحها الفني في الوقت المناسب.</p><p>انتبه: الصيانة التنبؤية لأعطال الماكينات والمعدات، أما عيوب المنتجات فيكشفها فحص الجودة.</p>",
+    "enHtml": "<h3>Predictive Maintenance</h3><p>Sensors collect machine data, such as vibration and heat, so AI can predict a failure before it happens and a technician can fix it in time.</p><p>Note: predictive maintenance is about machine and equipment failures; product defects are found by quality inspection.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-019-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-019-en.m4a"
+   },
+   {
+    "no": 20,
+    "title": "تابع: رحلة حبة الطماطم: الذكاء الاصطناعي في الصناعة",
+    "image": "/learn/interactive/1-3/pages/page-020.svg",
+    "arHtml": "<h3>ثلاث طرق للصيانة</h3><p>صيانة بعد العطل: «لما تبوظ نصلّحها».</p><p>صيانة دورية: «نغيّر الزيت كل 3 شهور، احتاج أم لا».</p><p>صيانة تنبؤية: «الحساس يقول إن مشكلة قادمة، فلنصلح الآن».</p><p>بعد العطل</p><p>دورية</p><p>تنبؤية</p>",
+    "enHtml": "<h3>Three Ways to Maintain a Machine</h3><p>Repair after failure: &quot;Fix it when it breaks.&quot;</p><p>Scheduled maintenance: &quot;Change the oil every 3 months, needed or not.&quot;</p><p>Predictive maintenance: &quot;The sensor says trouble is coming, so fix it now.&quot;</p><p>After failure</p><p>Scheduled</p><p>Predictive</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-020-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-020-en.m4a"
+   },
+   {
+    "no": 21,
+    "title": "تابع: رحلة حبة الطماطم: الذكاء الاصطناعي في الصناعة",
+    "image": "/learn/interactive/1-3/pages/page-021.svg",
+    "arHtml": "<h3>المحطة 3: الطريق (الخدمات اللوجستية)</h3><p>شاحنة توصيل تحمل علب الصلصة إلى عشرات المتاجر. فما أفضل ترتيب للمحطات؟</p><p>تحسين مسارات التوصيل</p><p>يحسب الذكاء الاصطناعي أفضل طريق وترتيب للمحطات، مع مراعاة الزحام والمسافة والوقت، فيقل الوقود والتأخير.</p>",
+    "enHtml": "<h3>Stop 3: The Road (Logistics)</h3><p>A delivery truck carries the sauce cans to dozens of stores. What is the best order of stops?</p><p>Route Optimization</p><p>AI calculates the best route and order of stops, considering traffic, distance, and time, so less fuel is used and there are fewer delays.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-021-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-021-en.m4a"
+   },
+   {
+    "no": 22,
+    "title": "تابع: رحلة حبة الطماطم: الذكاء الاصطناعي في الصناعة",
+    "image": "/learn/interactive/1-3/pages/page-022.svg",
+    "arHtml": "<h3>المحطة 4: المستشفى (الرعاية الصحية)</h3><p>الأشعة السينية (X-ray) تُظهر العظام والصدر، والتصوير المقطعي (CT) يُظهر شرائح كثيرة من الجسم.</p><p>الذكاء الاصطناعي للتشخيص بالصور تدرّب على آلاف الصور الطبية، فيلاحظ علامات مرض قد تفوت العين.</p><p>لكنه أداة مساعدة، والقرار للطبيب.</p>",
+    "enHtml": "<h3>Stop 4: The Hospital (Healthcare)</h3><p>An X-ray shows bones and the chest; a CT scan shows many slices of the body.</p><p>Image-diagnosis AI is trained on thousands of medical images, so it notices signs of disease the eye might miss.</p><p>But it is a helping tool; the doctor decides.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-022-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-022-en.m4a"
+   },
+   {
+    "no": 23,
+    "title": "تابع: رحلة حبة الطماطم: الذكاء الاصطناعي في الصناعة",
+    "image": "/learn/interactive/1-3/pages/page-023.svg",
+    "arHtml": "<h3>دعم اكتشاف الأدوية</h3><p>يساعد الذكاء الاصطناعي العلماء على تسريع البحث عن أدوية جديدة.</p><p>هل تعلم؟</p><p>في 2024، كان ديميس هاسابيس وجون جمبر ضمن الفائزين بجائزة نوبل في الكيمياء، عن AlphaFold2، وهو نموذج ذكاء اصطناعي يتنبأ بتركيب البروتينات.</p>",
+    "enHtml": "<h3>Drug-Discovery Support</h3><p>AI helps scientists speed up the search for new medicines.</p><p>DID YOU KNOW?</p><p>In 2024, Demis Hassabis and John Jumper were among the Chemistry Nobel winners for AlphaFold2, an AI model that predicts protein structures.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-023-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-023-en.m4a"
+   },
+   {
+    "no": 24,
+    "title": "فيمَ يبرع الذكاء الاصطناعي؟",
+    "image": "/learn/interactive/1-3/pages/page-024.svg",
+    "arHtml": "<h3>فيمَ يبرع الذكاء الاصطناعي؟</h3><p>يلتقط النمط، يعرف الشكل، يتوقع القادم.</p><p>يلتقط النمط ← إيجاد الأنماط وتصنيفها</p><p>يعرف الشكل ← التعرف على الصور والصوت والنص وتوليدها</p><p>يتوقع القادم ← التنبؤ الاحتمالي من البيانات</p>",
+    "enHtml": "<h3>What Is AI Good At?</h3><p>Spots the pattern, knows the shape, predicts what&#x27;s next.</p><p>Spots the pattern → finding and classifying patterns</p><p>Knows the shape → recognizing and generating images, audio, text</p><p>Predicts what&#x27;s next → probabilistic prediction from data</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-024-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-024-en.m4a"
+   },
+   {
+    "no": 25,
+    "title": "تابع: فيمَ يبرع الذكاء الاصطناعي؟",
+    "image": "/learn/interactive/1-3/pages/page-025.svg",
+    "arHtml": "<h3>أعطِ الذكاء الاصطناعي درجات فصلك في خمسة امتحانات، وسيلاحظ بسرعة أن الغياب الكثير يعني درجات أقل (نمط).</h3><p>ثم يتوقع درجة كل طالب في الامتحان القادم (تنبؤ).</p><p>لكنه لا يعرف لماذا غاب طالب بعينه؛ ربما كان مريضًا. هنا يأتي دور الإنسان.</p>",
+    "enHtml": "<h3>Give AI your class&#x27;s grades in five tests, and it quickly notices that frequent absence means lower grades (a pattern).</h3><p>Then it predicts each student&#x27;s grade in the next test (a prediction).</p><p>But it does not know why one student was absent; maybe they were ill. This is where the human comes in.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-025-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-025-en.m4a"
+   },
+   {
+    "no": 26,
+    "title": "متى نحذر؟",
+    "image": "/learn/interactive/1-3/pages/page-026.svg",
+    "arHtml": "<h3>متى نحذر؟</h3><p>الخطوط الحمراء الثلاثة: أخلاق، خصوصية، قرار</p><p>الأخلاق: قد يظلم الحكم الآلي بعض الناس.</p><p>الخصوصية: يتعامل مع بياناتك الشخصية والحساسة.</p><p>القرار النهائي: إذا أخطأ، فمن المسؤول عن النتيجة؟</p>",
+    "enHtml": "<h3>When Should We Be Careful?</h3><p>The three red lines: ethics, privacy, decision</p><p>Ethics: an automated judgment may be unfair to some people.</p><p>Privacy: it handles your personal and sensitive data.</p><p>Final decision: if it is wrong, who is responsible for the result?</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-026-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-026-en.m4a"
+   },
+   {
+    "no": 27,
+    "title": "تابع: متى نحذر؟",
+    "image": "/learn/interactive/1-3/pages/page-027.svg",
+    "arHtml": "<h3>التحيز</h3><p>ميل غير عادل في النتائج، سببه غالبًا بيانات تدريب لا تمثل الجميع.</p><p>مثال: نظام تدرّب على صور لاعبين طوال فقط قد يستنتج خطأً أن القصير لا يجيد اللعب.</p><p>التمييز (Discrimination) هو النتيجة العملية للتحيز: معاملة شخص بظلم بسبب صفة مثل النوع أو اللون.</p>",
+    "enHtml": "<h3>Bias</h3><p>An unfair tendency in results, often caused by training data that does not represent everyone.</p><p>Example: a system trained only on photos of tall players may wrongly decide short people can&#x27;t play well.</p><p>Discrimination is the practical result of bias: treating a person unfairly because of a trait such as gender or color.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-027-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-027-en.m4a"
+   },
+   {
+    "no": 28,
+    "title": "تابع: متى نحذر؟",
+    "image": "/learn/interactive/1-3/pages/page-028.svg",
+    "arHtml": "<h3>الخصوصية والبيانات الحساسة</h3><p>الخصوصية حقك في التحكم في معلوماتك: من يراها، وفيمَ يستخدمها.</p><p>البيانات الحساسة هي التي يكبر ضررها إذا تسربت، مثل حالتك الصحية وبصمة وجهك وموقعك.</p><p>فكّر لحظة</p><p>من ينبغي أن يقرر كيف تُستخدم بياناتك؟</p>",
+    "enHtml": "<h3>Privacy and Sensitive Data</h3><p>Privacy is your right to control your information: who sees it and what it is used for.</p><p>Sensitive data is data that causes great harm if leaked, such as your health, your face print, and your location.</p><p>THINK FOR A MOMENT</p><p>Who should decide how your data is used?</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-028-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-028-en.m4a"
+   },
+   {
+    "no": 29,
+    "title": "تابع: متى نحذر؟",
+    "image": "/learn/interactive/1-3/pages/page-029.svg",
+    "arHtml": "<h3>القرار النهائي والمسؤولية</h3><p>عندما يخطئ الذكاء الاصطناعي، من يُحاسَب؟ الآلة لا تُحاسَب ولا تعتذر.</p><p>لذلك يجب أن يوقّع على القرارات عالية الأثر إنسانٌ يتحمل مسؤوليتها.</p><p>أمثلة: قبول طالب في منحة، أو منح قرض، أو تشخيص مرض.</p>",
+    "enHtml": "<h3>Final Decision and Accountability</h3><p>When AI makes a mistake, who is held accountable? A machine cannot be held accountable or apologize.</p><p>So high-impact decisions must be signed by a person who takes responsibility for them.</p><p>Examples: accepting a student for a scholarship, granting a loan, or diagnosing a disease.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-029-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-029-en.m4a"
+   },
+   {
+    "no": 30,
+    "title": "تابع: متى نحذر؟",
+    "image": "/learn/interactive/1-3/pages/page-030.svg",
+    "arHtml": "<h3>سؤال الذهب: «بِه صَح؟»</h3><p>قبل أن تصدّق أي نتيجة، اسأل: «بِه صَح؟»؛ كل حرف يذكّرك بعيب في الآلة.</p><p>بـ: بيانات تدريب متحيزة</p><p>هـ: هلوسة</p><p>صَ: صندوق أسود</p><p>ح: حقوق المؤلف</p>",
+    "enHtml": "<h3>The Golden Question: &quot;Bih Sah?&quot; (Is it right?)</h3><p>Before believing any result, ask &quot;Bih Sah?&quot;; each letter is a machine weakness.</p><p>B: biased training data</p><p>H: hallucination</p><p>S: black box</p><p>H: copyright (huquq)</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-030-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-030-en.m4a"
+   },
+   {
+    "no": 31,
+    "title": "تابع: متى نحذر؟",
+    "image": "/learn/interactive/1-3/pages/page-031.svg",
+    "arHtml": "<h3>الهلوسة</h3><p>أن يُنتج الذكاء الاصطناعي، وخاصة التوليدي، معلومة تبدو مقنعة ومنطقية لكنها خاطئة أو مختلَقة.</p><p>هو لا يكذب عن قصد، فهو لا يعرف أنه مخطئ؛ إنه يكمل الكلام بالشكل الأكثر احتمالًا، والأكثر احتمالًا ليس دائمًا الصحيح.</p><p>قد يخطئ وهو واثق، فتحقّق دائمًا.</p>",
+    "enHtml": "<h3>Hallucination</h3><p>When AI, especially generative AI, produces information that sounds convincing and logical but is false or made up.</p><p>It does not lie on purpose, because it does not know it is wrong; it continues the text in the most likely way, and the most likely is not always the correct.</p><p>It can be confidently wrong, so always verify.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-031-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-031-en.m4a"
+   },
+   {
+    "no": 32,
+    "title": "تابع: متى نحذر؟",
+    "image": "/learn/interactive/1-3/pages/page-032.svg",
+    "arHtml": "<h3>مشكلة الصندوق الأسود</h3><p>نرى المُدخل والنتيجة، لكننا لا نفهم كيف وصل الذكاء الاصطناعي إلى نتيجته.</p><p>تخيّل زميلًا أجاب إجابة صحيحة، فلما سأله المعلم: «كيف وصلت إليها؟» قال: «لا أعرف، أحسست بذلك».</p><p>فكّر لحظة</p><p>هل تثق بإجابته في امتحان؟ وفي تشخيص مرض؟</p><p>مُدخل</p><p>نتيجة</p>",
+    "enHtml": "<h3>The Black-Box Problem</h3><p>We see the input and the result, but we cannot understand how the AI reached its result.</p><p>Imagine a classmate who answered correctly, and when the teacher asked, &quot;How did you get it?&quot; said, &quot;I don&#x27;t know, I just felt it.&quot;</p><p>THINK FOR A MOMENT</p><p>Would you trust his answer in a test? In diagnosing a disease?</p><p>Input</p><p>Result</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-032-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-032-en.m4a"
+   },
+   {
+    "no": 33,
+    "title": "تابع: متى نحذر؟",
+    "image": "/learn/interactive/1-3/pages/page-033.svg",
+    "arHtml": "<h3>حقوق المؤلف</h3><p>الحق القانوني لصاحب العمل، مثل كتاب أو صورة أو أغنية، في التحكم في استخدام عمله.</p><p>كثير من النماذج تدرّبت على أعمال محمية، والسؤال ما زال مطروحًا: هل هذا من حقها؟ وكيف يأخذ صاحب العمل حقه؟</p>",
+    "enHtml": "<h3>Copyright</h3><p>The legal right of a work&#x27;s owner, such as a book, image, or song, to control how the work is used.</p><p>Many models were trained on protected works, and the question is still open: do they have the right? And how does the owner get their due?</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-033-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-033-en.m4a"
+   },
+   {
+    "no": 34,
+    "title": "مقياس الوجع: متى يتدخل الإنسان؟",
+    "image": "/learn/interactive/1-3/pages/page-034.svg",
+    "arHtml": "<h3>مقياس الوجع: متى يتدخل الإنسان؟</h3><p>اسأل: لو أخطأ الذكاء الاصطناعي هنا، فكم ستوجع الغلطة من 1 إلى 10؟</p><p>اقترح أغنية لا تعجبك: 1</p><p>ترجم قائمة طعام خطأً: 3</p><p>قرر من يُقبل في وظيفة: 8</p><p>شخّص مرضًا من الأشعة: 10</p>",
+    "enHtml": "<h3>The Pain Scale: When Should a Human Step In?</h3><p>Ask: if AI is wrong here, how much would the mistake hurt, from 1 to 10?</p><p>Suggests a song you don&#x27;t like: 1</p><p>Translates a menu wrongly: 3</p><p>Decides who gets a job: 8</p><p>Diagnoses a disease from an X-ray: 10</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-034-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-034-en.m4a"
+   },
+   {
+    "no": 35,
+    "title": "تابع: مقياس الوجع: متى يتدخل الإنسان؟",
+    "image": "/learn/interactive/1-3/pages/page-035.svg",
+    "arHtml": "<h3>كلما زاد وجع الغلطة، اقترب الإنسان أكثر.</h3><p>الإشراف البشري</p><p>وجود إنسان يراجع نتيجة الذكاء الاصطناعي، ويستطيع تعديلها أو رفضها قبل تنفيذها.</p><p>جرّب بنفسك</p><p>ضع كل حالة على المقياس من 1 إلى 10: تصحيح إملائي تلقائي، وكاميرا مرور تكتب مخالفة، ونظام يرشّح دواءً لمريض.</p><p>تصحيح إملائي</p><p>كاميرا مرور</p><p>ترشيح دواء</p>",
+    "enHtml": "<h3>The more a mistake hurts, the closer the human must be.</h3><p>Human Oversight</p><p>Having a person review the AI&#x27;s result, able to change or reject it before it is carried out.</p><p>TRY IT</p><p>Place each case on the scale from 1 to 10: automatic spell-check, a traffic camera issuing a fine, and a system suggesting a medicine for a patient.</p><p>Spell-check</p><p>Traffic camera</p><p>Medicine suggestion</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-035-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-035-en.m4a"
+   },
+   {
+    "no": 36,
+    "title": "قصص حقيقية: عندما أخطأ الذكاء الاصطناعي",
+    "image": "/learn/interactive/1-3/pages/page-036.svg",
+    "arHtml": "<h3>قصص حقيقية: عندما أخطأ الذكاء الاصطناعي</h3><p>القصة 1: المحامي والقضايا المزيفة (الهلوسة)</p><p>في قضية Mata v. Avianca سنة 2023 في نيويورك، استخدم محامون ChatGPT في البحث، فولّد لهم أوصافًا لقضايا غير موجودة أصلًا.</p><p>قدّموها إلى المحكمة، فعاقبتهم بغرامة 5,000 دولار.</p>",
+    "enHtml": "<h3>True Stories: When AI Got It Wrong</h3><p>Story 1: The Lawyer and the Fake Cases (Hallucination)</p><p>In Mata v. Avianca in New York in 2023, lawyers used ChatGPT for research, and it generated descriptions of cases that did not exist.</p><p>They submitted them to the court, which fined them $5,000.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-036-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-036-en.m4a"
+   },
+   {
+    "no": 37,
+    "title": "تابع: قصص حقيقية: عندما أخطأ الذكاء الاصطناعي",
+    "image": "/learn/interactive/1-3/pages/page-037.svg",
+    "arHtml": "<h3>القصة 2: أداة التوظيف المتحيزة (التحيز)</h3><p>بحسب تقرير لوكالة Reuters سنة 2018، اكتشف متخصصون في أمازون أن أداة توظيف تجريبية تقيّم المتقدمين بتحيز ضد النساء، فتخلّت الشركة عنها.</p><p>فكّر لحظة</p><p>من أين تعلّمت الآلة هذا التحيز؟</p>",
+    "enHtml": "<h3>Story 2: The Biased Hiring Tool (Bias)</h3><p>According to a 2018 Reuters report, specialists at Amazon found that an experimental hiring tool rated applicants with bias against women, so the company dropped it.</p><p>THINK FOR A MOMENT</p><p>Where did the machine learn this bias from?</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-037-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-037-en.m4a"
+   },
+   {
+    "no": 38,
+    "title": "تابع: قصص حقيقية: عندما أخطأ الذكاء الاصطناعي",
+    "image": "/learn/interactive/1-3/pages/page-038.svg",
+    "arHtml": "<h3>القصة 3: التطابق الخاطئ (التعرف على الوجه والقرار النهائي)</h3><p>في ديترويت بأمريكا، قُبض على روبرت ويليامز بسبب تطابق خاطئ من نظام تعرف على الوجه، وحُبس 30 ساعة في جريمة لم يرتكبها.</p><p>كانت هذه أول حالة معلنة لقبض خاطئ بسبب تطابق وجه خاطئ.</p><p>التقنية نفسها التي تفتح هاتفك قد تظلم إنسانًا إذا تُرك لها قرار مهم دون مراجعة بشرية.</p>",
+    "enHtml": "<h3>Story 3: The False Match (Face Recognition and the Final Decision)</h3><p>In Detroit, USA, Robert Williams was arrested because of a false match from a face recognition system, and was held for 30 hours for a crime he did not commit.</p><p>It was the first publicly reported wrongful arrest caused by a false face match.</p><p>The same technology that unlocks your phone can wrong a person if it is left to make an important decision without human review.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-038-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-038-en.m4a"
+   },
+   {
+    "no": 39,
+    "title": "تابع: قصص حقيقية: عندما أخطأ الذكاء الاصطناعي",
+    "image": "/learn/interactive/1-3/pages/page-039.svg",
+    "arHtml": "<h3>دورك الآن: ابحث بنفسك</h3><p>اختر قصة واحدة، وابحث عن مصدرها، ثم أجب.</p><p>1. ماذا حدث؟</p><p>2. أي حرف من «بِه صَح؟» أو أي خط أحمر ينطبق عليها؟</p><p>3. ما القاعدة التي كانت ستمنع المشكلة؟</p><p>4. ما المصدر الذي استخدمته؟</p>",
+    "enHtml": "<h3>Your Turn: Investigate</h3><p>Choose one story, find its source, then answer.</p><p>1. What happened?</p><p>2. Which letter of &quot;Bih Sah?&quot; or which red line applies to it?</p><p>3. What rule would have prevented the problem?</p><p>4. What source did you use?</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-039-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-039-en.m4a"
+   },
+   {
+    "no": 40,
+    "title": "مراجعة ليلة الامتحان",
+    "image": "/learn/interactive/1-3/pages/page-040.svg",
+    "arHtml": "<h3>مراجعة ليلة الامتحان</h3><p>السؤال</p><p>المفتاح</p><p>خدمات الحياة اليومية؟</p><p>وجه ← صوت ← ترجمة ← توصية</p><p>الصناعات الأربع؟</p><p>حقل ← مصنع ← طريق ← مستشفى</p><p>فيمَ يبرع؟</p><p>يلتقط النمط، يعرف الشكل، يتوقع القادم</p><p>متى نحذر؟</p><p>أخلاق، خصوصية، قرار + «بِه صَح؟»</p>",
+    "enHtml": "<h3>Night-Before-the-Exam Review</h3><p>Question</p><p>Key</p><p>Daily-life services?</p><p>Face → voice → translation → recommendation</p><p>The four industries?</p><p>Field → factory → road → hospital</p><p>What is it good at?</p><p>Spots the pattern, knows the shape, predicts what&#x27;s next</p><p>When to be careful?</p><p>Ethics, privacy, decision + &quot;Bih Sah?&quot;</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-040-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-040-en.m4a"
+   },
+   {
+    "no": 41,
+    "title": "تابع: مراجعة ليلة الامتحان",
+    "image": "/learn/interactive/1-3/pages/page-041.svg",
+    "arHtml": "<h3>فخاخ الامتحان</h3><p>المعالجة السريعة لبيانات كثيرة، والتعرف على الصور والصوت: نقاط قوة، لا حذر.</p><p>إيجاد الأنماط وتصنيفها: نقطة قوة، فهو ما «لا ينتمي» إلى الحذر.</p><p>«نترك الأحكام الأخلاقية بالكامل للذكاء الاصطناعي»: ×</p><p>الترجمة الآلية تلقائية، لا بشرية.</p><p>التشخيص بالصور للرعاية الصحية، والآفات للزراعة.</p>",
+    "enHtml": "<h3>EXAM TRAPS</h3><p>Fast processing of large data and recognizing images and audio: strengths, not cautions.</p><p>Finding and classifying patterns: a strength, so it &quot;does not belong&quot; to caution.</p><p>&quot;Leave ethical judgments entirely to AI&quot;: ×</p><p>Machine translation is automatic, not human.</p><p>Image diagnosis is healthcare; pests are agriculture.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-041-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-041-en.m4a"
+   },
+   {
+    "no": 42,
+    "title": "تابع: مراجعة ليلة الامتحان",
+    "image": "/learn/interactive/1-3/pages/page-042.svg",
+    "arHtml": "<h3>إجابة سؤال الست درجات (3 + 3)</h3><p>الفقرة 1 (القوة): يناسب المهام القائمة على الأنماط: الأنماط، والتعرف، والتنبؤ، مع مثال لكل نقطة.</p><p>الفقرة 2 (الحذر): الأخلاق (تحيز)، والخصوصية (بيانات شخصية)، والقرار النهائي (المسؤولية)، مع مثال لكل نقطة.</p><p>جملة الختام</p><p>لذلك يُستخدم أداةً مساعدة، ويبقى الحكم البشري ضروريًا كلما ارتفع أثر القرار.</p><p>الذكاء الاصطناعي يلاحظ، والإنسان يقرّر.</p>",
+    "enHtml": "<h3>Answering the 6-Mark Question (3 + 3)</h3><p>Paragraph 1 (strengths): suited to pattern-based tasks: patterns, recognition, prediction, with an example for each.</p><p>Paragraph 2 (cautions): ethics (bias), privacy (personal data), final decision (responsibility), with an example for each.</p><p>Closing Sentence</p><p>So it is used as a helping tool, and human judgment remains essential as the impact of the decision rises.</p><p>AI notices; the human decides.</p>",
+    "audioAr": "/learn/interactive/1-3/audio/page-042-ar.m4a",
+    "audioEn": "/learn/interactive/1-3/audio/page-042-en.m4a"
+   }
+  ],
+  "audioCount": 42
+ },
+ "quiz": {
+  "mcq": [
+   {
+    "stem": "مصنع يستخدم مستشعرات لرصد اهتزاز آلاته ثم يطلب الصيانة قبل العطل. ما نوع هذا التطبيق؟",
+    "options": [
+     "الصيانة التنبؤية القائمة على التنبؤ بالعطل مسبقًا",
+     "التعرّف على الوجوه لمراقبة دخول العمال إلى الورش",
+     "الترجمة الآلية لتقارير الصيانة بين لغات العمال",
+     "نظام التوصية الذي يقترح قطع الغيار على المهندسين"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو الصيانة التنبؤية لأن المستشعرات تلاحظ أنماط الاهتزاز للتنبؤ بالعطل قبل وقوعه؛ وباقي الخيارات وظائف مختلفة: تحديد هوية الوجوه، وتحويل النصوص بين اللغات، وترشيح منتجات."
+   },
+   {
+    "stem": "تطبيق يستخدم الكاميرا للتعرّف على وجه مالك الهاتف لفتح القفل. أي وظيفة يؤديها النظام؟",
+    "options": [
+     "تحليل الصور الطبية للمساعدة في اكتشاف الأمراض",
+     "التنبؤ بعطل الجهاز قبل حدوثه بفترة كافية",
+     "ترجمة الأوامر المنطوقة إلى نص مكتوب بدقة",
+     "اكتشاف هوية الشخص وتحديد وجهه تلقائيًا من الصورة"
+    ],
+    "answer": 3,
+    "explain": "الخيار الصحيح هو اكتشاف هوية الشخص وتحديد وجهه تلقائيًا، وهو تطبيق التعرّف على الوجوه؛ أما تحليل الصور الطبية والصيانة التنبؤية والترجمة الآلية فمجالات وظيفية مختلفة."
+   },
+   {
+    "stem": "بنك يستخدم نظامًا يحدد تفضيلات العميل من معاملاته ليقترح منتجات. ما اسم هذا النظام؟",
+    "options": [
+     "نظام التعرّف على الوجوه",
+     "نظام الترجمة الآلية للنصوص",
+     "نظام الصيانة التنبؤية للآلات",
+     "نظام التوصية بالمنتجات"
+    ],
+    "answer": 3,
+    "explain": "الخيار الصحيح هو نظام التوصية لأنه يتوقع التفضيلات من بيانات السلوك السابق ويعرض ترشيحات؛ أما التعرّف على الوجوه والترجمة الآلية والصيانة التنبؤية فمهام أخرى."
+   },
+   {
+    "stem": "طوّرت جهة نظام توظيف آليًا يستبعد مرشحين بناءً على نماذج من قرارات بشرية قديمة. ما أخطر مشكلة متوقعة؟",
+    "options": [
+     "إعادة إنتاج التحيّز البشري داخل قرارات آلية واسعة الانتشار",
+     "زيادة وقت الفحص اليدوي للسيرة الذاتية",
+     "انخفاض دقة الترجمة الآلية في الوثائق",
+     "توقف الخدمة بسبب ضغط عدد الطلبات"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو إعادة إنتاج التحيّز البشري لأن النظام يتعلّم من قرارات قديمة منحازة فيوسّع الأثر على نطاق واسع؛ أما الوقت والدقة وتوقف الخدمة فمشكلات تشغيلية لا أخلاقية."
+   },
+   {
+    "stem": "مطعم يربط بيانات نقاط البيع بالطقس ليتنبأ بكميات الطعام المطلوبة أسبوعيًا. أي قدرة ذكاء اصطناعي يستخدمها؟",
+    "options": [
+     "التعرّف على الوجوه والترجمة الفورية",
+     "الاستدلال الاحتمالي والتنبؤ من البيانات",
+     "الترجمة الآلية وتوليد الصور التسويقية",
+     "التعرّف على الصوت وإصدار الأوامر"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو الاستدلال الاحتمالي والتنبؤ من البيانات لأنه يقدر الطلب المستقبلي من أنماط المبيعات والطقس؛ أما التعرّف على الوجوه والترجمة وتوليد الصور والأوامر الصوتية فقدرات مختلفة."
+   }
+  ],
+  "tf": [
+   {
+    "text": "الترجمة الآلية نظام يحوّل النصوص تلقائيًا بين اللغات.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ الترجمة الآلية من تطبيقات الذكاء الاصطناعي في الحياة اليومية وتحوّل النصوص من لغة إلى أخرى تلقائيًا."
+   },
+   {
+    "text": "تحتاج سيارات القيادة الذاتية إلى إرسال جميع بيانات المستشعرات إلى السحابة قبل الفرملة لضمان السلامة.",
+    "answer": false,
+    "correction": "تعالج السيارة جزءًا من البيانات محليًا بالحوسبة الطرفية لتقليل زمن الاستجابة، لأن التأخير في نقل البيانات يهدد السلامة."
+   },
+   {
+    "text": "في المجالات الحساسة يبقى القرار النهائي للإنسان وليس للنظام الآلي.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ لأن الأحكام الأخلاقية والخصوصية والمسؤولية تحتاج حكمًا بشريًا لا يترك للنظام وحده."
+   },
+   {
+    "text": "نظام التوصية يعرض المحتوى نفسه لجميع المستخدمين دون النظر إلى سلوكهم.",
+    "answer": false,
+    "correction": "نظام التوصية يتوقع التفضيلات من بيانات سلوك المستخدم السابق ويعرض ترشيحات مخصصة له، لا محتوى موحدًا للجميع."
+   }
+  ],
+  "fill": [
+   {
+    "text": "يعتمد نظام التوصية في اقتراحاته على تحليل ......... المستخدم وتاريخ مشاهدته.",
+    "answer": "سلوك"
+   },
+   {
+    "text": "تستخدم الصيانة ......... بيانات المستشعرات للتنبؤ بعطل الآلة قبل حدوثه.",
+    "answer": "التنبؤية"
+   },
+   {
+    "text": "يكشف الذكاء الاصطناعي ......... الخفية في كميات البيانات الكبيرة للتنبؤ بالسلوك.",
+    "answer": "الأنماط"
+   },
+   {
+    "text": "يعتمد الذكاء الاصطناعي على الاستدلال ......... لتقدير احتمالات الأحداث والتنبؤ بالمستقبل.",
+    "answer": "الاحتمالي"
+   }
+  ],
+  "essay": [
+   {
+    "prompt": "قارن بين التعرّف على الوجوه ونظام التوصية من حيث الهدف ونوع البيانات المستخدمة.",
+    "model": "التعرّف على الوجوه يهدف إلى التحقق من هوية شخص أو تمييزه من صورة، ويستخدم بيانات صور للوجوه مثل الصور الفوتوغرافية وإطارات الفيديو. أما نظام التوصية فيهدف إلى اقتراح منتجات أو محتوى يناسب المستخدم، ويستخدم بيانات سلوكه وتفضيلاته مثل سجل المشتريات والتقييمات وسجل المشاهدة. والتطبيقان يشتركان في اعتمادهما على بيانات تدريب، لكن الأول تصنيف للهوية والثاني تنبؤ بالتفضيل."
+   }
+  ]
+ }
+}

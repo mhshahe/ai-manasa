@@ -1,0 +1,452 @@
+{
+ "code": "2-3",
+ "unit": 2,
+ "title": "الاستجابة للحوادث وإدارة المخاطر",
+ "bookPages": "44–49",
+ "explanationHtml": "<p>حتى النظام المحمي كويس ممكن يتهاجم. ولما يحصل حادث أمني — بيانات تتسرّب، ملفات تتغيّر، خدمة تقع — <strong>رد الفعل المتسرّع من غير خطة بيزوّد الضرر مش بيقلّله</strong>.</p>\n<p>الدرس ده بيجاوب على سؤالين: <strong>لما يحصل حادث، المؤسسة ترد بأي ترتيب؟ وإزاي تقرّر تتعامل مع أنهي خطر الأول؟</strong></p>\n<p>ده تالت وآخر درس في الفصل التاني من منهج البرمجة والذكاء الاصطناعي.</p>\n<h2>أهداف الدرس</h2>\n<ul>\n<li>تشرح إيه هو الحادث الأمني، وتوصف مراحل الاستجابة له بالترتيب الصحيح.</li>\n<li>تطبّق فكرة تقييم المخاطر بترتيب المخاطر حسب أثرها واحتماليتها.</li>\n</ul>\n<h2>أولًا: يعني إيه حادث أمني؟</h2>\n<p><strong>الحادث الأمني</strong> موقف بيحصل فيه <strong>ضرر فعلي</strong> بسبب مشكلة في أمن المعلومات.</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>النوع</th>\n<th>الوصف</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>تسريب المعلومات</strong></td>\n<td>معلومات شخصية أو سرية بتتسرّب للخارج</td>\n</tr>\n<tr>\n<td><strong>التلاعب بالبيانات</strong></td>\n<td>بيانات داخل النظام بتتغيّر من غير تصريح</td>\n</tr>\n<tr>\n<td><strong>توقف الخدمة</strong></td>\n<td>الخدمة بتبقى غير متاحة بسبب هجوم على السيرفر</td>\n</tr>\n</tbody>\n</table></div>\n<div class=\"notice\"><strong>خد بالك من كلمة «ضرر فعلي».</strong> دي اللي بتفصل الحادث عن العملية العادية. تحديث برمجي مخطّط <strong>مش حادث</strong> — وده سؤال بييجي في الامتحان.</div>\n<h2>ثانيًا: المراحل الستة للاستجابة</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>#</th>\n<th>المرحلة</th>\n<th>English</th>\n<th>بيحصل فيها إيه</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td><strong>الاستعداد</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Preparation</td>\n<td>وضع إجراءات وهياكل الاستجابة مقدمًا، استعدادًا للحوادث</td>\n</tr>\n<tr>\n<td>2</td>\n<td><strong>الاكتشاف</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Detection</td>\n<td>اكتشاف وتأكيد إن حادث حصل</td>\n</tr>\n<tr>\n<td>3</td>\n<td><strong>الاحتواء</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Containment</td>\n<td>تحديد نطاق التأثير عشان الضرر ما ينتشرش أكتر</td>\n</tr>\n<tr>\n<td>4</td>\n<td><strong>الاستئصال</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Eradication</td>\n<td>إزالة سبب الحادث — زي إزالة البرمجية الخبيثة</td>\n</tr>\n<tr>\n<td>5</td>\n<td><strong>التعافي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Recovery</td>\n<td>رجوع الأنظمة والخدمات لحالتها الطبيعية</td>\n</tr>\n<tr>\n<td>6</td>\n<td><strong>منع التكرار</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Prevention of recurrence</td>\n<td>تحليل السبب واتخاذ إجراءات عشان ما يتكرّرش</td>\n</tr>\n</tbody>\n</table></div><figcaption>الترتيب نفسه هو المحتوى — وأسئلة الترتيب في الدرس ده أكتر من أسئلة التعريفات.</figcaption>\n<h2>ثالثًا: ليه الترتيب مهم؟</h2>\n<p>ده أهم سؤال في الدرس، وبييجي كسؤال مقال بستة درجات.</p>\n<div class=\"notice\"><strong>ليه الاحتواء قبل الاستئصال؟</strong><br />لأن الاستئصال بياخد وقت وتحليل. لو فضلت تدوّر على السبب والجهاز المصاب لسه متوصّل بالشبكة، <strong>الإصابة هتنتشر لأجهزة تانية وأنت بتفكّر</strong>. فبنعزل الأول — نوقف النزيف — بعدين نعالج.</div>\n<div class=\"notice\"><strong>ليه الاستئصال قبل التعافي؟</strong><br />لأنك لو رجّعت الأنظمة من غير ما تشيل السبب، <strong>نفس الحادث هيحصل تاني على طول</strong> — النظام النضيف هيتصاب من نفس الثغرة. ده المثال اللي الكتاب نفسه بيضربه.</div>\n<h2>رابعًا: تقييم المخاطر</h2>\n<p>القاعدة: <strong>حجم الخطر = الأثر × الاحتمالية</strong>.</p>\n<ul>\n<li><strong>الأثر (Impact)</strong> — قد إيه الضرر لو الخطر حصل.</li>\n<li><strong>الاحتمالية (Likelihood)</strong> — قد إيه احتمال إنه يحصل.</li>\n</ul>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th></th>\n<th>احتمالية منخفضة</th>\n<th>احتمالية عالية</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>أثر كبير</strong></td>\n<td>راقبه واستعد له</td>\n<td><strong>عالجه الأول</strong></td>\n</tr>\n<tr>\n<td><strong>أثر صغير</strong></td>\n<td>أقل أولوية</td>\n<td>عالجه لو الموارد سمحت</td>\n</tr>\n</tbody>\n</table></div><figcaption>مفيش فريق يقدر يصلّح كل حاجة في نفس الوقت — وده سبب وجود التقييم أصلًا.</figcaption>\n<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المصطلح</th>\n<th>English</th>\n<th>المعنى</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>الحادث الأمني</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Security incident</td>\n<td>موقف بيحصل فيه ضرر فعلي بسبب مشكلة في أمن المعلومات.</td>\n</tr>\n<tr>\n<td><strong>تسريب المعلومات</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Information leak</td>\n<td>تسريب معلومات شخصية أو سرية للخارج.</td>\n</tr>\n<tr>\n<td><strong>التلاعب بالبيانات</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Data tampering</td>\n<td>تغيير بيانات داخل النظام من غير تصريح.</td>\n</tr>\n<tr>\n<td><strong>توقف الخدمة</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Service outage</td>\n<td>الخدمة تبقى غير متاحة بسبب هجوم على السيرفر مثلًا.</td>\n</tr>\n<tr>\n<td><strong>الاستعداد</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Preparation</td>\n<td>وضع إجراءات وهياكل الاستجابة مقدمًا.</td>\n</tr>\n<tr>\n<td><strong>الاكتشاف</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Detection</td>\n<td>اكتشاف وتأكيد إن في حادث حصل.</td>\n</tr>\n<tr>\n<td><strong>الاحتواء</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Containment</td>\n<td>تحديد نطاق التأثير عشان الضرر ما ينتشرش أكتر.</td>\n</tr>\n<tr>\n<td><strong>الاستئصال</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Eradication</td>\n<td>إزالة سبب الحادث — زي إزالة البرمجية الخبيثة.</td>\n</tr>\n<tr>\n<td><strong>التعافي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Recovery</td>\n<td>رجوع الأنظمة والخدمات لحالتها الطبيعية.</td>\n</tr>\n<tr>\n<td><strong>منع التكرار</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Prevention of recurrence</td>\n<td>تحليل السبب واتخاذ إجراءات عشان نفس الحادث ما يتكرّرش.</td>\n</tr>\n<tr>\n<td><strong>الأثر</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Impact</td>\n<td>حجم الضرر لو الخطر حصل.</td>\n</tr>\n<tr>\n<td><strong>الاحتمالية</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Likelihood</td>\n<td>مدى احتمال حدوث الخطر.</td>\n</tr>\n</tbody>\n</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>\n<h2>حل أسئلة الكتاب</h2>\n<h3>1) إيه اسم الموقف اللي بيحصل فيه ضرر فعلي بسبب مشكلة في أمن المعلومات؟</h3>\n<p><strong>الحادث الأمني (Security incident)</strong>.</p>\n<h3>2) اذكر المراحل الستة للاستجابة للحوادث بالترتيب.</h3>\n<p><strong>1) الاستعداد ← 2) الاكتشاف ← 3) الاحتواء ← 4) الاستئصال ← 5) التعافي ← 6) منع التكرار.</strong></p>\n<h3>3) إيه العاملين اللي بيحدّدوا حجم الخطر؟</h3>\n<p><strong>الأثر (Impact) × الاحتمالية (Likelihood)</strong>.</p>\n<h3>4) أنهي واحد فيهم <strong>مش</strong> مثال على حادث أمني؟<br />أ) بيانات اتشفّرت بسبب إصابة ببرمجية فدية.<br />ب) معلومات عملاء اتسرّبت للخارج عن طريق وصول غير مصرّح.<br />ج) تحديث برمجي اتعمل عشان يضيف مميزات جديدة.<br />د) خدمة ويب بقت غير متاحة بسبب هجوم على السيرفر.</h3>\n<p><strong>الإجابة: ج</strong> — التحديث البرمجي <strong>عملية عادية مخطّطة</strong>، مش حادث. مفيش فيه ضرر ولا مشكلة أمنية.</p>\n<p class=\"note\">المعيار في التعريف: لازم يكون في <strong>ضرر فعلي</strong> ناتج عن <strong>مشكلة أمنية</strong>. التلات اختيارات التانية فيهم الاتنين.</p>\n<h3>5) صح ولا غلط: «الاحتواء بيتعمل قبل الاستئصال».</h3>\n<p><strong>صح ✓</strong> — بنمنع الانتشار الأول، بعدين نشيل السبب.</p>\n<h3>6) صح ولا غلط: «حجم الخطر بيتحدّد بالأثر بس».</h3>\n<p><strong>غلط ✗</strong> — بيتحدّد <strong>بالأثر والاحتمالية مع بعض</strong>.</p>\n<h3>7) صح ولا غلط: «آخر مرحلة في المراحل الستة هي منع التكرار».</h3>\n<p><strong>صح ✓</strong>.</p>\n<h3>8) أنهي وصف يعبّر عن مفهوم تقييم المخاطر بشكل صحيح؟<br />أ) يكفي نتعامل مع المخاطر ذات الأثر الكبير بس.<br />ب) يكفي نتعامل مع المخاطر عالية الاحتمالية بس.<br />ج) المخاطر اللي أثرها كبير <em>و</em> احتماليتها عالية يتعامل معاها الأول.<br />د) لازم نتعامل مع كل المخاطر في نفس الوقت.</h3>\n<p><strong>الإجابة: ج</strong>.</p>\n<p>أ و ب غلط لأن كل واحد بياخد <strong>عامل واحد بس</strong>. و د غلط لأن <strong>مفيش فريق يقدر يصلّح كل حاجة في نفس الوقت</strong> — وده بالظبط سبب وجود التقييم من الأصل: عشان نرتّب الأولويات.</p>\n<h3>9) وصّل: (أ) الاستعداد مقدمًا · (ب) فصل الجهاز عن الشبكة عشان الضرر ما ينتشرش · (ج) إزالة البرمجية الخبيثة · (د) تحليل السبب واتخاذ إجراءات.</h3>\n<p><strong>أ ← الاستعداد</strong> · <strong>ب ← الاحتواء</strong> · <strong>ج ← الاستئصال</strong> · <strong>د ← منع التكرار</strong>.</p>\n<h2>سؤال المقال المتوقّع</h2>\n<p>«اشرح ليه لازم المراحل الستة تتنفّذ بالترتيب، مستخدمًا التعافي والاستئصال كمثال» — ستة درجات.</p>\n<p>الإجابة الكاملة لازم تقول:</p>\n<ol>\n<li>الاستئصال معناه <strong>إزالة السبب</strong>، والتعافي معناه <strong>رجوع الأنظمة لحالتها الطبيعية</strong>.</li>\n<li>لو عملنا <strong>التعافي قبل الاستئصال</strong>، السبب بيفضل موجود في النظام.</li>\n<li>فالنتيجة إن <strong>نفس الحادث هيحصل تاني</strong> — والمجهود اللي اتعمل في التعافي بيضيع.</li>\n</ol>\n<p class=\"note\">لو ضفت الاحتواء كمان (إنه بيمنع الانتشار وقت ما إحنا لسه بندوّر على السبب) تكون غطّيت الفكرة كلها.</p>\n<h2>خلاصة الفصل التاني</h2>\n<ul>\n<li>2-1 — تأمين <strong>الاتصال</strong>: تشفير ومصادقة.</li>\n<li>2-2 — تأمين <strong>الشبكة</strong>: طبقات وانعدام ثقة.</li>\n<li><strong>2-3</strong> — التصرّف لما الحماية <strong>تفشل</strong>.</li>\n</ul>\n<p>الفصل كله ماشي من «امنع» لـ«قلّل الضرر» لـ«اتصرّف صح لما يحصل». ولاحظ إن الفصل مابيفترضش إن المنع هيشتغل دايمًا — ودي أهم فكرة في الأمن السيبراني كله.</p>\n<h2>تحميل الكتاب</h2>\n<ul>\n<li>كتاب البرمجة والذكاء الاصطناعي — الجزء الأول (عربي) — الدرس من صفحة 44</li>\n<li>Programming &amp; AI — Part 1 (English) — الدرس من صفحة 48</li>\n</ul>\n<h2>باقي الدروس</h2>\n<p>→ الدرس السابق 2-2 &nbsp;·&nbsp; كل دروس المنهج &nbsp;·&nbsp; الدرس التالي 3-1 ←</p>\n<p class=\"ebc-subject-refs\"><strong>مراجع البرمجة:</strong> <strong>قاموس مصطلحات البرمجة</strong> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <strong>توزيع المنهج</strong> — خطة أسبوعية بصفحات الكتاب</p>\n<h2>جرّب نفسك في الفصل الثاني</h2>\n<p><strong>25 سؤال اختيار من متعدد</strong> على الجزء ده — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>\n<h2>المصدر</h2>\n<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من المكتبة الإلكترونية. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في سياسة التصحيح.</p>",
+ "interactive": {
+  "pages": [
+   {
+    "no": 1,
+    "title": "الوحدة الثانية ـ الدرس الثالث",
+    "image": "/learn/interactive/2-3/pages/page-001.svg",
+    "arHtml": "<h3>الوحدة الثانية ـ الدرس الثالث</h3><h3>الاستجابة للحوادث وإدارة المخاطر</h3>",
+    "enHtml": "<h3>Lesson 2-3</h3><h3>Incident Response and Risk Management</h3>",
+    "audioAr": "/learn/interactive/2-3/audio/page-001-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-001-en.m4a"
+   },
+   {
+    "no": 2,
+    "title": "قبل أن نبدأ",
+    "image": "/learn/interactive/2-3/pages/page-002.svg",
+    "arHtml": "<h3>قبل أن نبدأ</h3><p>تخيّل أنك بنيت أقوى سور حول بيتك. هل يعني ذلك أن اللص لن يحاول أبدًا؟</p><p>لا توجد حماية تمنع كل الهجمات؛ لذلك تحتاج كل مؤسسة إلى خطة لما بعد وقوع الحادث.</p><p>في هذا الدرس فكرتان فقط: رتّب تصرفك، وابدأ بالأخطر.</p>",
+    "enHtml": "<h3>Before We Begin</h3><p>Imagine you built the strongest wall around your house. Does that mean a thief will never try?</p><p>No protection can stop every attack, so every organization needs a plan for when an incident happens.</p><p>This lesson has only two ideas: act in order, and start with the most dangerous.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-002-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-002-en.m4a"
+   },
+   {
+    "no": 3,
+    "title": "تابع: قبل أن نبدأ",
+    "image": "/learn/interactive/2-3/pages/page-003.svg",
+    "arHtml": "<h3>ماذا ستتعلم في هذا الدرس؟</h3><p>أن تعرف بدقة متى نسمّي ما حدث «حادثًا أمنيًا».</p><p>أن ترتّب مراحل الاستجابة الست وتعرف سبب كل خطوة.</p><p>أن تقيس الخطر بالتأثير × الاحتمالية وتقرر ما يُعالج أولًا.</p><p>أن تصمم استجابة لحادث حقيقي وتبرر كل قرار فيها.</p>",
+    "enHtml": "<h3>What will you learn in this lesson?</h3><p>To know exactly when we call something a &quot;security incident&quot;.</p><p>To order the six response stages and know the reason for each.</p><p>To measure risk by impact × likelihood and decide what to fix first.</p><p>To design a response to a real incident and justify every decision in it.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-003-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-003-en.m4a"
+   },
+   {
+    "no": 4,
+    "title": "قصة الماسورة",
+    "image": "/learn/interactive/2-3/pages/page-004.svg",
+    "arHtml": "<h3>قصة الماسورة</h3><p>رجعت البيت فوجدت الماء يغرق الصالة، والماسورة ما زالت تنقّط.</p><p>توقّف وفكّر</p><p>ماذا ستفعل أولًا: تمسح الأرض، أم تغلق المحبس، أم تصلّح الماسورة؟ ولماذا؟</p>",
+    "enHtml": "<h3>The Burst Pipe Story</h3><p>You come home and find water flooding the living room, and the pipe is still dripping.</p><p>PAUSE &amp; THINK</p><p>What will you do first: mop the floor, close the main valve, or fix the pipe? Why?</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-004-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-004-en.m4a"
+   },
+   {
+    "no": 5,
+    "title": "تابع: قصة الماسورة",
+    "image": "/learn/interactive/2-3/pages/page-005.svg",
+    "arHtml": "<h3>الإجابة الذكية: أغلق المحبس أولًا. والآن لاحظ كيف تتحول القصة إلى ست خطوات:</h3><p>1 التحضير: تعرف مكان المحبس قبل أي مشكلة.</p><p>2 الاكتشاف: تتأكد أنه تسريب، لا كوب ماء انسكب.</p><p>3 الاحتواء: تغلق المحبس حتى لا يصل الماء إلى باقي الشقة.</p>",
+    "enHtml": "<h3>The smart answer: close the valve first. Now see how the story becomes six steps:</h3><p>1 Preparation: you know where the valve is before any problem.</p><p>2 Detection: you make sure it is a leak, not a spilled glass of water.</p><p>3 Containment: you close the valve so the water cannot reach the rest of the flat.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-005-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-005-en.m4a"
+   },
+   {
+    "no": 6,
+    "title": "تابع: قصة الماسورة",
+    "image": "/learn/interactive/2-3/pages/page-006.svg",
+    "arHtml": "<h3>4 الاستئصال: تغيّر الماسورة المكسورة، فهي السبب.</h3><p>5 الاستعادة: تجفف الأرض وتفتح المحبس، فيعود البيت طبيعيًا.</p><p>6 الدروس المستفادة والتحسين: تسأل لماذا انكسرت، وتغيّر المواسير القديمة.</p><p>أغلق المحبس قبل أن تصلّح الماسورة، وصلّح الماسورة قبل أن تمسح الأرض.</p>",
+    "enHtml": "<h3>4 Eradication: you replace the broken pipe, because it is the cause.</h3><p>5 Recovery: you dry the floor and open the valve; the home is normal again.</p><p>6 Lessons learned &amp; improvement: you ask why it broke and replace old pipes.</p><p>Close the valve before you fix the pipe, and fix the pipe before you mop the floor.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-006-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-006-en.m4a"
+   },
+   {
+    "no": 7,
+    "title": "تابع: قصة الماسورة",
+    "image": "/learn/interactive/2-3/pages/page-007.svg",
+    "arHtml": "<h3>الماء المتسرب = البرمجية الخبيثة التي تنتشر.</h3><p>إغلاق المحبس = فصل الجهاز المصاب عن الشبكة.</p><p>الماسورة المكسورة = الثغرة التي دخل منها المهاجم.</p><p>تجفيف الأرض = استرجاع الملفات من نسخة احتياطية سليمة.</p>",
+    "enHtml": "<h3>The leaking water = the malware that spreads.</h3><p>Closing the valve = disconnecting the infected device from the network.</p><p>The broken pipe = the vulnerability the attacker came in through.</p><p>Drying the floor = restoring files from a clean backup.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-007-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-007-en.m4a"
+   },
+   {
+    "no": 8,
+    "title": "ما الحادث الأمني بالضبط؟",
+    "image": "/learn/interactive/2-3/pages/page-008.svg",
+    "arHtml": "<h3>ما الحادث الأمني بالضبط؟</h3><p>تعريف دقيق</p><p>الحادث الأمني: حدث يهدد فعلًا أو بشكل وشيك سرية المعلومات أو سلامتها أو توافرها، أو يخالف سياسة أمنية.</p><p>يعني: لا يشترط أن يقع ضرر. محاولة اختراق اكتُشفت قبل أن تسرق شيئًا هي حادث أيضًا.</p>",
+    "enHtml": "<h3>What Exactly Is a Security Incident?</h3><p>PRECISE DEFINITION</p><p>Security incident: an event that actually or imminently threatens the confidentiality, integrity, or availability of information, or violates a security policy.</p><p>So harm is not required. A break-in attempt caught before it steals anything is also an incident.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-008-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-008-en.m4a"
+   },
+   {
+    "no": 9,
+    "title": "تابع: ما الحادث الأمني بالضبط؟",
+    "image": "/learn/interactive/2-3/pages/page-009.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>الحدث Event هو أي شيء يقع في النظام، مثل تسجيل دخول أو تحديث. ولا يصير حادثًا Incident إلا إذا هدد الأمن.</p><p>مثال: كتابة كلمة مرور خطأ مرة واحدة حدث عادي، أما مئات المحاولات الخاطئة في دقيقة فهي حادث.</p><p>حدث</p><p>حادث</p>",
+    "enHtml": "<h3>BEYOND THE BOOK</h3><p>An event is anything that happens in a system, like a login or an update. It becomes an incident only if it threatens security.</p><p>Example: typing a wrong password once is a normal event, but hundreds of wrong tries in one minute is an incident.</p><p>Event</p><p>Incident</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-009-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-009-en.m4a"
+   },
+   {
+    "no": 10,
+    "title": "تابع: ما الحادث الأمني بالضبط؟",
+    "image": "/learn/interactive/2-3/pages/page-010.svg",
+    "arHtml": "<h3>ثلاثي الأمن CIA</h3><p>السرية Confidentiality: لا يراها إلا المصرح له — «مين يشوف؟»</p><p>السلامة Integrity: صحيحة ولا تُعدَّل دون تصريح — «محدش يغيّر»</p><p>التوافر Availability: متاحة وقت الحاجة — «موجودة لما أحتاجها»</p><p>السرية</p><p>السلامة</p><p>التوافر</p>",
+    "enHtml": "<h3>The CIA Triad</h3><p>Confidentiality: only authorized people see it — &quot;Who can see it?&quot;</p><p>Integrity: correct, never changed without permission — &quot;No one changes it.&quot;</p><p>Availability: there whenever it is needed — &quot;There when I need it.&quot;</p><p>Confidentiality</p><p>Integrity</p><p>Availability</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-010-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-010-en.m4a"
+   },
+   {
+    "no": 11,
+    "title": "تابع: ما الحادث الأمني بالضبط؟",
+    "image": "/learn/interactive/2-3/pages/page-011.svg",
+    "arHtml": "<h3>لاحظ: أنواع الحوادث الثلاثة تقابل الثلاثي نفسه بالترتيب.</h3><p>تسرب المعلومات ← يضرب السرية.</p><p>التلاعب بالبيانات ← يضرب السلامة.</p><p>انقطاع الخدمة ← يضرب التوافر.</p><p>في الامتحان</p><p>صياغة مبسطة قد تقابلك: «موقف يقع فيه ضرر فعلي». احفظها، وافهم المعنى الأوسع.</p>",
+    "enHtml": "<h3>Notice: the three incident types match the same triad, in order.</h3><p>Information leak → hits confidentiality.</p><p>Data tampering → hits integrity.</p><p>Service outage → hits availability.</p><p>FOR THE EXAM</p><p>A simple wording you may meet: &quot;a situation where actual damage occurs&quot;. Know it; grasp the wider idea.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-011-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-011-en.m4a"
+   },
+   {
+    "no": 12,
+    "title": "المراحل الست للاستجابة",
+    "image": "/learn/interactive/2-3/pages/page-012.svg",
+    "arHtml": "<h3>المراحل الست للاستجابة</h3><p>تابع معنا حادثًا حقيقيًا: برنامج فدية شفّر سجلات الطلاب في مدرسة.</p><p>مصطلحات أساسية</p><p>البرمجية الخبيثة Malware: برنامج صُمم ليضر أو يتجسس أو يتحكم دون إذن.</p><p>برنامج الفدية Ransomware: برمجية خبيثة تشفّر الملفات، ثم تطلب فدية.</p>",
+    "enHtml": "<h3>The Six Stages of Response</h3><p>Follow a real incident with us: ransomware encrypted a school&#x27;s student records.</p><p>KEY TERMS</p><p>Malware: software built to harm, spy, or take control without consent.</p><p>Ransomware: malware that encrypts files, then demands a ransom.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-012-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-012-en.m4a"
+   },
+   {
+    "no": 13,
+    "title": "تابع: المراحل الست للاستجابة",
+    "image": "/learn/interactive/2-3/pages/page-013.svg",
+    "arHtml": "<h3>1 التحضير</h3><p>نجهّز الخطة والفريق والأدوات والنسخ الاحتياطية قبل أي حادث.</p><p>في المدرسة: نسخ احتياطية أسبوعية، وقائمة بمن نتصل به.</p><p>2 الاكتشاف</p><p>نلاحظ العلامات، ثم نتأكد أنها حادث حقيقي ونحدد نوعه.</p><p>في المدرسة: الملفات لا تُفتح، والموظفون لا يستطيعون الدخول.</p>",
+    "enHtml": "<h3>1 Preparation</h3><p>We prepare the plan, the team, the tools, and backups before any incident.</p><p>At school: weekly backups and a list of who to call.</p><p>2 Detection</p><p>We notice the signs, then confirm it is a real incident and identify its type.</p><p>At school: files will not open and staff cannot log in.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-013-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-013-en.m4a"
+   },
+   {
+    "no": 14,
+    "title": "تابع: المراحل الست للاستجابة",
+    "image": "/learn/interactive/2-3/pages/page-014.svg",
+    "arHtml": "<h3>3 الاحتواء</h3><p>نمنع الضرر من الانتشار، حتى قبل أن نزيل سببه.</p><p>في المدرسة: نفصل الأجهزة المصابة عن الشبكة فورًا.</p><p>4 الاستئصال</p><p>نزيل السبب الجذري: نحذف البرمجية الخبيثة ونسد الثغرة التي دخلت منها.</p><p>في المدرسة: نحذف برنامج الفدية ونحدّث النظام الضعيف.</p>",
+    "enHtml": "<h3>3 Containment</h3><p>We stop the damage from spreading, even before we remove its cause.</p><p>At school: we disconnect the infected devices from the network at once.</p><p>4 Eradication</p><p>We remove the root cause: delete the malware and close the gap it used.</p><p>At school: we delete the ransomware and update the weak system.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-014-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-014-en.m4a"
+   },
+   {
+    "no": 15,
+    "title": "تابع: المراحل الست للاستجابة",
+    "image": "/learn/interactive/2-3/pages/page-015.svg",
+    "arHtml": "<h3>5 الاستعادة</h3><p>نعيد الأنظمة إلى تشغيل آمن وطبيعي، ونراقبها حتى نتأكد أنها سليمة.</p><p>في المدرسة: نسترجع السجلات من نسخة احتياطية سليمة.</p><p>6 الدروس المستفادة والتحسين</p><p>نحلل ما حدث ونوثقه، ونقوّي الضوابط لنقلل احتمال التكرار وأثره.</p><p>إن دخل الهجوم عبر رسالة احتيال، ندرّب الموظفين على كشفها.</p>",
+    "enHtml": "<h3>5 Recovery</h3><p>We return systems to safe, normal operation and watch them to be sure they are clean.</p><p>At school: we restore the records from a clean backup.</p><p>6 Lessons Learned and Improvement</p><p>We analyze and record what happened, and strengthen controls to reduce repeats.</p><p>If the attack came through a phishing email, we train staff to spot such emails.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-015-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-015-en.m4a"
+   },
+   {
+    "no": 16,
+    "title": "تابع: المراحل الست للاستجابة",
+    "image": "/learn/interactive/2-3/pages/page-016.svg",
+    "arHtml": "<h3>توقّف وفكّر</h3><p>عندنا نسخة احتياطية سليمة. لماذا لا نبدأ بالاستعادة فورًا ونوفّر الوقت؟</p><p>الإجابة</p><p>لأن الثغرة ما زالت مفتوحة، والبرمجية قد تكون باقية في أجهزة أخرى. ستعود الملفات، ثم يعود الهجوم معها.</p><p>الملفات المستعادة</p><p>الثغرة المفتوحة</p><p>الهجوم يعود</p>",
+    "enHtml": "<h3>PAUSE &amp; THINK</h3><p>We have a clean backup. Why not recover right away and save time?</p><p>ANSWER</p><p>Because the gap is still open and the malware may remain on other devices. The files come back, and so does the attack.</p><p>Restored files</p><p>Open vulnerability</p><p>Attack returns</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-016-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-016-en.m4a"
+   },
+   {
+    "no": 17,
+    "title": "تابع: المراحل الست للاستجابة",
+    "image": "/learn/interactive/2-3/pages/page-017.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>المراحل الست خريطة للاتجاه، لكن الاستجابة الحقيقية قد ترجع خطوة.</p><p>مثال: أثناء الاستعادة تكتشف أن الفيروس ما زال موجودًا، فتعود إلى الاحتواء والاستئصال.</p><p>ولهذا يجمع دليل NIST الشهير الاحتواء والاستئصال والاستعادة في مرحلة واحدة.</p>",
+    "enHtml": "<h3>BEYOND THE BOOK</h3><p>The six stages map the direction, but a real response may step back.</p><p>Example: during recovery you find the virus is still there, so you go back to containment and eradication.</p><p>That is why the well-known NIST guide groups containment, eradication, and recovery into one phase.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-017-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-017-en.m4a"
+   },
+   {
+    "no": 18,
+    "title": "الاحتواء أم الاستئصال؟",
+    "image": "/learn/interactive/2-3/pages/page-018.svg",
+    "arHtml": "<h3>الاحتواء أم الاستئصال؟</h3><p>أشهر خلط: فصل الجهاز عن الشبكة، احتواء أم استئصال؟</p><p>الاحتواء = اعزل المريض: الفيروس ما زال موجودًا، لكنه محبوس.</p><p>الاستئصال = عالج المرض: نحذف الفيروس ونسد الثغرة.</p><p>الاحتواء</p><p>الاستئصال</p>",
+    "enHtml": "<h3>Containment or Eradication?</h3><p>Common mix-up: is unplugging a device containment or eradication?</p><p>Containment = isolate the patient: the virus is still there, but locked in.</p><p>Eradication = cure the disease: delete the virus and close the gap.</p><p>Containment</p><p>Eradication</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-018-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-018-en.m4a"
+   },
+   {
+    "no": 19,
+    "title": "تابع: الاحتواء أم الاستئصال؟",
+    "image": "/learn/interactive/2-3/pages/page-019.svg",
+    "arHtml": "<h3>حذف البرمجية دون سد الثغرة = طرد اللص وترك الباب مفتوحًا.</h3><p>مصطلحات أساسية</p><p>السبب الجذري Root Cause: السبب الأصلي الذي سمح بوقوع الحادث، لا العَرَض الظاهر.</p><p>الثغرة المستغلة Exploited Vulnerability: نقطة ضعف استخدمها المهاجم فعلًا ليدخل.</p>",
+    "enHtml": "<h3>Deleting malware without closing the gap = throwing out the thief but leaving the door open.</h3><p>KEY TERMS</p><p>Root cause: the original reason the incident happened, not the visible symptom.</p><p>Exploited vulnerability: a weakness the attacker actually used to get in.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-019-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-019-en.m4a"
+   },
+   {
+    "no": 20,
+    "title": "تابع: الاحتواء أم الاستئصال؟",
+    "image": "/learn/interactive/2-3/pages/page-020.svg",
+    "arHtml": "<h3>مصطلحات أساسية</h3><p>النسخة الاحتياطية السليمة Clean Backup: نسخة أُخذت قبل الإصابة، ونتأكد أنها خالية منها.</p><p>الضوابط الوقائية Preventive Controls: إجراءات تمنع الحادث قبل وقوعه، مثل التحديثات وكلمات المرور القوية. وكل حادث ينبغي أن ينتهي بضابط أقوى.</p>",
+    "enHtml": "<h3>KEY TERMS</h3><p>Clean backup: a copy taken before the infection and checked to be free of it.</p><p>Preventive controls: measures that stop an incident before it happens, like updates and strong passwords. Every incident should end with a stronger control.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-020-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-020-en.m4a"
+   },
+   {
+    "no": 21,
+    "title": "الخطر: ماذا نعالج أولًا؟",
+    "image": "/learn/interactive/2-3/pages/page-021.svg",
+    "arHtml": "<h3>الخطر: ماذا نعالج أولًا؟</h3><p>الحادث شيء وقع بالفعل، أما الخطر فشيء قد يقع.</p><p>تعريف دقيق</p><p>الخطر Risk: مقياس لمدى تهديد حدث محتمل، يُحسب من حجم ضرره إذا وقع واحتمال وقوعه.</p><p>الحادث</p><p>الخطر</p>",
+    "enHtml": "<h3>Risk: What Do We Fix First?</h3><p>An incident is something that has happened; a risk is something that might happen.</p><p>PRECISE DEFINITION</p><p>Risk: a measure of how much a possible event threatens us, from its harm and its likelihood.</p><p>Incident</p><p>Risk</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-021-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-021-en.m4a"
+   },
+   {
+    "no": 22,
+    "title": "تابع: الخطر: ماذا نعالج أولًا؟",
+    "image": "/learn/interactive/2-3/pages/page-022.svg",
+    "arHtml": "<h3>التأثير Impact: حجم الضرر إذا وقع الحدث: مال أو بيانات أو وقت أو سمعة.</h3><p>الاحتمالية Likelihood: فرصة وقوع الحدث.</p><p>الخطر = التأثير × الاحتمالية</p><p>بلغتك: الخطر = قدّ إيه هيوجع × قدّ إيه هيحصل.</p><p>التأثير</p><p>الاحتمالية</p><p>الخطر</p>",
+    "enHtml": "<h3>Impact: how much harm if the event happens: money, data, time, or reputation.</h3><p>Likelihood: the chance that the event will happen.</p><p>Risk = Impact × Likelihood</p><p>In your words: risk = how much it will hurt × how likely it is to happen.</p><p>Impact</p><p>Likelihood</p><p>Risk</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-022-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-022-en.m4a"
+   },
+   {
+    "no": 23,
+    "title": "تابع: الخطر: ماذا نعالج أولًا؟",
+    "image": "/learn/interactive/2-3/pages/page-023.svg",
+    "arHtml": "<h3>مصطلحات أساسية</h3><p>تقييم المخاطر Risk Assessment: تحديد المخاطر، وتقدير تأثير كل منها واحتماليته، ثم ترتيبها.</p><p>إدارة المخاطر Risk Management: الدورة الكاملة: نقيّم، ثم نقرر ماذا نفعل، ثم نتابع.</p><p>قيّم</p><p>قرّر</p><p>تابع</p>",
+    "enHtml": "<h3>KEY TERMS</h3><p>Risk assessment: identifying risks, estimating each one&#x27;s impact and likelihood, then ranking them.</p><p>Risk management: the full cycle: assess, decide what to do, then follow up.</p><p>Assess</p><p>Decide</p><p>Follow up</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-023-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-023-en.m4a"
+   },
+   {
+    "no": 24,
+    "title": "تابع: الخطر: ماذا نعالج أولًا؟",
+    "image": "/learn/interactive/2-3/pages/page-024.svg",
+    "arHtml": "<h3>جرّب بنفسك</h3><p>رتّب هذه المخاطر الثلاث من الأخطر إلى الأقل خطرًا قبل أن تكمل:</p><p>نيزك يسقط على معمل الحاسب.</p><p>طالب ينسى كلمة مروره.</p><p>برنامج فدية يشفّر سجلات الطلاب.</p>",
+    "enHtml": "<h3>TRY IT</h3><p>Rank these three risks from most to least dangerous before you read on:</p><p>A meteor hits the computer lab.</p><p>A student forgets their password.</p><p>Ransomware encrypts the student records.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-024-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-024-en.m4a"
+   },
+   {
+    "no": 25,
+    "title": "تابع: الخطر: ماذا نعالج أولًا؟",
+    "image": "/learn/interactive/2-3/pages/page-025.svg",
+    "arHtml": "<h3>لنحسب: أعطِ كل عامل درجة من 1 إلى 3.</h3><p>النيزك: 3 × 1 = 3</p><p>كلمة المرور المنسية: 1 × 3 = 3</p><p>برنامج الفدية: 3 × 3 = 9 — الأولوية الأولى</p><p>الأخطر ليس الأفظع ولا الأكثر حدوثًا؛ الأخطر هو ما يجمع الاثنين.</p><p>برنامج الفدية</p><p>النيزك</p><p>كلمة المرور المنسية</p>",
+    "enHtml": "<h3>Let&#x27;s calculate: give each factor a score from 1 to 3.</h3><p>Meteor: 3 × 1 = 3</p><p>Forgotten password: 1 × 3 = 3</p><p>Ransomware: 3 × 3 = 9 — top priority</p><p>The most dangerous is not the scariest or the most frequent; it is the one that combines both.</p><p>Ransomware</p><p>Meteor</p><p>Forgotten password</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-025-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-025-en.m4a"
+   },
+   {
+    "no": 26,
+    "title": "تابع: الخطر: ماذا نعالج أولًا؟",
+    "image": "/learn/interactive/2-3/pages/page-026.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>لماذا نضرب ولا نجمع؟ إذا كانت الاحتمالية صفرًا، أي أن الحدث مستحيل، فالضرب يعطي خطرًا = صفر، وهذا منطقي.</p><p>أما الجمع فكان سيعطي رقمًا كبيرًا لشيء لن يحدث أبدًا.</p><p>احتمالية صفر</p><p>خطر صفر</p>",
+    "enHtml": "<h3>BEYOND THE BOOK</h3><p>Why multiply, not add? If the likelihood is zero, the event is impossible, so multiplying gives a risk of zero, which makes sense.</p><p>Adding would give a big number to something that will never happen.</p><p>Zero likelihood</p><p>Zero risk</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-026-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-026-en.m4a"
+   },
+   {
+    "no": 27,
+    "title": "تابع: الخطر: ماذا نعالج أولًا؟",
+    "image": "/learn/interactive/2-3/pages/page-027.svg",
+    "arHtml": "<h3>المصفوفة هي المعادلة نفسها مرسومة: التأثير على محور، والاحتمالية على محور.</h3><p>الخطر = التأثير × الاحتمالية</p><p>التأثير</p><p>مرتفع</p><p>متوسط</p><p>منخفض</p><p>متوسط</p><p>مرتفع</p><p>حرج</p><p>منخفض</p><p>متوسط</p><p>مرتفع</p><p>منخفض جدًا</p><p>منخفض</p><p>متوسط</p><p>منخفض</p><p>متوسط</p><p>مرتفع</p><p>الاحتمالية</p><p>مصفوفة تقييم المخاطر</p><p>اقرأها: الخانة الحمراء «حرج» حيث يلتقي التأثير العالي بالاحتمالية العالية.</p>",
+    "enHtml": "<h3>The matrix is the same formula drawn: impact on one axis, likelihood on the other.</h3><p>Risk = Impact × Likelihood</p><p>Impact</p><p>High</p><p>Medium</p><p>Low</p><p>Medium</p><p>High</p><p>Critical</p><p>Low</p><p>Medium</p><p>High</p><p>Very Low</p><p>Low</p><p>Medium</p><p>Low</p><p>Medium</p><p>High</p><p>Likelihood</p><p>Risk Evaluation Matrix</p><p>Read it: the red &quot;Critical&quot; cell is where high impact meets high likelihood.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-027-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-027-en.m4a"
+   },
+   {
+    "no": 28,
+    "title": "تابع: الخطر: ماذا نعالج أولًا؟",
+    "image": "/learn/interactive/2-3/pages/page-028.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>درجتان متساويتان لا تعنيان قرارًا واحدًا: النيزك (3 × 1) وكلمة المرور المنسية (1 × 3) درجتهما 3.</p><p>لكن ضرر الأول كارثي إن وقع، فالسياق والضوابط المتاحة هي التي تحسم.</p>",
+    "enHtml": "<h3>BEYOND THE BOOK</h3><p>Equal scores do not mean the same decision: the meteor (3 × 1) and the forgotten password (1 × 3) both score 3.</p><p>But the first is a disaster if it happens, so the context and available controls decide.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-028-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-028-en.m4a"
+   },
+   {
+    "no": 29,
+    "title": "تذكّر في الامتحان",
+    "image": "/learn/interactive/2-3/pages/page-029.svg",
+    "arHtml": "<h3>تذكّر في الامتحان</h3><p>المراحل الست بالإنجليزية</p><p>كل حرف أول مرحلة: P التحضير، D الاكتشاف، C الاحتواء، E الاستئصال، R الاستعادة، L الدروس المستفادة.</p><p>والجملة نفسها نصيحة أمنية: الناس العاقلة لا تضغط على أي رابط عشوائي.</p>",
+    "enHtml": "<h3>Remember in the Exam</h3><p>The six stages in English</p><p>People Don&#x27;t Click Every Random Link</p><p>Each first letter is a stage: P Preparation, D Detection, C Containment, E Eradication, R Recovery, L Lessons learned.</p><p>The sentence is also security advice: wise people don&#x27;t click random links.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-029-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-029-en.m4a"
+   },
+   {
+    "no": 30,
+    "title": "تابع: تذكّر في الامتحان",
+    "image": "/learn/interactive/2-3/pages/page-030.svg",
+    "arHtml": "<h3>بالعامية، كهتاف:</h3><p>جهّز ← شوف ← اقفل ← شيل ← رجّع ← اتعلّم</p><p>ثلاثي CIA في جملة:</p><p>مين يشوف؟ محدش يغيّر. موجودة لما أحتاجها.</p><p>والخطر:</p><p>قدّ إيه هيوجع × قدّ إيه هيحصل</p>",
+    "enHtml": "<h3>As a chant:</h3><p>Prepare → See → Close → Remove → Restore → Learn</p><p>The CIA triad in one line:</p><p>Who can see it? No one changes it. It&#x27;s there when I need it.</p><p>And risk:</p><p>How much it hurts × how likely it is</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-030-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-030-en.m4a"
+   },
+   {
+    "no": 31,
+    "title": "تابع: تذكّر في الامتحان",
+    "image": "/learn/interactive/2-3/pages/page-031.svg",
+    "arHtml": "<h3>فخاخ الامتحان</h3><p>«تحديث البرنامج لإضافة ميزات» حادث أمني؟</p><p>الحقيقة: حدث عادي مخطط له، لا يهدد أي ركن من ثلاثي CIA.</p><p>«الاستعادة من النسخة الاحتياطية فورًا» تبدو سريعة وذكية.</p><p>الحقيقة: الثغرة ما زالت مفتوحة، فيعود الحادث.</p>",
+    "enHtml": "<h3>EXAM TRAPS</h3><p>&quot;A software update to add features&quot; is a security incident?</p><p>The truth: a normal, planned event that threatens no part of CIA.</p><p>&quot;Restore from backup immediately&quot; sounds fast and smart.</p><p>The truth: the vulnerability is still open, so the incident returns.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-031-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-031-en.m4a"
+   },
+   {
+    "no": 32,
+    "title": "تابع: تذكّر في الامتحان",
+    "image": "/learn/interactive/2-3/pages/page-032.svg",
+    "arHtml": "<h3>فخاخ الامتحان</h3><p>«فصل الجهاز عن الشبكة = استئصال.»</p><p>الحقيقة: هذا احتواء؛ الفيروس ما زال على الجهاز، لكنه معزول.</p><p>«حجم الخطر يُحدد بالتأثير وحده.»</p><p>الحقيقة: تذكّر النيزك؛ تأثيره كارثي، ومع ذلك ليس الأولوية.</p>",
+    "enHtml": "<h3>EXAM TRAPS</h3><p>&quot;Disconnecting the device = eradication.&quot;</p><p>The truth: that is containment; the virus is still on the device, only isolated.</p><p>&quot;Risk size is set by impact alone.&quot;</p><p>The truth: remember the meteor; its impact is a disaster, yet it is not the priority.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-032-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-032-en.m4a"
+   },
+   {
+    "no": 33,
+    "title": "تابع: تذكّر في الامتحان",
+    "image": "/learn/interactive/2-3/pages/page-033.svg",
+    "arHtml": "<h3>فخ الامتحان</h3><p>«يجب معالجة كل المخاطر في وقت واحد.»</p><p>الحقيقة: الموارد محدودة، ومن يعالج كل شيء معًا لا ينهي شيئًا.</p><p>في الامتحان رتّب، وفي الواقع افهم لماذا رتّبت.</p>",
+    "enHtml": "<h3>EXAM TRAP</h3><p>&quot;All risks must be fixed at the same time.&quot;</p><p>The truth: resources are limited; whoever fixes everything at once finishes nothing.</p><p>In the exam, put them in order; in real life, understand why you did.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-033-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-033-en.m4a"
+   },
+   {
+    "no": 34,
+    "title": "الخلاصة",
+    "image": "/learn/interactive/2-3/pages/page-034.svg",
+    "arHtml": "<h3>الخلاصة</h3><p>الحادث: تهديد لسرية المعلومات أو سلامتها أو توافرها، وقع أو كاد يقع.</p><p>الاستجابة: جهّز ← شوف ← اقفل ← شيل ← رجّع ← اتعلّم.</p><p>الخطر = التأثير × الاحتمالية، ونبدأ بالأعلى.</p>",
+    "enHtml": "<h3>Summary</h3><p>Incident: a threat to confidentiality, integrity, or availability, done or imminent.</p><p>Response: prepare → detect → contain → eradicate → recover → learn.</p><p>Risk = impact × likelihood, and we start with the highest.</p>",
+    "audioAr": "/learn/interactive/2-3/audio/page-034-ar.m4a",
+    "audioEn": "/learn/interactive/2-3/audio/page-034-en.m4a"
+   }
+  ],
+  "audioCount": 34
+ },
+ "quiz": {
+  "mcq": [
+   {
+    "stem": "عزل فريق أمن جهازًا مصابًا عن الشبكة ثم أزال البرمجية الخبيثة ثم أعاد الخدمة. أي مرحلتين تظهران بوضوح في الوصف؟",
+    "options": [
+     "الاكتشاف ثم الاستعداد",
+     "الاحتواء ثم الاستئصال",
+     "التعافي ثم منع التكرار",
+     "الاستعداد ثم التعافي"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو الاحتواء ثم الاستئصال؛ فعزل الجهاز يحدد نطاق الضرر واحتواءه، وإزالة البرمجية إزالة لسبب الحادث، وإعادة الخدمة بعدها تعافٍ."
+   },
+   {
+    "stem": "أي مما يلي يعد حادثًا أمنيًا وفق تعريف الدرس؟",
+    "options": [
+     "تحديث برمجي مخطّط لنظام التشغيل خارج أوقات العمل",
+     "نسخ احتياطي دوري للبيانات إلى سيرفر بعيد",
+     "مراجعة صلاحيات الموظفين في نهاية كل عام",
+     "تغيير غير مصرح به لبيانات الطلاب في السجلات"
+    ],
+    "answer": 3,
+    "explain": "الخيار الصحيح هو التغيير غير المصرح به لأنه يسبب ضررًا فعليًا؛ أما التحديث المخطط والنسخ الاحتياطي ومراجعة الصلاحيات فعمليات تشغيلية عادية."
+   },
+   {
+    "stem": "خطران: الأول أثر كبير واحتمالية عالية، والثاني أثر صغير واحتمالية منخفضة. بأي ترتيب تعالجهما؟",
+    "options": [
+     "تعالج الثاني أولًا لأنه أسهل وأسرع في الإنجاز",
+     "تعالجهما معًا لأن كل المخاطر متساوية في الأولوية",
+     "تعالج الأول أولًا لأنه يجمع بين الأثر الكبير والاحتمالية العالية",
+     "تؤجل الأول حتى تنتهي من معالجة المخاطر الصغيرة"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو معالجة الخطر الأول أولًا لأنه الأعلى في الأثر والاحتمالية معًا؛ وتقييم المخاطر يوجه الموارد المحدودة إلى الأعلى حجمًا."
+   },
+   {
+    "stem": "لماذا تُعد مرحلة الاستعداد أساسًا لنجاح الاستجابة للحوادث؟",
+    "options": [
+     "لأنها تمنع جميع الحوادث من الوصول إلى الشبكة نهائيًا",
+     "لأنها تحل محل جدار ناري وتغني عنه عند الهجوم",
+     "لأنها تؤخر الاكتشاف لتجميع بيانات أكثر عن المهاجم",
+     "لأنها تضع الإجراءات والهياكل المطلوبة قبل وقوع الحادث"
+    ],
+    "answer": 3,
+    "explain": "الخيار الصحيح هو أن الاستعداد يضع الإجراءات والهياكل مسبقًا فيمكن الاستجابة بسرعة ومنهجية؛ وهو لا يمنع كل الحوادث ولا يغني عن الجدار الناري ولا يؤخر الاكتشاف."
+   },
+   {
+    "stem": "فريق يكتشف أن بيانات العملاء تغيرت داخل النظام دون تصريح. أي نوع من الحوادث هذا؟",
+    "options": [
+     "التلاعب بالبيانات دون تصريح",
+     "تسريب المعلومات السرية للخارج",
+     "توقف الخدمة بسبب هجوم",
+     "تحديث برمجي مخطط له"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو التلاعب بالبيانات لأن البيانات تغيرت دون تصريح؛ والتسريب خروج بيانات للخارج، والتوقف عدم إتاحة الخدمة، والتحديث عملية تشغيلية لا حادث."
+   },
+   {
+    "stem": "أي خطة أولويات لمخاطر شركة محدودة الموارد هي الأكثر منطقية؟",
+    "options": [
+     "علاج المخاطر الصغيرة أولًا لأنها الأسهل وتأجيل الكبيرة",
+     "علاج المخاطر الأقل احتمالًا أولًا ثم الأعلى احتمالًا",
+     "علاج الأثر الكبير والاحتمالية العالية أولًا ثم ما يليه",
+     "تجاهل المخاطر منخفضة الأثر وتخصيص كل الموارد للعالية"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو البدء بالأثر الكبير والاحتمالية العالية لأنه صاحب أكبر حجم خطر؛ وتأجيله أو إهمال المخاطر الأخرى يخالف مبدأ تقييم المخاطر."
+   }
+  ],
+  "tf": [
+   {
+    "text": "حجم الخطر يُقدَّر بحاصل ضرب الأثر في الاحتمالية.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ الأثر يقيس حجم الضرر والاحتمالية تقيس فرصة حدوثه، وحاصل ضربهما يعطي تقديرًا لحجم الخطر."
+   },
+   {
+    "text": "تحديث البرمجيات المخطط يوميًا يعد حادثًا أمنيًا لأنه يغير حالة النظام.",
+    "answer": false,
+    "correction": "التحديث المخطط عملية تشغيلية عادية؛ الحادث الأمني يتطلب ضررًا فعليًا بسبب مشكلة في أمن المعلومات."
+   },
+   {
+    "text": "تحديد نطاق التأثير لمنع انتشار الضرر يتم في مرحلة الاستئصال.",
+    "answer": false,
+    "correction": "تحديد نطاق التأثير يتم في مرحلة الاحتواء، أما الاستئصال فإزالة سبب الحادث مثل البرمجية الخبيثة."
+   },
+   {
+    "text": "الخطر ذو الأثر الكبير والاحتمالية العالية يعالج أولًا عند توزيع الموارد المحدودة.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ تقييم المخاطر يعطي هذه الفئة الأولوية لأنها الأعلى في حجم الخطر."
+   },
+   {
+    "text": "مرحلة الاكتشاف تعني إزالة البرمجية الخبيثة من الأجهزة المصابة.",
+    "answer": false,
+    "correction": "الاكتشاف هو تأكيد وقوع الحادث، أما إزالة البرمجية الخبيثة فهي مرحلة الاستئصال."
+   },
+   {
+    "text": "الأثر يقيس حجم الضرر المحتمل بينما الاحتمالية تقيس مدى إمكانية حدوث الخطر.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ وهما معًا يكوّنان تقدير حجم الخطر الذي يوجه ترتيب أولويات المعالجة."
+   }
+  ],
+  "fill": [
+   {
+    "text": "في مرحلة ......... تعود الأنظمة والخدمات إلى حالتها الطبيعية بعد إزالة سبب الحادث.",
+    "answer": "التعافي"
+   },
+   {
+    "text": "الجدول الذي يرتب المخاطر حسب الأثر والاحتمالية يسمى ......... المخاطر.",
+    "answer": "مصفوفة"
+   },
+   {
+    "text": "المخاطر ذات الأثر الصغير والاحتمالية المنخفضة تُؤجل إلى أقل ......... عند توزيع الموارد.",
+    "answer": "أولوية"
+   },
+   {
+    "text": "يُقدَّر ......... الخطر بحاصل ضرب الأثر في الاحتمالية.",
+    "answer": "حجم"
+   }
+  ],
+  "essay": [
+   {
+    "prompt": "قارن بين مرحلتي الاحتواء والاستئصال في الاستجابة للحادث، وبيّن لماذا لا يصح تقديم إحداهما على الأخرى.",
+    "model": "الاحتواء هو تحديد نطاق التأثير وعزل الأجهزة المصابة عن الشبكة لمنع انتشار الضرر، والاستئصال هو إزالة سبب الحادث مثل حذف البرمجية الخبيثة وإغلاق الثغرة. لا يصح تقديم الاستئصال لأن تحليله وإزالته يستغرقان وقتًا، وما دام الجهاز المصاب متصلًا يستمر الانتشار. وبعد الاحتواء يأتي الاستئصال قبل إعادة الخدمة، لأن إرجاع النظام دون إزالة السبب يعيد نفس الحادث من الثغرة نفسها."
+   },
+   {
+    "prompt": "ادرس خطة استجابة لحادث استبدلت فيها مرحلة التعافي بمرحلة الاستئصال. قيّم الخطة واقترح ترتيبًا صحيحًا مبررًا.",
+    "model": "الخطة خاطئة لأنها استبدلت التعافي بالاستئصال، والصحيح أن الاستئصال يسبق التعافي؛ فإعادة الخدمة قبل إزالة سبب الحادث تعيد الإصابة من الثغرة نفسها. الترتيب الصحيح: الاستعداد ثم الاكتشاف ثم الاحتواء لعزل انتشار الضرر ثم الاستئصال لإزالة السبب ثم التعافي بالعودة التدريجية والتحقق من سلامة الأنظمة ثم منع التكرار بتحليل السبب وتحديث الإجراءات. وهذا الترتيب يمنع الانتشار أولًا ويمنع عودة الحادث بعد الخدمة."
+   },
+   {
+    "prompt": "حلّل العلاقة بين مراحل الاستجابة الستة للحادث ولاحقًا استخدام تقييم المخاطر في منع تكرار الحوادث.",
+    "model": "الاستجابة تبدأ بالاستعداد والاكتشاف، ثم الاحتواء والاستئصال والتعافي، وتنتهي بمنع التكرار بتحليل سبب الحادث. وفي منع التكرار يُستخدم تقييم المخاطر الذي يجمع احتمال وقوع الخطر مع حجم أثره لتحديد الأولوية. فالحادث الذي وقع يكشف خطرًا حقيقيًا، فيقدّر الفريق الأثر والاحتمالية ويضع ضوابط تناسب الخطر الأكبر، ثم يتابع النتيجة في دورة الاستعداد التالية. وهذا يجعل الاستجابة دائرة تعلّم لا سلسلة تنتهي بالتعافي."
+   }
+  ]
+ }
+}

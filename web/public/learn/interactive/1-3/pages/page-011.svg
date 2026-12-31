@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1080"
+     height="1350"
+     viewBox="0 0 1080 1350"
+     preserveAspectRatio="xMidYMid meet"
+     style="width:100%;height:auto;max-width:1080px;display:block;margin:0 auto;">
+  <title>يومك من الصبح: الذكاء الاصطناعي في حياتك</title>
+  <desc>يومك من الصبح: الذكاء الاصطناعي في حياتك</desc>
+<defs>
+  <linearGradient id="pmDesk" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#b07a45"/>
+    <stop offset="1" stop-color="#7d4f28"/>
+  </linearGradient>
+  <pattern id="pmRules" x="0" y="120" width="1080" height="40" patternUnits="userSpaceOnUse">
+    <line x1="0" y1="39.5" x2="1080" y2="39.5" stroke="#cfe0f0" stroke-width="1.4"/>
+  </pattern>
+  <linearGradient id="ilWall" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#dff1f7"/>
+    <stop offset="1" stop-color="#ffffff"/>
+  </linearGradient>
+  <linearGradient id="ilSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#8fc9f2"/>
+    <stop offset="1" stop-color="#f0c48c"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="1080" height="1350" fill="url(#pmDesk)"/>
+<path d="M0 420 C 300 380, 700 470, 1080 410" fill="none" stroke="#3a2411" stroke-width="3" opacity=".12"/>
+<path d="M0 980 C 350 940, 720 1030, 1080 960" fill="none" stroke="#3a2411" stroke-width="3" opacity=".12"/>
+<rect x="40" y="38" width="1012" height="1290" fill="#3a2411" opacity=".18"/>
+<rect x="34" y="30" width="1012" height="1290" fill="#fffdf7"/>
+<rect x="67" y="120" width="946" height="1152" fill="url(#pmRules)"/>
+<rect x="67" y="64" width="946" height="1222" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+
+<!-- Illustration shadow -->
+<rect x="184" y="950" width="720" height="314" rx="20" fill="#22303f" opacity=".18"/>
+
+<!-- Icon: AI chip (top-left) -->
+<g transform="translate(120 84)">
+  <g stroke="#22303f" stroke-width="2.5" stroke-linecap="round">
+    <line x1="18" y1="3" x2="18" y2="10"/>
+    <line x1="28" y1="3" x2="28" y2="10"/>
+    <line x1="38" y1="3" x2="38" y2="10"/>
+    <line x1="18" y1="46" x2="18" y2="53"/>
+    <line x1="28" y1="46" x2="28" y2="53"/>
+    <line x1="38" y1="46" x2="38" y2="53"/>
+    <line x1="3" y1="18" x2="10" y2="18"/>
+    <line x1="3" y1="28" x2="10" y2="28"/>
+    <line x1="3" y1="38" x2="10" y2="38"/>
+    <line x1="46" y1="18" x2="53" y2="18"/>
+    <line x1="46" y1="28" x2="53" y2="28"/>
+    <line x1="46" y1="38" x2="53" y2="38"/>
+  </g>
+  <rect x="10" y="10" width="36" height="36" rx="6" fill="#2f7fb5" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="19" y="19" width="18" height="18" rx="3" fill="#8fc9f2" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+
+<!-- Icon: light bulb (top-right) -->
+<g transform="translate(904 84)">
+  <line x1="6" y1="6" x2="11" y2="11" stroke="#c96a1b" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="50" y1="6" x2="45" y2="11" stroke="#c96a1b" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="2" y1="24" x2="8" y2="24" stroke="#c96a1b" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="54" y1="24" x2="48" y2="24" stroke="#c96a1b" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="28" cy="22" r="17" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="20" y="37" width="16" height="13" rx="3" fill="#7f95ab" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="22" y1="43.5" x2="34" y2="43.5" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+
+<!-- Icon: lock beside paragraph -->
+<g transform="translate(890 620)">
+  <path d="M14 24 V16 Q14 4 26 4 Q38 4 38 16 V24" fill="none" stroke="#22303f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="6" y="22" width="40" height="28" rx="6" fill="#ffd24a" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="26" cy="33" r="4" fill="#22303f"/>
+  <rect x="24.5" y="35" width="3" height="9" rx="1.5" fill="#22303f"/>
+</g>
+
+<!-- Memory illustration: morning bedroom -->
+<g>
+  <rect x="180" y="944" width="720" height="314" rx="20" fill="url(#ilWall)"/>
+  <path d="M180 1192 H900 V1238 Q900 1258 880 1258 H200 Q180 1258 180 1238 Z" fill="#e8dfd1"/>
+
+  <!-- Window with rising sun -->
+  <rect x="724" y="968" width="148" height="128" rx="8" fill="url(#ilSky)"/>
+  <line x1="798" y1="1056" x2="798" y2="1044" stroke="#c96a1b" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="770" y1="1066" x2="762" y2="1058" stroke="#c96a1b" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="826" y1="1066" x2="834" y2="1058" stroke="#c96a1b" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M766 1096 A32 32 0 0 1 830 1096 Z" fill="#ffd24a" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M726 1096 Q770 1074 810 1088 Q846 1098 870 1082 V1096 Z" fill="#a9dcbe"/>
+  <line x1="798" y1="970" x2="798" y2="1040" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <line x1="726" y1="1030" x2="870" y2="1030" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <rect x="724" y="968" width="148" height="128" rx="8" fill="none" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="714" y="1094" width="168" height="12" rx="4" fill="#ffffff" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Small table -->
+  <rect x="234" y="1132" width="10" height="92" fill="#7d4f28" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="316" y="1132" width="10" height="92" fill="#7d4f28" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="220" y="1118" width="120" height="14" rx="4" fill="#b07a45" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Alarm clock at seven o'clock -->
+  <line x1="262" y1="1108" x2="256" y2="1118" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="298" y1="1108" x2="304" y2="1118" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="258" cy="1050" r="9" fill="#c96a1b" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="302" cy="1050" r="9" fill="#c96a1b" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="280" cy="1080" r="32" fill="#c96a1b" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="280" cy="1080" r="25" fill="#ffffff" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="280" cy="1061" r="2" fill="#22303f"/>
+  <circle cx="299" cy="1080" r="2" fill="#22303f"/>
+  <circle cx="280" cy="1099" r="2" fill="#22303f"/>
+  <circle cx="261" cy="1080" r="2" fill="#22303f"/>
+  <line x1="280" y1="1080" x2="280" y2="1063" stroke="#22303f" stroke-width="3" stroke-linecap="round"/>
+  <line x1="280" y1="1080" x2="272" y2="1093" stroke="#22303f" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="280" cy="1080" r="3" fill="#22303f"/>
+
+  <!-- Bed -->
+  <rect x="390" y="1214" width="14" height="30" fill="#7d4f28" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="660" y="1214" width="14" height="30" fill="#7d4f28" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="376" y="1070" width="26" height="150" rx="8" fill="#7d4f28" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="376" y="1192" width="310" height="24" rx="6" fill="#b07a45" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="390" y="1148" width="290" height="46" rx="12" fill="#ffffff" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <ellipse cx="436" cy="1138" rx="34" ry="14" fill="#ffffff" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="440" y="1144" width="240" height="50" rx="14" fill="#8fc9f2" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Student in modest pajamas -->
+  <rect x="538" y="1048" width="14" height="16" fill="#e8b98d" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="590" y="1140" width="26" height="96" rx="12" fill="#17457f" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <ellipse cx="612" cy="1240" rx="20" ry="8" fill="#ffffff" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="512" y="1060" width="68" height="94" rx="26" fill="#2f7fb5" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="520" y="1128" width="92" height="28" rx="14" fill="#17457f" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="500" y="1074" width="22" height="62" rx="11" fill="#2f7fb5" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="511" cy="1138" r="9" fill="#e8b98d" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="545" cy="1026" r="28" fill="#e8b98d" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M517 1026 Q514 996 545 996 Q576 996 573 1022 Q560 1008 540 1010 Q524 1012 517 1026 Z" fill="#2b211c" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="552" cy="1025" r="3" fill="#22303f"/>
+  <circle cx="564" cy="1025" r="3" fill="#22303f"/>
+  <path d="M553 1038 Q560 1044 567 1037" fill="none" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+  <g transform="rotate(-35 572 1080)">
+    <rect x="562" y="1069" width="76" height="22" rx="11" fill="#2f7fb5" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Phone with face scan and open padlock -->
+  <rect x="618" y="962" width="64" height="112" rx="10" fill="#22303f"/>
+  <rect x="624" y="970" width="52" height="96" rx="5" fill="#4fc3e8"/>
+  <path d="M634 988 V980 H642" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M658 980 H666 V988" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M634 1012 V1020 H642" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M666 1012 V1020 H658" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="650" cy="1000" rx="10" ry="13" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M648 1038 V1030 Q648 1023 654 1023 Q660 1023 660 1028" fill="none" stroke="#22303f" stroke-width="2" stroke-linecap="round"/>
+  <rect x="644" y="1038" width="20" height="16" rx="3" fill="#ffd24a" stroke="#22303f" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="628" cy="1040" r="10" fill="#e8b98d" stroke="#22303f" stroke-width="2.5"/>
+
+  <rect x="180" y="944" width="720" height="314" rx="20" fill="none" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+
+<!-- Icon: network nodes (left of illustration) -->
+<g transform="translate(114 1080)">
+  <line x1="10" y1="42" x2="46" y2="42" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="10" y1="42" x2="28" y2="10" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="46" y1="42" x2="28" y2="10" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="28" cy="10" r="8" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="10" cy="42" r="8" fill="#4fc3e8" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="46" cy="42" r="8" fill="#a9dcbe" stroke="#22303f" stroke-width="2.5"/>
+</g>
+
+<!-- Emotion face: smile (right of illustration) -->
+<g transform="translate(938 1100)">
+  <circle cx="0" cy="0" r="26" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="-9" cy="-6" r="3.5" fill="#22303f"/>
+  <circle cx="9" cy="-6" r="3.5" fill="#22303f"/>
+  <path d="M -11 7 Q 0 17 11 7" fill="none" stroke="#22303f" stroke-width="3" stroke-linecap="round"/>
+</g>
+
+<!-- Page titles -->
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="middle" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="44" font-weight="bold" fill="#1a4f8a" x="540" y="116"><tspan x="540">يومك من الصبح:</tspan></text>
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="middle" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="44" font-weight="bold" fill="#1a4f8a" x="540" y="164"><tspan x="540">الذكاء الاصطناعي في حياتك</tspan></text>
+<text x="540" y="202" direction="ltr" unicode-bidi="plaintext" text-anchor="middle" font-family="Segoe Print, Comic Sans MS, Arial, sans-serif" font-size="28" fill="#152b42">Your Day from the Morning: AI in Your Life</text>
+
+<!-- Paragraph 1 -->
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="950" y="314"><tspan x="950">تعال نتتبع يومًا عاديًا من حياتك،</tspan></text>
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="950" y="354"><tspan x="950">ونكتشف أين يختبئ <tspan font-weight="bold" fill="#c0392b">الذكاء الاصطناعي.</tspan></tspan></text>
+<text x="120" y="394" direction="ltr" unicode-bidi="plaintext" text-anchor="start" font-family="Segoe Print, Comic Sans MS, Arial, sans-serif" font-size="29" fill="#152b42">
+  <tspan x="120" dy="0">Let's follow an ordinary day in your life</tspan>
+  <tspan x="120" dy="40">and discover where <tspan font-weight="bold" fill="#c0392b">AI</tspan> is hiding.</tspan>
+</text>
+
+<!-- Section header -->
+<text x="950" y="514" direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="32" font-weight="bold" fill="#c0392b">الساعة 7:00 صباحًا — التعرف على الوجه</text>
+<text x="120" y="554" direction="ltr" unicode-bidi="plaintext" text-anchor="start" font-family="Segoe Print, Comic Sans MS, Arial, sans-serif" font-size="31" font-weight="bold" fill="#c0392b">7:00 a.m. — Face Recognition</text>
+
+<!-- Paragraph 2 -->
+<text x="950" y="594" direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c">تستيقظ، فتنظر إلى هاتفك، <tspan font-weight="bold" fill="#2e7d32">فيُفتح فورًا.</tspan></text>
+<text x="120" y="634" direction="ltr" unicode-bidi="plaintext" text-anchor="start" font-family="Segoe Print, Comic Sans MS, Arial, sans-serif" font-size="29" fill="#152b42">
+  <tspan x="120" dy="0">You wake up, look at your phone,</tspan>
+  <tspan x="120" dy="40">and it <tspan font-weight="bold" fill="#2e7d32">unlocks right away.</tspan></tspan>
+</text>
+
+<!-- Paragraph 3 -->
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="950" y="754"><tspan x="950"><tspan font-weight="bold" fill="#c0392b">التعرف على الوجه</tspan> <tspan font-weight="bold" fill="#17457f">تقنية</tspan> تكتشف الوجه</tspan></text>
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="950" y="794"><tspan x="950">في الصورة، ثم تتعرف على صاحبه.</tspan></text>
+<text x="120" y="834" direction="ltr" unicode-bidi="plaintext" text-anchor="start" font-family="Segoe Print, Comic Sans MS, Arial, sans-serif" font-size="29" fill="#152b42">
+  <tspan x="120" dy="0"><tspan font-weight="bold" fill="#c0392b">Face recognition</tspan> is a <tspan font-weight="bold" fill="#17457f">technology</tspan> that</tspan>
+  <tspan x="120" dy="40">detects a face in an image, then</tspan>
+  <tspan x="120" dy="40">identifies whose face it is.</tspan>
+</text>
+</svg>

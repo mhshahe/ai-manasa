@@ -8,9 +8,14 @@
  * @module
  */
 
+import type * as admin from "../admin.js";
 import type * as auth from "../auth.js";
+import type * as billing from "../billing.js";
+import type * as learning from "../learning.js";
 import type * as phone from "../phone.js";
 import type * as progress from "../progress.js";
+import type * as requests from "../requests.js";
+import type * as shared from "../shared.js";
 import type * as users from "../users.js";
 
 import type {
@@ -20,9 +25,14 @@ import type {
 } from "convex/server";
 
 declare const fullApi: ApiFromModules<{
+  admin: typeof admin;
   auth: typeof auth;
+  billing: typeof billing;
+  learning: typeof learning;
   phone: typeof phone;
   progress: typeof progress;
+  requests: typeof requests;
+  shared: typeof shared;
   users: typeof users;
 }>;
 

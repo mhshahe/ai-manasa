@@ -11,6 +11,7 @@ export default defineSchema({
     username: v.optional(v.string()),
     phone: v.optional(v.string()),
     role: v.union(v.literal("student"), v.literal("admin")),
+    blocked: v.optional(v.boolean()),
     createdAt: v.optional(v.number()),
   })
     .index("by_email", ["email"])
@@ -66,12 +67,109 @@ export default defineSchema({
     order: v.number(),
   }).index("by_unit", ["unitSlug"]),
 
+  // تقدّم الطالب: إكمال الدرس + آخر صفحة وصل إليها في الشرح التفاعلي.
   progress: defineTable({
     userId: v.id("users"),
     lessonSlug: v.string(),
     done: v.boolean(),
+    lastPage: v.optional(v.number()),
     updatedAt: v.number(),
   })
     .index("by_user", ["userId"])
     .index("by_user_lesson", ["userId", "lessonSlug"]),
+
+  // نتائج الاختبارات المحفوظة للطالب (اختبار الدرس + الاختبار الشامل "exam").
+  quizAttempts: defineTable({
+    userId: v.id("users"),
+    lessonSlug: v.string(),
+    correct: v.number(),
+    total: v.number(),
+    createdAt: v.number(),
+  })
+    .index("by_user", ["userId"])
+    .index("by_user_lesson", ["userId", "lessonSlug"]),
+
+  // الباقات المدفوعة: كل باقة سعر ومدة (بالأيام) وقائمة دروس وقائمة اختبارات.
+  plans: defineTable({
+    title: v.string(),
+    description: v.optional(v.string()),
+    price: v.number(),
+    durationDays: v.number(),
+    lessonSlugs: v.array(v.string()),
+    quizSlugs: v.array(v.string()),
+    active: v.boolean(),
+    order: v.number(),
+    createdAt: v.number(),
+    updatedAt: v.number(),
+  }),
+
+  // الاشتراكات: صلاحية مؤقتة لطالب معيّن (لقطة من قيم الباقة وقت الشراء).
+  subscriptions: defineTable({
+    userId: v.id("users"),
+    planId: v.optional(v.id("plans")),
+    title: v.string(),
+    price: v.number(),
+    durationDays: v.number(),
+    startsAt: v.number(),
+    expiresAt: v.number(),
+    lessonSlugs: v.array(v.string()),
+    quizSlugs: v.array(v.string()),
+    paymentMethod: v.optional(v.string()),
+    note: v.optional(v.string()),
+    createdBy: v.id("users"),
+    createdAt: v.number(),
+  })
+    .index("by_user", ["userId"])
+    .index("by_expires", ["expiresAt"]),
+
+  // طلبات الاشتراك القادمة من الطلاب (مع صورة إثبات الدفع) ليراجعها المدير.
+  subscriptionRequests: defineTable({
+    userId: v.id("users"),
+    planId: v.optional(v.id("plans")),
+    title: v.string(),
+    price: v.number(),
+    durationDays: v.number(),
+    lessonSlugs: v.array(v.string()),
+    quizSlugs: v.array(v.string()),
+    paymentMethod: v.optional(v.string()),
+    note: v.optional(v.string()),
+    screenshotId: v.optional(v.id("_storage")),
+    status: v.union(v.literal("pending"), v.literal("approved"), v.literal("rejected")),
+    adminNote: v.optional(v.string()),
+    reviewedBy: v.optional(v.id("users")),
+    reviewedAt: v.optional(v.number()),
+    createdAt: v.number(),
+  })
+    .index("by_user", ["userId"])
+    .index("by_status", ["status"]),
+
+  // طلبات «نسيت كلمة السر» من صفحة الدخول (تصل للمدير ليعيد التعيين).
+  passwordResetRequests: defineTable({
+    userId: v.id("users"),
+    username: v.string(),
+    phone: v.string(),
+    status: v.union(v.literal("pending"), v.literal("done")),
+    createdAt: v.number(),
+    doneAt: v.optional(v.number()),
+  })
+    .index("by_user", ["userId"])
+    .index("by_status", ["status"]),
+
+  // سجل العمليات الإدارية.
+  auditLog: defineTable({
+    adminId: v.id("users"),
+    action: v.string(),
+    details: v.string(),
+    createdAt: v.number(),
+  }).index("by_created", ["createdAt"]),
+
+  // إعدادات النظام المالي (سجل واحد بمفتاح main).
+  settings: defineTable({
+    key: v.string(),
+    paywallEnabled: v.boolean(),
+    freeLessonSlugs: v.array(v.string()),
+    freeQuizSlugs: v.array(v.string()),
+    subscribeNote: v.optional(v.string()),
+    updatedAt: v.number(),
+  }).index("by_key", ["key"]),
 });

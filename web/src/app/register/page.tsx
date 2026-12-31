@@ -9,6 +9,7 @@ import { useSignUpWithUsernamePassword } from "@convex-dev/auth/methods/username
 import { api } from "../../../convex/_generated/api";
 import { CONVEX_CONFIGURED } from "@/lib/convex-ready";
 import { SetupNotice } from "@/components/setup-notice";
+import { AuthShell } from "@/components/auth-shell";
 import {
   EMAIL_RE,
   MIN_PASSWORD_LENGTH,
@@ -166,63 +167,63 @@ function RegisterForm() {
   const disabled = pending || busy;
 
   return (
-    <main className="mx-auto max-w-md px-4 py-10">
-      <h1 className="mb-1 text-2xl font-bold">إنشاء حساب طالب</h1>
-      <p className="mb-6 text-sm text-slate-600">
-        سجّل بالاسم واسم المستخدم ورقم التليفون. يمكنك بعد ذلك الدخول باسم
-        المستخدم أو رقم التليفون.
-      </p>
-
-      <form method="post" onSubmit={onSubmit} className="space-y-4 rounded-lg border bg-white p-5">
+    <AuthShell
+      title="إنشاء حساب طالب"
+      subtitle="سجّل بالاسم واسم المستخدم ورقم التليفون. يمكنك بعد ذلك الدخول باسم المستخدم أو رقم التليفون."
+    >
+      <form method="post" onSubmit={onSubmit} className="space-y-3.5">
         <label className="block text-sm">
-          <span className="mb-1 block font-medium">الاسم الكامل</span>
+          <span className="mb-1.5 block font-bold text-navy">الاسم الكامل</span>
           <input
             type="text"
             name="name"
             autoComplete="name"
             value={name}
             onChange={(e) => setName(e.target.value)}
-            className="w-full rounded border px-3 py-2"
+            className="field"
             disabled={disabled}
             required
           />
         </label>
+        <div className="grid gap-3.5 sm:grid-cols-2">
+          <label className="block text-sm">
+            <span className="mb-1.5 block font-bold text-navy">اسم المستخدم</span>
+            <input
+              type="text"
+              name="username"
+              autoComplete="username"
+              dir="ltr"
+              value={username}
+              onChange={(e) => setUsername(e.target.value)}
+              placeholder="ahmed_2010"
+              className="field text-left"
+              disabled={disabled}
+              required
+            />
+            <span className="mt-1 block text-[11px] text-muted">
+              3 إلى 20 حرفًا إنجليزيًا صغيرًا أو أرقامًا أو _.
+            </span>
+          </label>
+          <label className="block text-sm">
+            <span className="mb-1.5 block font-bold text-navy">رقم التليفون</span>
+            <input
+              type="tel"
+              name="phone"
+              autoComplete="tel"
+              dir="ltr"
+              value={phone}
+              onChange={(e) => setPhone(e.target.value)}
+              placeholder="01012345678"
+              className="field text-left"
+              disabled={disabled}
+              required
+            />
+          </label>
+        </div>
         <label className="block text-sm">
-          <span className="mb-1 block font-medium">اسم المستخدم</span>
-          <input
-            type="text"
-            name="username"
-            autoComplete="username"
-            dir="ltr"
-            value={username}
-            onChange={(e) => setUsername(e.target.value)}
-            placeholder="ahmed_2010"
-            className="w-full rounded border px-3 py-2 text-left"
-            disabled={disabled}
-            required
-          />
-          <span className="mt-1 block text-xs text-slate-500">
-            3 إلى 20 حرفًا إنجليزيًا صغيرًا أو أرقامًا أو _.
-          </span>
-        </label>
-        <label className="block text-sm">
-          <span className="mb-1 block font-medium">رقم التليفون</span>
-          <input
-            type="tel"
-            name="phone"
-            autoComplete="tel"
-            dir="ltr"
-            value={phone}
-            onChange={(e) => setPhone(e.target.value)}
-            placeholder="01012345678"
-            className="w-full rounded border px-3 py-2 text-left"
-            disabled={disabled}
-            required
-          />
-        </label>
-        <label className="block text-sm">
-          <span className="mb-1 block font-medium">
-            البريد الإلكتروني <span className="font-normal text-slate-400">(اختياري)</span>
+          <span className="mb-1.5 block font-bold text-navy">
+            البريد الإلكتروني{" "}
+            <span className="font-normal text-muted">(اختياري)</span>
           </span>
           <input
             type="email"
@@ -232,12 +233,12 @@ function RegisterForm() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="student@gmail.com"
-            className="w-full rounded border px-3 py-2 text-left"
+            className="field text-left"
             disabled={disabled}
           />
         </label>
         <label className="block text-sm">
-          <span className="mb-1 block font-medium">كلمة السر</span>
+          <span className="mb-1.5 block font-bold text-navy">كلمة السر</span>
           <input
             type="password"
             name="new-password"
@@ -245,17 +246,17 @@ function RegisterForm() {
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             minLength={MIN_PASSWORD_LENGTH}
-            className="w-full rounded border px-3 py-2"
+            className="field"
             disabled={disabled}
             required
           />
-          <span className="mt-1 block text-xs text-slate-500">
+          <span className="mt-1 block text-[11px] text-muted">
             {MIN_PASSWORD_LENGTH} أحرف على الأقل.
           </span>
         </label>
 
         {error ? (
-          <p role="alert" className="rounded border border-red-300 bg-red-50 p-2 text-sm">
+          <p role="alert" className="rounded-xl border border-red-300 bg-red-50 p-3 text-sm leading-7 text-red-800">
             {error}
           </p>
         ) : null}
@@ -263,18 +264,21 @@ function RegisterForm() {
         <button
           type="submit"
           disabled={disabled}
-          className="w-full rounded bg-blue-600 px-4 py-2 text-white disabled:opacity-60"
+          className="w-full rounded-xl bg-navy px-4 py-3 font-extrabold text-white transition hover:bg-navy-2 disabled:opacity-60"
         >
           {disabled ? "جارٍ إنشاء الحساب…" : "إنشاء الحساب"}
         </button>
       </form>
 
-      <p className="mt-6 text-center text-sm text-slate-600">
+      <p className="mt-6 border-t border-line pt-5 text-center text-sm text-muted">
         لديك حساب بالفعل؟{" "}
-        <Link href="/login" className="text-blue-600 hover:underline">
+        <Link
+          href="/login"
+          className="font-bold text-navy underline decoration-gold decoration-2 underline-offset-4 hover:text-navy-3"
+        >
           تسجيل الدخول
         </Link>
       </p>
-    </main>
+    </AuthShell>
   );
 }

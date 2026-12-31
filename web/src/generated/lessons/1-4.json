@@ -1,0 +1,571 @@
+{
+ "code": "1-4",
+ "unit": 1,
+ "title": "القضايا الأخلاقية للذكاء الاصطناعي",
+ "bookPages": "24–30",
+ "explanationHtml": "<p>الذكاء الاصطناعي بقى بياخد قرارات حقيقية عن ناس: مين يتقابل في انترفيو شغل، مين ده في صورة، وبياناتك الشخصية بتتستخدم إزاي. الدرس ده بيسأل: <strong>لما النظام يظلم حد، مين المسؤول؟ وإزاي نمنع ده من الأساس؟</strong></p>\n<p>ده رابع وآخر درس في الفصل الأول من منهج البرمجة والذكاء الاصطناعي، وهو من أغنى دروس المنهج في أسئلة المقال.</p>\n<h2>أهداف الدرس</h2>\n<ul>\n<li>تشرح إيه هو التحيّز الخوارزمي وتوصف أسبابه الرئيسية.</li>\n<li>تربط المبادئ الأساسية لأخلاقيات الذكاء الاصطناعي — العدالة والشفافية وحماية الخصوصية والمساءلة — بمواقف محددة.</li>\n</ul>\n<h2>أولًا: التحيّز الخوارزمي</h2>\n<p><strong>التحيّز الخوارزمي (Algorithmic bias)</strong> هو تحيّز في أحكام النظام ناتج عن <strong>تحيّز في بيانات التدريب</strong>.</p>\n<p><strong>الأمثلة اللي بيذكرها الكتاب:</strong></p>\n<ul>\n<li>نظام توظيف بيقيّم نوع معيّن بشكل غير عادل.</li>\n<li>نظام تعرّف على الوجوه بيغلط أكتر مع مجموعات عِرقية معينة.</li>\n</ul>\n<h3>أسباب التحيّز</h3>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>السبب</th>\n<th>يعني إيه</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>بيانات تدريب متحيّزة</strong></td>\n<td>بيانات ناقصة عن فئات معينة، أو بيانات قديمة فيها تمييز حصل فعلًا في الماضي فالنظام اتعلّمه</td>\n</tr>\n<tr>\n<td><strong>اختيار متغيرات غير مناسب</strong></td>\n<td>المصمّم يختار متغيرات بتدخّل التحيّز</td>\n</tr>\n<tr>\n<td><strong>المتغير البديل</strong></td>\n<td>متغير بيمثّل بشكل غير مباشر صفة محمية — زي إن العنوان يبقى بديل غير معلن عن العِرق</td>\n</tr>\n<tr>\n<td><strong>تصميم النموذج نفسه</strong></td>\n<td>التحيّز ممكن يدخل من طريقة بناء النموذج مش من البيانات بس</td>\n</tr>\n</tbody>\n</table></div><figcaption>نقطة بيغفلها الطلبة: التحيّز مش بييجي من البيانات وبس — كمان من طريقة بناء النظام.</figcaption>\n<h2>ثانيًا: قضايا الخصوصية</h2>\n<ul>\n<li><strong>المراقبة عن طريق التعرّف على الوجوه</strong> — كاميرات في الأماكن العامة تقدر تحدّد الأفراد وتتبّعهم.</li>\n<li><strong>الجمع الضخم للبيانات الشخصية</strong> — كميات كبيرة من بيانات سلوكك على الإنترنت بتتجمّع وتتحلّل.</li>\n</ul>\n<h2>ثالثًا: الذكاء القابل للتفسير والمسؤولية</h2>\n<p><strong>الذكاء الاصطناعي القابل للتفسير (XAI)</strong> تقنية بتخلي الإنسان يقدر يفهم <strong>ليه</strong> النظام أخد الحكم ده.</p>\n<div class=\"notice\">اربط الاتنين مع بعض: <strong>مشكلة الصندوق الأسود</strong> هي المرض، و<strong>XAI</strong> هو العلاج. أي سؤال بيذكر واحد فيهم غالبًا عايز التاني في الإجابة.</div>\n<p>وبالنسبة للمسؤولية لما النظام يغلط: <strong>لسه ماتحدّدتش بشكل قاطع</strong>. الآراء بتختلف حسب إذا كان الكلام عن المطوّر ولا المستخدم ولا المشغّل.</p>\n<h2>رابعًا: المبادئ الأربعة</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المبدأ</th>\n<th>English</th>\n<th>يعني إيه</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>العدالة</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Fairness</td>\n<td>عدم التمييز الظالم ضد أي شخص أو مجموعة</td>\n</tr>\n<tr>\n<td><strong>الشفافية</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Transparency</td>\n<td>إظهار عملية اتخاذ القرار وطريقة العمل بوضوح</td>\n</tr>\n<tr>\n<td><strong>حماية الخصوصية</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Privacy protection</td>\n<td>التعامل مع البيانات الشخصية بشكل مناسب وحمايتها</td>\n</tr>\n<tr>\n<td><strong>المساءلة</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Accountability</td>\n<td>إن يبقى في حد مسؤول ويقدر يجاوب عن قرارات النظام</td>\n</tr>\n</tbody>\n</table></div><figcaption>طريقة تفتكرهم: مَتظلمش · وَرِّي · احمِ · جاوِب.</figcaption>\n<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المصطلح</th>\n<th>English</th>\n<th>المعنى</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>التحيّز الخوارزمي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Algorithmic bias</td>\n<td>تحيّز في أحكام النظام ناتج عن تحيّز في بيانات التدريب.</td>\n</tr>\n<tr>\n<td><strong>بيانات التدريب</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Training data</td>\n<td>البيانات اللي النظام بيتعلّم منها — ولو هي متحيّزة، أحكامه هتبقى متحيّزة.</td>\n</tr>\n<tr>\n<td><strong>الذكاء الاصطناعي القابل للتفسير</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Explainable AI (XAI)</td>\n<td>تقنية بتخلي الإنسان يفهم <strong>ليه</strong> النظام أخد الحكم ده.</td>\n</tr>\n<tr>\n<td><strong>مشكلة الصندوق الأسود</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Black-box problem</td>\n<td>لما تبقى طريقة اتخاذ القرار غير واضحة، فيصعب التأكد إن النتيجة صح.</td>\n</tr>\n<tr>\n<td><strong>العدالة</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Fairness</td>\n<td>عدم التمييز الظالم ضد أي شخص أو مجموعة.</td>\n</tr>\n<tr>\n<td><strong>الشفافية</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Transparency</td>\n<td>إظهار عملية اتخاذ القرار وطريقة عمل النظام بوضوح.</td>\n</tr>\n<tr>\n<td><strong>حماية الخصوصية</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Privacy protection</td>\n<td>التعامل مع البيانات الشخصية بشكل مناسب وحمايتها.</td>\n</tr>\n<tr>\n<td><strong>المساءلة</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Accountability</td>\n<td>إن يبقى في حد مسؤول ويقدر يجاوب عن قرارات النظام.</td>\n</tr>\n<tr>\n<td><strong>المتغير البديل</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Proxy variable</td>\n<td>متغير بيمثّل بشكل غير مباشر صفة محمية (زي النوع أو العِرق)، فبيدخّل التحيّز من غير ما يبان.</td>\n</tr>\n</tbody>\n</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>\n<h2>حل أسئلة الكتاب</h2>\n<h3>1) صح ولا غلط: «التحيّز الخوارزمي هو تحيّز في أحكام النظام ناتج عن تحيّز في بيانات التدريب».</h3>\n<p><strong>صح ✓</strong> — ده التعريف الحرفي.</p>\n<h3>2) صح ولا غلط: «لما تبقى عملية اتخاذ القرار في النظام غير شفافة، يبقى سهل نتأكد إن النتيجة صح».</h3>\n<p><strong>غلط ✗</strong> — العكس بالظبط: لما العملية تبقى غامضة، يبقى <strong>صعب</strong> نتحقق من صحة النتيجة. ودي بالظبط مشكلة الصندوق الأسود.</p>\n<h3>3) صح ولا غلط: «الذكاء الاصطناعي القابل للتفسير (XAI) تقنية بتخلي البشر يفهموا استدلال النظام».</h3>\n<p><strong>صح ✓</strong> — وهو الرد المباشر على مشكلة الصندوق الأسود.</p>\n<h3>4) صح ولا غلط: «لما النظام ياخد حكم غلط، المسؤولية اتحدّدت بوضوح بالفعل».</h3>\n<p><strong>غلط ✗</strong> — وده سؤال بيغلط فيه ناس كتير. الآراء بتختلف حسب إذا كنا بنتكلم عن <strong>المطوّر ولا المستخدم ولا المشغّل</strong>، والمسألة <strong>لسه ماتحدّدتش بشكل قاطع</strong>.</p>\n<p class=\"note\">الفكرة اللي الدرس عايز يوصّلها: المساءلة <strong>سؤال مفتوح</strong> لسه، مش قاعدة متفق عليها.</p>\n<h3>5) وصّل كل وصف بالمبدأ المناسب: (أ) عدم التمييز الظالم ضد شخص أو مجموعة · (ب) إظهار عملية اتخاذ القرار وطريقة العمل بوضوح · (ج) التعامل مع البيانات الشخصية بشكل مناسب وحمايتها · (د) إن يبقى في حد يجاوب عن قرارات النظام.<br />الاختيارات: العدالة · الشفافية · حماية الخصوصية · المساءلة.</h3>\n<p><strong>أ ← العدالة (Fairness)</strong></p>\n<p><strong>ب ← الشفافية (Transparency)</strong></p>\n<p><strong>ج ← حماية الخصوصية (Privacy protection)</strong></p>\n<p><strong>د ← المساءلة (Accountability)</strong></p>\n<p class=\"note\">السؤال ده بييجي كل سنة تقريبًا. الأربعة بالترتيب ده سهل تفتكرهم: <strong>مَتظلمش</strong> (عدالة) · <strong>وَرِّي</strong> (شفافية) · <strong>احمِ</strong> (خصوصية) · <strong>جاوِب</strong> (مساءلة).</p>\n<h3>6) ذكاء اصطناعي للتعرّف على الوجوه بيغلط في تحديد أشخاص من مجموعات عِرقية معينة أكتر من غيرهم. مين اللي ممكن يتضرر، وإزاي؟</h3>\n<p>الأشخاص من المجموعات اللي بياناتهم أقل في بيانات التدريب — وده بيوصل لحاجات زي:</p>\n<ul>\n<li><strong>اتهام غلط</strong> لو النظام مستخدَم في أغراض أمنية.</li>\n<li><strong>الحرمان من خدمة</strong> لو الوش مش بيتعرّف عليه.</li>\n<li><strong>ترسيخ التمييز</strong> لو النظام اتوسّع من غير مراجعة.</li>\n</ul>\n<p>والسبب الجذري: <strong>بيانات تدريب ناقصة أو متحيّزة</strong> عن الفئات دي، فالنظام ماتعلّمش يميّزهم بنفس الدقة.</p>\n<h3>7) استخدام تقنية التعرّف على الوجوه في الأماكن العامة بيحسّن الأمان والراحة، لكنه بيثير قلق على الخصوصية. إزاي نوازن؟ وأنهي مبدأ أقرب لرأيك؟</h3>\n<p>الإجابة اللي بتاخد الدرجة بتعمل تلات حاجات:</p>\n<ol>\n<li><strong>تعترف بالمكسب</strong> — أمان أعلى وإجراءات أسرع.</li>\n<li><strong>تسمّي التكلفة</strong> — مراقبة مستمرة وتتبّع للأفراد من غير موافقتهم.</li>\n<li><strong>تقترح توازن محدّد</strong> — استخدام محدود بغرض معلن، مدة احتفاظ قصيرة بالبيانات، إخطار الناس، ورقابة مستقلة.</li>\n</ol>\n<p>وتربطها بمبدأ: الأقرب هنا <strong>حماية الخصوصية</strong>، ومعاه <strong>الشفافية</strong> لو ركّزت على إعلام الناس.</p>\n<p class=\"note\">مفيش إجابة واحدة صح — المصحّح بيدوّر على <strong>إنك توزن الجانبين وتبرّر</strong>، مش على رأي معيّن.</p>\n<h2>خلاصة الفصل الأول</h2>\n<p>بكده تكون خلّصت الفصل الأول كله:</p>\n<ul>\n<li>1-1 — إزاي التكنولوجيا اتطورت وغيّرت المجتمع.</li>\n<li>1-2 — إيه هو الذكاء الاصطناعي وإزاي مصطلحاته مترتبة.</li>\n<li>1-3 — بيُستخدم فين، وفي إيه هو شاطر.</li>\n<li><strong>1-4</strong> — إمتى ماينفعش نسيبه لوحده.</li>\n</ul>\n<p>لاحظ إن الأربعة بيبنوا على بعض: من «التكنولوجيا بتغيّر المجتمع» لـ«وعشان كده لازم قواعد».</p>\n<h2>تحميل الكتاب</h2>\n<ul>\n<li>كتاب البرمجة والذكاء الاصطناعي — الجزء الأول (عربي) — الدرس من صفحة 24</li>\n<li>Programming &amp; AI — Part 1 (English) — الدرس من صفحة 26</li>\n</ul>\n<h2>باقي الدروس</h2>\n<p>→ الدرس السابق 1-3 &nbsp;·&nbsp; كل دروس المنهج &nbsp;·&nbsp; الدرس التالي 2-1 ←</p>\n<p class=\"ebc-subject-refs\"><strong>مراجع البرمجة:</strong> <strong>قاموس مصطلحات البرمجة</strong> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <strong>توزيع المنهج</strong> — خطة أسبوعية بصفحات الكتاب</p>\n<h2>جرّب نفسك في الفصل الأول</h2>\n<p><strong>25 سؤال اختيار من متعدد</strong> على الجزء ده — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>\n<h2>المصدر</h2>\n<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من المكتبة الإلكترونية. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في سياسة التصحيح.</p>",
+ "interactive": {
+  "pages": [
+   {
+    "no": 1,
+    "title": "الوحدة الأولى ـ الدرس الرابع",
+    "image": "/learn/interactive/1-4/pages/page-001.svg",
+    "arHtml": "<h3>الوحدة الأولى ـ الدرس الرابع</h3><h3>القضايا الأخلاقية المتعلقة بالذكاء الاصطناعي</h3>",
+    "enHtml": "<h3>Lesson 1-4</h3><h3>Ethical Issues with AI</h3>",
+    "audioAr": "/learn/interactive/1-4/audio/page-001-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-001-en.m4a"
+   },
+   {
+    "no": 2,
+    "title": "تحدي النظارة",
+    "image": "/learn/interactive/1-4/pages/page-002.svg",
+    "arHtml": "<h3>تحدي النظارة</h3><p>تخيّل أنك نظام ذكاء اصطناعي، ومهمتك أن تتنبأ بالطالب المتفوق.</p><p>هذه بيانات تدريبك: عشرة طلاب متفوقين من دفعة سابقة.</p><p>سؤال التحدي</p><p>طالبان جديدان: أحدهما يلبس نظارة والآخر لا. مَن سيتفوق في رأيك؟</p>",
+    "enHtml": "<h3>The Glasses Challenge</h3><p>Imagine you are an AI. Your job: predict the top student.</p><p>Here is your training data: ten top students from a previous year.</p><p>Challenge Question</p><p>Two new students: one wears glasses, the other does not. Who do you think will excel?</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-002-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-002-en.m4a"
+   },
+   {
+    "no": 3,
+    "title": "تابع: تحدي النظارة",
+    "image": "/learn/interactive/1-4/pages/page-003.svg",
+    "arHtml": "<h3>مبروك! أصبحت نظامًا متحيزًا.</h3><p>إن اخترت صاحب النظارة، فقد فعلت ما يفعله الذكاء الاصطناعي تمامًا: لاحظت نمطًا في البيانات وكررته.</p><p>لكن هل النظارة سبب التفوق؟ لا، إنها صدفة في البيانات.</p>",
+    "enHtml": "<h3>Congratulations! You have become a biased system.</h3><p>If you chose the student with glasses, you did exactly what an AI does: you noticed a pattern in the data and repeated it.</p><p>But do glasses cause success? No, they are a coincidence in the data.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-003-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-003-en.m4a"
+   },
+   {
+    "no": 4,
+    "title": "تابع: تحدي النظارة",
+    "image": "/learn/interactive/1-4/pages/page-004.svg",
+    "arHtml": "<h3>والآن، لو استُخدم هذا النظام في القبول بمدرسة للمتفوقين، فمن سيُظلم؟ كل طالب لا يلبس نظارة.</h3><p>بيانات الطلاب العشرة هي بيانات التدريب.</p><p>تفضيل أصحاب النظارات بلا مبرر هو التحيز الخوارزمي.</p><p>النظارة التي أخذها النظام مكان التفوق الحقيقي هي المتغير البديل.</p>",
+    "enHtml": "<h3>Now, if this system decided admission to a school for top students, who would be treated unfairly? Every student without glasses.</h3><p>The ten students&#x27; data is the training data.</p><p>Favoring students with glasses for no valid reason is algorithmic bias.</p><p>The glasses, which the system used in place of real ability, are a proxy variable.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-004-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-004-en.m4a"
+   },
+   {
+    "no": 5,
+    "title": "الدرس في جملة واحدة",
+    "image": "/learn/interactive/1-4/pages/page-005.svg",
+    "arHtml": "<h3>الدرس في جملة واحدة</h3><p>الذكاء الاصطناعي يتعلم من الماضي؛ فإن كان الماضي ظالمًا كرر الظلم.</p><p>ولكي نستخدمه بمسؤولية، نسأل دائمًا أربعة أسئلة.</p>",
+    "enHtml": "<h3>The Lesson in One Sentence</h3><p>AI learns from the past; if the past was unfair, it repeats the unfairness.</p><p>To use it responsibly, we always ask four questions.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-005-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-005-en.m4a"
+   },
+   {
+    "no": 6,
+    "title": "تابع: الدرس في جملة واحدة",
+    "image": "/learn/interactive/1-4/pages/page-006.svg",
+    "arHtml": "<h3>هل يظلم أحدًا؟ ← العدالة</h3><p>هل نفهم لماذا قرر؟ ← الشفافية</p><p>هل يحترم أسرارنا؟ ← حماية الخصوصية</p><p>من سيُحاسَب إذا أخطأ؟ ← المساءلة</p><p>اسأل نفسك في الامتحان: الموقف ده بيجاوب على أنهي سؤال؟</p>",
+    "enHtml": "<h3>Is it unfair to anyone? → Fairness</h3><p>Do we understand why it decided? → Transparency</p><p>Does it respect our secrets? → Privacy protection</p><p>Who answers if it is wrong? → Accountability</p><p>In the exam, ask: which question does this situation answer?</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-006-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-006-en.m4a"
+   },
+   {
+    "no": 7,
+    "title": "قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-007.svg",
+    "arHtml": "<h3>قاموس المصطلحات</h3><p>لكل مصطلح: تعريف دقيق، وشرح بلغتك، وفخ احذر منه.</p><p>1. الأخلاقيات Ethics</p><p>التعريف الدقيق: المبادئ التي نحكم بها على الفعل: صواب أم خطأ، عادل أم ظالم.</p><p>القانون يسأل: هل هذا ممنوع؟ أما الأخلاق فتسأل: هل هذا صواب؟</p>",
+    "enHtml": "<h3>The Precise Glossary</h3><p>Each term: a precise definition, a simple explanation, and a trap.</p><p>1. Ethics</p><p>Definition: the principles we use to judge an action: right or wrong, fair or unfair.</p><p>The law asks: Is this forbidden? Ethics asks: Is this right?</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-007-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-007-en.m4a"
+   },
+   {
+    "no": 8,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-008.svg",
+    "arHtml": "<h3>2. أخلاقيات الذكاء الاصطناعي AI Ethics</h3><p>التعريف الدقيق: تطبيق أسئلة الأخلاق على كل مراحل النظام: تصميمه، وتدريبه، وتشغيله، واستخدامه.</p><p>فخ: الآلة ليست «شريرة» ولا «أخلاقية»؛ فليس لها نية. الأخلاق مسؤولية البشر الذين يصنعونها ويستخدمونها.</p><p>تصميم</p><p>تدريب</p><p>تشغيل</p><p>استخدام</p>",
+    "enHtml": "<h3>2. AI Ethics</h3><p>Definition: applying ethical questions to every stage of a system: design, training, operation, and use.</p><p>Trap: A machine is not &quot;evil&quot; or &quot;ethical&quot;; it has no intention. Ethics is the responsibility of the people who build and use it.</p><p>Design</p><p>Training</p><p>Operation</p><p>Use</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-008-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-008-en.m4a"
+   },
+   {
+    "no": 9,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-009.svg",
+    "arHtml": "<h3>3. الذكاء الاصطناعي Artificial Intelligence</h3><p>التعريف الدقيق: أنظمة حاسوبية تتعلم أنماطًا من البيانات، ثم تستخدمها في التنبؤ أو التصنيف أو اتخاذ القرار أو توليد المحتوى.</p><p>بلغتك: هو تلميذ شاطر جدًا في ملاحظة الأنماط، لكنه لا يفهم معنى ما يلاحظه.</p>",
+    "enHtml": "<h3>3. Artificial Intelligence (AI)</h3><p>Definition: computer systems that learn patterns from data, then use them to predict, classify, make decisions, or generate content.</p><p>In your words: it is a student who is very good at spotting patterns, but it does not understand what they mean.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-009-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-009-en.m4a"
+   },
+   {
+    "no": 10,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-010.svg",
+    "arHtml": "<h3>4. بيانات التدريب Training Data</h3><p>التعريف الدقيق: الأمثلة التي يتعلم منها نظام الذكاء الاصطناعي أنماطه قبل استخدامه؛ وكلما قلّ تمثيلها للواقع زاد احتمال تحيّز مخرجاته.</p><p>مثال: طفل لم يرَ في حياته إلا قططًا بيضاء، فإذا رأى قطة سوداء قال: هذه ليست قطة!</p>",
+    "enHtml": "<h3>4. Training Data</h3><p>Definition: the examples from which an AI system learns its patterns before it is used; the less they represent reality, the more likely its outputs are to be biased.</p><p>Example: a child who has only ever seen white cats sees a black cat and says: That is not a cat!</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-010-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-010-en.m4a"
+   },
+   {
+    "no": 11,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-011.svg",
+    "arHtml": "<h3>البيانات الممثِّلة Representative Data</h3><p>بيانات تضم كل الفئات التي سيتعامل معها النظام، بنسب معقولة.</p><p>جرّب بنفسك</p><p>طالب ذاكر من امتحانات مدرس واحد فقط. ماذا سيحدث له أمام أسلوب مدرس آخر؟ وما علاقة ذلك ببيانات التدريب؟</p>",
+    "enHtml": "<h3>Representative Data</h3><p>Data that includes all the groups the system will deal with, in reasonable proportions.</p><p>Try It Yourself</p><p>A student studied only one teacher&#x27;s past exams. What happens when another teacher writes the test? How is this like training data?</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-011-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-011-en.m4a"
+   },
+   {
+    "no": 12,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-012.svg",
+    "arHtml": "<h3>5. التحيز الخوارزمي Algorithmic Bias</h3><p>تعريف الكتاب: نمط في مخرجات الذكاء الاصطناعي قد يؤدي إلى نتائج غير عادلة أو ضارة، وقد ينشأ من البيانات أو تصميم النظام أو طريقة استخدامه أو السياق البشري والاجتماعي.</p>",
+    "enHtml": "<h3>5. Algorithmic Bias</h3><p>Textbook definition: a pattern in AI outputs that may lead to unfair or harmful results; it may arise from the data, the system&#x27;s design, the way it is used, or the human and social context.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-012-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-012-en.m4a"
+   },
+   {
+    "no": 13,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-013.svg",
+    "arHtml": "<h3>التعريف الأعمق: خطأ منهجي ومتكرر يميل لصالح فئة أو ضدها دون مبرر مشروع.</h3><p>الكلمة الذهبية: «منهجي»</p><p>حكم ضعيف</p><p>حكم متحيز</p><p>حكم يخطئ مرة ضد هذا الفريق ومرة ضد ذاك: حكم ضعيف. وحكم يخطئ كل مرة ضد فريق واحد: حكم متحيز.</p>",
+    "enHtml": "<h3>Deeper definition: a systematic, repeated error that favors or works against a group without a valid reason.</h3><p>The golden word: &quot;systematic&quot;</p><p>Weak referee</p><p>Biased referee</p><p>A referee who errs once against each team is weak; one who errs every time against the same team is biased.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-013-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-013-en.m4a"
+   },
+   {
+    "no": 14,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-014.svg",
+    "arHtml": "<h3>أبواب التحيز الأربعة</h3><p>تخيّل التحيز لصًا يستطيع دخول البيت من أربعة أبواب:</p><p>البيانات</p><p>التصميم</p><p>الاستخدام</p><p>السياق</p><p>باب البيانات: بيانات ناقصة عن فئة، أو بيانات تحمل ظلمًا قديمًا.</p><p>باب التصميم: متغيرات غير مناسبة، أو متغير بديل، أو تصميم النموذج نفسه.</p>",
+    "enHtml": "<h3>The Four Doors of Bias</h3><p>Imagine bias as a thief who can enter a house through four doors:</p><p>Data</p><p>Design</p><p>Use</p><p>Context</p><p>The data door: missing data about a group, or data that carries past unfairness.</p><p>The design door: unsuitable variables, a proxy variable, or the model&#x27;s design itself.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-014-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-014-en.m4a"
+   },
+   {
+    "no": 15,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-015.svg",
+    "arHtml": "<h3>باب الاستخدام: تشغيل النظام في غير ما صُمم له.</h3><p>باب السياق: تحيزات البشر الذين يجمعون البيانات ويفسرون النتائج.</p><p>فخ الامتحان: «سرعة المعالجة البطيئة» ليست سببًا للتحيز؛ السرعة تؤثر في الوقت، لا في العدل.</p>",
+    "enHtml": "<h3>The use door: running the system for something it was not designed for.</h3><p>The context door: biases of the people who collect data and interpret results.</p><p>Exam trap: &quot;slow processing speed&quot; is not a cause of bias; speed affects time, not fairness.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-015-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-015-en.m4a"
+   },
+   {
+    "no": 16,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-016.svg",
+    "arHtml": "<h3>6. السمة المحمية Protected Attribute</h3><p>التعريف الدقيق: صفة في الإنسان لا يجوز أن تكون سببًا للتمييز ضده، مثل الجنس والعرق والدين والعمر والإعاقة.</p><p>بلغتك: صفات لم يخترها الإنسان، أو لا علاقة لها بكفاءته؛ فلا يصح أن يُحكم عليه بسببها.</p>",
+    "enHtml": "<h3>6. Protected Attribute</h3><p>Definition: a personal trait that must not be a reason for discrimination, such as gender, ethnicity, religion, age, or disability.</p><p>In your words: traits a person did not choose, or that have nothing to do with ability, so no one should be judged by them.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-016-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-016-en.m4a"
+   },
+   {
+    "no": 17,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-017.svg",
+    "arHtml": "<h3>7. المتغير البديل Proxy Variable</h3><p>التعريف الدقيق: متغير يبدو محايدًا، لكنه يرتبط بقوة بسمة محمية، فيتسرب التمييز من خلاله حتى لو حذفنا السمة نفسها.</p><p>مثال: حذفنا خانة «الجنس» من السيرة الذاتية، لكن النظام عرفه من اسم المدرسة أو النادي؛ فعاد التمييز من الباب الخلفي.</p>",
+    "enHtml": "<h3>7. Proxy Variable</h3><p>Definition: a variable that looks neutral but is strongly linked to a protected attribute, so discrimination leaks through it even if the attribute itself is removed.</p><p>Example: we removed the &quot;gender&quot; field from the CV, but the system guessed it from the school or club name, so discrimination came back through the back door.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-017-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-017-en.m4a"
+   },
+   {
+    "no": 18,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-018.svg",
+    "arHtml": "<h3>لذلك لا يكفي حذف السمة المحمية؛ يجب أن نختبر نتائج النظام على كل فئة.</h3><p>8. التعرف على الوجه Face Recognition</p><p>التعريف الدقيق: تقنية تحلل ملامح الوجه في صورة أو فيديو، وتحولها إلى بصمة رقمية، ثم تقارنها ببصمات مخزنة.</p>",
+    "enHtml": "<h3>So removing the protected attribute is not enough; we must test the system&#x27;s results for every group.</h3><p>8. Face Recognition</p><p>Definition: a technology that analyzes facial features in an image or video, turns them into a digital faceprint, and compares it with stored ones.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-018-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-018-en.m4a"
+   },
+   {
+    "no": 19,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-019.svg",
+    "arHtml": "<h3>التحقق (واحد مقابل واحد): هل أنت صاحب هذا الهاتف؟ مثل فتح هاتفك بوجهك.</h3><p>التعرف (واحد مقابل كثيرين): من هذا الشخص بين آلاف الوجوه؟ مثل كاميرات الشوارع.</p><p>التحقق: واحد مقابل واحد</p><p>التعرف: واحد مقابل كثيرين</p><p>تجمع هذه التقنية قضيتي الدرس: قد تكون متحيزة، وقد تهدد الخصوصية.</p>",
+    "enHtml": "<h3>Verification (one-to-one): Are you the owner of this phone? Like unlocking your phone with your face.</h3><p>Identification (one-to-many): Who is this person among thousands of faces? Like street cameras.</p><p>Verification: one-to-one</p><p>Identification: one-to-many</p><p>This technology combines the lesson&#x27;s two issues: it can be biased, and it can threaten privacy.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-019-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-019-en.m4a"
+   },
+   {
+    "no": 20,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-020.svg",
+    "arHtml": "<h3>9. الخصوصية Privacy</h3><p>تعريف الكتاب: التعامل المناسب مع البيانات الشخصية وحمايتها.</p><p>التعريف الأعمق: حقك في أن تتحكم في معلوماتك: من يعرفها، وماذا يعرف منها، ولأي غرض يستخدمها.</p>",
+    "enHtml": "<h3>9. Privacy</h3><p>Textbook definition: appropriate handling and protection of personal data.</p><p>Deeper definition: your right to control your information: who knows it, what they know, and for what purpose they use it.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-020-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-020-en.m4a"
+   },
+   {
+    "no": 21,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-021.svg",
+    "arHtml": "<h3>الخصوصية ليست إخفاء كل شيء؛ تعطي رقمك لصديقك، لكنك لا تريده أن يبيعه لشركة إعلانات. الخصوصية أن تختار أنت.</h3><p>قضيتا الخصوصية في الدرس</p><p>المراقبة بالتعرف على الوجه: كاميرات في الأماكن العامة تتعرف على الأفراد وتتبعهم.</p><p>الجمع الجماعي للبيانات: كميات ضخمة من سلوكك على الإنترنت تُجمع وتُحلَّل.</p>",
+    "enHtml": "<h3>Privacy is not hiding everything; you give your number to a friend, but you do not want it sold to an ad company. Privacy means you choose.</h3><p>The Lesson&#x27;s Two Privacy Issues</p><p>Surveillance through face recognition: cameras in public spaces identify and track individuals.</p><p>Mass data collection: huge amounts of your online behavior are collected and analyzed.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-021-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-021-en.m4a"
+   },
+   {
+    "no": 22,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-022.svg",
+    "arHtml": "<h3>هل تعلم؟</h3><p>التطبيق قد يعرف أنك تسهر بعد منتصف الليل، ونوع الفيديو الذي توقفت عنده. لم تخبر أحدًا، لكن بياناتك أخبرته.</p><p>10. حماية الخصوصية Privacy Protection</p><p>الخصوصية هي الحق نفسه، وحماية الخصوصية هي المبدأ والإجراءات التي تحفظ هذا الحق.</p>",
+    "enHtml": "<h3>Did You Know?</h3><p>An app may know that you stay up after midnight and which video made you stop scrolling. You told no one, but your data did.</p><p>10. Privacy Protection</p><p>Privacy is the right itself; privacy protection is the principle and the actions that keep that right safe.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-022-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-022-en.m4a"
+   },
+   {
+    "no": 23,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-023.svg",
+    "arHtml": "<h3>خمس خطوات لحماية الخصوصية</h3><p>اجمع أقل قدر من البيانات تحتاجه.</p><p>خذ موافقة صاحبها.</p><p>لا تستخدمها في غير الغرض الذي جُمعت له.</p><p>أمّنها جيدًا.</p><p>احذفها عندما ينتهي الغرض منها.</p><p>ربط بالواقع: في مصر يحمي القانون رقم 151 لسنة 2020 البيانات الشخصية.</p>",
+    "enHtml": "<h3>Five Steps to Protect Privacy</h3><p>Collect only the data you need.</p><p>Get the owner&#x27;s consent.</p><p>Do not use it for any purpose other than the original one.</p><p>Keep it secure.</p><p>Delete it when the purpose ends.</p><p>Real-world link: in Egypt, Law No. 151 of 2020 protects personal data.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-023-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-023-en.m4a"
+   },
+   {
+    "no": 24,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-024.svg",
+    "arHtml": "<h3>11. مشكلة الصندوق الأسود Black-Box Problem</h3><p>التعريف الدقيق: أن يعطي النظام نتيجة دون أن نستطيع معرفة لماذا وصل إليها، لأن بعض النماذج فيها ملايين الحسابات المتشابكة.</p><p>تخيّل أن تستلم نتيجتك «راسب» دون ورقة إجابة ولا توزيع درجات. كيف تعترض؟ وكيف تعرف خطأك؟</p>",
+    "enHtml": "<h3>11. The Black-Box Problem</h3><p>Definition: when a system gives a result but we cannot know why, because some models contain millions of interconnected calculations.</p><p>Imagine getting your result as &quot;Fail&quot; with no answer sheet and no mark breakdown. How would you appeal? How would you find your mistake?</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-024-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-024-en.m4a"
+   },
+   {
+    "no": 25,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-025.svg",
+    "arHtml": "<h3>فخ: عبارة «لا مشكلة طالما النتيجة صحيحة» خاطئة؛ فنحن لا نستطيع أصلًا التأكد من صحة نتيجة لا نعرف كيف تكونت.</h3><p>12. الذكاء الاصطناعي القابل للتفسير (XAI)</p><p>تعريف الكتاب: تقنية تتيح للبشر فهم سبب اتخاذ الذكاء الاصطناعي حكمًا معينًا.</p>",
+    "enHtml": "<h3>Trap: &quot;There is no problem as long as the result is correct&quot; is false; we cannot even verify a result if we do not know how it was formed.</h3><p>12. Explainable AI (XAI)</p><p>Textbook definition: technology that makes it possible for humans to understand why an AI made a particular judgment.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-025-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-025-en.m4a"
+   },
+   {
+    "no": 26,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-026.svg",
+    "arHtml": "<h3>التعريف الأعمق: أساليب توضح العوامل التي أثرت في مخرج معين، ووزن كل عامل فيه.</h3><p>الصندوق الأسود يعطيك الدرجة فقط، وXAI يعطيك ورقتك مصححة.</p><p>الدخل <bdi>60%</bdi></p><p>ديون سابقة <bdi>30%</bdi></p><p>مدة العمل <bdi>10%</bdi></p><p>مثال: رُفض طلب قرض، فأوضح XAI الأسباب بالنِّسب. الآن نستطيع أن نسأل: هل هذه أسباب عادلة؟</p>",
+    "enHtml": "<h3>Deeper definition: methods that show the factors behind a specific output and the weight of each factor.</h3><p>A black box gives only the mark; XAI gives your corrected paper.</p><p>Income 60%</p><p>Past debts 30%</p><p>Time in job 10%</p><p>Example: a loan application was rejected, and XAI showed the reasons as percentages. Now we can ask: are these fair reasons?</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-026-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-026-en.m4a"
+   },
+   {
+    "no": 27,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-027.svg",
+    "arHtml": "<h3>13. الشفافية Transparency</h3><p>تعريف الكتاب: إتاحة معلومات واضحة ومناسبة عن النظام واستخدامه وعملية اتخاذ القرار وحدوده.</p><p>بلغتك: أن يقال لك بوضوح: أنت تتعامل مع ذكاء اصطناعي، يُستخدم في كذا، ولا يصلح لكذا.</p>",
+    "enHtml": "<h3>13. Transparency</h3><p>Textbook definition: providing clear and appropriate information about the system, its use, its decision-making process, and its limits.</p><p>In your words: being told clearly: you are dealing with an AI, it is used for this, and it is not suitable for that.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-027-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-027-en.m4a"
+   },
+   {
+    "no": 28,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-028.svg",
+    "arHtml": "<h3>الفرق بين الشفافية والذكاء الاصطناعي القابل للتفسير</h3><p>وجه المقارنة</p><p>الشفافية</p><p>الذكاء الاصطناعي القابل للتفسير</p><p>ما هو؟</p><p>مبدأ أخلاقي</p><p>تقنية وأساليب</p><p>عمّ يتحدث؟</p><p>النظام كله</p><p>قرار محدد</p><p>العلاقة</p><p>الهدف</p><p>وسيلة لتحقيقه</p>",
+    "enHtml": "<h3>Transparency vs. Explainable AI (XAI)</h3><p>Aspect</p><p>Transparency</p><p>Explainable AI (XAI)</p><p>What is it?</p><p>An ethical principle</p><p>Technology and methods</p><p>What is it about?</p><p>The whole system</p><p>One specific decision</p><p>Relation</p><p>The goal</p><p>A way to reach it</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-028-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-028-en.m4a"
+   },
+   {
+    "no": 29,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-029.svg",
+    "arHtml": "<h3>الشفافية هي لائحة الامتحان المعلنة للجميع، وXAI هو تصحيح ورقتك أنت.</h3><p>تذكّر: X = Explainable، أي «قابل للتفسير».</p><p>الشفافية</p>",
+    "enHtml": "<h3>Transparency is the exam rules announced to everyone; XAI is the correction of your own paper.</h3><p>Remember: X = Explainable.</p><p>Transparency</p><p>XAI</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-029-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-029-en.m4a"
+   },
+   {
+    "no": 30,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-030.svg",
+    "arHtml": "<h3>14. العدالة Fairness</h3><p>تعريف الكتاب: عدم التمييز ظلمًا ضد أي شخص أو مجموعة بعينها.</p><p>كلمة السر «ظلمًا»: ليست كل تفرقة ظلمًا. المستشفى يقدّم الحالة الأخطر، وهذه تفرقة بمبرر مشروع.</p>",
+    "enHtml": "<h3>14. Fairness</h3><p>Textbook definition: not unjustly discriminating against any particular person or group.</p><p>The key word is &quot;unjustly&quot;: not every difference in treatment is unfair. A hospital treats the most serious case first; that has a valid reason.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-030-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-030-en.m4a"
+   },
+   {
+    "no": 31,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-031.svg",
+    "arHtml": "<h3>الظلم أن تكون التفرقة بسبب سمة محمية لا علاقة لها بالقرار.</h3><p>للمتميزين فقط</p><p>هل العدالة أن نعامل الجميع بالطريقة نفسها، أم أن نضمن نتائج متقاربة بين الفئات؟ العلماء أنفسهم يختلفون، ولا يمكن غالبًا تحقيق كل التعريفات معًا.</p>",
+    "enHtml": "<h3>Unfairness is treating people differently because of a protected attribute that has nothing to do with the decision.</h3><p>For Advanced Thinkers</p><p>Is fairness treating everyone the same way, or making sure results are similar across groups? Experts disagree, and often all definitions cannot be met at once.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-031-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-031-en.m4a"
+   },
+   {
+    "no": 32,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-032.svg",
+    "arHtml": "<h3>15. المسؤولية Responsibility</h3><p>تعريف الكتاب: تحديد أدوار وواجبات الأطراف المرتبطة بتطوير النظام وتشغيله واستخدامه، ولا يوجد توزيع واحد يصلح لكل السياقات.</p><p>بلغتك: كل واحد واجبه إيه؟</p><p>المطوّر: يختبر النظام ويفحص البيانات.</p>",
+    "enHtml": "<h3>15. Responsibility</h3><p>Textbook definition: defining the roles and duties of those who develop, operate, and use the system; no single distribution fits all contexts.</p><p>In your words: what is each person&#x27;s duty?</p><p>Developer: tests the system and checks the data.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-032-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-032-en.m4a"
+   },
+   {
+    "no": 33,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-033.svg",
+    "arHtml": "<h3>الجهة المشغِّلة: تستخدمه في مكانه الصحيح وتراقبه.</h3><p>المستخدم: لا يسلّم عقله للآلة تسليمًا كاملًا.</p><p>16. المساءلة Accountability</p><p>تعريف الكتاب: تحديد الجهات المسؤولة عن النظام وقراراته وآثاره، وإمكان محاسبتها وفق أدوارها.</p>",
+    "enHtml": "<h3>Operator: uses it in the right place and monitors it.</h3><p>User: does not hand over their thinking to the machine completely.</p><p>16. Accountability</p><p>Textbook definition: identifying the parties responsible for the system, its decisions, and its effects, and being able to hold them answerable according to their roles.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-033-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-033-en.m4a"
+   },
+   {
+    "no": 34,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-034.svg",
+    "arHtml": "<h3>بلغتك: لما الغلط يحصل، مين يتحاسب؟ وإزاي المتضرر ياخد حقه؟</h3><p>تحذير: المساءلة ليست القدرة على شرح القرار؛ فشرح القرار وظيفة XAI. المساءلة هي تحديد من يُحاسَب.</p>",
+    "enHtml": "<h3>In your words: when a mistake happens, who is held answerable, and how does the person harmed get justice?</h3><p>Warning: accountability is not the ability to explain a decision; that is the job of XAI. Accountability is identifying who is held answerable.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-034-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-034-en.m4a"
+   },
+   {
+    "no": 35,
+    "title": "تابع: قاموس المصطلحات",
+    "image": "/learn/interactive/1-4/pages/page-035.svg",
+    "arHtml": "<h3>وجه المقارنة</h3><p>المسؤولية</p><p>المساءلة</p><p>متى؟</p><p>قبل الخطأ وأثناء العمل</p><p>بعد الخطأ</p><p>السؤال</p><p>من واجبه ماذا؟</p><p>من يُحاسَب؟</p><p>تشبيه</p><p>تجهيز المدرب للفريق</p><p>محاسبة المدرب بعد الهزيمة</p>",
+    "enHtml": "<h3>Aspect</h3><p>Responsibility</p><p>Accountability</p><p>When?</p><p>Before and during the work</p><p>After the mistake</p><p>The question</p><p>Whose duty is what?</p><p>Who is held answerable?</p><p>Analogy</p><p>Coach prepares the team</p><p>Coach answers after a loss</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-035-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-035-en.m4a"
+   },
+   {
+    "no": 36,
+    "title": "أدوات التذكر",
+    "image": "/learn/interactive/1-4/pages/page-036.svg",
+    "arHtml": "<h3>أدوات التذكر</h3><p>ثلاث جمل تحل نصف الامتحان</p><p>البيانات المتحيزة تُنتج قرارات متحيزة.</p><p>النتيجة الصحيحة لا تكفي؛ لا بد أن نفهم كيف جاءت.</p><p>المسؤولية لم تُحدَّد بعد بوضوح، وتختلف باختلاف الطرف والسياق.</p>",
+    "enHtml": "<h3>Memory Tools</h3><p>Three Sentences That Solve Half the Exam</p><p>Biased data produces biased decisions.</p><p>A correct result is not enough; we must understand how it was reached.</p><p>Responsibility is not yet clearly defined; it differs by party and context.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-036-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-036-en.m4a"
+   },
+   {
+    "no": 37,
+    "title": "تابع: أدوات التذكر",
+    "image": "/learn/interactive/1-4/pages/page-037.svg",
+    "arHtml": "<h3>المبادئ الأربعة في الملعب</h3><p>المبدأ</p><p>في المباراة</p><p>العدالة</p><p>الحكم لا ينحاز لأي فريق</p><p>الشفافية</p><p>الـ VAR يعرض الإعادة على الجمهور</p><p>حماية الخصوصية</p><p>الكاميرات لا تصوّر غرف تبديل الملابس</p><p>المساءلة</p><p>الاتحاد يحاسب الحكم إذا أخطأ</p>",
+    "enHtml": "<h3>The Four Principles on the Pitch</h3><p>Principle</p><p>In the match</p><p>Fairness</p><p>The referee favors no team</p><p>Transparency</p><p>VAR shows the replay to the crowd</p><p>Privacy protection</p><p>Cameras do not film changing rooms</p><p>Accountability</p><p>The federation holds the referee answerable</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-037-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-037-en.m4a"
+   },
+   {
+    "no": 38,
+    "title": "تابع: أدوات التذكر",
+    "image": "/learn/interactive/1-4/pages/page-038.svg",
+    "arHtml": "<h3>العدالة</h3><p>الشفافية</p><p>حماية الخصوصية</p><p>المساءلة</p><p>أبواب التحيز الأربعة: البيانات، والتصميم، والاستخدام، والسياق.</p><p>والباب الأكبر والأشهر في الامتحان: البيانات.</p>",
+    "enHtml": "<h3>Fairness</h3><p>Transparency</p><p>Privacy protection</p><p>Accountability</p><p>The four doors of bias: data, design, use, and context.</p><p>The biggest and most common door in exams: data.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-038-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-038-en.m4a"
+   },
+   {
+    "no": 39,
+    "title": "من الواقع",
+    "image": "/learn/interactive/1-4/pages/page-039.svg",
+    "arHtml": "<h3>من الواقع</h3><p>1. أداة التوظيف التي تعلّمت الظلم</p><p>في 2018، نشرت وكالة رويترز أن أمازون أوقفت أداة تجريبية لفرز السير الذاتية.</p><p>تعلّمت الأداة من سير ذاتية لعشر سنوات، أغلب أصحابها رجال، فصارت تخفض تقييم السير التي تحتوي كلمة «women&#x27;s».</p>",
+    "enHtml": "<h3>Real Cases</h3><p>1. The Hiring Tool That Learned Unfairness</p><p>In 2018, Reuters reported that Amazon had stopped an experimental tool for sorting CVs.</p><p>The tool learned from ten years of CVs, mostly from men, so it lowered the rating of CVs containing the word &quot;women&#x27;s&quot;.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-039-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-039-en.m4a"
+   },
+   {
+    "no": 40,
+    "title": "تابع: من الواقع",
+    "image": "/learn/interactive/1-4/pages/page-040.svg",
+    "arHtml": "<h3>الدرس: هنا اجتمع باب البيانات والمتغير البديل معًا.</h3><p>2. دراسة «Gender Shades»</p><p>في 2018، اختبر باحثون من MIT أنظمة تجارية لتحليل الوجوه.</p><p>وصل الخطأ مع النساء ذوات البشرة الداكنة إلى نحو <bdi>35%</bdi>، بينما كان أقل من <bdi>1%</bdi> مع الرجال ذوي البشرة الفاتحة.</p><p>نساء ذوات بشرة داكنة: نحو <bdi>35%</bdi></p><p>رجال ذوو بشرة فاتحة: أقل من <bdi>1%</bdi></p>",
+    "enHtml": "<h3>The lesson: the data door and a proxy variable worked together here.</h3><p>2. The &quot;Gender Shades&quot; Study</p><p>In 2018, researchers at MIT tested commercial face-analysis systems.</p><p>The error rate reached about 35% for darker-skinned women but was under 1% for lighter-skinned men.</p><p>Darker-skinned women: about 35%</p><p>Lighter-skinned men: under 1%</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-040-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-040-en.m4a"
+   },
+   {
+    "no": 41,
+    "title": "تابع: من الواقع",
+    "image": "/learn/interactive/1-4/pages/page-041.svg",
+    "arHtml": "<h3>3. القبض الخطأ في ديترويت</h3><p>في 2020، قُبض على روبرت ويليامز خطأً في ديترويت بسبب نظام للتعرف على الوجه.</p><p>فكّر</p><p>من يُحاسَب هنا: الشركة المطوّرة، أم الشرطة التي اعتمدت على النظام دون تحقق؟</p>",
+    "enHtml": "<h3>3. The Wrongful Arrest in Detroit</h3><p>In 2020, Robert Williams was wrongly arrested in Detroit because of a face-recognition system.</p><p>Think</p><p>Who should be held answerable here: the company that built it, or the police who relied on it without checking?</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-041-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-041-en.m4a"
+   },
+   {
+    "no": 42,
+    "title": "دورك الآن",
+    "image": "/learn/interactive/1-4/pages/page-042.svg",
+    "arHtml": "<h3>دورك الآن</h3><p>محكمة الخوارزمية</p><p>القضية: كاميرا الحضور في المدرسة سجلت طالبًا «غائبًا» ثلاثة أيام وهو حاضر، فحُرم من دخول الامتحان.</p>",
+    "enHtml": "<h3>Your Turn</h3><p>The Algorithm Court</p><p>The case: the school&#x27;s attendance camera marked a student &quot;absent&quot; for three days while he was present, so he was not allowed to sit the exam.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-042-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-042-en.m4a"
+   },
+   {
+    "no": 43,
+    "title": "تابع: دورك الآن",
+    "image": "/learn/interactive/1-4/pages/page-043.svg",
+    "arHtml": "<h3>الأدوار</h3><p>محامي الطالب، وممثل الشركة المطوّرة، ومدير المدرسة، وهيئة المحلفين، وهي بقية الفصل.</p><p>القاعدة: كل طرف يدافع عن نفسه مستخدمًا مصطلحات الدرس.</p><p>أسئلة المحلفين</p><p>هل سبّب نقص البيانات تحيزًا؟</p><p>هل كان النظام شفافًا؟</p><p>من كان واجبه التحقق؟</p><p>أصدروا حكمًا، واذكروا سببه.</p>",
+    "enHtml": "<h3>The Roles</h3><p>The student&#x27;s lawyer, the developer company&#x27;s representative, the school principal, and the jury, which is the rest of the class.</p><p>The rule: each side defends itself using the lesson&#x27;s terms.</p><p>The Jury&#x27;s Questions</p><p>Did missing data cause bias?</p><p>Was the system transparent?</p><p>Whose duty was it to check?</p><p>Give a verdict, and state its reason.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-043-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-043-en.m4a"
+   },
+   {
+    "no": 44,
+    "title": "تابع: دورك الآن",
+    "image": "/learn/interactive/1-4/pages/page-044.svg",
+    "arHtml": "<h3>مناظرة: الأمان أم الخصوصية؟</h3><p>هل نركّب كاميرات تعرّف على الوجه في كل شوارع المدينة؟</p><p>في منتصف المناظرة يتبادل الفريقان الأدوار، لتتعلم أن تفهم الرأي الآخر، لا أن تنتصر فقط.</p><p>مثال لحل وسط: الكاميرات في المطارات فقط، بموافقة معلنة، وتُحذف التسجيلات بعد مدة محددة.</p>",
+    "enHtml": "<h3>Debate: Safety or Privacy?</h3><p>Should we install face-recognition cameras on every street in the city?</p><p>Halfway through, the teams swap sides, so you learn to understand the other view, not only to win.</p><p>A middle-ground example: cameras only in airports, with public consent, and recordings deleted after a set time.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-044-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-044-en.m4a"
+   },
+   {
+    "no": 45,
+    "title": "ورقة ليلة الامتحان",
+    "image": "/learn/interactive/1-4/pages/page-045.svg",
+    "arHtml": "<h3>ورقة ليلة الامتحان</h3><p>فخاخ تتكرر في الأسئلة</p><p>العبارة</p><p>الحكم</p><p>السبب</p><p>سرعة المعالجة البطيئة سبب للتحيز</p><p>السرعة لا علاقة لها بالعدل</p><p>لا مشكلة في الصندوق الأسود إذا صحت النتيجة</p><p>لا نستطيع التحقق منها</p>",
+    "enHtml": "<h3>Exam-Night Sheet</h3><p>Traps That Keep Coming Back</p><p>Statement</p><p>Verdict</p><p>Reason</p><p>Slow processing causes bias</p><p>×</p><p>Speed is unrelated to fairness</p><p>A black box is fine if the result is correct</p><p>×</p><p>We cannot verify it</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-045-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-045-en.m4a"
+   },
+   {
+    "no": 46,
+    "title": "تابع: ورقة ليلة الامتحان",
+    "image": "/learn/interactive/1-4/pages/page-046.svg",
+    "arHtml": "<h3>العبارة</h3><p>الحكم</p><p>السبب</p><p>المسؤول عن الخطأ محدد بوضوح</p><p>لم يُحدَّد بعد ويختلف بالطرف</p><p>تحيز البيانات قد يسبب تحيز الأحكام</p><p>فكرة الدرس الرئيسة</p><p>‏XAI يتيح فهم سبب الحكم</p><p>هذا تعريفه</p>",
+    "enHtml": "<h3>Statement</h3><p>Verdict</p><p>Reason</p><p>Who is responsible is clearly set</p><p>×</p><p>Not yet set; differs by party</p><p>Biased data can bias judgments</p><p>○</p><p>The lesson&#x27;s key idea</p><p>XAI explains why it judged</p><p>○</p><p>That is its definition</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-046-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-046-en.m4a"
+   },
+   {
+    "no": 47,
+    "title": "تابع: ورقة ليلة الامتحان",
+    "image": "/learn/interactive/1-4/pages/page-047.svg",
+    "arHtml": "<h3>العبارة</h3><p>الحكم</p><p>السبب</p><p>إنشاء أعمال إبداعية قضية خصوصية</p><p>القضيتان: المراقبة وجمع البيانات</p><p>كلمات تدلك على المبدأ</p><p>كلمات في السؤال</p><p>المبدأ</p><p>بغض النظر عن الجنس، دون تمييز</p><p>العدالة</p>",
+    "enHtml": "<h3>Statement</h3><p>Verdict</p><p>Reason</p><p>Creating works is a privacy issue</p><p>×</p><p>The two: surveillance and data collection</p><p>Words That Point to the Principle</p><p>Words in the question</p><p>Principle</p><p>Regardless of gender, no discrimination</p><p>Fairness</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-047-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-047-en.m4a"
+   },
+   {
+    "no": 48,
+    "title": "تابع: ورقة ليلة الامتحان",
+    "image": "/learn/interactive/1-4/pages/page-048.svg",
+    "arHtml": "<h3>كلمات في السؤال</h3><p>المبدأ</p><p>الإفصاح، سهل الفهم، توضيح العملية</p><p>الشفافية</p><p>البيانات الشخصية، الغرض الأصلي، الموافقة</p><p>حماية الخصوصية</p><p>يُحاسَب، يتحمل النتيجة، عندما يتبين الخطأ</p><p>المساءلة</p><p>خطة إجابة سؤال الـ 6 درجات</p>",
+    "enHtml": "<h3>Words in the question</h3><p>Principle</p><p>Disclosing, easy to understand, showing the process</p><p>Transparency</p><p>Personal data, original purpose, consent</p><p>Privacy protection</p><p>Answerable, bears the result, when it turns out wrong</p><p>Accountability</p><p>Plan for the 6-Mark Question</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-048-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-048-en.m4a"
+   },
+   {
+    "no": 49,
+    "title": "تابع: ورقة ليلة الامتحان",
+    "image": "/learn/interactive/1-4/pages/page-049.svg",
+    "arHtml": "<h3>حلّل كيف ينشأ التحيز الخوارزمي وكيف يُقلَّل.</h3><p>1. السبب (درجتان): بيانات تدريب متحيزة أو ناقصة، تمثل فئة أكثر من غيرها أو تحمل تمييزًا سابقًا.</p><p>2. الأثر (درجة): النظام يتعلم النمط ويكرره، فيظلم فئة معينة.</p><p>3. العدالة (درجة ونصف): نفحص تمثيل البيانات ونختبر النتائج عبر الفئات.</p><p>4. الشفافية (درجة ونصف): نوضح كيف يقرر النظام، فيُكتشف التحيز ويُصحَّح.</p><p>في الامتحان اكتب تعريف الكتاب أولًا، ثم أضف مثالك.</p>",
+    "enHtml": "<h3>Analyze how algorithmic bias arises and how it can be reduced.</h3><p>1. Cause (2 marks): biased or incomplete training data that over-represents one group or carries past discrimination.</p><p>2. Effect (1 mark): the system learns the pattern and repeats it, treating a group unfairly.</p><p>3. Fairness (1.5 marks): check how representative the data is and test results across groups.</p><p>4. Transparency (1.5 marks): show how the system decides, so bias can be found and fixed.</p><p>In the exam, write the textbook definition first, then add your example.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-049-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-049-en.m4a"
+   },
+   {
+    "no": 50,
+    "title": "رسالة أخيرة",
+    "image": "/learn/interactive/1-4/pages/page-050.svg",
+    "arHtml": "<h3>رسالة أخيرة</h3><p>الذكاء الاصطناعي ليس عدوًا ولا ساحرًا؛ إنه أداة قوية تعكس من صنعها ومن درّبها.</p><p>السؤال الحقيقي: هل استخدمناه نحن بعدل وشفافية واحترام ومساءلة؟</p><p>قد تصبح أنت المطوّر يومًا ما؛ فتذكّر الأسئلة الأربعة.</p>",
+    "enHtml": "<h3>A Final Message</h3><p>AI is neither an enemy nor a magician; it is a powerful tool that reflects those who built and trained it.</p><p>The real question: did we use it with fairness, transparency, respect, and accountability?</p><p>One day, you may be the developer; remember the four questions.</p>",
+    "audioAr": "/learn/interactive/1-4/audio/page-050-ar.m4a",
+    "audioEn": "/learn/interactive/1-4/audio/page-050-en.m4a"
+   }
+  ],
+  "audioCount": 50
+ },
+ "quiz": {
+  "mcq": [
+   {
+    "stem": "مطوّر يستخدم الرمز البريدي كبديل عن الأصل لتدريب نموذج منحاز. ما الحل الأنسب؟",
+    "options": [
+     "حذف المتغير وحده لإخفاء التحيّز من قاعدة البيانات",
+     "زيادة حجم التدريب مع الإبقاء على المتغير البديل",
+     "إزالة المتغير البديل ومراجعة البيانات بمشاركة أصحاب المصلحة",
+     "إخفاء مخرجات النموذج عن الجمهور مع إبقاء البيانات"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو إزالة المتغير البديل ومراجعة البيانات مع أصحاب المصلحة؛ فالمتغير البديل ينقل التحيّز بشكل غير مباشر، وحذف المتغير وحده أو زيادة الحجم أو إخفاء المخرجات يعالج المظهر لا السبب."
+   },
+   {
+    "stem": "فريق يريد تقليل أثر التحيّز الخوارزمي في قرارات التوظيف الآلي. أي إجراء أعلى أثرًا وأكثر عدالة؟",
+    "options": [
+     "تغيير اسم الشركة في المخرجات وإخفاء هوية النموذج",
+     "تدقيق بيانات التدريب والتحقق من تمثيل الفئات قبل النشر",
+     "زيادة سرعة المعالجة لتقليل زمن إصدار القرار",
+     "حذف سجل القرارات حتى لا يتعرض الفريق للمساءلة"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو تدقيق بيانات التدريب والتحقق من تمثيل الفئات لأن التحيّز الخوارزمي غالبًا يبدأ من البيانات؛ أما إخفاء الاسم وزيادة السرعة وحذف السجل فلا تعالج السبب بل تعرقل المساءلة."
+   },
+   {
+    "stem": "ما الغرض الأساسي من تطبيق مبدأ الذكاء الاصطناعي القابل للتفسير؟",
+    "options": [
+     "تسريع استجابة النموذج على الأجهزة المحمولة",
+     "تقليل حجم بيانات التدريب المطلوبة للنموذج",
+     "تمكين الإنسان من فهم سبب اتخاذ النظام لقراراته",
+     "إخفاء الأوزان الداخلية لحماية ملكية الشركة"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو تمكين الإنسان من فهم سبب اتخاذ النظام لقراره، وهو علاج مشكلة الصندوق الأسود؛ أما تسريع الاستجابة وتقليل البيانات وإخفاء الأوزان فلا تعبر عن الغرض الأساسي."
+   },
+   {
+    "stem": "نظام توظيف يستخدم العنوان كبديل غير مباشر عن الأصل. بأي سبب أدخل هذا المتغير التحيّز؟",
+    "options": [
+     "لأن بيانات التدريب كانت صغيرة الحجم فقط",
+     "لأن الترجمة الآلية أخطأت في قراءة السيرة الذاتية",
+     "لأنه متغير بديل يرتبط بصفة محمية فيمثلها ضمنيًا",
+     "لأن النظام عمل على جهاز طرفي غير آمن"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو أن العنوان متغير بديل يرتبط بصفة محمية فيدخل التحيّز دون أن يظهر؛ وليس السبب صغر البيانات ولا خطأ الترجمة الآلية ولا نوع الجهاز."
+   },
+   {
+    "stem": "أي مجموعة إجراءات تمثل أفضل معالجة لمشكلة الصندوق الأسود في تطبيق طبي؟",
+    "options": [
+     "منع الأطباء من الوصول إلى مخرجات النظام نهائيًا",
+     "الاعتماد الكامل على النتائج دون مراجعة بشرية لتسريع العمل",
+     "نشر بيانات المرضى لتحسين دقة النموذج في المرات القادمة",
+     "تفعيل أدوات قابلية التفسير مع مراجعة بشرية وسجل للمساءلة"
+    ],
+    "answer": 3,
+    "explain": "الخيار الصحيح هو تفعيل أدوات قابلية التفسير مع المراجعة البشرية وسجل المساءلة؛ أما منع الوصول والاعتماد الكامل بدون مراجعة ونشر بيانات المرضى فكلها إجراءات تضر الثقة والخصوصية والسلامة."
+   }
+  ],
+  "tf": [
+   {
+    "text": "تعني الشفافية إخفاء طريقة عمل النظام حماية لملكية الشركة.",
+    "answer": false,
+    "correction": "الشفافية تعني إظهار عملية اتخاذ القرار وطريقة عمل النظام بوضوح، والإخفاء يزيد مشكلة الصندوق الأسود ويضعف المساءلة."
+   },
+   {
+    "text": "إذا تعلّم النظام من قرارات بشرية قديمة كانت تميّز ضد فئة معينة فقد يكرر التمييز نفسه.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ بيانات التدريب القديمة قد تحمل تمييزًا تاريخيًا فيتعلّمه النظام ويظهر في أحكامه على الفئة نفسها."
+   },
+   {
+    "text": "من أسباب التحيّز الخوارزمي اختيار متغيرات غير مناسبة، وقد يكون المتغير البديل أحد صوره.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ فاختيار متغيرات غير مناسبة والمتغير البديل من أسباب التحيّز الخوارزمي إلى جانب بيانات التدريب المتحيزة."
+   },
+   {
+    "text": "حماية الخصوصية تقتضي التعامل مع البيانات الشخصية بشكل مناسب ومنع جمعها دون سبب.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ حماية الخصوصية من المبادئ الأخلاقية الأساسية ومعناها التعامل مع البيانات الشخصية بشكل مناسب وحمايتها."
+   }
+  ],
+  "fill": [
+   {
+    "text": "المبدأ الأخلاقي الذي يوجب وجود شخص مسؤول يجيب عن قرارات النظام هو .........",
+    "answer": "المساءلة"
+   },
+   {
+    "text": "المتغير الذي يمثل صفة محمية بشكل غير مباشر فيدخل التحيّز دون أن يظهر يسمى المتغير .........",
+    "answer": "البديل"
+   },
+   {
+    "text": "المبدأ الذي يعني إظهار طريقة عمل النظام وعملية اتخاذ قراراته بوضوح هو .........",
+    "answer": "الشفافية"
+   },
+   {
+    "text": "المفهوم القائل بحماية بيانات الأفراد الشخصية من الجمع والاستخدام غير المصرح به هو .........",
+    "answer": "الخصوصية"
+   }
+  ],
+  "essay": [
+   {
+    "prompt": "شركة تأمين تحدد أقساط العملاء بنموذج آلي لا يوضح أسباب قراره. قيّم هذا الوضع من منظور المسؤولية والعدالة، واقترح إجراءين.",
+    "model": "غياب تفسير القرار يجعل النموذج صندوقًا أسود؛ فلا تستطيع الشركة ولا العميل معرفة سبب ارتفاع القسط، فتضعف المساءلة ويصعب تصحيح الخطأ أو الاعتراض عليه. وفيه خطر عدالة إذا اعتمد النموذج ضمنيًا على خصائص كالعمر أو الجنس أو العنوان فأدى إلى تمييز بين فئات متشابهة. والإجراءان: إلزام الشركة بتوضيح العوامل المؤثرة في القرار للعميل مع مراجعة بشرية للحالات الاستثنائية، وتدقيق دوري لبيانات التدريب ونتائج النموذج لكشف التحيّز وتصحيحه."
+   },
+   {
+    "prompt": "قارن بين التحيّز الناتج عن بيانات التدريب والتحيّز الناتج عن تصميم النموذج، مع اقتراح إجراء وقائي لكل منهما.",
+    "model": "تحيّز بيانات التدريب مصدره البيانات نفسها: عينة غير ممثلة أو تاريخ أحكام مسبقة، فيتعلم النموذج منها. وتحيّز تصميم النموذج مصدره اختيارات المصمم: اختيار سمات غير مناسبة أو دالة هدف أو عتبة قرار تُهمّش فئة، حتى مع بيانات جيدة. الوقاية من الأول: تنويع البيانات وموازنة الفئات وتدقيقها، ومن الثاني: اختبار عينات متعددة ومراجعة مستقلة وشفافية في التصميم. والمبدأ الحاكم في الحالتين هو العدالة وعدم التمييز."
+   }
+  ]
+ }
+}

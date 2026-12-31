@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1080"
+     height="1350"
+     viewBox="0 0 1080 1350"
+     preserveAspectRatio="xMidYMid meet"
+     style="width:100%;height:auto;max-width:1080px;display:block;margin:0 auto;">
+  <title>الصيانة التنبؤية</title>
+  <desc>تابع: رحلة حبة الطماطم: الذكاء الاصطناعي في الصناعة</desc>
+<defs>
+  <linearGradient id="pmDesk" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#b07a45"/>
+    <stop offset="1" stop-color="#7d4f28"/>
+  </linearGradient>
+  <pattern id="pmRules" x="0" y="120" width="1080" height="40" patternUnits="userSpaceOnUse">
+    <line x1="0" y1="39.5" x2="1080" y2="39.5" stroke="#cfe0f0" stroke-width="1.4"/>
+  </pattern>
+</defs>
+<rect x="0" y="0" width="1080" height="1350" fill="url(#pmDesk)"/>
+<path d="M0 420 C 300 380, 700 470, 1080 410" fill="none" stroke="#3a2411" stroke-width="3" opacity=".12"/>
+<path d="M0 980 C 350 940, 720 1030, 1080 960" fill="none" stroke="#3a2411" stroke-width="3" opacity=".12"/>
+<rect x="40" y="38" width="1012" height="1290" fill="#3a2411" opacity=".18"/>
+<rect x="34" y="30" width="1012" height="1290" fill="#fffdf7"/>
+<rect x="67" y="120" width="946" height="1152" fill="url(#pmRules)"/>
+<rect x="67" y="64" width="946" height="1222" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+
+<defs>
+  <linearGradient id="ilWall" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#dff1f7"/>
+    <stop offset="1" stop-color="#ffffff"/>
+  </linearGradient>
+</defs>
+
+<!-- Info card -->
+<rect x="109" y="528" width="870" height="288" rx="16" fill="#22303f" opacity=".12"/>
+<rect x="105" y="522" width="870" height="288" rx="16" fill="#eaf2fb" stroke="#9db9d6" stroke-width="2"/>
+<rect x="961" y="538" width="6" height="256" rx="3" fill="#2f7fb5"/>
+
+<!-- Illustration: sensors warn a technician before the machine breaks down -->
+<rect x="109" y="852" width="866" height="394" rx="24" fill="#22303f" opacity=".18"/>
+<rect x="105" y="846" width="866" height="394" rx="24" fill="url(#ilWall)"/>
+
+<!-- Windows -->
+<rect x="150" y="868" width="70" height="40" rx="6" fill="#8fc9f2" stroke="#22303f" stroke-width="2.5"/>
+<rect x="250" y="868" width="70" height="40" rx="6" fill="#8fc9f2" stroke="#22303f" stroke-width="2.5"/>
+
+<!-- Floor -->
+<path d="M105 1188 L971 1188 L971 1216 Q971 1240 947 1240 L129 1240 Q105 1240 105 1216 Z" fill="#e8dfd1"/>
+
+<!-- Machine -->
+<rect x="680" y="1178" width="250" height="14" rx="4" fill="#17457f" stroke="#22303f" stroke-width="2.5"/>
+<rect x="690" y="930" width="230" height="250" rx="10" fill="#2f7fb5" stroke="#22303f" stroke-width="2.5"/>
+<rect x="690" y="930" width="230" height="40" rx="10" fill="#17457f" stroke="#22303f" stroke-width="2.5"/>
+<circle cx="870" cy="950" r="7" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/>
+<circle cx="895" cy="950" r="7" fill="#4fc3e8" stroke="#22303f" stroke-width="2.5"/>
+<g transform="translate(800 1050)">
+  <rect x="-8" y="-52" width="16" height="104" rx="3" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/>
+  <g transform="rotate(45)"><rect x="-8" y="-52" width="16" height="104" rx="3" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/></g>
+  <g transform="rotate(90)"><rect x="-8" y="-52" width="16" height="104" rx="3" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/></g>
+  <g transform="rotate(135)"><rect x="-8" y="-52" width="16" height="104" rx="3" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/></g>
+  <circle cx="0" cy="0" r="42" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="0" cy="0" r="14" fill="#17457f" stroke="#22303f" stroke-width="2.5"/>
+</g>
+<g transform="translate(870 1140)">
+  <rect x="-6" y="-36" width="12" height="72" rx="3" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/>
+  <g transform="rotate(45)"><rect x="-6" y="-36" width="12" height="72" rx="3" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/></g>
+  <g transform="rotate(90)"><rect x="-6" y="-36" width="12" height="72" rx="3" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/></g>
+  <g transform="rotate(135)"><rect x="-6" y="-36" width="12" height="72" rx="3" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/></g>
+  <circle cx="0" cy="0" r="28" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="0" cy="0" r="9" fill="#17457f" stroke="#22303f" stroke-width="2.5"/>
+</g>
+
+<!-- Vibration lines -->
+<path d="M934 980 q 8 10 0 20 q -8 10 0 20 q 8 10 0 20" fill="none" stroke="#2f7fb5" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M952 990 q 8 10 0 20 q -8 10 0 20 q 8 10 0 20" fill="none" stroke="#2f7fb5" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M740 914 q 10 -8 20 0 q 10 8 20 0" fill="none" stroke="#2f7fb5" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M830 914 q 10 -8 20 0 q 10 8 20 0" fill="none" stroke="#2f7fb5" stroke-width="2.5" stroke-linecap="round"/>
+
+<!-- Dotted data lines from sensors to tablet -->
+<path d="M700 990 Q 680 945 650 935" fill="none" stroke="#17457f" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 9"/>
+<path d="M700 1140 Q 630 1060 650 935" fill="none" stroke="#17457f" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 9"/>
+<path d="M650 935 C 560 880, 420 880, 345 950" fill="none" stroke="#17457f" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 9"/>
+
+<!-- Sensors -->
+<circle cx="712" cy="990" r="13" fill="#4fc3e8" stroke="#22303f" stroke-width="2.5"/>
+<circle cx="712" cy="990" r="5" fill="#17457f"/>
+<circle cx="712" cy="1140" r="13" fill="#4fc3e8" stroke="#22303f" stroke-width="2.5"/>
+<circle cx="712" cy="1140" r="5" fill="#17457f"/>
+
+<!-- Tablet on a stand -->
+<ellipse cx="245" cy="1182" rx="40" ry="8" fill="#17457f" stroke="#22303f" stroke-width="2.5"/>
+<rect x="236" y="1058" width="18" height="122" rx="4" fill="#7f95ab" stroke="#22303f" stroke-width="2.5"/>
+<rect x="150" y="920" width="190" height="140" rx="14" fill="#17457f" stroke="#22303f" stroke-width="2.5"/>
+<rect x="162" y="932" width="166" height="116" rx="6" fill="#dff1f7"/>
+<path d="M175 1036 L 318 1036 M175 1036 L 175 990" fill="none" stroke="#7f95ab" stroke-width="2.5" stroke-linecap="round"/>
+<polyline points="180,1028 210,1016 242,1020 276,994 314,956" fill="none" stroke="#c96a1b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="200,940 222,978 178,978" fill="#c96a1b" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="198.5" y="950" width="3" height="16" rx="1.5" fill="#ffffff"/>
+<circle cx="200" cy="971" r="2.2" fill="#ffffff"/>
+
+<!-- Technician walking toward the machine -->
+<polygon points="462,1078 486,1078 462,1180 440,1180" fill="#17457f" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="482,1078 506,1078 538,1178 516,1182" fill="#17457f" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="447" cy="1184" rx="16" ry="7" fill="#22303f"/>
+<ellipse cx="532" cy="1184" rx="16" ry="7" fill="#22303f"/>
+<polygon points="462,998 476,1002 462,1064 448,1060" fill="#2f7fb5" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="455" cy="1066" r="7" fill="#d59f6f" stroke="#22303f" stroke-width="2.5"/>
+<rect x="458" y="990" width="52" height="96" rx="14" fill="#2f7fb5" stroke="#22303f" stroke-width="2.5"/>
+<rect x="458" y="1050" width="52" height="8" fill="#ffd24a"/>
+<rect x="488" y="1006" width="14" height="14" rx="3" fill="#dff1f7" stroke="#22303f" stroke-width="2.5"/>
+<circle cx="484" cy="966" r="22" fill="#d59f6f" stroke="#22303f" stroke-width="2.5"/>
+<path d="M460 962 A24 24 0 0 1 508 962 Z" fill="#ffd24a" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="455" y="958" width="58" height="8" rx="4" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/>
+<rect x="488" y="970" width="20" height="9" rx="4" fill="#8fc9f2" stroke="#22303f" stroke-width="2.5"/>
+<path d="M494 984 Q 499 988 504 984" fill="none" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+<g transform="translate(552 1040) rotate(-40)">
+  <rect x="-4" y="-34" width="8" height="40" rx="3" fill="#7f95ab" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="0" cy="-40" r="10" fill="#7f95ab" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="-3" y="-52" width="6" height="10" fill="#dff1f7"/>
+</g>
+<polygon points="498,998 512,1004 548,1040 538,1050" fill="#2f7fb5" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="546" cy="1048" r="8" fill="#d59f6f" stroke="#22303f" stroke-width="2.5"/>
+
+<rect x="105" y="846" width="866" height="394" rx="24" fill="none" stroke="#22303f" stroke-width="2.5"/>
+
+<!-- Header icon: gear -->
+<g transform="translate(120 90)">
+  <g transform="translate(28 28)">
+    <rect x="-5" y="-24" width="10" height="48" rx="2" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/>
+    <g transform="rotate(45)"><rect x="-5" y="-24" width="10" height="48" rx="2" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/></g>
+    <g transform="rotate(90)"><rect x="-5" y="-24" width="10" height="48" rx="2" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/></g>
+    <g transform="rotate(135)"><rect x="-5" y="-24" width="10" height="48" rx="2" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/></g>
+    <circle cx="0" cy="0" r="18" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="6" fill="#17457f"/>
+  </g>
+</g>
+
+<!-- Icon beside paragraph: sensor signal -->
+<g>
+  <circle cx="900" cy="400" r="14" fill="#4fc3e8" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="900" cy="400" r="5" fill="#17457f"/>
+  <path d="M874 386 q -10 14 0 28" fill="none" stroke="#2f7fb5" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M862 380 q -14 20 0 40" fill="none" stroke="#2f7fb5" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M926 386 q 10 14 0 28" fill="none" stroke="#2f7fb5" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M938 380 q 14 20 0 40" fill="none" stroke="#2f7fb5" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+
+<!-- Card icon: open book -->
+<g transform="translate(130 534)">
+  <path d="M28 10 C 20 4, 8 4, 2 8 L 2 44 C 8 40, 20 40, 28 46 Z" fill="#dff1f7" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M28 10 C 36 4, 48 4, 54 8 L 54 44 C 48 40, 36 40, 28 46 Z" fill="#ffffff" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M9 18 L 21 18 M9 26 L 21 26 M35 18 L 47 18 M35 26 L 47 26" fill="none" stroke="#2f7fb5" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+
+<!-- Text -->
+<text x="950" y="154" direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="32" font-weight="bold" fill="#c0392b">الصيانة التنبؤية</text>
+<text x="120" y="194" direction="ltr" unicode-bidi="plaintext" text-anchor="start" font-family="Segoe Print, Comic Sans MS, Arial, sans-serif" font-size="31" font-weight="bold" fill="#c0392b">Predictive Maintenance</text>
+
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="950" y="234"><tspan x="950"><tspan font-weight="bold" fill="#17457f">حساسات</tspan> تجمع بيانات الماكينة، مثل <tspan fill="#c96a1b">الاهتزاز</tspan></tspan></text>
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="950" y="274"><tspan x="950"><tspan fill="#c96a1b">والحرارة،</tspan> فيتوقع الذكاء الاصطناعي عطلها</tspan></text>
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="950" y="314"><tspan x="950">قبل أن يحدث، ليصلحها الفني في الوقت المناسب.</tspan></text>
+<text x="120" y="354" direction="ltr" unicode-bidi="plaintext" text-anchor="start" font-family="Segoe Print, Comic Sans MS, Arial, sans-serif" font-size="29" fill="#152b42">
+  <tspan x="120" dy="0"><tspan font-weight="bold" fill="#17457f">Sensors</tspan> collect machine data, such as</tspan>
+  <tspan x="120" dy="40"><tspan fill="#c96a1b">vibration and heat,</tspan> so AI can predict</tspan>
+  <tspan x="120" dy="40">a failure before it happens and a</tspan>
+  <tspan x="120" dy="40">technician can fix it in time.</tspan>
+</text>
+
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="935" y="554"><tspan x="935">انتبه: <tspan font-weight="bold" fill="#c0392b">الصيانة التنبؤية</tspan> لأعطال الماكينات</tspan></text>
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="935" y="594"><tspan x="935">والمعدات، أما عيوب المنتجات فيكشفها</tspan></text>
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="935" y="634"><tspan x="935"><tspan font-weight="bold" fill="#17457f">فحص الجودة.</tspan></tspan></text>
+<text x="140" y="674" direction="ltr" unicode-bidi="plaintext" text-anchor="start" font-family="Segoe Print, Comic Sans MS, Arial, sans-serif" font-size="29" fill="#152b42">
+  <tspan x="140" dy="0">Note: <tspan font-weight="bold" fill="#c0392b">predictive maintenance</tspan> is about</tspan>
+  <tspan x="140" dy="40">machine and equipment failures;</tspan>
+  <tspan x="140" dy="40">product defects are found by</tspan>
+  <tspan x="140" dy="40"><tspan font-weight="bold" fill="#17457f">quality inspection.</tspan></tspan>
+</text>
+</svg>

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import {
   AuthLoading,
   Authenticated,
@@ -11,20 +11,57 @@ import {
 import { useAuthActions } from "@convex-dev/auth/react";
 import { api } from "../../convex/_generated/api";
 import { CONVEX_CONFIGURED } from "@/lib/convex-ready";
+import { SITE } from "@/lib/site";
+
+const NAV = [
+  { href: "/", label: "الرئيسية" },
+  { href: "/units", label: "الوحدات" },
+  { href: "/exams", label: "الاختبار الشامل" },
+  { href: "/glossary", label: "المصطلحات" },
+  { href: "/search", label: "بحث" },
+  { href: "/pricing", label: "الاشتراكات" },
+];
 
 export function SiteHeader() {
+  const pathname = usePathname();
   return (
-    <header className="border-b bg-white">
-      <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3">
-        <Link href="/" className="text-sm font-bold sm:text-base">
-          منصة البرمجة والذكاء الاصطناعي
+    <header className="sticky top-0 z-50 border-b border-line bg-white/90 backdrop-blur">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-2.5">
+        <Link href="/" className="flex items-center gap-2.5">
+          <img src={SITE.logo} alt="" width={40} height={40} className="h-10 w-10 rounded-xl" />
+          <span className="leading-tight">
+            <span className="block text-sm font-extrabold text-navy sm:text-base">
+              {SITE.name}
+            </span>
+            <span className="block text-[11px] text-muted">
+              {SITE.subject} — البكالوريا المصرية
+            </span>
+          </span>
         </Link>
-        <nav className="flex items-center gap-2 text-sm sm:gap-3">
-          <Link href="/units" className="hover:underline">
-            الوحدات
-          </Link>
+
+        <div className="flex flex-wrap items-center gap-1 sm:gap-2">
+          <nav className="flex items-center gap-1 text-sm">
+            {NAV.map((item) => {
+              const active =
+                item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className={
+                    "rounded-lg px-2.5 py-1.5 font-semibold transition-colors sm:px-3 " +
+                    (active
+                      ? "bg-cream text-navy"
+                      : "text-muted hover:bg-cream hover:text-navy")
+                  }
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
+          </nav>
           {CONVEX_CONFIGURED ? <AuthControls /> : null}
-        </nav>
+        </div>
       </div>
     </header>
   );
@@ -34,18 +71,23 @@ function AuthControls() {
   return (
     <>
       <AuthLoading>
-        <span className="text-slate-400">…</span>
+        <span className="px-2 text-slate-400">…</span>
       </AuthLoading>
       <Unauthenticated>
-        <Link href="/login" className="hover:underline">
-          دخول
-        </Link>
-        <Link
-          href="/register"
-          className="rounded bg-blue-600 px-3 py-1.5 text-white"
-        >
-          إنشاء حساب
-        </Link>
+        <div className="flex items-center gap-1.5 border-s border-line ps-2 sm:gap-2 sm:ps-3">
+          <Link
+            href="/login"
+            className="rounded-lg px-2.5 py-1.5 text-sm font-semibold text-navy hover:bg-cream sm:px-3"
+          >
+            دخول
+          </Link>
+          <Link
+            href="/register"
+            className="rounded-lg bg-navy px-3 py-1.5 text-sm font-bold text-white transition-colors hover:bg-navy-2 sm:px-4"
+          >
+            إنشاء حساب
+          </Link>
+        </div>
       </Unauthenticated>
       <Authenticated>
         <SignedInLinks />
@@ -59,18 +101,24 @@ function SignedInLinks() {
   const { signOut } = useAuthActions();
   const me = useQuery(api.users.me);
   return (
-    <>
-      <Link href="/student" className="hover:underline">
+    <div className="flex items-center gap-1.5 border-s border-line ps-2 text-sm sm:gap-2 sm:ps-3">
+      <Link
+        href="/student"
+        className="rounded-lg px-2.5 py-1.5 font-semibold text-navy hover:bg-cream sm:px-3"
+      >
         لوحة الطالب
       </Link>
       {me?.role === "admin" ? (
-        <Link href="/admin" className="hover:underline">
+        <Link
+          href="/admin"
+          className="rounded-lg px-2.5 py-1.5 font-semibold text-navy hover:bg-cream sm:px-3"
+        >
           لوحة المدير
         </Link>
       ) : null}
       <button
         type="button"
-        className="rounded border px-3 py-1.5"
+        className="rounded-lg border border-line px-3 py-1.5 font-semibold text-muted hover:bg-cream hover:text-navy"
         onClick={async () => {
           await signOut();
           router.replace("/");
@@ -79,6 +127,6 @@ function SignedInLinks() {
       >
         خروج
       </button>
-    </>
+    </div>
   );
 }

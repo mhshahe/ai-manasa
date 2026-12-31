@@ -1,0 +1,506 @@
+{
+ "code": "2-2",
+ "unit": 2,
+ "title": "تصميم أمن الشبكات",
+ "bookPages": "38–43",
+ "explanationHtml": "<p>شبكة أي مؤسسة فيها بيانات سرية — سجلات عملاء وملفات مالية ورسائل خاصة — والمهاجمين بيدوّروا على طريق دخول باستمرار. <strong>وقفل واحد على الباب مش كفاية:</strong> لو اتفتح، كل اللي جوّه مكشوف.</p>\n<p>الدرس ده بيجاوب على سؤال واحد: <strong>إزاي تصمّم شبكة بحيث لو اتخرقت طبقة حماية، النظام يفضل محمي؟</strong></p>\n<p>ده تاني درس في الفصل التاني (الأمن السيبراني) من منهج البرمجة والذكاء الاصطناعي، وبيكمّل على الدرس 2-1: الأول كان عن تأمين <em>الاتصال</em>، وده عن تأمين <em>الشبكة</em>.</p>\n<h2>أهداف الدرس</h2>\n<ul>\n<li>تشرح أدوار الجدار الناري والـVPN والـDMZ في حماية الشبكة.</li>\n<li>توصف الدفاع في العمق وانعدام الثقة، وتشرح ليه الوصول المتحقَّق منه على طبقات أقوى من حاجز واحد.</li>\n</ul>\n<h2>أولًا: الجدار الناري</h2>\n<p><strong>الجدار الناري (Firewall)</strong> نظام متركّب عند <strong>نقطة دخول وخروج</strong> الشبكة، بيسمح أو يمنع الاتصال حسب <strong>قواعد متحدّدة مقدمًا</strong>.</p>\n<p><strong>مثال من الكتاب:</strong> اسمح بالوصول لسيرفر الويب، لكن امنع الوصول الخارجي المباشر لسيرفر قاعدة البيانات.</p>\n<h2>ثانيًا: VPN</h2>\n<p><strong>الشبكة الخاصة الافتراضية (VPN)</strong> تقنية بتعمل <strong>خط خاص افتراضي مشفّر — نفق</strong> — فوق الإنترنت، فتقدر تتصل بشبكة بأمان من مكان بعيد.</p>\n<p><strong>استخداماتها الأساسية:</strong></p>\n<ul>\n<li><strong>العمل عن بُعد</strong> — الاتصال بشبكة المؤسسة من البيت أو من برّه بأمان.</li>\n<li><strong>ربط الفروع</strong> — وصل مكاتب في أماكن مختلفة بأمان.</li>\n</ul>\n<p>وعشان المحتوى بيتشفّر، <strong>خطر التنصّت بيقل حتى على واي فاي عام</strong>.</p>\n<h2>ثالثًا: DMZ</h2>\n<p><strong>المنطقة منزوعة السلاح (DMZ)</strong> منطقة بتتحط فيها السيرفرات المكشوفة للشبكة الخارجية — سيرفرات الويب والبريد — <strong>منفصلة عن الشبكة الداخلية</strong>.</p>\n<div class=\"notice\"><strong>الفايدة:</strong> لو سيرفر عام اتهاجم، الضرر <strong>ما يوصلش للشبكة الداخلية</strong>. يعني الـDMZ مش بتمنع الاختراق — هي بتحدّد نطاقه.</div>\n<h2>رابعًا: الدفاع في العمق</h2>\n<p><strong>الدفاع في العمق (Defense in depth)</strong> مفهوم وضع <strong>طبقات حماية متعددة</strong>، بحيث لو اتخرقت واحدة، اللي بعدها لسه بتحمي النظام.</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>الطبقة</th>\n<th>أمثلة على الإجراءات</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>1 — مدخل الشبكة</strong></td>\n<td>منع الاتصالات غير المصرّح بها بالجدار الناري</td>\n</tr>\n<tr>\n<td><strong>2 — مسار الاتصال</strong></td>\n<td>تشفير الاتصال باستخدام VPN</td>\n</tr>\n<tr>\n<td><strong>3 — مكان السيرفرات</strong></td>\n<td>فصل السيرفرات العامة عن الشبكة الداخلية باستخدام DMZ</td>\n</tr>\n<tr>\n<td><strong>4 — نقاط النهاية</strong></td>\n<td>تركيب برامج مكافحة الفيروسات وتحديث نظام التشغيل</td>\n</tr>\n</tbody>\n</table></div><figcaption>أربع طبقات، كل واحدة بتغطي اللي قبلها لو فشلت.</figcaption>\n<h2>خامسًا: انعدام الثقة</h2>\n<p><strong>انعدام الثقة (Zero trust)</strong> مفهوم أمني معناه إن النظام <strong>مايثقش في أي اتصال — حتى الجاي من جوّه شبكة المؤسسة</strong> — وبيتحقّق منه <strong>في كل مرة</strong>.</p>\n<p><strong>مثال:</strong> حتى الوصول من جوّه المؤسسة، بيتعمل له تحقق من الهوية وفحص لصلاحيات الوصول في كل مرة.</p>\n<h3>ليه المفهوم ده ظهر أصلًا؟</h3>\n<p>أمن الشبكات التقليدي كان متصمّم أساسًا حوالين حماية <strong>المحيط (perimeter)</strong>، على افتراض إن «جوّه شبكة المؤسسة آمن، وبرّه خطر».</p>\n<p>لكن مع انتشار <strong>الخدمات السحابية والعمل عن بُعد</strong>، الحدود بين «جوّه» و«برّه» بقت غير واضحة — الموظف بيشتغل من البيت، والبيانات على سيرفر شركة تانية. فالافتراض القديم اتكسر.</p>\n<div class=\"notice\"><strong>الفرق في جملة:</strong> النموذج القديم بيسأل «أنت جوّه ولا برّه؟». وانعدام الثقة بيسأل «<strong>أنت مين، وعندك صلاحية إيه — كل مرة؟</strong>».</div>\n<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المصطلح</th>\n<th>English</th>\n<th>المعنى</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>الجدار الناري</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Firewall</td>\n<td>نظام متركّب عند نقطة دخول وخروج الشبكة، بيسمح أو يمنع الاتصال حسب قواعد متحدّدة مقدمًا.</td>\n</tr>\n<tr>\n<td><strong>الشبكة الخاصة الافتراضية</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">VPN — Virtual Private Network</td>\n<td>تقنية بتعمل خط خاص افتراضي مشفّر (نفق) فوق الإنترنت، فتقدر تتصل بالشبكة بأمان من مكان بعيد.</td>\n</tr>\n<tr>\n<td><strong>المنطقة منزوعة السلاح</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">DMZ — Demilitarized Zone</td>\n<td>منطقة بتتحط فيها السيرفرات المكشوفة للخارج (ويب، بريد) منفصلة عن الشبكة الداخلية.</td>\n</tr>\n<tr>\n<td><strong>الدفاع في العمق</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Defense in depth</td>\n<td>مفهوم بيقول: حُط طبقات حماية فوق بعض، فلو اتخرقت واحدة اللي بعدها لسه بتحمي.</td>\n</tr>\n<tr>\n<td><strong>انعدام الثقة</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Zero trust</td>\n<td>مفهوم أمني: النظام <strong>مايثقش في أي اتصال</strong> — حتى من جوّه شبكة المؤسسة — وبيتحقّق منه في كل مرة.</td>\n</tr>\n<tr>\n<td><strong>المحيط</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Perimeter</td>\n<td>حدود شبكة المؤسسة. النموذج القديم كان بيفترض إن جوّه المحيط آمن وبرّه خطر.</td>\n</tr>\n<tr>\n<td><strong>نقاط النهاية</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Endpoints</td>\n<td>الأجهزة اللي في آخر الشبكة — لابتوبات وموبايلات وسيرفرات.</td>\n</tr>\n</tbody>\n</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>\n<h2>حل أسئلة الكتاب</h2>\n<h3>1) إيه اسم النظام المتركّب عند نقطة دخول وخروج الشبكة اللي بيسمح أو يمنع الاتصال حسب قواعد؟</h3>\n<p><strong>الجدار الناري (Firewall)</strong>.</p>\n<h3>2) إيه الاختصار من تلات حروف للتقنية اللي بتعمل خط خاص افتراضي مشفّر فوق الإنترنت؟</h3>\n<p><strong>VPN</strong> — الشبكة الخاصة الافتراضية.</p>\n<h3>3) إيه الاختصار من تلات حروف للمنطقة اللي بتتحط فيها السيرفرات المكشوفة للخارج منفصلة عن الشبكة الداخلية؟</h3>\n<p><strong>DMZ</strong> — المنطقة منزوعة السلاح.</p>\n<h3>4) إيه اسم مفهوم وضع طبقات حماية متعددة فوق بعض؟</h3>\n<p><strong>الدفاع في العمق (Defense in depth)</strong>.</p>\n<h3>5) صح ولا غلط: «الـDMZ نظام بيكشف كل السيرفرات للخارج».</h3>\n<p><strong>غلط ✗</strong> — الـDMZ منطقة بتتحط فيها <strong>السيرفرات العامة بس</strong>، <strong>منفصلة</strong> عن الشبكة الداخلية. هي بتعزل مش بتكشف.</p>\n<p class=\"note\">الغلطة دي بتيجي من ترجمة الاسم حرفيًا. فكّر فيها كـ«غرفة استقبال» — الضيوف بيدخلوا لحد هناك بس، ومش بيوصلوا لباقي البيت.</p>\n<h3>6) صح ولا غلط: «استخدام VPN بيقلّل خطر التنصّت حتى على واي فاي عام».</h3>\n<p><strong>صح ✓</strong> — لأن محتوى الاتصال بيتشفّر، فحتى لو حد اعترضه مش هيقدر يقراه.</p>\n<h3>7) وصّل: (أ) خط خاص افتراضي مشفّر فوق الإنترنت للاتصال الآمن من بعيد · (ب) منطقة السيرفرات المكشوفة منفصلة عن الداخل · (ج) نظام بيسمح أو يمنع الاتصال حسب قواعد.</h3>\n<p><strong>أ ← VPN</strong> · <strong>ب ← DMZ</strong> · <strong>ج ← الجدار الناري</strong>.</p>\n<h3>8) ليه أأمن إننا نحط سيرفر الويب العام في DMZ بدل ما يبقى جوّه الشبكة الداخلية؟</h3>\n<p>لأن سيرفر الويب <strong>مكشوف للإنترنت بطبيعته</strong>، يعني هو أكتر حاجة معرّضة للهجوم.</p>\n<p>لو كان جوّه الشبكة الداخلية واتخرق، المهاجم يبقى <strong>جوّه</strong> مع بيانات العملاء والملفات المالية. ولو كان في DMZ، اختراقه بيوصل <strong>للـDMZ بس</strong>، والشبكة الداخلية تفضل محمية.</p>\n<p class=\"note\">دي بالظبط فكرة الدفاع في العمق مطبّقة على مكان السيرفر: <strong>الاختراق بيحصل، والمهم إنه ما يوصلش لكل حاجة.</strong></p>\n<h2>أكتر تلات غلطات في الدرس ده</h2>\n<ol>\n<li><strong>فهم الـDMZ كإنها بتكشف السيرفرات.</strong> العكس — هي بتعزلها عن الداخل.</li>\n<li><strong>الخلط بين الدفاع في العمق وانعدام الثقة.</strong> الدفاع في العمق عن <em>عدد الطبقات</em>، وانعدام الثقة عن <em>التحقق من كل وصول</em> حتى من الداخل. ممكن تطبّق الاتنين مع بعض.</li>\n<li><strong>الاعتقاد إن الـVPN بيحمي من كل حاجة.</strong> هو بيشفّر <em>مسار الاتصال</em> بس — مش بيمنع دخول غير مصرّح ولا بيحمي نقاط النهاية.</li>\n</ol>\n<h2>تحميل الكتاب</h2>\n<ul>\n<li>كتاب البرمجة والذكاء الاصطناعي — الجزء الأول (عربي) — الدرس من صفحة 38</li>\n<li>Programming &amp; AI — Part 1 (English) — الدرس من صفحة 41</li>\n</ul>\n<h2>باقي الدروس</h2>\n<p>→ الدرس السابق 2-1 &nbsp;·&nbsp; كل دروس المنهج &nbsp;·&nbsp; الدرس التالي 2-3 ←</p>\n<p class=\"ebc-subject-refs\"><strong>مراجع البرمجة:</strong> <strong>قاموس مصطلحات البرمجة</strong> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <strong>توزيع المنهج</strong> — خطة أسبوعية بصفحات الكتاب</p>\n<h2>جرّب نفسك في الفصل الثاني</h2>\n<p><strong>25 سؤال اختيار من متعدد</strong> على الجزء ده — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>\n<h2>المصدر</h2>\n<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من المكتبة الإلكترونية. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في سياسة التصحيح.</p>",
+ "interactive": {
+  "pages": [
+   {
+    "no": 1,
+    "title": "الوحدة الثانية ـ الدرس الثاني",
+    "image": "/learn/interactive/2-2/pages/page-001.svg",
+    "arHtml": "<h3>الوحدة الثانية ـ الدرس الثاني</h3><h3>تصميم أمان الشبكات</h3>",
+    "enHtml": "<h3>Lesson 2-2</h3><h3>Network Security Design</h3>",
+    "audioAr": "/learn/interactive/2-2/audio/page-001-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-001-en.m4a"
+   },
+   {
+    "no": 2,
+    "title": "قبل أن نبدأ: الفيلا والخزنة",
+    "image": "/learn/interactive/2-2/pages/page-002.svg",
+    "arHtml": "<h3>قبل أن نبدأ: الفيلا والخزنة</h3><p>تخيّل أن عندك فيلا، وبداخلها خزنة مليئة بالذهب.</p><p>كيف ستحميها؟ فكّر في ثلاث وسائل قبل أن تكمل القراءة.</p><p>السور والبواب</p><p>الكاميرات</p><p>الباب الحديد</p><p>قفل الغرفة</p><p>الخزنة</p><p>كل وسيلة حماية طبقة، والذهب في المنتصف.</p>",
+    "enHtml": "<h3>Before We Start: The Villa and the Safe</h3><p>Imagine you own a villa with a safe full of gold inside it.</p><p>How would you protect it? Think of three ways before you read on.</p><p>Wall and guard</p><p>Cameras</p><p>Steel door</p><p>Room lock</p><p>Safe</p><p>Each protection is a layer, and the gold is in the middle.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-002-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-002-en.m4a"
+   },
+   {
+    "no": 3,
+    "title": "تابع: قبل أن نبدأ: الفيلا والخزنة",
+    "image": "/learn/interactive/2-2/pages/page-003.svg",
+    "arHtml": "<h3>والآن: لو نام البواب، هل سيُسرق الذهب؟</h3><p>لا، فما زال هناك الباب الحديد، وأقفال الغرف، والخزنة نفسها.</p><p>هذه الفكرة لها اسم: الدفاع في العمق Defense in Depth.</p><p>واليوم سنبني الفيلا نفسها، لكن لشبكة مؤسسة.</p><p>نام البواب، لكن الذهب ما زال في أمان.</p>",
+    "enHtml": "<h3>Now: if the guard falls asleep, will the gold be stolen?</h3><p>No. There is still the steel door, the room locks, and the safe itself.</p><p>This idea has a name: defense in depth.</p><p>Today we will build the same villa, but for an organization&#x27;s network.</p><p>The guard is asleep, but the gold is still safe.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-003-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-003-en.m4a"
+   },
+   {
+    "no": 4,
+    "title": "تابع: قبل أن نبدأ: الفيلا والخزنة",
+    "image": "/learn/interactive/2-2/pages/page-004.svg",
+    "arHtml": "<h3>من الفيلا إلى الشبكة</h3><p>لكل وسيلة في الفيلا إجراء يقابلها في الشبكة.</p><p>السور والبواب</p><p>جدار الحماية</p><p>سيارة مصفّحة</p><p>الشبكة الافتراضية الخاصة</p><p>صالون الضيوف</p><p>المنطقة المعزولة</p><p>قفل لكل غرفة</p><p>حماية الأجهزة الطرفية</p><p>رقم الخزنة يُطلب من الجميع</p><p>نهج انعدام الثقة</p><p>الفيلا كلها معًا</p><p>الدفاع في العمق</p><p>احفظ هذه الخريطة جيدًا؛ فهي مفتاح الدرس كله.</p>",
+    "enHtml": "<h3>From the Villa to the Network</h3><p>Every villa protection has a network match.</p><p>Wall and guard</p><p>Firewall</p><p>Armored car</p><p>VPN</p><p>Guest room</p><p>DMZ</p><p>A lock on every room</p><p>Endpoint protection</p><p>Everyone gives the safe code</p><p>Zero trust</p><p>The whole villa together</p><p>Defense in depth</p><p>Keep this map in mind; it is the key to the whole lesson.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-004-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-004-en.m4a"
+   },
+   {
+    "no": 5,
+    "title": "كلمات الأساس",
+    "image": "/learn/interactive/2-2/pages/page-005.svg",
+    "arHtml": "<h3>كلمات الأساس</h3><p>الشبكة الداخلية Internal Network: جزء المؤسسة الخاص، أي «داخل البيت».</p><p>الشبكة الخارجية External Network: كل ما خارج سيطرة المؤسسة، مثل الإنترنت، أي «الشارع».</p><p>حركة مرور الشبكة Network Traffic: بيانات تتنقل بين الأجهزة في وحدات صغيرة اسمها الحزم Packets.</p>",
+    "enHtml": "<h3>The Basic Words</h3><p>Internal network: the organization&#x27;s private part — &quot;inside the house.&quot;</p><p>External network: everything outside the organization&#x27;s control, like the Internet — &quot;the street.&quot;</p><p>Network traffic: data moving between devices in small units called packets.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-005-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-005-en.m4a"
+   },
+   {
+    "no": 6,
+    "title": "تابع: كلمات الأساس",
+    "image": "/learn/interactive/2-2/pages/page-006.svg",
+    "arHtml": "<h3>الأصل Asset: أي شيء له قيمة ويحتاج إلى حماية، مثل قاعدة بيانات العملاء.</h3><p>التهديد Threat: أي شيء قد يضر أصلًا: مهاجم، أو فيروس، أو خطأ موظف.</p><p>الخطر Risk: احتمال وقوع التهديد فعلًا، وحجم ضرره لو وقع.</p><p>انتبه: اللص في المدينة تهديد، واحتمال دخوله بيتك أنت هو الخطر.</p>",
+    "enHtml": "<h3>Asset: anything valuable that needs protection, like a customer database.</h3><p>Threat: anything that could harm an asset: an attacker, a virus, or a staff mistake.</p><p>Risk: how likely a threat is to happen, and how much harm it causes.</p><p>Careful: a thief in the city is a threat; the chance he enters your house is the risk.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-006-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-006-en.m4a"
+   },
+   {
+    "no": 7,
+    "title": "تابع: كلمات الأساس",
+    "image": "/learn/interactive/2-2/pages/page-007.svg",
+    "arHtml": "<h3>الاختراق Breach: تجاوز المهاجم وسيلة حماية ووصوله إلى ما لا يحق له.</h3><p>الضابط الأمني Security Control: أي إجراء يقلل الخطر، كجدار الحماية.</p><p>المصادقة Authentication: التأكد من أنك من تدّعيه؛ وسؤالها: «أنت مين؟»</p><p>الصلاحيات Authorization: ما يُسمح لك بفعله بعد معرفة هويتك؛ وسؤالها: «مسموح لك بإيه؟»</p>",
+    "enHtml": "<h3>Breach: an attacker getting past a protection to reach what is not allowed.</h3><p>Security control: any measure that reduces risk, like a firewall.</p><p>Authentication: proving you are who you claim to be. It asks: &quot;Who are you?&quot;</p><p>Authorization: what you may do once you are known. It asks: &quot;What are you allowed to do?&quot;</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-007-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-007-en.m4a"
+   },
+   {
+    "no": 8,
+    "title": "تابع: كلمات الأساس",
+    "image": "/learn/interactive/2-2/pages/page-008.svg",
+    "arHtml": "<h3>بطاقتك تُدخلك المدرسة (مصادقة)، لكنها لا تُدخلك غرفة المعلمين (صلاحيات).</h3><p>التشفير Encryption: تحويل البيانات إلى صيغة غير مفهومة، لا يقرؤها إلا من يملك المفتاح.</p><p>التنصت Eavesdropping: التقاط البيانات أثناء انتقالها وقراءتها خِلسة، كما قد يحدث على Wi-Fi مجاني في مقهى.</p>",
+    "enHtml": "<h3>Your ID gets you into school (authentication), but not into the staff room (authorization).</h3><p>Encryption: turning data into an unreadable form that only the key holder can read.</p><p>Eavesdropping: secretly capturing and reading data in transit, as can happen on free café Wi-Fi.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-008-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-008-en.m4a"
+   },
+   {
+    "no": 9,
+    "title": "جدار الحماية: البوّاب الذكي",
+    "image": "/learn/interactive/2-2/pages/page-009.svg",
+    "arHtml": "<h3>جدار الحماية: البوّاب الذكي</h3><p>جدار الحماية Firewall: نظام أو جهاز أو برنامج يراقب حركة مرور الشبكة، ويسمح بها أو يمنعها وفق قواعد أمنية محددة مسبقًا.</p><p>يوضع غالبًا عند نقطة دخول الشبكة وخروجها، وقد يوضع بين أجزاء الشبكة الداخلية، أو على الجهاز نفسه.</p><p>عند البوابة</p><p>بين أجزاء الشبكة</p><p>على الجهاز</p>",
+    "enHtml": "<h3>The Firewall: The Smart Guard</h3><p>Firewall: a system, device, or software that monitors network traffic and allows or blocks it based on preset security rules.</p><p>It usually sits at the network&#x27;s entry/exit point, but it can also sit between internal parts or on the device itself.</p><p>At the gate</p><p>Between network parts</p><p>On the device</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-009-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-009-en.m4a"
+   },
+   {
+    "no": 10,
+    "title": "تابع: جدار الحماية: البوّاب الذكي",
+    "image": "/learn/interactive/2-2/pages/page-010.svg",
+    "arHtml": "<h3>كيف يقرر؟</h3><p>يفحص كل حزمة: من أين جاءت؟ وإلى أين تذهب؟</p><p>ثم يقارن ذلك بقواعده، فيسمح أو يمنع.</p><p>القاعدة الذهبية: امنع كل شيء، إلا ما سمحت به صراحةً.</p>",
+    "enHtml": "<h3>How Does It Decide?</h3><p>It checks each packet: where is it from, and where is it going?</p><p>Then it compares this with its rules, and allows or blocks.</p><p>Golden rule: block everything except what you clearly allow.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-010-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-010-en.m4a"
+   },
+   {
+    "no": 11,
+    "title": "تابع: جدار الحماية: البوّاب الذكي",
+    "image": "/learn/interactive/2-2/pages/page-011.svg",
+    "arHtml": "<h3>مثال: الزوار يصلون إلى خادم الويب، لا إلى قاعدة البيانات مباشرة.</h3><p>هل تعلم؟</p><p>الاسم من المباني: «الجدار الناري» يمنع انتقال الحريق من جزء إلى آخر.</p><p>وفي الشبكة: يوقف الخطر عند نقطة محددة.</p>",
+    "enHtml": "<h3>Example: visitors reach the web server, but not the database directly.</h3><p>Did You Know?</p><p>The name comes from buildings: a &quot;firewall&quot; stops fire spreading from one part to another.</p><p>In networks, it stops danger at a fixed point.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-011-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-011-en.m4a"
+   },
+   {
+    "no": 12,
+    "title": "تابع: جدار الحماية: البوّاب الذكي",
+    "image": "/learn/interactive/2-2/pages/page-012.svg",
+    "arHtml": "<h3>ما لا يفعله جدار الحماية</h3><p>لا يكتشف فيروسًا داخل اتصال مسموح به.</p><p>لا يحميك إذا أعطيت كلمة مرورك لمحتال.</p><p>لا يرى ما يحدث داخل الشبكة إذا كان عند البوابة فقط.</p><p>ولهذا بالذات لا يكفي وحده.</p>",
+    "enHtml": "<h3>What a Firewall Does NOT Do</h3><p>It misses a virus inside an allowed connection.</p><p>It cannot help if you give a scammer your password.</p><p>At the gate only, it cannot see what happens inside.</p><p>That is exactly why it is not enough alone.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-012-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-012-en.m4a"
+   },
+   {
+    "no": 13,
+    "title": "الشبكة الافتراضية الخاصة: النفق المشفّر",
+    "image": "/learn/interactive/2-2/pages/page-013.svg",
+    "arHtml": "<h3>الشبكة الافتراضية الخاصة: النفق المشفّر</h3><p>‏VPN: تقنية تبني نفقًا خاصًا منطقيًا Tunnel عبر شبكة عامة كالإنترنت، وتستخدم عادةً (لا دائمًا) التشفير.</p><p>فُكّ الاسم لتحفظه</p><p>شبكة: توصلك بشبكة.</p><p>افتراضية: بلا كابل خاص، عبر الإنترنت نفسه.</p><p>خاصة: لا يقرأ ما فيها إلا الطرفان.</p>",
+    "enHtml": "<h3>VPN: The Encrypted Tunnel</h3><p>VPN: builds a private logical tunnel over a public network like the Internet, usually (not always) with encryption.</p><p>Break the Name Down</p><p>Network: it connects you to a network.</p><p>Virtual: no private cable; it uses the Internet.</p><p>Private: only the two ends can read it.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-013-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-013-en.m4a"
+   },
+   {
+    "no": 14,
+    "title": "تابع: الشبكة الافتراضية الخاصة: النفق المشفّر",
+    "image": "/learn/interactive/2-2/pages/page-014.svg",
+    "arHtml": "<h3>تخيّل سيارة مصفّحة بزجاج داكن تعبر سوقًا مزدحمًا.</h3><p>الكل يرى السيارة، ولا أحد يعرف ما بداخلها.</p><p>أين نستخدمها؟</p><p>العمل عن بُعد: من البيت كأنك في المكتب.</p><p>ربط الفروع: فرعان في مدينتين كشبكة واحدة.</p><p>‏Wi-Fi العام: البيانات مشفرة، فيقل خطر التنصت.</p>",
+    "enHtml": "<h3>Picture an armored car with dark windows crossing a busy market.</h3><p>Everyone sees the car; no one knows what is inside.</p><p>Where Do We Use It?</p><p>Remote work: from home, as if at the office.</p><p>Branches: two offices in two cities as one network.</p><p>Public Wi-Fi: data is encrypted, so eavesdropping risk drops.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-014-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-014-en.m4a"
+   },
+   {
+    "no": 15,
+    "title": "تابع: الشبكة الافتراضية الخاصة: النفق المشفّر",
+    "image": "/learn/interactive/2-2/pages/page-015.svg",
+    "arHtml": "<h3>ما لا تفعله الـ VPN</h3><p>لا تحذف الفيروسات؛ فهذا عمل برنامج المكافحة.</p><p>لا تجعلك مجهول الهوية تمامًا؛ فمزوّد الخدمة نفسه قد يرى اتصالك.</p><p>لا تحميك إذا ضغطت على رابط احتيالي.</p><p>الـ VPN تحمي الطريق، لا الجهاز ولا قرارك.</p>",
+    "enHtml": "<h3>What a VPN Does NOT Do</h3><p>It does not delete viruses; that is antivirus work.</p><p>It does not make you fully anonymous; the VPN provider itself may see your connection.</p><p>It does not protect you if you click a scam link.</p><p>A VPN protects the road, not the device or your decision.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-015-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-015-en.m4a"
+   },
+   {
+    "no": 16,
+    "title": "المنطقة المعزولة: صالون الضيوف",
+    "image": "/learn/interactive/2-2/pages/page-016.svg",
+    "arHtml": "<h3>المنطقة المعزولة: صالون الضيوف</h3><p>المنطقة المعزولة DMZ: جزء منفصل عن الشبكة الداخلية، توضع فيه الخوادم التي يصل إليها الجمهور، كخادم الويب والبريد.</p><p>يفصلها جدار حماية عن الإنترنت، وآخر عن الداخل.</p><p>الإنترنت</p><p>جدار الحماية</p><p>جدار الحماية</p><p>المنطقة المعزولة</p><p>الشبكة الداخلية</p>",
+    "enHtml": "<h3>The DMZ: The Guest Room</h3><p>DMZ: a part separate from the internal network that holds servers the public must reach, like web and mail servers.</p><p>One firewall separates it from the Internet, another from the inside.</p><p>Internet</p><p>Firewall</p><p>Firewall</p><p>DMZ</p><p>Internal network</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-016-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-016-en.m4a"
+   },
+   {
+    "no": 17,
+    "title": "تابع: المنطقة المعزولة: صالون الضيوف",
+    "image": "/learn/interactive/2-2/pages/page-017.svg",
+    "arHtml": "<h3>لماذا نحتاج إليها؟</h3><p>الموقع مفتوح للعالم، وكل باب مفتوح فرصة للمهاجم.</p><p>خادم مخترَق في الداخل = مهاجم «داخل البيت».</p><p>خادم مخترَق في المنطقة المعزولة = مهاجم في غرفة مغلقة، أمامه جدار آخر.</p>",
+    "enHtml": "<h3>Why Do We Need It?</h3><p>A website is open to the world, and every open door is a chance for attackers.</p><p>A hacked server inside = an attacker &quot;inside the house.&quot;</p><p>A hacked server in the DMZ = an attacker in a closed room, facing another wall.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-017-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-017-en.m4a"
+   },
+   {
+    "no": 18,
+    "title": "تابع: المنطقة المعزولة: صالون الضيوف",
+    "image": "/learn/interactive/2-2/pages/page-018.svg",
+    "arHtml": "<h3>تذكّر «المندرة»: صالون الضيوف في البيوت المصرية القديمة.</h3><p>الضيف يُكرَّم فيها، ولا يصل إلى بقية البيت.</p><p>ولو كان «مش تمام»، فأقصى ما يصل إليه المندرة.</p><p>هل تعلم؟</p><p>الاسم عسكري: «المنطقة منزوعة السلاح» أرض بين دولتين، لا تتبع أيًّا منهما.</p>",
+    "enHtml": "<h3>Remember the &quot;mandara&quot;: the guest room of old Egyptian houses.</h3><p>Guests are welcomed there but never reach the rest of the house.</p><p>Even a bad guest gets no further than the guest room.</p><p>Did You Know?</p><p>The name is military: a demilitarized zone is land between two countries, owned by neither.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-018-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-018-en.m4a"
+   },
+   {
+    "no": 19,
+    "title": "تابع: المنطقة المعزولة: صالون الضيوف",
+    "image": "/learn/interactive/2-2/pages/page-019.svg",
+    "arHtml": "<h3>الصياغة الدقيقة</h3><p>المنطقة المعزولة تقلل بشدة احتمال وصول الهجوم إلى الداخل، لكنها ليست ضمانًا مطلقًا.</p><p>وفي الامتحان، اكتب عبارة الكتاب: «يمكن منع الضرر».</p><p>المنطقة المعزولة: افتح للضيف بابًا، ولا تفتح له البيت.</p>",
+    "enHtml": "<h3>Precise Wording</h3><p>A DMZ greatly reduces the chance an attack gets inside, but it is no absolute guarantee.</p><p>In the exam, use the book&#x27;s words: &quot;damage can be prevented.&quot;</p><p>DMZ: open a door for the guest, not the whole house.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-019-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-019-en.m4a"
+   },
+   {
+    "no": 20,
+    "title": "الأجهزة الطرفية: مناعة كل جهاز",
+    "image": "/learn/interactive/2-2/pages/page-020.svg",
+    "arHtml": "<h3>الأجهزة الطرفية: مناعة كل جهاز</h3><p>الجهاز الطرفي Endpoint: أي جهاز في طرف الاتصال، كالحاسوب والهاتف والخادم، وحتى الطابعة الذكية.</p><p>حماية الأجهزة الطرفية: ضوابط تُطبَّق على كل جهاز بعينه.</p><p>حاسوب</p><p>هاتف</p><p>خادم</p><p>طابعة ذكية</p>",
+    "enHtml": "<h3>Endpoints: Every Device&#x27;s Immunity</h3><p>Endpoint: any device at the end of a connection, like a computer, phone, server, or even a smart printer.</p><p>Endpoint protection: controls applied to each device itself.</p><p>Computer</p><p>Phone</p><p>Server</p><p>Smart printer</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-020-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-020-en.m4a"
+   },
+   {
+    "no": 21,
+    "title": "تابع: الأجهزة الطرفية: مناعة كل جهاز",
+    "image": "/learn/interactive/2-2/pages/page-021.svg",
+    "arHtml": "<h3>أهم ضوابطها</h3><p>برنامج مكافحة الفيروسات Antivirus.</p><p>تحديث النظام والبرامج Updates.</p><p>جدار حماية خاص بالجهاز.</p><p>قفل الشاشة وكلمة مرور قوية.</p><p>تخيّلها مناعتك الشخصية: المدرسة قد تكون نظيفة، لكن المناعة الضعيفة تمرض.</p>",
+    "enHtml": "<h3>Its Main Controls</h3><p>Antivirus software.</p><p>Updating the OS and apps.</p><p>A firewall on the device.</p><p>A screen lock and a strong password.</p><p>Think of it as personal immunity: a clean school won&#x27;t help if your immunity is weak.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-021-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-021-en.m4a"
+   },
+   {
+    "no": 22,
+    "title": "تابع: الأجهزة الطرفية: مناعة كل جهاز",
+    "image": "/learn/interactive/2-2/pages/page-022.svg",
+    "arHtml": "<h3>أحيانًا لا يأتي الهجوم من البوابة أصلًا: فلاشة مصابة، أو لابتوب أُصيب في البيت.</h3><p>هنا لا يحمي إلا الجهاز نفسه.</p><p>لماذا التحديثات؟</p><p>كل تحديث يسد ثغرة عرفها المهاجمون.</p><p>والجهاز غير المحدَّث بيت يعرف كل اللصوص أن شباكه مكسور.</p>",
+    "enHtml": "<h3>Sometimes the attack never passes the gate: an infected USB stick, or a laptop infected at home.</h3><p>Here, only the device itself can protect you.</p><p>Why Updates?</p><p>Each update closes a hole attackers already know.</p><p>An unupdated device is a house whose broken window every thief knows.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-022-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-022-en.m4a"
+   },
+   {
+    "no": 23,
+    "title": "الدفاع في العمق: الجبن السويسري",
+    "image": "/learn/interactive/2-2/pages/page-023.svg",
+    "arHtml": "<h3>الدفاع في العمق: الجبن السويسري</h3><p>الدفاع في العمق Defense in Depth: تكديس طبقات متعددة ومتنوعة من الضوابط، فإذا فشلت طبقة، بقيت الأخرى تقلل الخطر.</p><p>الكلمة المفتاحية: «متنوعة».</p><p>ثلاثة أقفال من النوع نفسه ليست دفاعًا في العمق؛ فالمفتاح الذي يفتح الأول يفتح الثلاثة.</p>",
+    "enHtml": "<h3>Defense in Depth: The Swiss Cheese</h3><p>Defense in depth: stacking many different layers of controls, so if one fails, the others still reduce the risk.</p><p>The key word: &quot;different.&quot;</p><p>Three identical locks are not defense in depth: the key that opens one opens all three.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-023-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-023-en.m4a"
+   },
+   {
+    "no": 24,
+    "title": "تابع: الدفاع في العمق: الجبن السويسري",
+    "image": "/learn/interactive/2-2/pages/page-024.svg",
+    "arHtml": "<h3>هات أربع شرائح جبن سويسري، وفي كل شريحة ثقوب هي نقاط ضعفها.</h3><p>من شريحة واحدة ترى النور بسهولة.</p><p>لكن إذا رصصت الأربع، فمن النادر أن تقع الثقوب كلها على خط واحد.</p><p>كل طبقة فيها ثغرات، لكن تكديسها يجعل مرور الهجوم منها كلها نادرًا.</p>",
+    "enHtml": "<h3>Take four slices of Swiss cheese; each has holes, which are its weak points.</h3><p>Through one slice, you see light easily.</p><p>But stack all four, and the holes rarely line up.</p><p>Every layer has gaps, but stacking them makes it rare for an attack to pass through all of them.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-024-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-024-en.m4a"
+   },
+   {
+    "no": 25,
+    "title": "تابع: الدفاع في العمق: الجبن السويسري",
+    "image": "/learn/interactive/2-2/pages/page-025.svg",
+    "arHtml": "<h3>الطبقات الأربع في الدرس</h3><p>الطبقة</p><p>ماذا تحمي؟</p><p>الأداة</p><p>1. مدخل الشبكة</p><p>البوابة</p><p>جدار الحماية</p><p>2. مسار الاتصال</p><p>الطريق</p><p>3. وضع الخوادم</p><p>المكان</p><p>4. الأجهزة الطرفية</p><p>الجهاز</p><p>مكافحة الفيروسات والتحديثات</p><p>هذا المفهوم هو قلب الدرس، وكل ما قبله أدوات تعمل داخله.</p>",
+    "enHtml": "<h3>The Four Layers of the Lesson</h3><p>Layer</p><p>What it protects</p><p>Tool</p><p>Network entry</p><p>The gate</p><p>Firewall</p><p>Communication path</p><p>The road</p><p>VPN</p><p>VPN</p><p>Server placement</p><p>The place</p><p>DMZ</p><p>DMZ</p><p>Endpoints</p><p>The device</p><p>Antivirus and updates</p><p>This concept is the heart of the lesson; everything before it is a tool inside it.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-025-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-025-en.m4a"
+   },
+   {
+    "no": 26,
+    "title": "من سور القلعة إلى انعدام الثقة",
+    "image": "/learn/interactive/2-2/pages/page-026.svg",
+    "arHtml": "<h3>من سور القلعة إلى انعدام الثقة</h3><p>المحيط الأمني Perimeter: الحد الفاصل بين داخل شبكة المؤسسة وخارجها.</p><p>بُني الأمان التقليدي على فرضية: «الداخل آمن وموثوق، والخارج خطر».</p><p>ويُسمى هذا النموذج «القلعة والخندق»: من يعبر السور يتحرك بحرية في الداخل.</p>",
+    "enHtml": "<h3>From Castle Wall to Zero Trust</h3><p>Perimeter: the boundary between inside and outside an organization&#x27;s network.</p><p>Traditional security assumed: &quot;inside is safe and trusted; outside is dangerous.&quot;</p><p>This is called &quot;castle and moat&quot;: whoever crosses the wall moves freely inside.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-026-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-026-en.m4a"
+   },
+   {
+    "no": 27,
+    "title": "تابع: من سور القلعة إلى انعدام الثقة",
+    "image": "/learn/interactive/2-2/pages/page-027.svg",
+    "arHtml": "<h3>أين المشكلة؟</h3><p>السحابة Cloud: البيانات صارت على خوادم شركات أخرى عبر الإنترنت.</p><p>العمل عن بُعد: الموظف يعمل من بيته ومن المقهى.</p><p>المهاجم الذي يصل «الداخل» مرة يصبح موثوقًا تلقائيًا.</p><p>فأين السور الآن؟ لم يعد له مكان واضح.</p>",
+    "enHtml": "<h3>Where Is the Problem?</h3><p>Cloud: data now lives on other companies&#x27; servers over the Internet.</p><p>Remote work: staff work from home and from cafés.</p><p>An attacker who gets &quot;inside&quot; once is trusted automatically.</p><p>So where is the wall now? It no longer has a clear place.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-027-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-027-en.m4a"
+   },
+   {
+    "no": 28,
+    "title": "تابع: من سور القلعة إلى انعدام الثقة",
+    "image": "/learn/interactive/2-2/pages/page-028.svg",
+    "arHtml": "<h3>نهج انعدام الثقة Zero Trust: نهج لا يمنح الثقة تلقائيًا لأي مستخدم أو جهاز لمجرد وجوده داخل الشبكة أو ملكيته للمؤسسة.</h3><p>يُتحقق من الهوية والصلاحيات والسياق (الجهاز، والموقع، والوقت) عند كل طلب وصول.</p><p>لا تثق أبدًا، تحقّق دائمًا.</p>",
+    "enHtml": "<h3>Zero trust: an approach that never trusts a user or device automatically just because it is inside the network or owned by the organization.</h3><p>Identity, permissions, and context (device, location, time) are checked at every access request.</p><p>Never trust, always verify.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-028-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-028-en.m4a"
+   },
+   {
+    "no": 29,
+    "title": "تابع: من سور القلعة إلى انعدام الثقة",
+    "image": "/learn/interactive/2-2/pages/page-029.svg",
+    "arHtml": "<h3>المبادئ الثلاثة</h3><p>1 التحقق الصريح: يُتحقق من كل طلب، وغالبًا بالتحقق متعدد العوامل MFA، كأن تُطلب كلمة مرور ورمز يصل إلى هاتفك.</p><p>2 أقل صلاحية ممكنة Least Privilege: كل شخص يأخذ ما يحتاجه فقط.</p><p>3 افترض أن الاختراق وارد Assume Breach: صمّم كأن المهاجم بالداخل فعلًا.</p><p>تحقّق</p><p>أقل صلاحية</p><p>افترض الاختراق</p>",
+    "enHtml": "<h3>The Three Principles</h3><p>1 Verify explicitly: every request is checked, often with MFA, such as a password plus a code sent to your phone.</p><p>2 Least privilege: each person gets only what they need.</p><p>3 Assume breach: design as if the attacker is already inside.</p><p>Verify</p><p>Least privilege</p><p>Assume breach</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-029-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-029-en.m4a"
+   },
+   {
+    "no": 30,
+    "title": "تابع: من سور القلعة إلى انعدام الثقة",
+    "image": "/learn/interactive/2-2/pages/page-030.svg",
+    "arHtml": "<h3>تخيّل المطار: تُفحص عند الأمن، ثم الجوازات، ثم بوابة الطائرة.</h3><p>ولا أحد يقول: «ما دام دخل المطار، فهو مسافر أكيد».</p><p>توضيح مهم</p><p>انعدام الثقة لا يعني الشك في الموظفين، بل أن النظام يتأكد في كل مرة، حتى من المدير.</p><p>الأمن</p><p>الجوازات</p><p>بوابة الطائرة</p>",
+    "enHtml": "<h3>Picture the airport: you are checked at security, then passports, then the gate.</h3><p>No one says: &quot;He entered the airport, so he must be a passenger.&quot;</p><p>Important Note</p><p>Zero trust does not mean suspecting staff; the system checks every time, even the manager.</p><p>Security</p><p>Passports</p><p>Boarding gate</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-030-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-030-en.m4a"
+   },
+   {
+    "no": 31,
+    "title": "تابع: من سور القلعة إلى انعدام الثقة",
+    "image": "/learn/interactive/2-2/pages/page-031.svg",
+    "arHtml": "<h3>المفهومان معًا</h3><p>الدفاع في العمق يسأل: كم طبقة عندي؟</p><p>ونهج انعدام الثقة يسأل: هل أتحقق في كل مرة؟</p><p>لا يتنافسان، بل يكمل كل منهما الآخر.</p>",
+    "enHtml": "<h3>The Two Concepts Together</h3><p>Defense in depth asks: how many layers do I have?</p><p>Zero trust asks: do I verify every time?</p><p>They do not compete; each completes the other.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-031-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-031-en.m4a"
+   },
+   {
+    "no": 32,
+    "title": "احفظها ولا تنسَها",
+    "image": "/learn/interactive/2-2/pages/page-032.svg",
+    "arHtml": "<h3>احفظها ولا تنسَها</h3><p>امنع — شفّر — افصل — حصّن… وتحقّق كل مرة!</p><p>الكلمة</p><p>المصطلح</p><p>امنع</p><p>جدار الحماية</p><p>شفّر</p><p>افصل</p><p>حصّن</p><p>الأجهزة الطرفية</p><p>وتحقّق كل مرة</p><p>نهج انعدام الثقة</p><p>والكلمات الأربع الأولى معًا هي الدفاع في العمق.</p>",
+    "enHtml": "<h3>Remember It Forever</h3><p>Block — Tunnel — Separate — Harden… and Verify!</p><p>Word</p><p>Term</p><p>Block</p><p>Firewall</p><p>Tunnel</p><p>VPN</p><p>VPN</p><p>Separate</p><p>DMZ</p><p>DMZ</p><p>Harden</p><p>Endpoints</p><p>and Verify</p><p>Zero trust</p><p>The first four words together are defense in depth.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-032-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-032-en.m4a"
+   },
+   {
+    "no": 33,
+    "title": "تابع: احفظها ولا تنسَها",
+    "image": "/learn/interactive/2-2/pages/page-033.svg",
+    "arHtml": "<h3>جرّبها بيدك: الجبن الورقي</h3><p>1 اثقب أربع ورقات بالقلم في أماكن عشوائية.</p><p>2 أدخل قلم رصاص (الهجوم) في ورقة واحدة.</p><p>3 رُصّ الأربع وحاول مرة أخرى.</p><p>ماذا لاحظت؟ اكتب ملاحظتك في سطر واحد.</p>",
+    "enHtml": "<h3>Try It: Paper Cheese</h3><p>1 Poke holes in four sheets of paper at random spots.</p><p>2 Push a pencil (the attack) through one sheet.</p><p>3 Stack all four and try again.</p><p>What did you notice? Write it in one line.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-033-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-033-en.m4a"
+   },
+   {
+    "no": 34,
+    "title": "تابع: احفظها ولا تنسَها",
+    "image": "/learn/interactive/2-2/pages/page-034.svg",
+    "arHtml": "<h3>لعبة: حدّد الطبقة</h3><p>اكتب رقم الطبقة (1 – 4) أمام كل موقف.</p><p>أ موظف في مقهى يفتح ملفات الشركة.</p><p>ب الموقع اختُرق، لكن بيانات العملاء سليمة.</p><p>جـ فلاشة مصابة وُضعت في جهاز.</p><p>د شخص من الخارج حاول الوصول إلى قاعدة البيانات مباشرة فرُفض.</p>",
+    "enHtml": "<h3>Game: Name the Layer</h3><p>Write the layer number (1–4) next to each situation.</p><p>A An employee in a café opens company files.</p><p>B The website was hacked, but customer data is safe.</p><p>C An infected USB stick was plugged into a device.</p><p>D Someone outside tried to reach the database directly and was refused.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-034-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-034-en.m4a"
+   },
+   {
+    "no": 35,
+    "title": "تابع: احفظها ولا تنسَها",
+    "image": "/learn/interactive/2-2/pages/page-035.svg",
+    "arHtml": "<h3>إجابات لعبة «حدّد الطبقة»</h3><p>أ 2 (VPN)، ب 3 (DMZ)، جـ 4 (الأجهزة الطرفية)، د 1 (جدار الحماية).</p><p>المهاجم يحتاج أن ينجح في كل الطبقات… وأنت تحتاج طبقة واحدة فقط تصمد.</p>",
+    "enHtml": "<h3>&quot;Name the Layer&quot; Answers</h3><p>A 2 (VPN), B 3 (DMZ), C 4 (Endpoints), D 1 (Firewall).</p><p>The attacker must beat every layer… you need just one layer to hold.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-035-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-035-en.m4a"
+   },
+   {
+    "no": 36,
+    "title": "فخاخ الامتحان",
+    "image": "/learn/interactive/2-2/pages/page-036.svg",
+    "arHtml": "<h3>فخاخ الامتحان</h3><p>أي خيار فيه «وحده» أو «فقط» أو «جميع» أو «لا داعي للتحقق»، راجعه مرتين.</p><p>× جدار الحماية وحده كافٍ: لا يرى الفيروس في الاتصال المسموح.</p><p>× الـ VPN تحذف الفيروسات: هي تحمي الطريق، والحذف لبرنامج المكافحة.</p><p>× الـ DMZ تعرّض جميع الخوادم: تعرّض الخوادم العامة فقط، وتعزلها.</p>",
+    "enHtml": "<h3>Exam Traps</h3><p>Any option with &quot;alone,&quot; &quot;only,&quot; &quot;all,&quot; or &quot;no need to verify&quot; — check it twice.</p><p>× A firewall alone is enough: it misses viruses in allowed traffic.</p><p>× A VPN deletes viruses: it protects the road; antivirus deletes them.</p><p>× A DMZ exposes all servers: it exposes only public servers, and isolates them.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-036-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-036-en.m4a"
+   },
+   {
+    "no": 37,
+    "title": "تابع: فخاخ الامتحان",
+    "image": "/learn/interactive/2-2/pages/page-037.svg",
+    "arHtml": "<h3>× الغرض من الـ DMZ تحسين السرعة: غرضها حماية الداخل.</h3><p>× انعدام الثقة يعني أن الداخل آمن: هذا هو المحيط القديم، أي العكس.</p><p>○ الـ VPN تقلل خطر التنصت على Wi-Fi العام، لأن البيانات مشفرة.</p><p>○ الدفاع في العمق هو تكديس إجراءات متعددة.</p>",
+    "enHtml": "<h3>× A DMZ is for speed: it is for protecting the inside.</h3><p>× Zero trust means inside is safe: that is the old perimeter — the opposite.</p><p>○ A VPN reduces eavesdropping risk on public Wi-Fi, because data is encrypted.</p><p>○ Defense in depth is layering multiple measures.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-037-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-037-en.m4a"
+   },
+   {
+    "no": 38,
+    "title": "سؤال الست درجات",
+    "image": "/learn/interactive/2-2/pages/page-038.svg",
+    "arHtml": "<h3>سؤال الست درجات</h3><p>سؤال على نمط الامتحان</p><p>اشرح لماذا يحمي الدفاع في العمق المؤسسة بشكل أفضل من الاعتماد على جدار الحماية وحده. [6 درجات]</p><p>الدرجات الست = ثلاث نقاط × درجتان لكل نقطة.</p><p>1 حدود الإجراء الواحد.</p><p>2 ماذا يحدث عند الاختراق مع وجود الطبقات.</p><p>3 النتيجة.</p>",
+    "enHtml": "<h3>The 6-Mark Question</h3><p>EXAM-STYLE QUESTION</p><p>Explain why defense in depth protects an organization better than relying on a firewall alone. [6 marks]</p><p>Six marks = three points × two marks each.</p><p>1 The limits of one measure.</p><p>2 What happens in a breach when layers exist.</p><p>3 The result.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-038-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-038-en.m4a"
+   },
+   {
+    "no": 39,
+    "title": "تابع: سؤال الست درجات",
+    "image": "/learn/interactive/2-2/pages/page-039.svg",
+    "arHtml": "<h3>النقطة 1</h3><p>جدار الحماية يطبق قواعد محددة مسبقًا؛ فإذا تجاوزه المهاجم بثغرة أو باتصال يبدو مسموحًا، لم يبقَ ما يحمي الشبكة.</p><p>النقطة 2</p><p>مع الطبقات: خادم الويب المخترَق معزول في الـ DMZ، فلا يصل المهاجم مباشرة إلى قاعدة البيانات.</p><p>والاتصال البعيد مشفر بالـ VPN، والأجهزة المحدَّثة توقف الفيروس الذي تجاوز البوابة.</p>",
+    "enHtml": "<h3>Point 1</h3><p>A firewall applies preset rules; if an attacker passes it through a gap or allowed-looking traffic, nothing else protects the network.</p><p>Point 2</p><p>With layers: a hacked web server is isolated in the DMZ, so the attacker cannot reach the database directly.</p><p>Remote traffic is encrypted by the VPN, and updated devices stop a virus that passed the gate.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-039-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-039-en.m4a"
+   },
+   {
+    "no": 40,
+    "title": "تابع: سؤال الست درجات",
+    "image": "/learn/interactive/2-2/pages/page-040.svg",
+    "arHtml": "<h3>النقطة 3</h3><p>لأن كل طبقة تغطي نوعًا مختلفًا من التهديدات، يصبح تجاوزها كلها معًا غير مرجح، فيقل الخطر ويُحد من أثر الاختراق.</p><p>نصيحة الدرجة الكاملة</p><p>اذكر مثالًا محددًا واحدًا على الأقل، مثل: «إذا اختُرق خادم الويب…».</p><p>فالمصحح يبحث عن: ماذا يحدث إذا اختُرق أحد الإجراءات.</p>",
+    "enHtml": "<h3>Point 3</h3><p>Because each layer covers a different kind of threat, passing all of them is unlikely, so risk drops and breach impact is limited.</p><p>Full-Mark Tip</p><p>Give at least one specific example, such as: &quot;If the web server is hacked…&quot;</p><p>The marker looks for: what happens if one measure is breached.</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-040-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-040-en.m4a"
+   },
+   {
+    "no": 41,
+    "title": "ليلة الامتحان",
+    "image": "/learn/interactive/2-2/pages/page-041.svg",
+    "arHtml": "<h3>ليلة الامتحان</h3><p>المصطلح</p><p>تشبيه للتذكر</p><p>جدار الحماية</p><p>بواب العمارة</p><p>سيارة مصفّحة في سوق</p><p>المندرة</p><p>الأجهزة الطرفية</p><p>المناعة الشخصية</p><p>الدفاع في العمق</p><p>الجبن السويسري</p><p>المحيط الأمني</p><p>سور القلعة</p><p>نهج انعدام الثقة</p><p>أمن المطار</p>",
+    "enHtml": "<h3>The Night Before the Exam</h3><p>Term</p><p>Memory picture</p><p>Firewall</p><p>Building guard</p><p>VPN</p><p>VPN</p><p>Armored car in a market</p><p>DMZ</p><p>DMZ</p><p>Guest room</p><p>Endpoints</p><p>Personal immunity</p><p>Defense in depth</p><p>Swiss cheese</p><p>Perimeter</p><p>Castle wall</p><p>Zero trust</p><p>Airport security</p>",
+    "audioAr": "/learn/interactive/2-2/audio/page-041-ar.m4a",
+    "audioEn": "/learn/interactive/2-2/audio/page-041-en.m4a"
+   }
+  ],
+  "audioCount": 41
+ },
+ "quiz": {
+  "mcq": [
+   {
+    "stem": "شركة تريد وضع سيرفر الويب الخاص بها في منطقة معزولة عن الشبكة الداخلية. أي حل يطابق ذلك؟",
+    "options": [
+     "المنطقة منزوعة السلاح (DMZ)",
+     "الشبكة الخاصة الافتراضية (VPN)",
+     "المصادقة متعددة العوامل (MFA)",
+     "سلطة إصدار الشهادات (CA)"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو المنطقة منزوعة السلاح لأنها تستضيف السيرفرات المكشوفة للخارج منفصلة عن الشبكة الداخلية؛ أما VPN فتصله بالشبكة، وMFA وCA تقنيات مصادقة وشهادات."
+   },
+   {
+    "stem": "أي مفهوم أمني يفترض أن كل اتصال يجب التحقق منه في كل مرة حتى من داخل المؤسسة؟",
+    "options": [
+     "حماية المحيط الأمني للشبكة",
+     "الدفاع في العمق متعدد الطبقات",
+     "نفق VPN المشفّر للاتصال",
+     "انعدام الثقة في كل اتصال"
+    ],
+    "answer": 3,
+    "explain": "الخيار الصحيح هو انعدام الثقة لأنه لا يفترض أن داخل الشبكة آمن، بل يتحقق من الهوية والصلاحيات في كل مرة؛ وحماية المحيط تفترض العكس."
+   },
+   {
+    "stem": "لماذا انتشر مفهوم انعدام الثقة مع انتشار الخدمات السحابية والعمل عن بُعد؟",
+    "options": [
+     "لأن حدود المحيط بين داخل الشبكة وخارجها أصبحت غير واضحة",
+     "لأن الجدار الناري لم يعد قادرًا على فحص الحزم",
+     "لأن التشفير المتماثل أصبح أبطأ من غير المتماثل",
+     "لأن قواعد الجدار الناري أصبحت لا تحتاج إلى صيانة"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو أن المحيط الأمني فقد وضوحه لأن الموظف يعمل من الخارج والبيانات لدى مزود آخر، فلم يعد افتراض أن الداخل آمن صالحًا."
+   },
+   {
+    "stem": "مؤسسة تسمح بالوصول إلى نظامها الداخلي فقط بعد التحقق من هوية الموظف وصلاحياته في كل طلب، حتى من داخل المبنى. أي مفهوم تطبقه؟",
+    "options": [
+     "حماية المحيط الأمني للشبكة",
+     "الاعتماد على المنطقة منزوعة السلاح",
+     "انعدام الثقة في كل اتصال",
+     "تشفير المفتاح المتماثل للبيانات"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو انعدام الثقة لأنه يتحقق من الهوية والصلاحيات في كل اتصال ولا يفترض أن داخل الشبكة آمن؛ وحماية المحيط تفترض العكس."
+   },
+   {
+    "stem": "أي إجراء يمثل طبقة حماية عند نقاط النهاية في الدفاع في العمق؟",
+    "options": [
+     "منع الاتصالات غير المصرح بها عند مدخل الشبكة",
+     "تحديث نظام التشغيل وتثبيت برامج مكافحة الفيروسات",
+     "فصل السيرفرات العامة عن الشبكة الداخلية",
+     "تشفير مسار الاتصال عن بُعد بنفق خاص"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو تحديث نظام التشغيل ومكافحة الفيروسات لأنها حماية الأجهزة الطرفية نفسها؛ والمنع عند المدخل للجدار الناري، والفصل للمنطقة منزوعة السلاح، والنفق لـVPN."
+   },
+   {
+    "stem": "ما الدور الرئيسي للجدار الناري في الشبكة؟",
+    "options": [
+     "تشفير البيانات أثناء نقلها بين المتصفح والخادم",
+     "السماح أو منع الاتصال حسب قواعد محددة مسبقًا",
+     "تخزين كلمات المرور والتحقق من هوية الموظفين",
+     "مراقبة حوادث الأمن وتحليل أسبابها بعد وقوعها"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو السماح أو المنع وفق قواعد محددة مسبقًا؛ فالجدار الناري يتحكم في الاتصال عند مدخل الشبكة، أما التشفير فمسؤولية TLS ومراقبة الحوادث لاحقة."
+   }
+  ],
+  "tf": [
+   {
+    "text": "وظيفة المنطقة منزوعة السلاح هي منع الاختراق تمامًا وليس تقليل نطاق الضرر.",
+    "answer": false,
+    "correction": "المنطقة منزوعة السلاح لا تمنع الاختراق بل تحد نطاقه بحيث لا يصل الضرر إلى الشبكة الداخلية عند سقوط سيرفر عام."
+   },
+   {
+    "text": "الجدار الناري يمنع أي اتصال بالكامل من وإلى الشبكة بغض النظر عن القواعد.",
+    "answer": false,
+    "correction": "الجدار الناري يسمح أو يمنع الاتصال حسب قواعد محددة مسبقًا، مثل السماح بسيرفر الويب ومنع الوصول المباشر لقاعدة البيانات."
+   },
+   {
+    "text": "يُستخدم VPN لتقليل خطر التنصّت حتى عند الاتصال عبر شبكة واي فاي عامة.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ لأن VPN يشفّر مسار الاتصال فيقل خطر قراءة البيانات من أطراف ثالثة على الشبكات العامة."
+   },
+   {
+    "text": "يمكن للموظف الاتصال بشبكة المؤسسة عبر VPN من مكان بعيد دون أن يكون داخل مقرها.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ VPN ينشئ نفقًا مشفرًا فوق الإنترنت يتيح الاتصال الآمن بشبكة المؤسسة من أي مكان."
+   },
+   {
+    "text": "المنطقة منزوعة السلاح تجعل سيرفرات الويب والبريد داخل الشبكة الداخلية مباشرة.",
+    "answer": false,
+    "correction": "المنطقة منزوعة السلاح تفصل السيرفرات العامة عن الشبكة الداخلية لتقليل نطاق الضرر إذا اختُرق أحدها."
+   }
+  ],
+  "fill": [
+   {
+    "text": "الخط المشفّر الافتراضي الذي يربط فرعًا للشركة بشبكتها الرئيسة عبر الإنترنت هو .........",
+    "answer": "الشبكة الخاصة الافتراضية"
+   },
+   {
+    "text": "إذا اخترقت طبقة حماية واحدة في الدفاع في العمق فإن الطبقة ......... تبقى تحمي النظام.",
+    "answer": "التالية"
+   },
+   {
+    "text": "فصل السيرفرات العامة عن الشبكة يمنع المهاجم من الوصول إلى الشبكة ......... بعد اختراق سيرفر عام.",
+    "answer": "الداخلية"
+   },
+   {
+    "text": "لا يمنع الجدار الناري جميع الاتصالات بل يسمح أو يمنع حسب ......... يضعها مسؤول الشبكة.",
+    "answer": "قواعد"
+   }
+  ],
+  "essay": [
+   {
+    "prompt": "حلّل لماذا يعد الاعتماد على جدار ناري واحد وحده غير كافٍ لحماية شبكة مؤسسة، مستعينًا بمفهوم الدفاع في العمق.",
+    "model": "الجدار الناري يتحكم فقط في حركة الدخول والخروج عند مدخل الشبكة، لكنه لا يمنع خطرًا يبدأ من الداخل: موظف يفتح مرفقًا ضارًا أو جهاز مصاب على الشبكة، ولا يحمي البيانات إن سُرّب جهاز أو اختُرق سيرفر عام. والدفاع في العمق يعالج ذلك بطبقات متعددة: جدار ناري وتشفير VPN وفصل السيرفرات العامة في DMZ ومصادقة متعددة العوامل وتحديثات وتدريب الموظفين. فإذا اخترقت طبقة ظلّت التي بعدها تحمي، وهو جوهر مبدأ عدم الثقة والتحقق من نقاط النهاية."
+   },
+   {
+    "prompt": "مؤسسة تعتمد على VPN وحدها لحماية عمل الموظفين عن بُعد. قيّم هذا الحل واقترح طبقات إضافية من الدفاع في العمق.",
+    "model": "VPN يحمي النقل فقط بإنشاء نفق مشفر فوق الإنترنت، فيقلل التنصت على الاتصال من مكان بعيد. لكنه لا يثبت أن الطرف الآخر هو الموظف فعلًا ولا يفحص جهازه إن كان مصابًا، ولا يحمي البيانات بعد وصولها إلى الشبكة الداخلية. فالطبقات الإضافية: مصادقة متعددة العوامل، وفحص صحة نقاط النهاية وتحديثها، والجدار الناري وفصل السيرفرات في DMZ، وتقسيم الصلاحيات بأقل قدر لازِم."
+   }
+  ]
+ }
+}

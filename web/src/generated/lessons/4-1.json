@@ -1,0 +1,346 @@
+{
+ "code": "4-1",
+ "unit": 4,
+ "title": "أنواع الوسائط وخصائصها",
+ "bookPages": "69–74",
+ "explanationHtml": "<p>قبل ما تبني موقع، في سؤال يستاهل تسأله: <strong>ليه موقع من الأساس؟</strong></p>\n<p>التلفزيون بيوصل لملايين في لحظة — بس في اتجاه واحد. الراديو بيتسمع في أي مكان — بس صوت بس. الجريدة بتفضل على الورق من غير إنترنت. والموقع بيجمع نص وصور وفيديو، وبيتحدّث في أي وقت، وممكن كمان يرد عليك عن طريق النماذج.</p>\n<p>ده أول درس في الفصل الرابع (تصميم الويب والوسائط) من منهج البرمجة والذكاء الاصطناعي.</p>\n<h2>أهداف الدرس</h2>\n<ul>\n<li>تقارن خصائص الوسائط المختلفة، وتشرح مميزات وقيود المواقع.</li>\n<li>تختار الوسيط المناسب لغرض وجمهور معيّن، وتبرّر اختيارك.</li>\n</ul>\n<h2>أولًا: مقارنة الوسائط</h2>\n<p>ده جدول الدرس الأساسي، وهو اللي بتتبني عليه معظم الأسئلة:</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>الوسيط</th>\n<th>بينقل إيه</th>\n<th>الخصائص</th>\n<th>الاتجاه</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>التلفزيون</strong></td>\n<td>فيديو + صوت</td>\n<td>بيوصل لناس كتير في نفس الوقت. بيخاطب البصر والسمع</td>\n<td>أحادي</td>\n</tr>\n<tr>\n<td><strong>الراديو</strong></td>\n<td>صوت</td>\n<td>بيخاطب السمع بس. بيتستقبل في أي مكان تقريبًا وأنت بتعمل حاجة تانية</td>\n<td>أحادي</td>\n</tr>\n<tr>\n<td><strong>الجريدة</strong></td>\n<td>نص + صور</td>\n<td>بتفضل موجودة ماديًا كوسيط مطبوع. تتقرا من غير إنترنت</td>\n<td>أحادي</td>\n</tr>\n<tr>\n<td><strong>الموقع الإلكتروني</strong></td>\n<td>نص + صور + فيديو + صوت</td>\n<td>معلومات متنوعة تتجمع مع بعض. تتحدّث في أي وقت</td>\n<td>أحادي أساسًا، وثنائي ممكن عن طريق النماذج والتعليقات</td>\n</tr>\n<tr>\n<td><strong>السوشيال ميديا</strong></td>\n<td>نص + صور + فيديو + صوت</td>\n<td>فعّالة جدًا في نشر المعلومات بسرعة. المستخدمين ينشروا ويشاركوا</td>\n<td>ثنائي</td>\n</tr>\n</tbody>\n</table></div><figcaption>عمود الاتجاه هو أكتر عمود بيتسأل عليه: تلفزيون وراديو وجريدة <strong>أحادي</strong>، وسوشيال ميديا <strong>ثنائي</strong>، والموقع <strong>في النص</strong>.</figcaption>\n<h2>ثانيًا: مميزات المواقع</h2>\n<ol>\n<li>معلومات متنوعة — نص وصور وفيديو — تتجمع وتتعرض مع بعض.</li>\n<li>المعلومات تتحدّث <strong>في أي وقت</strong>.</li>\n<li>الوصول ممكن من أي مكان في العالم تقريبًا.</li>\n<li>التفاعل ثنائي الاتجاه ممكن عن طريق النماذج والتعليقات.</li>\n<li>تُستخدم <strong>بمتصفح بس</strong> — من غير تنصيب تطبيق.</li>\n</ol>\n<h2>ثالثًا: قيود المواقع</h2>\n<ol>\n<li>بتحتاج اتصال إنترنت عادةً (إلا لو الصفحة متخزّنة مؤقتًا).</li>\n<li><strong>المعلومة مابتوصلش للمستخدم إلا لو هو دخل ودوّر عليها.</strong></li>\n<li>العرض وسرعة التحميل بيختلفوا حسب جهاز المستخدم وشبكته.</li>\n</ol>\n<div class=\"notice\"><strong>القيد التاني هو مفتاح الدرس.</strong> التلفزيون والسوشيال ميديا <strong>بيروحوا للمستخدم</strong>، لكن الموقع <strong>بيستنّاه ييجي</strong>. ولو فهمت ده، هتفهم على طول ليه الوسائط بتتجمع مع بعض في الواقع.</div>\n<h2>رابعًا: اختيار الوسيط حسب الغرض</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>الغرض</th>\n<th>الوسيط المناسب</th>\n<th>السبب</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>إبلاغ ناس كتير في نفس الوقت</td>\n<td>تلفزيون، إعلانات سوشيال ميديا</td>\n<td>مدى واسع</td>\n</tr>\n<tr>\n<td>تقديم معلومات تفصيلية</td>\n<td>موقع إلكتروني</td>\n<td>مفيش حد لكمية المعلومات، وتتشاف في أي وقت</td>\n</tr>\n<tr>\n<td>توصيل معلومة مباشرة لأشخاص محدّدين</td>\n<td>بريد إلكتروني، رسائل مباشرة</td>\n<td>تتسلّم بشكل فردي</td>\n</tr>\n<tr>\n<td>النشر من خلال الناس</td>\n<td>سوشيال ميديا</td>\n<td>المستخدمين بيشاركوا وينشروا طوعًا</td>\n</tr>\n</tbody>\n</table></div>\n<h2>خامسًا: الوسائط بتتجمع في الواقع</h2>\n<p>عمليًا، بيتم استخدام <strong>أكتر من وسيط مع بعض</strong>.</p>\n<p><strong>المثال اللي في الكتاب:</strong> إعلان تلفزيوني بيوجّه المشاهدين لموقع، والموقع بيشجّعهم ينشروا على السوشيال ميديا.</p>\n<p class=\"note\">لاحظ إن كل وسيط بيغطّي ضعف اللي قبله: التلفزيون بيوصل لناس ماكانتش هتدخل الموقع، والموقع بيدّي التفاصيل اللي الإعلان ماينفعش يقولها، والسوشيال ميديا بتنشر بالمجان.</p>\n<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المصطلح</th>\n<th>English</th>\n<th>المعنى</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>أحادي الاتجاه</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">One-way</td>\n<td>من المرسِل للمستقبِل بس — المستخدم مش بيرد.</td>\n</tr>\n<tr>\n<td><strong>ثنائي الاتجاه</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Two-way</td>\n<td>المستخدمين يقدروا يردّوا ويشاركوا.</td>\n</tr>\n<tr>\n<td><strong>الوسيط</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Medium</td>\n<td>الوسيلة اللي بتوصل بيها المعلومة — تلفزيون، راديو، جريدة، موقع، سوشيال ميديا.</td>\n</tr>\n<tr>\n<td><strong>الجمهور المستهدف</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Target audience</td>\n<td>الناس اللي عايز توصلهم رسالتك — وهو عامل أساسي في اختيار الوسيط.</td>\n</tr>\n<tr>\n<td><strong>المدى</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Reach</td>\n<td>عدد الناس اللي الوسيط بيوصلهم.</td>\n</tr>\n</tbody>\n</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>\n<h2>حل أسئلة الكتاب</h2>\n<h3>1) اذكر ميزتين للمواقع الإلكترونية.</h3>\n<p>أي اتنين من دول:</p>\n<ul>\n<li>تقدر تجمع معلومات متنوعة — نص وصور وفيديو — وتعرضها مع بعض.</li>\n<li>المعلومات تتحدّث في أي وقت.</li>\n<li>الوصول ممكن من أي مكان في العالم تقريبًا.</li>\n<li>التفاعل ثنائي الاتجاه ممكن عن طريق النماذج والتعليقات.</li>\n<li>تُستخدم بمتصفح بس — من غير تنصيب تطبيق مخصّص.</li>\n</ul>\n<h3>2) اذكر قيدين على المواقع الإلكترونية.</h3>\n<p>أي اتنين من دول:</p>\n<ul>\n<li>بتحتاج اتصال إنترنت عادةً (إلا لو الصفحة متخزّنة مؤقتًا).</li>\n<li><strong>المعلومة مابتوصلش للمستخدم إلا لو هو دخل ودوّر عليها</strong>.</li>\n<li>العرض وسرعة التحميل بيختلفوا حسب جهاز المستخدم وشبكته.</li>\n</ul>\n<h3>3) أنهي واحدة <strong>مش</strong> من خصائص المواقع؟<br />أ) المعلومات تتحدّث في أي وقت.<br />ب) المعلومات بتوصل للمستخدمين تلقائيًا من غير ما يدخلوا يدوّروا.<br />ج) النص والصور والفيديو ممكن يتجمعوا ويتعرضوا.<br />د) التفاعل ثنائي الاتجاه ممكن عن طريق النماذج والتعليقات.</h3>\n<p><strong>الإجابة: ب</strong> — دي بالظبط <strong>عكس</strong> واحد من قيود المواقع.</p>\n<p class=\"note\">ده أهم فرق في الدرس كله: <strong>الموقع بيستنّى المستخدم ييجي.</strong> التلفزيون والسوشيال ميديا بيروحوا للمستخدم، لكن الموقع مايوصلش لحد إلا لو دخله بنفسه. ودي السبب اللي بيخلي الوسائط بتتجمع مع بعض في الواقع.</p>\n<h3>4) صح ولا غلط: «التلفزيون وسيط بيسمح بالتفاعل ثنائي الاتجاه مع المستخدمين».</h3>\n<p><strong>غلط ✗</strong> — التلفزيون <strong>أحادي الاتجاه</strong>: من المرسِل للمستقبِل بس.</p>\n<h3>5) صح ولا غلط: «السوشيال ميديا وسيط فعّال جدًا في نشر المعلومات بسرعة».</h3>\n<p><strong>صح ✓</strong> — ودي صفتها المميزة.</p>\n<h3>6) وصّل كل موقف بالوسيط الأنسب: (أ) تخلي التفاصيل متاحة للقراءة في أي وقت · (ب) تخلي الناس تنشر الخبر بينها وبين بعض · (ج) توصل لأكبر عدد من الناس بالفيديو.</h3>\n<p><strong>أ ← الموقع الإلكتروني</strong> — مفيش حد لكمية المعلومات، وتتشاف في أي وقت.</p>\n<p><strong>ب ← السوشيال ميديا</strong> — المستخدمين بيشاركوا طوعًا.</p>\n<p><strong>ج ← التلفزيون</strong> — مدى واسع بالصوت والصورة.</p>\n<h3>7) أنهي وسيط تختار عشان توصل لأكبر عدد في نفس الوقت، وأنهي واحد عشان تخليهم يردّوا عليك؟</h3>\n<p><strong>لأكبر عدد في نفس الوقت:</strong> التلفزيون (أو إعلانات السوشيال ميديا) — عشان المدى الواسع.</p>\n<p><strong>عشان يردّوا:</strong> الموقع (نماذج وتعليقات) أو السوشيال ميديا — دول الوسيطين ثنائيي الاتجاه.</p>\n<h2>إزاي تجاوب على أسئلة «اختار الوسيط»</h2>\n<p>الأسئلة دي بتبان سهلة وبيتخد فيها درجات ناقصة. اسأل نفسك سؤال واحد الأول: <strong>الهدف إيه بالظبط؟</strong></p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>لو الهدف…</th>\n<th>الإجابة</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>مدى واسع</td>\n<td>تلفزيون</td>\n</tr>\n<tr>\n<td>تفاصيل كاملة</td>\n<td>موقع</td>\n</tr>\n<tr>\n<td>انتشار بين الناس</td>\n<td>سوشيال ميديا</td>\n</tr>\n<tr>\n<td>رسالة مباشرة لشخص</td>\n<td>بريد إلكتروني</td>\n</tr>\n</tbody>\n</table></div><figcaption>وابدأ إجابتك دايمًا بـ«لأن&#8230;» — الدرجة على التبرير مش على الاختيار.</figcaption>\n<h2>تحميل الكتاب</h2>\n<ul>\n<li>كتاب البرمجة والذكاء الاصطناعي — الجزء الأول (عربي) — الدرس من صفحة 68</li>\n<li>Programming &amp; AI — Part 1 (English) — الدرس من صفحة 75</li>\n</ul>\n<h2>باقي الدروس</h2>\n<p>→ الدرس السابق 3-3 &nbsp;·&nbsp; كل دروس المنهج &nbsp;·&nbsp; الدرس التالي 4-2 ←</p>\n<p class=\"ebc-subject-refs\"><strong>مراجع البرمجة:</strong> <strong>قاموس مصطلحات البرمجة</strong> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <strong>توزيع المنهج</strong> — خطة أسبوعية بصفحات الكتاب</p>\n<h2>جرّب نفسك في الفصل الرابع</h2>\n<p><strong>25 سؤال اختيار من متعدد</strong> على الجزء ده — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>\n<h2>المصدر</h2>\n<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من المكتبة الإلكترونية. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في سياسة التصحيح.</p>",
+ "interactive": {
+  "pages": [
+   {
+    "no": 1,
+    "title": "الوحدة الرابعة ـ الدرس الأول",
+    "image": "/learn/interactive/4-1/pages/page-001.svg",
+    "arHtml": "<h3>الوحدة الرابعة ـ الدرس الأول</h3><h3>أنواع الوسائط وخصائصها</h3>",
+    "enHtml": "<h3>Lesson 4-1</h3><h3>Types and Characteristics of Media</h3>",
+    "audioAr": "/learn/interactive/4-1/audio/page-001-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-001-en.m4a"
+   },
+   {
+    "no": 2,
+    "title": "مهمة عاجلة: بلّغ المدرسة كلها!",
+    "image": "/learn/interactive/4-1/pages/page-002.svg",
+    "arHtml": "<h3>مهمة عاجلة: بلّغ المدرسة كلها!</h3><p>تخيّل أن الامتحان تأجّل أسبوعًا، ويجب أن تعرف المدرسة كلها اليوم. ماذا ستستخدم؟</p><p>توقّف وفكّر</p><p>هل سيعرف الطالب الغائب اليوم بالخبر من الإذاعة المدرسية؟</p>",
+    "enHtml": "<h3>Urgent Mission: Tell the Whole School!</h3><p>Imagine the exam is postponed by a week, and the whole school must know today. What would you use?</p><p>PAUSE &amp; THINK</p><p>Will a student who is absent today hear the news from the school radio?</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-002-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-002-en.m4a"
+   },
+   {
+    "no": 3,
+    "title": "يعني إيه «وسيلة»؟",
+    "image": "/learn/interactive/4-1/pages/page-003.svg",
+    "arHtml": "<h3>يعني إيه «وسيلة»؟</h3><p>المرسل</p><p>الرسالة</p><p>الوسيلة</p><p>المتلقي</p><p>مصطلحات أساسية</p><p>الوسيلة Medium: الطريق الذي تمشي فيه المعلومة من المرسل إلى المتلقي، وجمعها الوسائط Media.</p><p>المرسل Sender يُنتج الرسالة Message، والمتلقي Receiver تصل إليه.</p>",
+    "enHtml": "<h3>What Is a &quot;Medium&quot;?</h3><p>Sender</p><p>Message</p><p>Medium</p><p>Receiver</p><p>KEY TERMS</p><p>Medium: the path information travels from sender to receiver; its plural is media.</p><p>The sender creates the message, and the receiver gets it.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-003-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-003-en.m4a"
+   },
+   {
+    "no": 4,
+    "title": "رايح بس ولا رايح جاي؟",
+    "image": "/learn/interactive/4-1/pages/page-004.svg",
+    "arHtml": "<h3>رايح بس ولا رايح جاي؟</h3><p>جرّب مع زميلك: كلام بلا رد، ثم كلام مع أسئلة. لاحظ الفرق!</p><p>مصطلحات أساسية</p><p>اتجاه واحد One-way: المعلومة تذهب من المرسل إلى المتلقي فقط.</p><p>اتجاهين Two-way: المتلقي يرد ويشارك ويتفاعل Interaction، فيصبح مرسلًا أيضًا.</p>",
+    "enHtml": "<h3>One Way or Both Ways?</h3><p>Try it: talk with no replies, then with questions. Notice the difference!</p><p>KEY TERMS</p><p>One-way: information goes from sender to receiver only.</p><p>Two-way: the receiver responds, shares, and interacts, becoming a sender too.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-004-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-004-en.m4a"
+   },
+   {
+    "no": 5,
+    "title": "شخصيات الوسائط 1: التلفزيون والراديو",
+    "image": "/learn/interactive/4-1/pages/page-005.svg",
+    "arHtml": "<h3>شخصيات الوسائط 1: التلفزيون والراديو</h3><p>التلفزيون TV: الميكروفون الكبير</p><p>صورة وصوت لجمهور ضخم في اللحظة نفسها، لكنه عادةً لا يسمعك: اتجاه واحد.</p><p>الراديو Radio: رفيق المشاوير</p><p>صوت فقط، يرافقك وأنت تتحرك أو تعمل، بحسب التغطية Coverage وجهاز الاستقبال. اتجاه واحد.</p><p>صِف زميلك لزميل مغمض العينين. هذا هو الراديو!</p>",
+    "enHtml": "<h3>Media Characters 1: TV and Radio</h3><p>TV: The Big Microphone</p><p>Picture and sound for a huge audience at once, but it usually cannot hear you: one-way.</p><p>Radio: The Travel Buddy</p><p>Sound only; it joins you while you move or work, depending on coverage and the receiving device. One-way.</p><p>Describe a classmate to someone with eyes closed. That is radio!</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-005-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-005-en.m4a"
+   },
+   {
+    "no": 6,
+    "title": "شخصيات الوسائط 2: الصحيفة والموقع",
+    "image": "/learn/interactive/4-1/pages/page-006.svg",
+    "arHtml": "<h3>شخصيات الوسائط 2: الصحيفة والموقع</h3><p>الصحيفة Newspaper: الجد الحكيم</p><p>ورق مطبوع تقرؤه دون إنترنت، لكنه لا يتغير بعد الطباعة. اتجاه واحد.</p><p>الموقع الإلكتروني Website: المكتبة المفتوحة 24 ساعة</p><p>صفحات ويب مترابطة فيها نص وصور وصوت وفيديو، تُحدَّث في أي وقت، وتسمح بالتفاعل. لكنها تحتاج غالبًا إلى اتصال.</p>",
+    "enHtml": "<h3>Media Characters 2: Newspaper and Website</h3><p>Newspaper: The Wise Grandpa</p><p>Printed paper you read without Internet, but it cannot change after printing. One-way.</p><p>Website: The Library Open 24 Hours</p><p>Linked web pages with text, images, audio, and video; updated any time and interactive, but usually needs a connection.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-006-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-006-en.m4a"
+   },
+   {
+    "no": 7,
+    "title": "شخصيات الوسائط 3: وسائل التواصل الاجتماعي",
+    "image": "/learn/interactive/4-1/pages/page-007.svg",
+    "arHtml": "<h3>شخصيات الوسائط 3: وسائل التواصل الاجتماعي</h3><p>وسائل التواصل SNS: الجار اللي الخبر عنده بيلف الشارع</p><p>‏SNS (Social Networking Services)‎: أسرع وسيلة في نشر المعلومة، والكل فيها ينشر ويشارك ويرد: اتجاهين.</p><p>انتبه: الأسرع ليس دائمًا الأدق. تأكّد من مصدر الخبر قبل أن تشاركه.</p>",
+    "enHtml": "<h3>Media Characters 3: SNS</h3><p>SNS: The Neighbor Who Spreads News Down the Street</p><p>SNS (Social Networking Services): the fastest at spreading information; everyone posts, shares, and replies: two-way.</p><p>Careful: the fastest is not always the most accurate. Check the source before you share.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-007-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-007-en.m4a"
+   },
+   {
+    "no": 8,
+    "title": "اسأل أي وسيلة 5 أسئلة",
+    "image": "/learn/interactive/4-1/pages/page-008.svg",
+    "arHtml": "<h3>اسأل أي وسيلة 5 أسئلة</h3><p>اسأل أي وسيلة هذه الأسئلة الخمسة، وستفهمها دون حفظ:</p><p>1 تنقل ماذا؟</p><p>2 اتجاه واحد أم اتجاهين؟</p><p>3 تصل إلى كم شخص، وبأي سرعة؟</p><p>4 متى تتحدّث؟</p><p>5 هل تحتاج إلى إنترنت؟</p><p>جرّب الآن</p><p>طبّق الأسئلة الخمسة على البودكاست Podcast، وهو وسيلة لم يذكرها الكتاب.</p>",
+    "enHtml": "<h3>Ask Any Medium 5 Questions</h3><p>Ask any medium these five questions, and you will understand it without memorizing:</p><p>1 What does it carry?</p><p>2 One-way or two-way?</p><p>3 How many does it reach, how fast?</p><p>4 When can it be updated?</p><p>5 Does it need the Internet?</p><p>TRY NOW</p><p>Try the five questions on a podcast, a medium not in the book.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-008-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-008-en.m4a"
+   },
+   {
+    "no": 9,
+    "title": "الموقع أبو 4 ميمات",
+    "image": "/learn/interactive/4-1/pages/page-009.svg",
+    "arHtml": "<h3>الموقع أبو 4 ميمات</h3><p>نقاط قوة الموقع تبدأ كلها بحرف الميم:</p><p>All four strengths start with the Arabic letter م:</p><p>1 منوّع: نص وصور وصوت وفيديو معًا.</p><p>2 محدَّث: تغيّر المعلومة في أي وقت.</p><p>3 مفتوح للعالم: من أي مكان فيه اتصال مناسب.</p><p>4 متفاعل: يرد عليك بالنماذج Forms والتعليقات Comments.</p><p>المتصفح Browser: البرنامج الذي تفتح به المواقع، دون تثبيت تطبيق خاص.</p>",
+    "enHtml": "<h3>Website Strengths in Four Words</h3><p>1 Diverse: text, images, audio, and video together.</p><p>2 Updatable: change information at any time.</p><p>3 Open to the world, with a suitable connection.</p><p>4 Interactive: responds through forms and comments.</p><p>Browser: the program that opens websites, with no special app needed.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-009-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-009-en.m4a"
+   },
+   {
+    "no": 10,
+    "title": "الموقع زي المحل",
+    "image": "/learn/interactive/4-1/pages/page-010.svg",
+    "arHtml": "<h3>الموقع زي المحل</h3><p>الموقع مثل المحل: الزبون هو الذي يذهب إليه.</p><p>1 يحتاج إلى طريق: معظم وظائفه تحتاج إلى اتصال بالشبكة.</p><p>2 يجب أن يأتي الزبون: لن تصلك المعلومة ما لم تفتح الموقع.</p><p>3 الطريق قد يكون مزدحمًا: سرعة التحميل تختلف حسب جهازك وشبكتك.</p>",
+    "enHtml": "<h3>A Website Is Like a Shop</h3><p>A website is like a shop: the customer must go to it.</p><p>1 It needs a road: most functions need a network connection.</p><p>2 The customer must come: you get nothing unless you open the site.</p><p>3 The road may be busy: loading speed depends on your device and network.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-010-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-010-en.m4a"
+   },
+   {
+    "no": 11,
+    "title": "الدفع والسحب",
+    "image": "/learn/interactive/4-1/pages/page-011.svg",
+    "arHtml": "<h3>الدفع والسحب</h3><p>المعلومة تصلك بطريقتين:</p><p>مصطلحات أساسية</p><p>الدفع Push: المعلومة تأتي إليك دون أن تطلبها، مثل التلفزيون والإشعارات Notifications.</p><p>السحب Pull: أنت الذي تذهب إلى المعلومة، مثل فتح موقع.</p><p>معلومة تميّزك: الموقع يستطيع أن يقترب من الدفع بالإشعارات، ويعمل جزئيًا دون اتصال بالتخزين المؤقت Cache.</p>",
+    "enHtml": "<h3>Push and Pull</h3><p>Information reaches you in two ways:</p><p>KEY TERMS</p><p>Push: information comes to you without asking, like TV and notifications.</p><p>Pull: you go to the information, like opening a website.</p><p>Bonus fact: a website can act like push with notifications, and work partly offline with caching.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-011-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-011-en.m4a"
+   },
+   {
+    "no": 12,
+    "title": "قبل ما تختار: اسأل 4 أسئلة",
+    "image": "/learn/interactive/4-1/pages/page-012.svg",
+    "arHtml": "<h3>قبل ما تختار: اسأل 4 أسئلة</h3><p>1 الغرض Purpose: ماذا أريد؟ أُعلن، أم أشرح، أم أبلّغ شخصًا، أم أنشر؟</p><p>2 الجمهور المستهدف Target audience: من هم؟ وأين يقضون وقتهم؟</p><p>3 الرسالة Message: قصيرة أم مليئة بالتفاصيل؟</p><p>4 الموارد Resources: كم معي من المال والوقت؟</p>",
+    "enHtml": "<h3>Before You Choose: Ask 4 Questions</h3><p>1 Purpose: What do I want? Announce, explain, tell one person, or spread?</p><p>2 Target audience: Who are they? Where do they spend their time?</p><p>3 Message: Short, or full of details?</p><p>4 Resources: How much money and time do I have?</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-012-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-012-en.m4a"
+   },
+   {
+    "no": 13,
+    "title": "لحن الاختيار",
+    "image": "/learn/interactive/4-1/pages/page-013.svg",
+    "arHtml": "<h3>لحن الاختيار</h3><p>التلفزيون للجمهور الكبير،</p><p>والموقع للتفاصيل الكتير،</p><p>والإيميل للشخص بالتحديد،</p><p>والسوشيال يخلّي الكلام يزيد.</p><p>وفي الامتحان تذكّر الكلمات الأربع: انتشار واسع، عمق، توصيل مباشر، تناقل شفهي.</p><p>لا توجد وسيلة أحسن من غيرها؛ توجد وسيلة أنسب للمهمة.</p>",
+    "enHtml": "<h3>The Choosing Rhyme</h3><p>TV is for the big crowd,</p><p>The website is for lots of detail,</p><p>Email is for one person by name,</p><p>And SNS makes the word spread.</p><p>In the exam, remember four keywords: wide reach, depth, direct delivery, word of mouth.</p><p>No medium is better than another; one is just a better fit for the task.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-013-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-013-en.m4a"
+   },
+   {
+    "no": 14,
+    "title": "فرح أخوك: هتعزم الناس إزاي؟",
+    "image": "/learn/interactive/4-1/pages/page-014.svg",
+    "arHtml": "<h3>فرح أخوك: هتعزم الناس إزاي؟</h3><p>أخوك سيتزوج. كيف ستدعو الناس؟</p><p>كارت مطبوع للأقارب الكبار: مثل الصحيفة، ورق بلا إنترنت.</p><p>مجموعة العائلة: وسائل تواصل، والخبر ينتشر بالمشاركة.</p><p>صفحة فيها الموعد والخريطة والصور: موقع، وتفاصيل متاحة في أي وقت.</p><p>رسالة خاصة لمدير والدك: رسالة مباشرة، وتوصيل فردي.</p>",
+    "enHtml": "<h3>Your Brother&#x27;s Wedding: How Will You Invite People?</h3><p>Your brother is getting married. How will you invite people?</p><p>A printed card for older relatives: like a newspaper, paper with no Internet.</p><p>The family group chat: SNS, and news spreads by sharing.</p><p>A page with the time, map, and photos: a website, with details any time.</p><p>A private message to your father&#x27;s manager: a direct message, individual delivery.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-014-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-014-en.m4a"
+   },
+   {
+    "no": 15,
+    "title": "الشركات تفعل الشيء نفسه",
+    "image": "/learn/interactive/4-1/pages/page-015.svg",
+    "arHtml": "<h3>الشركات تفعل الشيء نفسه</h3><p>لاحظت؟ لم تستخدم وسيلة واحدة. هذا هو الجمع بين الوسائط Combining media.</p><p>مثال: إعلان تلفزيوني يوجّهك إلى موقع، والموقع يشجّعك على المشاركة في وسائل التواصل.</p><p>انتشار</p><p>عمق</p><p>مشاركة</p><p>كل وسيلة تقوم بما تُجيده، والكل يكمّل بعضه.</p>",
+    "enHtml": "<h3>Companies Do the Same</h3><p>Notice? You did not use only one medium. This is combining media.</p><p>Example: a TV ad sends you to a website, and the website encourages you to share on SNS.</p><p>Reach</p><p>Depth</p><p>Sharing</p><p>Each medium does what it does best, and together they complete each other.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-015-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-015-en.m4a"
+   },
+   {
+    "no": 16,
+    "title": "أوليمبياد الوسائط: مين يقف؟",
+    "image": "/learn/interactive/4-1/pages/page-016.svg",
+    "arHtml": "<h3>أوليمبياد الوسائط: مين يقف؟</h3><p>اختر الوسيلة الأنسب لكل مهمة، وبرّر.</p><p>1 عرض جدول الامتحانات بالتفصيل، متاحًا طوال الشهر.</p><p>2 إبلاغ جدتك في قرية لا يصلها الإنترنت.</p><p>3 إعلان فيديو لملايين الناس في ليلة واحدة.</p><p>4 سائق تاكسي يريد أخبار الطريق وهو يقود.</p><p>5 أن ينشر الطلاب مسابقة المدرسة بأنفسهم.</p>",
+    "enHtml": "<h3>Media Olympics: Who Stands Up?</h3><p>Choose the best medium for each task, and justify.</p><p>1 Show the full exam timetable, available all month.</p><p>2 Tell your grandmother in a village with no Internet.</p><p>3 A video ad for millions in one night.</p><p>4 A taxi driver wants traffic news while driving.</p><p>5 Students spread the school contest themselves.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-016-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-016-en.m4a"
+   },
+   {
+    "no": 17,
+    "title": "فخاخ الامتحان",
+    "image": "/learn/interactive/4-1/pages/page-017.svg",
+    "arHtml": "<h3>فخاخ الامتحان</h3><p>كلمات الإعدام</p><p>«دائمًا»، «فقط»، «بغض النظر»، «تلقائيًا»: كلمات تجعل الاختيار غالبًا خطأ.</p><p>«الراديو ينقل فيديو» أو «التلفزيون اتجاهين»: خطأ.</p><p>«الصحف الأسرع انتشارًا» خطأ: الأسرع وسائل التواصل.</p><p>«الموقع يصل تلقائيًا» أو «يعمل عادةً دون إنترنت»: خطأ.</p>",
+    "enHtml": "<h3>Exam Traps</h3><p>KILLER WORDS</p><p>&quot;Always,&quot; &quot;only,&quot; &quot;regardless,&quot; &quot;automatically&quot;: words that usually make an option wrong.</p><p>&quot;Radio carries video&quot; or &quot;TV is two-way&quot;: wrong.</p><p>&quot;Newspapers spread fastest&quot; is wrong: SNS is fastest.</p><p>&quot;A website reaches users automatically&quot; or &quot;normally works offline&quot;: wrong.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-017-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-017-en.m4a"
+   },
+   {
+    "no": 18,
+    "title": "نقطة + سبب = درجتين",
+    "image": "/learn/interactive/4-1/pages/page-018.svg",
+    "arHtml": "<h3>نقطة + سبب = درجتين</h3><p>لماذا تستخدم مؤسسة موقعًا وتلفزيونًا ووسائل تواصل معًا؟ [6 درجات]</p><p>التلفزيون للانتشار الواسع، لأنه يصل إلى عدد كبير جدًا في وقت واحد.</p><p>الموقع للعمق، لأنه يعرض التفاصيل الكاملة في أي وقت ويمكن تحديثه.</p><p>وسائل التواصل للتناقل الشفهي، لأن المستخدمين يشاركون المعلومة ويتفاعلون.</p><p>والخاتمة: لا توجد وسيلة هي الأفضل لكل غرض، فالجمع يجعل كل وسيلة تقوم بما تُجيده.</p>",
+    "enHtml": "<h3>Point + Reason = 2 Marks</h3><p>Why use a website, TV, and SNS together? [6 marks]</p><p>TV for wide reach, because it reaches very many people at once.</p><p>A website for depth, because it shows full, updatable details any time.</p><p>SNS for word of mouth, because users share the information and interact.</p><p>Conclusion: no medium is best for everything, so combine them.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-018-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-018-en.m4a"
+   },
+   {
+    "no": 19,
+    "title": "قاموس الدرس",
+    "image": "/learn/interactive/4-1/pages/page-019.svg",
+    "arHtml": "<h3>قاموس الدرس</h3><p>المعلومات Information: المحتوى الذي يُنقل، مثل النص والصورة والصوت والفيديو.</p><p>الخصائص Characteristics: الصفات التي تميّز الوسيلة: ما تنقله، واتجاهها، وانتشارها.</p><p>نقاط القوة Strengths: ما تتفوق فيه الوسيلة على غيرها.</p><p>القيود Constraints: حدود ما تستطيع الوسيلة فعله، أو ما تحتاج إليه لتعمل.</p><p>الوسائط المتعددة Multimedia: نص وصورة وصوت وفيديو في محتوى واحد.</p>",
+    "enHtml": "<h3>Lesson Dictionary</h3><p>Information: the content being carried, such as text, images, audio, and video.</p><p>Characteristics: the features of a medium: what it carries, its direction, and its reach.</p><p>Strengths: what a medium does better than others.</p><p>Constraints: the limits of a medium, or what it needs in order to work.</p><p>Multimedia: text, images, audio, and video in one piece of content.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-019-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-019-en.m4a"
+   },
+   {
+    "no": 20,
+    "title": "تابع: قاموس الدرس",
+    "image": "/learn/interactive/4-1/pages/page-020.svg",
+    "arHtml": "<h3>التحديث Update: تعديل المعلومة أو إضافة جديد إليها بعد نشرها.</h3><p>التغطية Coverage: المنطقة التي تصل إليها إشارة البث، ويلتقطها جهاز الاستقبال Receiving device.</p><p>الوسيلة المطبوعة Printed medium: وسيلة موجودة على الورق تمسكها بيدك.</p><p>صفحة الويب Web page: مستند واحد داخل الموقع، والموقع مجموعة صفحات مترابطة.</p><p>تطبيق الويب Web app: موقع يعمل كبرنامج تفاعلي في المتصفح، وبعضه يمكن تثبيته.</p>",
+    "enHtml": "<h3>Update: changing information or adding something new after publishing.</h3><p>Coverage: the area a broadcast signal reaches, picked up by a receiving device.</p><p>Printed medium: a medium on paper that you can hold in your hand.</p><p>Web page: one document inside a website; a website is a set of linked pages.</p><p>Web app: a website that works like an interactive program in the browser; some can be installed.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-020-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-020-en.m4a"
+   },
+   {
+    "no": 21,
+    "title": "تابع: قاموس الدرس",
+    "image": "/learn/interactive/4-1/pages/page-021.svg",
+    "arHtml": "<h3>النموذج Form: خانات في صفحة الويب تملؤها وترسلها.</h3><p>التعليقات Comments: ردود يكتبها المستخدمون تحت المحتوى.</p><p>المشاركة Sharing: إعادة نشر محتوى ليراه آخرون.</p><p>دون اتصال Offline: عمل الجهاز أو المحتوى دون اتصال بالشبكة.</p><p>سرعة التحميل Loading speed: الوقت الذي تستغرقه الصفحة لتظهر، وتتأثر ببيئة الشبكة Network environment، أي قوة الاتصال وسرعته.</p>",
+    "enHtml": "<h3>Form: fields on a web page that you fill in and send.</h3><p>Comments: replies users write under the content.</p><p>Sharing: posting content again so others can see it.</p><p>Offline: a device or content working without a network connection.</p><p>Loading speed: the time a page takes to appear; it depends on the network environment, meaning the strength and speed of the connection.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-021-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-021-en.m4a"
+   },
+   {
+    "no": 22,
+    "title": "تابع: قاموس الدرس",
+    "image": "/learn/interactive/4-1/pages/page-022.svg",
+    "arHtml": "<h3>البريد الإلكتروني Email: رسائل رقمية تصل إلى عنوان شخص أو جهة بعينها.</h3><p>الرسائل المباشرة Direct messages: رسائل خاصة بين طرفين داخل منصة أو تطبيق.</p><p>التناقل الشفهي Word of mouth: انتشار المعلومة من شخص إلى آخر بتوصية الناس، لا بإعلان رسمي.</p><p>الإعلان Advertisement: رسالة ترويجية، مدفوعة غالبًا، تعرّف بمنتج أو خدمة.</p><p>الحملة Campaign: رسائل وأنشطة منظمة لهدف واحد خلال فترة محددة.</p>",
+    "enHtml": "<h3>Email: digital messages sent to the address of a specific person or organization.</h3><p>Direct messages: private messages between two people inside a platform or app.</p><p>Word of mouth: information spreading from person to person through recommendations, not official ads.</p><p>Advertisement: a promotional message, often paid, that introduces a product or service.</p><p>Campaign: organized messages and activities for one goal over a set period.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-022-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-022-en.m4a"
+   },
+   {
+    "no": 23,
+    "title": "تابع: قاموس الدرس",
+    "image": "/learn/interactive/4-1/pages/page-023.svg",
+    "arHtml": "<h3>الوسائط التقليدية Traditional media: وسائط سبقت الإنترنت، مثل التلفزيون والراديو والصحف.</h3><p>الوسائط الرقمية Digital media: وسائط تعتمد على الأجهزة الرقمية والشبكات، مثل المواقع ووسائل التواصل.</p><p>الانتشار الواسع Wide reach: الوصول إلى عدد كبير جدًا من الناس.</p><p>العمق Depth: تقديم معلومات تفصيلية ومنظمة.</p><p>التوصيل الفردي Individual delivery: إرسال المعلومة إلى أشخاص محددين بأسمائهم.</p>",
+    "enHtml": "<h3>Traditional media: media that came before the Internet, such as TV, radio, and newspapers.</h3><p>Digital media: media that rely on digital devices and networks, such as websites and SNS.</p><p>Wide reach: reaching a very large number of people.</p><p>Depth: offering detailed and organized information.</p><p>Individual delivery: sending information to specific people by name.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-023-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-023-en.m4a"
+   },
+   {
+    "no": 24,
+    "title": "ملخص الجيب",
+    "image": "/learn/interactive/4-1/pages/page-024.svg",
+    "arHtml": "<h3>ملخص الجيب</h3><p>التلفزيون: جمهور ضخم في وقت واحد، وعادةً اتجاه واحد.</p><p>الراديو: صوت فقط يرافقك في الطريق، بحسب التغطية.</p><p>الصحيفة: ورق ثابت يُقرأ دون إنترنت.</p><p>الموقع: منوّع ومحدَّث ومفتوح ومتفاعل، لكنه يحتاج غالبًا إلى اتصال وزائر يأتي بنفسه.</p><p>وسائل التواصل: الأسرع انتشارًا، واتجاهين.</p><p>اختر حسب الغرض والجمهور والرسالة والموارد، واجمع بين الوسائط.</p>",
+    "enHtml": "<h3>Pocket Summary</h3><p>TV: huge audience at once, usually one-way.</p><p>Radio: sound only, on the go, by coverage.</p><p>Newspaper: paper read with no Internet.</p><p>Website: diverse, updatable, open, interactive; usually needs a connection and a visitor.</p><p>SNS: fastest to spread, two-way.</p><p>Choose by purpose, audience, message, resources; combine media.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-024-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-024-en.m4a"
+   },
+   {
+    "no": 25,
+    "title": "تذكرة الخروج: 3-2-1",
+    "image": "/learn/interactive/4-1/pages/page-025.svg",
+    "arHtml": "<h3>تذكرة الخروج: <bdi>3-2-1</bdi></h3><p>قبل أن تغلق المذكرة، اكتب في دفترك:</p><p>3 وسائط، وقوة كل منها في كلمة واحدة.</p><p>2 من قيود الموقع الإلكتروني.</p><p>1 موقف من حياتك، والوسيلة التي تختارها له، ولماذا.</p><p>إذا كتبت اختيارًا مع سبب مقنع في البند الأخير، فقد حققت هدف الدرس.</p>",
+    "enHtml": "<h3>Exit Ticket: 3-2-1</h3><p>Before you close this booklet, write in your notebook:</p><p>3 media, and the strength of each in one word.</p><p>2 constraints of a website.</p><p>1 situation from your life, the medium you would choose, and why.</p><p>If you wrote a choice with a convincing reason in the last item, you have reached the lesson&#x27;s goal.</p>",
+    "audioAr": "/learn/interactive/4-1/audio/page-025-ar.m4a",
+    "audioEn": "/learn/interactive/4-1/audio/page-025-en.m4a"
+   }
+  ],
+  "audioCount": 25
+ },
+ "quiz": {
+  "mcq": [
+   {
+    "stem": "أي وسيط من الوسائط التالية أحادي الاتجاه؟",
+    "options": [
+     "منصة التواصل الاجتماعي",
+     "القناة التلفزيونية الفضائية",
+     "نظام التعليقات في الصفحة",
+     "نماذج التواصل في الموقع"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو القناة التلفزيونية لأنها أحادية الاتجاه يرسل فيها المرسل فقط؛ أما منصة التواصل والتعليقات والنماذج فتمثل تفاعلًا ثنائي الاتجاه."
+   },
+   {
+    "stem": "لماذا يُعد الموقع الإلكتروني وسيطًا لا يصل للمستخدم إلا إذا دخله؟",
+    "options": [
+     "لأنه لا يعرض الصور والفيديو مع النص",
+     "لأنه يحتاج إلى تنصيب برنامج خاص دائمًا",
+     "لأنه لا يتحدث إلا مرة واحدة كل شهر",
+     "لأن المستخدم هو من يذهب إليه ويبحث داخله"
+    ],
+    "answer": 3,
+    "explain": "الخيار الصحيح هو أن المستخدم هو من يذهب إلى الموقع يبحث داخله؛ وهذا قيد رئيسي يقارن بالمواقع بالتلفزيون والسوشيال ميديا التي تذهب للمستخدم."
+   },
+   {
+    "stem": "أي وسيط يخاطب السمع فقط ويُستقبل في أي مكان تقريبًا؟",
+    "options": [
+     "القناة التلفزيونية",
+     "الصحيفة المطبوعة",
+     "محطة الراديو",
+     "المنصة الاجتماعية"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو محطة الراديو لأنها تنقل الصوت فقط وتُستقبل في أي مكان أثناء أداء أعمال أخرى؛ والتلفزيون يخاطب الصوت والصورة والجريدة مطبوعة."
+   },
+   {
+    "stem": "أي مما يلي من مميزات الموقع الإلكتروني مقارنة بالجريدة؟",
+    "options": [
+     "تتحدث معلوماته في أي وقت وتجتمع فيه أنواع الوسائط",
+     "يُقرأ دون اتصال بالإنترنت في كل الأحوال",
+     "يصل إلى المستخدم دون أن يبحث عنه أو يدخله",
+     "يستخدم الصوت فقط في نقل المعلومة"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو أن معلومات الموقع تتحدث في أي وقت ويجمع النص والصور والفيديو والصوت؛ أما القراءة دون إنترنت والوصول دون بحث فمن خصائص الجريدة أو التلفزيون."
+   },
+   {
+    "stem": "مدرسة تريد إبلاغ أولياء الأمور بتفاصيل جداول الاختبارات وقواعدها. أي وسيط أنسب؟",
+    "options": [
+     "إعلان تلفزيوني قصير",
+     "رسالة صوتية على الراديو",
+     "منشور مختصر على السوشيال ميديا",
+     "صفحة تفصيلية على موقع المدرسة"
+    ],
+    "answer": 3,
+    "explain": "الخيار الصحيح هو الصفحة التفصيلية لأن الغرض تقديم معلومات تفصيلية يمكن الرجوع إليها في أي وقت؛ أما الإعلان والرسالة الصوتية والمنشور المختصر فلا تتحمل تفاصيل الجداول."
+   }
+  ],
+  "tf": [
+   {
+    "text": "السوشيال ميديا وسيط ثنائي الاتجاه لأن المستخدمين ينشرون المحتوى ويتفاعلون.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ المستخدمون في السوشيال ميديا ينشرون ويشاركون ويردون، بعكس التلفزيون والراديو والجريدة."
+   },
+   {
+    "text": "الموقع الإلكتروني أحادي الاتجاه دائمًا ولا يمكن أن يصبح ثنائيًا بأي شكل.",
+    "answer": false,
+    "correction": "الموقع أحادي أساسًا لكنه يصبح ثنائيًا عبر النماذج والتعليقات التي تتيح للمستخدم الرد والمشاركة."
+   },
+   {
+    "text": "الراديو وسيط يخاطب السمع فقط وينقل الصوت دون صورة.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ الراديو ينقل الصوت فقط ويخاطب السمع، بخلاف التلفزيون الذي يخاطب السمع والبصر."
+   },
+   {
+    "text": "يُختار الوسيط حسب الغرض والجمهور المستهدف لا حسب سهولة الاستخدام فقط.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ الغرض والجمهور عاملان أساسيان في اختيار الوسيط، مثل التلفزيون للإبلاغ السريع لجمهور واسع والموقع للتفاصيل."
+   }
+  ],
+  "fill": [
+   {
+    "text": "وسيط مطبوع يقدم النص والصور ويُقرأ دون إنترنت هو .........",
+    "answer": "الجريدة"
+   },
+   {
+    "text": "الوسيط الذي يجمع النص والصور والفيديو والصوت وتتحدث معلوماته في أي وقت هو .........",
+    "answer": "الموقع الإلكتروني"
+   },
+   {
+    "text": "الوسيط الذي ينشر فيه المستخدمون المحتوى ويشاركونه طوعًا هو .........",
+    "answer": "السوشيال ميديا"
+   },
+   {
+    "text": "الوسيط الذي يخاطب السمع والبصر معًا ويصل لناس كتير في نفس الوقت هو .........",
+    "answer": "التلفزيون"
+   }
+  ],
+  "essay": [
+   {
+    "prompt": "حلّل لماذا يُعد الجمع بين التلفزيون والموقع والسوشيال ميديا في حملة إعلانية أقوى من استخدام وسيط واحد.",
+    "model": "لكل وسيط قوة في جانب وضعف في جانب؛ فالتلفزيون يخاطب البصر والسمع ويصل إلى جمهور واسع بسرعة لكنه أحادي الاتجاه ومكلف وسريع الزوال، والموقع يقدم معلومات مفصلة محدثة في أي وقت ويمكن فيه التفاعل لكنه يحتاج من المستخدم أن يزوره بنفسه، والسوشيال ميديا تتيح تفاعلًا ونقاشًا ومشاركة لكن رسائلها قصيرة وقد لا تصل إلى الكبار. فالجمع بينها يجعل كل وسيط يغطي ضعف الآخر: التلفزيون يلفت الانتباه، والموقع يقدم التفاصيل، والسوشيال ميديا تفتح التفاعل، فيتذكر الجمهور ويبحث ويتفاعل."
+   },
+   {
+    "prompt": "اختر الوسيط الأنسب لحملة توعية صحية موجهة لشباب في أماكن مختلفة، مع تبرير الاختيار وبيان قيد الوسيط.",
+    "model": "الأنسب هو السوشيال ميديا مع صفحة على الموقع: السوشيال ميديا تفاعلية وثنائية الاتجاه وتصل إلى الشباب حيث يقضون وقتهم وتتيح لهم التعليق والسؤال والمشاركة، وصفحة الموقع تقدم تفاصيل صحية موثوقة ومحدثة في أي وقت. وقيد السوشيال ميديا أنها تصل أساسًا إلى من يستخدمها ولا تضمن الوصول إلى كل الفئة العمرية وأن رسائلها قصيرة. والحل هو الجمع مع وسيط أوسع كإعلان قصير أو محاضرات في المدارس والجامعات، وتوجيه الجمهور إلى الصفحة."
+   }
+  ]
+ }
+}

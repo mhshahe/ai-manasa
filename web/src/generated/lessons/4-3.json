@@ -1,0 +1,738 @@
+{
+ "code": "4-3",
+ "unit": 4,
+ "title": "أساليب تقييم المواقع الإلكترونية",
+ "bookPages": "82–87",
+ "explanationHtml": "<p>إزاي تعرف إن الموقع شغّال كويس لمستخدميه؟</p>\n<p>تقدر تتفرّج على مستخدمين حقيقيين وهم بيجربوه وتسألهم إيه اللي لخبطهم — ده <strong>تقييم كيفي</strong>. أو تعدّ كام واحد دخل، وقعد قد إيه، وكام واحد اشترى — ده <strong>تقييم كمّي</strong>.</p>\n<div class=\"notice\"><strong>الجملة اللي بتلخّص الدرس:</strong> الأرقام بتقول لك <strong>قد إيه</strong> بيحصل، وأصوات المستخدمين بتقول لك <strong>ليه</strong>.</div>\n<p>ده تالت درس في الفصل الرابع من منهج البرمجة والذكاء الاصطناعي.</p>\n<h2>أهداف الدرس</h2>\n<ul>\n<li>تميّز التقييم الكيفي عن الكمّي، وتشرح المؤشرات الرئيسية في تحليلات الويب.</li>\n<li>تشرح إزاي بيشتغل التقييم الاستدلالي، وليه الجمع بين الأسلوبين بيدّي صورة أوضح للموقع.</li>\n</ul>\n<h2>أولًا: التقييم الكيفي والكمّي</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>الأسلوب</th>\n<th>الغرض</th>\n<th>التقنيات</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>التقييم الكيفي</strong></td>\n<td>استكشاف <strong>أسباب</strong> نفسية وسلوك المستخدمين بعمق، وتقييم الجوانب اللي مينفعش تتعبّر عنها بأرقام</td>\n<td><strong>اختبار قابلية الاستخدام:</strong> ملاحظة العمليات الفعلية لتحديد النقاط الصعبة<br /><strong>المقابلات:</strong> سماع أصوات المستخدمين مباشرة لفهم احتياجاتهم وعدم رضاهم</td>\n</tr>\n<tr>\n<td><strong>التقييم الكمّي</strong></td>\n<td>استخدام بيانات رقمية زي عدد الزيارات والوقت، وتقييم الوضع الحالي بموضوعية وإحصائيًا</td>\n<td><strong>تحليلات الويب:</strong> تحليل مؤشرات زي عدد PV والوقت المستغرق<br /><strong>اختبار A/B:</strong> مقارنة خيارين للتحقق من الأفضل</td>\n</tr>\n</tbody>\n</table></div><figcaption>الكيفي مناسب لاستكشاف سبب «ليه صعب الاستخدام»، والكمّي مناسب لفهم الاتجاه العام «قد إيه بيتستخدم». وبالجمع بينهم التقييم بيبقى أدق.</figcaption>\n<h2>ثانيًا: مؤشرات تحليلات الويب</h2>\n<p><strong>تحليلات الويب</strong> تقنية لتحليل طريقة الوصول للموقع باستخدام قيم رقمية، وهي <strong>الأسلوب المركزي للتقييم الكمّي</strong>.</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المؤشر</th>\n<th>English</th>\n<th>المعنى</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>مرات مشاهدة الصفحة</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">PV — Page View</td>\n<td>إجمالي عدد مرات مشاهدة الصفحة. مؤشر أساسي بيقيس مدى انتشار الموقع وحجم ظهوره</td>\n</tr>\n<tr>\n<td><strong>معدل الارتداد</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Bounce rate</td>\n<td>نسبة الزيارات اللي بتنتهي بعد صفحة واحدة. مؤشر على إذا كان المحتوى طابق توقّع المستخدم وحفّزه على إجراءات إضافية</td>\n</tr>\n<tr>\n<td><strong>معدل التحويل</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">CVR — Conversion Rate</td>\n<td>نسبة الزيارات اللي وصلت للإجراء المستهدف. مؤشر مهم جدًا بيقيس مساهمة الموقع في نتائج العمل</td>\n</tr>\n</tbody>\n</table></div>\n<h2>ثالثًا: التقييم الاستدلالي</h2>\n<p><strong>التقييم الاستدلالي</strong> أسلوب بيحدّد فيه <strong>خبراء</strong> مشاكل واجهة المستخدم في الموقع بناءً على <strong>قواعد خبرة (heuristics)</strong>.</p>\n<div class=\"notice\"><strong>نقطة بتتنسى:</strong> التقييم الاستدلالي <strong>شكل من أشكال التقييم الكيفي</strong> — مش نوع تالت. بيتستخدم مع اختبار قابلية الاستخدام لاستقصاء أسباب مشاكل الاستخدام.</div>\n<h3>زوايا التقييم الرئيسية</h3>\n<ol>\n<li><strong>الاتساق</strong> — هل التصميم والعمليات موحّدة في كل أنحاء الموقع؟</li>\n<li><strong>منع الأخطاء</strong> — هل التصميم بيصعّب على المستخدمين إنهم يغلطوا؟</li>\n<li><strong>وضوح حالة النظام</strong> — هل حالة النظام مبيّنة للمستخدم بوضوح؟ زي مؤشرات المعالجة ورسائل أخطاء الإدخال.</li>\n</ol>\n<p class=\"note\">لاحظ إن التلاتة دول بيربطوا الدرس ده بـالدرس 4-2: «الاتساق» هو بالظبط مبدأ <strong>التكرار</strong> بس متشاف من زاوية التقييم بدل التصميم.</p>\n<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المصطلح</th>\n<th>English</th>\n<th>المعنى</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>التقييم الكيفي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Qualitative evaluation</td>\n<td>استكشاف <strong>«ليه»</strong> من أصوات المستخدمين وسلوكهم — الجوانب اللي مينفعش تتحوّل لأرقام.</td>\n</tr>\n<tr>\n<td><strong>التقييم الكمّي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Quantitative evaluation</td>\n<td>قياس <strong>«قد إيه»</strong> ببيانات رقمية زي عدد الزيارات والوقت.</td>\n</tr>\n<tr>\n<td><strong>اختبار قابلية الاستخدام</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Usability testing</td>\n<td>ملاحظة المستخدمين وهم بيستخدموا الموقع فعلًا لتحديد النقاط الصعبة.</td>\n</tr>\n<tr>\n<td><strong>المقابلات</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Interviews</td>\n<td>سماع أصوات المستخدمين مباشرة لفهم احتياجاتهم وأسباب عدم رضاهم.</td>\n</tr>\n<tr>\n<td><strong>تحليلات الويب</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Web analytics</td>\n<td>تحليل طريقة الوصول للموقع بالأرقام — الأسلوب المركزي للتقييم الكمّي.</td>\n</tr>\n<tr>\n<td><strong>اختبار A/B</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">A/B testing</td>\n<td>مقارنة خيارين للتحقق من أنهي واحد بيوصل لنتيجة أحسن.</td>\n</tr>\n<tr>\n<td><strong>مرات مشاهدة الصفحة</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">PV — Page View</td>\n<td>إجمالي عدد مرات مشاهدة الصفحة — مؤشر أساسي لقياس مدى انتشار الموقع.</td>\n</tr>\n<tr>\n<td><strong>معدل الارتداد</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Bounce rate</td>\n<td>نسبة الزيارات اللي بتنتهي بعد صفحة واحدة بس — بتوضّح إذا كان المحتوى طابق توقّع المستخدم وحفّزه يكمّل ولا لأ.</td>\n</tr>\n<tr>\n<td><strong>معدل التحويل</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">CVR — Conversion Rate</td>\n<td>نسبة الزيارات اللي وصلت للإجراء المستهدف — مؤشر مهم جدًا لقياس مساهمة الموقع في نتائج العمل.</td>\n</tr>\n<tr>\n<td><strong>التقييم الاستدلالي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Heuristic evaluation</td>\n<td>خبراء بيحدّدوا مشاكل واجهة الموقع بناءً على قواعد خبرة — وهو <strong>شكل من أشكال التقييم الكيفي</strong>.</td>\n</tr>\n</tbody>\n</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>\n<h2>حل أسئلة الكتاب</h2>\n<h3>1) إيه هما النوعين الرئيسيين لأساليب التقييم؟</h3>\n<p><strong>التقييم الكيفي</strong> و<strong>التقييم الكمّي</strong>.</p>\n<h3>2) صح ولا غلط: «التقييم الكيفي أسلوب بيستخدم بيانات رقمية».</h3>\n<p><strong>غلط ✗</strong> — اللي بيستخدم البيانات الرقمية هو <strong>التقييم الكمّي</strong>. الكيفي بيستكشف <strong>أسباب</strong> سلوك المستخدم ونفسيته، والجوانب اللي مينفعش تتحوّل لأرقام.</p>\n<h3>3) إيه معنى PV؟</h3>\n<p><strong>إجمالي عدد مرات مشاهدة الصفحة (Page View)</strong> — مؤشر أساسي لقياس انتشار الموقع وحجم ظهوره.</p>\n<h3>4) إيه معنى معدل الارتداد؟</h3>\n<p>نسبة الزيارات اللي بتنتهي بعد <strong>صفحة واحدة بس</strong>. وهو مؤشر على إذا كان محتوى الصفحة طابق توقّع المستخدم وحفّزه يكمّل ولا لأ.</p>\n<p class=\"note\">معدل ارتداد عالي مش دايمًا وحش. صفحة إجابة سريعة على سؤال ممكن يبقى ارتدادها عالي <em>لأن</em> المستخدم لقى اللي عايزه. وده بالظبط سبب إن الأرقام لوحدها ماتكفيش.</p>\n<h3>5) إيه معنى CVR؟</h3>\n<p><strong>معدل التحويل (Conversion Rate)</strong> — نسبة الزيارات اللي وصلت للإجراء المستهدف. وهو مؤشر مهم جدًا لقياس مساهمة الموقع في نتائج العمل.</p>\n<h3>6) إيه اسم الأسلوب اللي فيه خبراء بيحدّدوا مشاكل الواجهة بناءً على قواعد الخبرة؟</h3>\n<p><strong>التقييم الاستدلالي (Heuristic evaluation)</strong> — وخد بالك إنه <strong>تقييم كيفي</strong>، مش كمّي.</p>\n<h3>7) اذكر تلات زوايا رئيسية للتقييم الاستدلالي.</h3>\n<ul>\n<li><strong>الاتساق</strong> — هل التصميم والعمليات موحّدة في كل أنحاء الموقع؟</li>\n<li><strong>منع الأخطاء</strong> — هل التصميم بيصعّب على المستخدم إنه يغلط؟</li>\n<li><strong>وضوح حالة النظام</strong> — هل حالة النظام مبيّنة للمستخدم؟ (مؤشرات المعالجة، رسائل خطأ الإدخال)</li>\n</ul>\n<h3>8) هل عدّ الزيارات هيقول لك <strong>ليه</strong> الناس بتسيب الصفحة؟ وأنهي أسلوب هيقول لك؟</h3>\n<p><strong>لأ.</strong> عدّ الزيارات تقييم كمّي — بيقول لك <strong>قد إيه</strong> بيحصل، مش <strong>ليه</strong>.</p>\n<p>اللي بيقول ليه هو <strong>التقييم الكيفي</strong> — اختبار قابلية الاستخدام (تتفرّج على المستخدم وهو بيستخدم)، أو المقابلات (تسأله بنفسه).</p>\n<p class=\"note\">دي فكرة الدرس المركزية، وأسهل صياغة ليها: <strong>الأرقام بتقول قد إيه · الناس بتقول ليه.</strong></p>\n<h2>إزاي تعرف السؤال عايز أنهي أسلوب</h2>\n<p>كل أسئلة الدرس بتتحل بسؤال واحد: <strong>السؤال بيسأل عن رقم ولا عن سبب؟</strong></p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>لو السؤال فيه…</th>\n<th>الأسلوب</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>«كام» · «نسبة» · «عدد» · «قد إيه»</td>\n<td>كمّي — تحليلات الويب، اختبار A/B</td>\n</tr>\n<tr>\n<td>«ليه» · «إيه اللي لخبطهم» · «إيه اللي مضايقهم»</td>\n<td>كيفي — اختبار قابلية الاستخدام، مقابلات، تقييم استدلالي</td>\n</tr>\n</tbody>\n</table></div>\n<h2>تحميل الكتاب</h2>\n<ul>\n<li>كتاب البرمجة والذكاء الاصطناعي — الجزء الأول (عربي) — الدرس من صفحة 81</li>\n<li>Programming &amp; AI — Part 1 (English) — الدرس من صفحة 88</li>\n</ul>\n<h2>باقي الدروس</h2>\n<p>→ الدرس السابق 4-2 &nbsp;·&nbsp; كل دروس المنهج &nbsp;·&nbsp; الدرس التالي 4-4 ←</p>\n<p class=\"ebc-subject-refs\"><strong>مراجع البرمجة:</strong> <strong>قاموس مصطلحات البرمجة</strong> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <strong>توزيع المنهج</strong> — خطة أسبوعية بصفحات الكتاب</p>\n<h2>جرّب نفسك في الفصل الرابع</h2>\n<p><strong>25 سؤال اختيار من متعدد</strong> على الجزء ده — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>\n<h2>المصدر</h2>\n<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من المكتبة الإلكترونية. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في سياسة التصحيح.</p>",
+ "interactive": {
+  "pages": [
+   {
+    "no": 1,
+    "title": "الوحدة الرابعة ـ الدرس الثالث",
+    "image": "/learn/interactive/4-3/pages/page-001.svg",
+    "arHtml": "<h3>الوحدة الرابعة ـ الدرس الثالث</h3><h3>أساليب تقييم المواقع الإلكترونية</h3>",
+    "enHtml": "<h3>Lesson 4-3</h3><h3>Methods for Evaluating Websites</h3>",
+    "audioAr": "/learn/interactive/4-3/audio/page-001-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-001-en.m4a"
+   },
+   {
+    "no": 2,
+    "title": "لماذا نقيّم المواقع؟",
+    "image": "/learn/interactive/4-3/pages/page-002.svg",
+    "arHtml": "<h3>لماذا نقيّم المواقع؟</h3><p>تخيّل أنك صممت موقعًا إلكترونيًا لمحل في حيّك، ونشرته على الإنترنت.</p><p>صاحب المحل يسألك سؤالًا واحدًا: «هل الموقع ناجح؟»</p><p>لو أجبت «أيوه، شكله حلو!» فهذا رأي، وليس دليلًا.</p>",
+    "enHtml": "<h3>Why Do We Evaluate Websites?</h3><p>Imagine you designed a website for a shop in your neighborhood and published it online.</p><p>The shop owner asks you one question: “Is the website successful?”</p><p>If you answer “Yes, it looks nice!”, that is an opinion, not evidence.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-002-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-002-en.m4a"
+   },
+   {
+    "no": 3,
+    "title": "تابع: لماذا نقيّم المواقع؟",
+    "image": "/learn/interactive/4-3/pages/page-003.svg",
+    "arHtml": "<h3>توقّع قبل أن تقرأ</h3><p>اكتب طريقتين تعرف بهما أن الموقع ناجح فعلًا، وقارن إجابتك بما ستتعلمه.</p><p>التقييم Evaluation</p><p>التقييم: جمع أدلة منظّمة للحكم على مدى تحقيق شيء ما لهدفه.</p><p>سؤال</p><p>أدلة</p><p>قرار</p>",
+    "enHtml": "<h3>PREDICT FIRST</h3><p>Write two ways you could tell that the website really works, and compare your answer with what you will learn.</p><p>Evaluation</p><p>Evaluation: collecting organized evidence to judge how well something achieves its goal.</p><p>Question</p><p>Evidence</p><p>Decision</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-003-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-003-en.m4a"
+   },
+   {
+    "no": 4,
+    "title": "قصة كشري الزعيم أونلاين",
+    "image": "/learn/interactive/4-3/pages/page-004.svg",
+    "arHtml": "<h3>قصة كشري الزعيم أونلاين</h3><p>عمّ حسن صاحب محل «كشري الزعيم»، وقرر أن يفتح موقعًا لطلب الأكل أونلاين.</p><p>بعد شهر قال غاضبًا: «الموقع ده فاشل، الطلبات قليلة!»</p><p>لكن كيف عرف أنه فاشل؟ وما سبب قلة الطلبات أصلًا؟</p>",
+    "enHtml": "<h3>The Story of Al-Zaeem Koshary Online</h3><p>Uncle Hassan owns the “Al-Zaeem Koshary” shop, and he decided to open a website for ordering food online.</p><p>After a month, he said angrily: “This website is a failure; there are few orders!”</p><p>But how did he know it failed? And why are orders low in the first place?</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-004-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-004-en.m4a"
+   },
+   {
+    "no": 5,
+    "title": "تابع: قصة كشري الزعيم أونلاين",
+    "image": "/learn/interactive/4-3/pages/page-005.svg",
+    "arHtml": "<h3>استعان عمّ حسن بثلاث شخصيات، ولكل شخصية طريقة مختلفة في البحث عن الإجابة.</h3><p>منى المحاسبة: تتعامل مع الأرقام.</p><p>كريم الصحفي: يتعامل مع الناس وكلامهم.</p><p>الأستاذة سارة خبيرة التصميم: تتعامل مع القواعد.</p><p>منى</p><p>كريم</p><p>سارة</p>",
+    "enHtml": "<h3>Uncle Hassan asked three people for help, and each one has a different way of looking for the answer.</h3><p>Mona the accountant: works with numbers.</p><p>Karim the journalist: works with people and their words.</p><p>Ms. Sara the design expert: works with rules.</p><p>Mona</p><p>Karim</p><p>Sara</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-005-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-005-en.m4a"
+   },
+   {
+    "no": 6,
+    "title": "تابع: قصة كشري الزعيم أونلاين",
+    "image": "/learn/interactive/4-3/pages/page-006.svg",
+    "arHtml": "<h3>ما قرأته منى في لوحة التحليلات</h3><p>الصفحة الرئيسية فُتحت 5000 مرة.</p><p>‏%60 من الزيارات خرجت بعد أول صفحة.</p><p>من كل 100 زيارة، زيارة واحدة فقط انتهت بطلب.</p><p>لكن عندما سألها عمّ حسن: «ليه الناس بتمشي؟» قالت: «معرفش، الأرقام مبتتكلمش!»</p>",
+    "enHtml": "<h3>What Mona Read on the Analytics Dashboard</h3><p>The home page was opened 5000 times.</p><p>60% of visits left after the first page.</p><p>Out of every 100 visits, only one ended with an order.</p><p>But when Uncle Hassan asked her, “Why do people leave?”, she said: “I don&#x27;t know; numbers don&#x27;t talk!”</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-006-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-006-en.m4a"
+   },
+   {
+    "no": 7,
+    "title": "تابع: قصة كشري الزعيم أونلاين",
+    "image": "/learn/interactive/4-3/pages/page-007.svg",
+    "arHtml": "<h3>أحضر كريم خمسة زبائن، وراقب كل واحد وهو يطلب طبقًا ويفكر بصوت عالٍ.</h3><p>زر «اطلب الآن» مختفٍ تحت صورة كبيرة.</p><p>الزبون مضطر إلى إنشاء حساب قبل أن يرى الأسعار، فيملّ ويخرج.</p><p>عرف كريم السبب، لكنه لا يعرف: هل خمسة أشخاص يمثلون كل الزبائن؟</p>",
+    "enHtml": "<h3>Karim brought five customers and watched each one order a plate while thinking aloud.</h3><p>The “Order Now” button is hidden under a big image.</p><p>The customer must create an account before seeing the prices, so they get bored and leave.</p><p>Karim found the reason, but he doesn&#x27;t know: do five people represent all customers?</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-007-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-007-en.m4a"
+   },
+   {
+    "no": 8,
+    "title": "تابع: قصة كشري الزعيم أونلاين",
+    "image": "/learn/interactive/4-3/pages/page-008.svg",
+    "arHtml": "<h3>أما الأستاذة سارة فلم تُحضر أي زبون؛ فتحت الموقع ومعها ورقة قواعد، وراجعته قاعدةً قاعدة.</h3><p>لون زر الشراء يختلف من صفحة لأخرى، وهذا ضد قاعدة الاتساق.</p>",
+    "enHtml": "<h3>Ms. Sara did not bring any customers; she opened the website with a sheet of rules and checked it rule by rule.</h3><p>The buy button&#x27;s color changes from page to page, which breaks the consistency rule.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-008-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-008-en.m4a"
+   },
+   {
+    "no": 9,
+    "title": "تابع: قصة كشري الزعيم أونلاين",
+    "image": "/learn/interactive/4-3/pages/page-009.svg",
+    "arHtml": "<h3>خانة رقم الموبايل تقبل الحروف، وهذا ضد قاعدة منع الأخطاء.</h3><p>يضغط الزبون «تأكيد الطلب» فلا يظهر شيء، فيضغط مرة أخرى ويطلب طبقين! وهذا ضد قاعدة وضوح حالة النظام.</p>",
+    "enHtml": "<h3>The mobile number box accepts letters, which breaks the error prevention rule.</h3><p>The customer presses “Confirm Order” and nothing appears, so they press again and order two plates! This breaks the visibility of system status rule.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-009-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-009-en.m4a"
+   },
+   {
+    "no": 10,
+    "title": "تابع: قصة كشري الزعيم أونلاين",
+    "image": "/learn/interactive/4-3/pages/page-010.svg",
+    "arHtml": "<h3>عدّل عمّ حسن الموقع بناءً على ما قاله الثلاثة.</h3><p>بعد شهر عادت منى تقيس من جديد: ارتفع معدل التحويل من <bdi>1%</bdi> إلى <bdi>4%</bdi>.</p><p>الأرقام اكتشفت المشكلة، والناس فسّروها، والخبيرة أكملت الصورة، ثم عادت الأرقام لتثبت أن الحل نجح.</p><p>الأرقام تكتشف</p><p>الناس تفسّر</p><p>الخبيرة تكمل</p><p>نُصلح ونقيس</p>",
+    "enHtml": "<h3>Uncle Hassan fixed the website based on what all three said.</h3><p>A month later, Mona measured again: the conversion rate rose from 1% to 4%.</p><p>The numbers found the problem, people explained it, the expert completed the picture, and then the numbers came back to prove the fix worked.</p><p>Numbers find</p><p>People explain</p><p>Expert completes</p><p>Fix and measure</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-010-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-010-en.m4a"
+   },
+   {
+    "no": 11,
+    "title": "تابع: قصة كشري الزعيم أونلاين",
+    "image": "/learn/interactive/4-3/pages/page-011.svg",
+    "arHtml": "<h3>توقّف وفكّر</h3><p>لو استعان عمّ حسن بمنى وحدها، ماذا كان سيعرف؟ وماذا كان سيفوته؟</p><p>وماذا لو استعان بكريم وحده؟</p>",
+    "enHtml": "<h3>PAUSE &amp; THINK</h3><p>If Uncle Hassan had asked only Mona, what would he have known? And what would he have missed?</p><p>And what if he had asked only Karim?</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-011-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-011-en.m4a"
+   },
+   {
+    "no": 12,
+    "title": "المفاهيم الكبرى",
+    "image": "/learn/interactive/4-3/pages/page-012.svg",
+    "arHtml": "<h3>المفاهيم الكبرى</h3><p>الآن سنعطي كل شخصية في القصة اسمها العلمي.</p><p>التقييم الكمي</p><p>تقييم يعتمد على بيانات عددية ومقاييس محددة التعريف لقياس السلوك والنتائج.</p><p>يجيب عن أسئلة: كم؟ كم مرة؟ ما النسبة؟</p><p>لاحظ: كلمة «كمّي» تبدأ بـ«كم»، إذن الكمي = كم.</p>",
+    "enHtml": "<h3>The Big Concepts</h3><p>Now we will give each character in the story its scientific name.</p><p>Quantitative Evaluation</p><p>Evaluation that relies on numerical data and clearly defined metrics to measure behavior and results.</p><p>It answers questions like: How many? How often? What percentage?</p><p>Notice: the Arabic word “kammi” starts with “kam” (how many), so quantitative = how many.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-012-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-012-en.m4a"
+   },
+   {
+    "no": 13,
+    "title": "تابع: المفاهيم الكبرى",
+    "image": "/learn/interactive/4-3/pages/page-013.svg",
+    "arHtml": "<h3>ميزته</h3><p>موضوعي، ويغطي أعدادًا كبيرة من المستخدمين.</p><p>حدّه</p><p>يصف ما يحدث ومقداره، لكنه لا يفسّر لماذا يحدث.</p><p>هذه هي منى في القصة.</p>",
+    "enHtml": "<h3>Its Strength</h3><p>It is objective and covers large numbers of users.</p><p>Its Limit</p><p>It describes what is happening and how much, but it does not explain why.</p><p>This is Mona in the story.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-013-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-013-en.m4a"
+   },
+   {
+    "no": 14,
+    "title": "تابع: المفاهيم الكبرى",
+    "image": "/learn/interactive/4-3/pages/page-014.svg",
+    "arHtml": "<h3>التقييم النوعي</h3><p>تقييم يعتمد على الملاحظة والمقابلات والأوصاف لفهم تجربة المستخدم والأسباب المحتملة لسلوكه.</p><p>يجيب عن أسئلة: لماذا؟ كيف؟ ما الذي يُربك؟</p><p>«نوعي» تعني نوع التجربة والإحساس، أي كلام الناس.</p>",
+    "enHtml": "<h3>Qualitative Evaluation</h3><p>Evaluation that relies on observation, interviews, and descriptions to understand the user experience and the possible reasons for behavior.</p><p>It answers questions like: Why? How? What is confusing?</p><p>“Qualitative” means the kind of experience and feeling: people&#x27;s words.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-014-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-014-en.m4a"
+   },
+   {
+    "no": 15,
+    "title": "تابع: المفاهيم الكبرى",
+    "image": "/learn/interactive/4-3/pages/page-015.svg",
+    "arHtml": "<h3>ميزته</h3><p>عميق، ويكشف الأسباب التي لا تظهر في الأرقام.</p><p>حدّه</p><p>يعتمد عادةً على عدد قليل من الأشخاص، فلا يمثل كل المستخدمين بالضرورة.</p><p>هذا هو كريم في القصة.</p>",
+    "enHtml": "<h3>Its Strength</h3><p>It is deep and reveals reasons that do not appear in numbers.</p><p>Its Limit</p><p>It usually relies on a small number of people, so it does not necessarily represent all users.</p><p>This is Karim in the story.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-015-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-015-en.m4a"
+   },
+   {
+    "no": 16,
+    "title": "تابع: المفاهيم الكبرى",
+    "image": "/learn/interactive/4-3/pages/page-016.svg",
+    "arHtml": "<h3>قارن بنفسك</h3><p>وجه المقارنة</p><p>الكمي</p><p>النوعي</p><p>السؤال</p><p>كم؟</p><p>لماذا؟</p><p>نوع البيانات</p><p>أرقام</p><p>كلمات وملاحظات</p><p>عدد الأشخاص</p><p>كبير</p><p>قليل عادةً</p><p>في القصة</p><p>منى</p><p>كريم وسارة</p>",
+    "enHtml": "<h3>Compare at a Glance</h3><p>Comparison point</p><p>Quantitative</p><p>Qualitative</p><p>Question</p><p>How much?</p><p>Why?</p><p>Data type</p><p>Numbers</p><p>Words and observations</p><p>Number of people</p><p>Large</p><p>Usually small</p><p>In the story</p><p>Mona</p><p>Karim and Sara</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-016-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-016-en.m4a"
+   },
+   {
+    "no": 17,
+    "title": "تابع: المفاهيم الكبرى",
+    "image": "/learn/interactive/4-3/pages/page-017.svg",
+    "arHtml": "<h3>قابلية الاستخدام</h3><p>مدى سهولة استخدام المنتج ليحقق المستخدم هدفه بفاعلية وكفاءة ورضا.</p><p>ببساطة: هل يستطيع الزبون أن يطلب الكشري بسرعة، دون أن يتوه، ودون أن يتضايق؟</p><p>تذكّرها بثلاث كلمات: ينجح، بسرعة، ومبسوط.</p><p>ينجح</p><p>بسرعة</p><p>مبسوط</p>",
+    "enHtml": "<h3>Usability</h3><p>How easily a product can be used so the user reaches their goal effectively, efficiently, and with satisfaction.</p><p>Simply put: can the customer order koshary quickly, without getting lost, and without getting annoyed?</p><p>Remember it in three words: succeeds, quickly, and happily.</p><p>Succeeds</p><p>Quickly</p><p>Happily</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-017-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-017-en.m4a"
+   },
+   {
+    "no": 18,
+    "title": "تابع: المفاهيم الكبرى",
+    "image": "/learn/interactive/4-3/pages/page-018.svg",
+    "arHtml": "<h3>واجهة المستخدم وتجربة المستخدم</h3><p>واجهة المستخدم UI: كل ما تراه وتتعامل معه على الشاشة، مثل الأزرار والقوائم والألوان والرسائل.</p><p>تجربة المستخدم UX: إحساسك الكامل قبل الاستخدام وأثناءه وبعده.</p><p>تخيّل مطعمًا: UI هي شكل المطعم وترابيزاته، وUX هي إحساسك وأنت خارج منه: هل ستعود أم لا؟</p>",
+    "enHtml": "<h3>UI and UX</h3><p>User interface (UI): everything you see and interact with on the screen, such as buttons, menus, colors, and messages.</p><p>User experience (UX): your whole feeling before, during, and after use.</p><p>Imagine a restaurant: UI is how the restaurant and its tables look, and UX is how you feel as you leave: will you come back or not?</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-018-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-018-en.m4a"
+   },
+   {
+    "no": 19,
+    "title": "تابع: المفاهيم الكبرى",
+    "image": "/learn/interactive/4-3/pages/page-019.svg",
+    "arHtml": "<h3>اختبر نفسك: UI أم UX؟</h3><p>لون زر «اطلب الآن»</p><p>شعورك بالراحة لأن الطلب تم في دقيقة واحدة</p><p>مكان قائمة الأقسام في أعلى الصفحة</p><p>قرارك أن تطلب من الموقع مرة أخرى</p>",
+    "enHtml": "<h3>CHECK YOURSELF: UI or UX?</h3><p>The color of the “Order Now” button</p><p>Feeling relieved because the order was done in one minute</p><p>The position of the menu at the top of the page</p><p>Your decision to order from the website again</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-019-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-019-en.m4a"
+   },
+   {
+    "no": 20,
+    "title": "أدوات التقييم النوعي",
+    "image": "/learn/interactive/4-3/pages/page-020.svg",
+    "arHtml": "<h3>أدوات التقييم النوعي</h3><p>هذه أدوات كريم: طرق نعرف بها «لماذا» من الناس أنفسهم.</p><p>اختبار قابلية الاستخدام</p><p>اختبار قابلية الاستخدام Usability Testing: يُطلب من مستخدمين حقيقيين تنفيذ مهام محددة على الموقع، بينما يراقبهم الباحث ويسجّل أين يتعثرون.</p>",
+    "enHtml": "<h3>Qualitative Evaluation Tools</h3><p>These are Karim&#x27;s tools: ways to learn the “why” from people themselves.</p><p>Usability Testing</p><p>Usability testing: real users are asked to perform specific tasks on the website while a researcher watches them and records where they struggle.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-020-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-020-en.m4a"
+   },
+   {
+    "no": 21,
+    "title": "تابع: أدوات التقييم النوعي",
+    "image": "/learn/interactive/4-3/pages/page-021.svg",
+    "arHtml": "<h3>تعريف الكتاب: مراقبة العمليات الفعلية لتحديد النقاط التي يصعب استخدامها.</h3><p>كيف يتم الاختبار؟</p><p>1 اختر مهمة واقعية: «اطلب طبق كشري وادفع.»</p><p>2 راقب دون أن تساعد أو توجّه.</p><p>3 سجّل أين يتوقف أو يخطئ أو يتردد.</p><p>معلومة تميّزك</p><p>اختبار نحو خمسة مستخدمين فقط يكشف كثيرًا من المشكلات الرئيسية في التصميم.</p>",
+    "enHtml": "<h3>Textbook definition: observe actual operations to identify points that are hard to use.</h3><p>How Is the Test Done?</p><p>1 Choose a real task: “Order a plate of koshary and pay.”</p><p>2 Watch without helping or guiding.</p><p>3 Record where they stop, make mistakes, or hesitate.</p><p>Extra Insight</p><p>Testing only about five users reveals many of the main problems in a design.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-021-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-021-en.m4a"
+   },
+   {
+    "no": 22,
+    "title": "تابع: أدوات التقييم النوعي",
+    "image": "/learn/interactive/4-3/pages/page-022.svg",
+    "arHtml": "<h3>التفكير بصوت عالٍ</h3><p>التفكير بصوت عالٍ Think Aloud: يقول المستخدم كل ما يفكر فيه أثناء الاستخدام، مثل: «بدوّر على زر الدفع… مش لاقيه!»</p><p>فخ امتحان: اختبار قابلية الاستخدام تقييم نوعي، رغم كلمة «اختبار».</p>",
+    "enHtml": "<h3>Think Aloud</h3><p>Think aloud: the user says everything they think while using the site, like: “I&#x27;m looking for the pay button… I can&#x27;t find it!”</p><p>Exam trap: usability testing is qualitative, despite the word “testing.”</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-022-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-022-en.m4a"
+   },
+   {
+    "no": 23,
+    "title": "تابع: أدوات التقييم النوعي",
+    "image": "/learn/interactive/4-3/pages/page-023.svg",
+    "arHtml": "<h3>المقابلة</h3><p>المقابلة Interview: حوار مباشر مع المستخدم لسماع رأيه واحتياجاته وما يضايقه بكلماته هو.</p><p>تعريف الكتاب: الاستماع إلى آراء المستخدمين المباشرة لفهم احتياجاتهم واستيائهم.</p>",
+    "enHtml": "<h3>Interview</h3><p>Interview: a direct conversation with the user to hear their opinion, needs, and frustrations in their own words.</p><p>Textbook definition: hear users&#x27; direct voices to understand their needs and dissatisfactions.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-023-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-023-en.m4a"
+   },
+   {
+    "no": 24,
+    "title": "تابع: أدوات التقييم النوعي",
+    "image": "/learn/interactive/4-3/pages/page-024.svg",
+    "arHtml": "<h3>سؤال مغلق</h3><p>سؤال مفتوح</p><p>هل أعجبك الموقع؟</p><p>احكِ لي عن آخر مرة طلبت فيها أكلًا أونلاين.</p><p>إجابته: نعم أو لا.</p><p>إجابته: قصة وتفاصيل وأسباب.</p><p>اختبر نفسك</p><p>حوّل هذا السؤال المغلق إلى سؤال مفتوح: «هل كان الدفع سهلًا؟»</p>",
+    "enHtml": "<h3>Closed question</h3><p>Open question</p><p>Did you like the website?</p><p>Tell me about the last time you ordered food online.</p><p>Answer: yes or no.</p><p>Answer: a story, details, and reasons.</p><p>CHECK YOURSELF</p><p>Turn this closed question into an open one: “Was paying easy?”</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-024-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-024-en.m4a"
+   },
+   {
+    "no": 25,
+    "title": "التقييم الإرشادي",
+    "image": "/learn/interactive/4-3/pages/page-025.svg",
+    "arHtml": "<h3>التقييم الإرشادي</h3><p>التقييم الإرشادي</p><p>التقييم الإرشادي Heuristic Evaluation: يراجع فيه خبراء واجهة المستخدم ويقارنونها بقائمة من القواعد العملية المعروفة، لاكتشاف مشكلات قابلية الاستخدام دون مشاركة مستخدمين.</p><p>هذه هي أداة سارة في القصة.</p>",
+    "enHtml": "<h3>Heuristic Evaluation</h3><p>Heuristic Evaluation</p><p>Heuristic evaluation: experts review the user interface and compare it with a list of well-known practical rules to find usability problems, without involving users.</p><p>This is Sara&#x27;s tool in the story.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-025-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-025-en.m4a"
+   },
+   {
+    "no": 26,
+    "title": "تابع: التقييم الإرشادي",
+    "image": "/learn/interactive/4-3/pages/page-026.svg",
+    "arHtml": "<h3>تعريف الكتاب: يحدد فيه الخبراء مشكلات واجهة المستخدم استنادًا إلى قواعد عملية.</h3><p>القواعد الإرشادية</p><p>القواعد الإرشادية Heuristics: قواعد عملية مستمدة من الخبرة، تُسمى أيضًا «قواعد الإبهام» Rules of Thumb؛ ليست قوانين رياضية صارمة، لكنها تصح في أغلب الحالات.</p>",
+    "enHtml": "<h3>Textbook definition: experts identify UI problems based on rules of thumb.</h3><p>Heuristics</p><p>Heuristics: practical rules drawn from experience, also called “rules of thumb”; they are not strict mathematical laws, but they hold true in most cases.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-026-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-026-en.m4a"
+   },
+   {
+    "no": 27,
+    "title": "تابع: التقييم الإرشادي",
+    "image": "/learn/interactive/4-3/pages/page-027.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>كلمة Heuristic من الأصل اليوناني نفسه لكلمة «Eureka!»، أي «وجدتُها!»، التي يُروى أن أرشميدس صاح بها.</p><p>فالتقييم الإرشادي معناه: الخبير يمسك القواعد، ثم يقول: وجدتُ المشكلة!</p>",
+    "enHtml": "<h3>Extra Insight</h3><p>The word heuristic comes from the same Greek root as “Eureka!”, meaning “I have found it!”, which Archimedes is said to have shouted.</p><p>So heuristic evaluation means: the expert holds the rules and then says: I found the problem!</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-027-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-027-en.m4a"
+   },
+   {
+    "no": 28,
+    "title": "تابع: التقييم الإرشادي",
+    "image": "/learn/interactive/4-3/pages/page-028.svg",
+    "arHtml": "<h3>ميزاته</h3><p>سريع وقليل التكلفة، ويمكن إجراؤه حتى قبل نشر الموقع.</p><p>حدوده</p><p>يعتمد على خبرة المراجع، وقد يفوته ما لا يكتشفه إلا المستخدم الحقيقي.</p><p>لذلك يُستخدم التقييم الإرشادي إلى جانب اختبار قابلية الاستخدام، لا بدلًا منه.</p>",
+    "enHtml": "<h3>Its Strengths</h3><p>Fast and low-cost, and it can be done even before the website is published.</p><p>Its Limits</p><p>It depends on the reviewer&#x27;s experience, and it may miss what only a real user would discover.</p><p>So heuristic evaluation is used alongside usability testing, not instead of it.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-028-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-028-en.m4a"
+   },
+   {
+    "no": 29,
+    "title": "تابع: التقييم الإرشادي",
+    "image": "/learn/interactive/4-3/pages/page-029.svg",
+    "arHtml": "<h3>أشهر قائمة للقواعد الإرشادية هي القواعد العشر التي نشرها جاكوب نيلسن عام 1994.</h3><p>1 وضوح حالة النظام (في درسنا)</p><p>2 التطابق بين النظام والعالم الحقيقي</p><p>3 تحكّم المستخدم وحريته</p><p>4 الاتساق والمعايير (في درسنا)</p><p>5 منع الأخطاء (في درسنا)</p>",
+    "enHtml": "<h3>The most famous list of heuristics is the ten rules Jakob Nielsen published in 1994.</h3><p>1 Visibility of system status (in our lesson)</p><p>2 Match between system and the real world</p><p>3 User control and freedom</p><p>4 Consistency and standards (in our lesson)</p><p>5 Error prevention (in our lesson)</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-029-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-029-en.m4a"
+   },
+   {
+    "no": 30,
+    "title": "تابع: التقييم الإرشادي",
+    "image": "/learn/interactive/4-3/pages/page-030.svg",
+    "arHtml": "<h3>6 التعرّف بدل التذكّر</h3><p>7 المرونة وكفاءة الاستخدام</p><p>8 التصميم الجمالي البسيط</p><p>9 مساعدة المستخدم على التعرف على الأخطاء وتشخيصها والتعافي منها</p><p>10 المساعدة والتوثيق</p><p>تحدَّ نفسك</p><p>اختر قاعدة من القواعد العشر غير قواعد درسنا الثلاث، وابحث عن مثال لها في تطبيق تستخدمه يوميًا.</p>",
+    "enHtml": "<h3>6 Recognition rather than recall</h3><p>7 Flexibility and efficiency of use</p><p>8 Aesthetic and minimalist design</p><p>9 Help users recognize, diagnose, and recover from errors</p><p>10 Help and documentation</p><p>CHALLENGE YOURSELF</p><p>Choose one of the ten rules other than our three, and find an example of it in an app you use every day.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-030-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-030-en.m4a"
+   },
+   {
+    "no": 31,
+    "title": "تابع: التقييم الإرشادي",
+    "image": "/learn/interactive/4-3/pages/page-031.svg",
+    "arHtml": "<h3>القاعدة 1: الاتساق Consistency</h3><p>تعريف الكتاب: ما إذا كان التصميم والعمليات موحدة عبر الموقع.</p><p>ببساطة: الشيء نفسه يظهر بالشكل نفسه ويعمل بالطريقة نفسها في كل الصفحات.</p><p>تخيّل إشارة مرور تغيّر معنى ألوانها من شارع لآخر!</p>",
+    "enHtml": "<h3>Rule 1: Consistency</h3><p>Textbook definition: whether the design and operations are unified across the site.</p><p>Simply: the same thing looks and works the same way on every page.</p><p>Imagine traffic lights that change their meaning on every street!</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-031-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-031-en.m4a"
+   },
+   {
+    "no": 32,
+    "title": "تابع: التقييم الإرشادي",
+    "image": "/learn/interactive/4-3/pages/page-032.svg",
+    "arHtml": "<h3>القاعدة 2: منع الأخطاء Error Prevention</h3><p>تعريف الكتاب: ما إذا كان التصميم يجعل من الصعب على المستخدمين ارتكاب الأخطاء.</p><p>ببساطة: منع الخطأ قبل وقوعه أفضل من رسالة خطأ بعد وقوعه.</p><p>فيشة الكهرباء لا تدخل في المقبس إلا بطريقة واحدة؛ هذا منع للخطأ بالتصميم.</p>",
+    "enHtml": "<h3>Rule 2: Error Prevention</h3><p>Textbook definition: whether the design makes it hard for users to make mistakes.</p><p>Simply: preventing a mistake before it happens is better than an error message after it.</p><p>A plug fits into the socket only one way; that is error prevention by design.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-032-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-032-en.m4a"
+   },
+   {
+    "no": 33,
+    "title": "تابع: التقييم الإرشادي",
+    "image": "/learn/interactive/4-3/pages/page-033.svg",
+    "arHtml": "<h3>أمثلة من المواقع</h3><p>تقويم تختار منه التاريخ بدل كتابته يدويًا.</p><p>سؤال: «هل أنت متأكد من الحذف؟»</p><p>زر «إرسال» يبقى معطّلًا حتى تكتمل البيانات.</p><p>خانة رقم الموبايل لا تقبل إلا الأرقام.</p>",
+    "enHtml": "<h3>Examples from Websites</h3><p>A calendar to pick the date instead of typing it.</p><p>A question: “Are you sure you want to delete?”</p><p>The “Send” button stays disabled until the data is complete.</p><p>The mobile number box accepts only digits.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-033-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-033-en.m4a"
+   },
+   {
+    "no": 34,
+    "title": "تابع: التقييم الإرشادي",
+    "image": "/learn/interactive/4-3/pages/page-034.svg",
+    "arHtml": "<h3>القاعدة 3: وضوح حالة النظام Visibility of System Status</h3><p>تعريف الكتاب: ما إذا كانت حالة النظام موضحة بوضوح للمستخدمين، مثل مؤشرات المعالجة ورسائل أخطاء الإدخال.</p><p>ببساطة: يعرف المستخدم دائمًا ماذا يحدث الآن، كما يعرض لك الأسانسير رقم الدور.</p>",
+    "enHtml": "<h3>Rule 3: Visibility of System Status</h3><p>Textbook definition: whether system status is clearly indicated to users, such as processing indicators and input error messages.</p><p>Simply: the user always knows what is happening now, just as an elevator shows you the floor number.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-034-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-034-en.m4a"
+   },
+   {
+    "no": 35,
+    "title": "تابع: التقييم الإرشادي",
+    "image": "/learn/interactive/4-3/pages/page-035.svg",
+    "arHtml": "<h3>نشاط: المحقق الإرشادي</h3><p>في الرسم ثلاث مخالفات مرقّمة. اكتب أمام كل رقم اسم القاعدة التي يخالفها.</p><p>المخالفة 1:</p><p>المخالفة 2:</p><p>المخالفة 3:</p>",
+    "enHtml": "<h3>ACTIVITY: THE HEURISTIC DETECTIVE</h3><p>The drawing has three numbered violations. Next to each number, write the rule it breaks.</p><p>Violation 1:</p><p>Violation 2:</p><p>Violation 3:</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-035-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-035-en.m4a"
+   },
+   {
+    "no": 36,
+    "title": "تحليلات الويب",
+    "image": "/learn/interactive/4-3/pages/page-036.svg",
+    "arHtml": "<h3>تحليلات الويب</h3><p>الآن ننتقل إلى أدوات منى: طرق نعرف بها «كم» من الأرقام.</p><p>تحليلات الويب</p><p>تحليلات الويب Web Analytics: جمع بيانات استخدام الموقع وقياسها وتحليلها بالأرقام، لفهم كيف يصل الناس إلى الموقع، وكيف يتفاعلون معه، وما النتائج التي يحققونها.</p>",
+    "enHtml": "<h3>Web Analytics</h3><p>Now we move to Mona&#x27;s tools: ways to learn the “how much” from numbers.</p><p>Web Analytics</p><p>Web analytics: collecting, measuring, and analyzing site usage data with numbers to understand how people reach the site, interact with it, and what results they get.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-036-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-036-en.m4a"
+   },
+   {
+    "no": 37,
+    "title": "تابع: تحليلات الويب",
+    "image": "/learn/interactive/4-3/pages/page-037.svg",
+    "arHtml": "<h3>تعريف الكتاب: أسلوب لتحليل كيفية الوصول إلى الموقع باستخدام القيم العددية، وهو الطريقة المحورية للتقييم الكمي للمواقع.</h3><p>كيف تعمل؟ يوضع كود صغير داخل صفحات الموقع، فيسجّل تلقائيًا كل فتح لصفحة وكل ضغطة على زر.</p><p>تنبيه مهم: أسماء المقاييس وطرق حسابها تختلف من أداة لأخرى، فاقرأ دائمًا تعريف الأداة التي تستخدمها.</p>",
+    "enHtml": "<h3>Textbook definition: a technique for analyzing how a website is accessed using numerical values; it is the central method of quantitative evaluation for websites.</h3><p>How does it work? A small piece of code is placed in the site&#x27;s pages, and it automatically records every page opening and every button click.</p><p>Important: metric names and calculation methods differ from tool to tool, so always read the definition of the tool you use.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-037-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-037-en.m4a"
+   },
+   {
+    "no": 38,
+    "title": "تابع: تحليلات الويب",
+    "image": "/learn/interactive/4-3/pages/page-038.svg",
+    "arHtml": "<h3>المؤشر ومؤشر الأداء الرئيسي</h3><p>المؤشر أو المقياس Metric: رقم محدد التعريف يقيس جانبًا من أداء الموقع.</p><p>مؤشر الأداء الرئيسي KPI: المؤشر الذي يرتبط مباشرة بهدف الموقع، مثل عدد الطلبات في موقع كشري الزعيم.</p><p>قبل أن نفهم المؤشرات، لا بد أن نفرّق بين ثلاث وحدات.</p>",
+    "enHtml": "<h3>Metric and KPI</h3><p>Metric (indicator): a clearly defined number that measures one side of a website&#x27;s performance.</p><p>Key performance indicator (KPI): the metric directly linked to the site&#x27;s goal, such as the number of orders on the Al-Zaeem Koshary website.</p><p>Before we understand the indicators, we must tell apart three units.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-038-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-038-en.m4a"
+   },
+   {
+    "no": 39,
+    "title": "تابع: تحليلات الويب",
+    "image": "/learn/interactive/4-3/pages/page-039.svg",
+    "arHtml": "<h3>ثلاث وحدات يجب أن تفرّق بينها</h3><p>المستخدم User: الشخص، أو بدقة أكبر الجهاز أو المتصفح. مثال: أحمد.</p><p>الزيارة أو الجلسة Session / Visit: مرة واحدة يدخل فيها الشخص الموقع. مثال: دخل أحمد الصبح ودخل بالليل، فهذه زيارتان.</p><p>مشاهدة الصفحة Page View: كل مرة تُفتح فيها صفحة. مثال: في زيارة الصبح فتح أحمد 4 صفحات، فهذه 4 مشاهدات.</p><p>شخص واحد ← عدة زيارات ← كل زيارة فيها عدة صفحات.</p>",
+    "enHtml": "<h3>Three Units You Must Tell Apart</h3><p>User: the person, or more precisely the device or browser. Example: Ahmed.</p><p>Session / visit: one time a person enters the site. Example: Ahmed came in the morning and again at night, so these are two visits.</p><p>Page view: each time a page is opened. Example: in the morning visit, Ahmed opened 4 pages, so these are 4 page views.</p><p>One person → several visits → each visit has several pages.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-039-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-039-en.m4a"
+   },
+   {
+    "no": 40,
+    "title": "تابع: تحليلات الويب",
+    "image": "/learn/interactive/4-3/pages/page-040.svg",
+    "arHtml": "<h3>تخيّل طالبًا واحدًا يأتي إلى المكتبة عدة مرات، ويفتح في كل مرة عدة كتب.</h3><p>مستخدم</p><p>زيارة</p><p>مشاهدة</p><p>اختبر نفسك</p><p>دخلت أنت موقع المدرسة مرتين اليوم، وفتحت 3 صفحات في كل مرة. كم مستخدمًا؟ كم زيارة؟ كم مشاهدة؟</p>",
+    "enHtml": "<h3>Imagine one student who comes to the library several times and opens several books each time.</h3><p>User</p><p>Session</p><p>Page view</p><p>CHECK YOURSELF</p><p>You visited the school website twice today and opened 3 pages each time. How many users? How many visits? How many page views?</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-040-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-040-en.m4a"
+   },
+   {
+    "no": 41,
+    "title": "مشاهدات الصفحة PV",
+    "image": "/learn/interactive/4-3/pages/page-041.svg",
+    "arHtml": "<h3>مشاهدات الصفحة PV</h3><p>مشاهدات الصفحة PV</p><p>مشاهدات الصفحة PV (Page Views): العدد الإجمالي لمرات فتح صفحات الموقع، بما فيها المرات المتكررة.</p><p>تعريف الكتاب: العدد الإجمالي لمرات مشاهدة الصفحة.</p><p>لو حدّث أحمد الصفحة 10 مرات، فهذه 10 PV.</p>",
+    "enHtml": "<h3>Page Views (PV)</h3><p>Page Views (PV)</p><p>Page views (PV): the total number of times the site&#x27;s pages are opened, including repeated times.</p><p>Textbook definition: the total number of times a page has been viewed.</p><p>If Ahmed refreshes the page 10 times, that is 10 PV.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-041-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-041-en.m4a"
+   },
+   {
+    "no": 42,
+    "title": "تابع: مشاهدات الصفحة PV",
+    "image": "/learn/interactive/4-3/pages/page-042.svg",
+    "arHtml": "<h3>أهم نقطة: PV لا يساوي عدد الأشخاص.</h3><p>ألف مشاهدة قد تأتي من ألف شخص، أو من عشرة أشخاص فتح كل منهم الصفحة مئة مرة.</p><p>تذكّر: PV مثل عدّاد الباب الدوّار؛ يعدّ كل لفّة، ولا يعرف إن كان الداخل هو الشخص نفسه.</p>",
+    "enHtml": "<h3>Most important point: PV does not equal the number of people.</h3><p>A thousand views may come from a thousand people, or from ten people who each opened the page a hundred times.</p><p>Remember: PV is like a revolving door counter; it counts every turn and does not know if the same person came in again.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-042-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-042-en.m4a"
+   },
+   {
+    "no": 43,
+    "title": "تابع: مشاهدات الصفحة PV",
+    "image": "/learn/interactive/4-3/pages/page-043.svg",
+    "arHtml": "<h3>مثال 1: دخل 3 طلاب موقع المدرسة: فتح الأول 5 صفحات، والثاني صفحتين، والثالث صفحة واحدة ثم خرج.</h3><p>‏PV = 5 + 2 + 1 = 8 ، وعدد الأشخاص = 3</p><p>توقّف وفكّر</p><p>قال المدير: «عندنا 8 زوار». هل كلامه صحيح؟ ولماذا؟</p>",
+    "enHtml": "<h3>Example 1: 3 students visited the school website: the first opened 5 pages, the second 2 pages, and the third one page and then left.</h3><p>PV = 5 + 2 + 1 = 8, and the number of people = 3</p><p>PAUSE &amp; THINK</p><p>The principal said: “We have 8 visitors.” Is he right? Why?</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-043-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-043-en.m4a"
+   },
+   {
+    "no": 44,
+    "title": "معدل الارتداد",
+    "image": "/learn/interactive/4-3/pages/page-044.svg",
+    "arHtml": "<h3>معدل الارتداد</h3><p>معدل الارتداد</p><p>معدل الارتداد Bounce Rate، في تعريفه المبسط وهو تعريف الكتاب: نسبة الزيارات التي انتهت بعد مشاهدة الصفحة الأولى فقط.</p><p>تخيّل كرة ضُربت في الحائط فارتدت: لمست الصفحة الأولى، ثم خرجت.</p>",
+    "enHtml": "<h3>Bounce Rate</h3><p>Bounce Rate</p><p>Bounce rate, in its simple definition, which is the textbook definition: the proportion of visits that ended after viewing only the first page.</p><p>Imagine a ball hitting a wall and bouncing back: it touched the first page and then left.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-044-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-044-en.m4a"
+   },
+   {
+    "no": 45,
+    "title": "تابع: معدل الارتداد",
+    "image": "/learn/interactive/4-3/pages/page-045.svg",
+    "arHtml": "<h3>معدل الارتداد = (عدد الزيارات ذات الصفحة الواحدة ÷ إجمالي الزيارات) × <bdi>100%</bdi></h3><p>مثال 2: في مثال طلاب المدرسة، انتهت زيارة واحدة من 3 زيارات بعد صفحة واحدة.</p><p>معدل الارتداد = 1 ÷ 3 × <bdi>100%</bdi> ≈ <bdi>33%</bdi></p><p>اختبر نفسك</p><p>موقع استقبل 200 زيارة، منها 50 زيارة انتهت بعد الصفحة الأولى. احسب معدل الارتداد.</p>",
+    "enHtml": "<h3>Bounce rate = (number of one-page visits ÷ total visits) × 100%</h3><p>Example 2: in the school students example, one of the 3 visits ended after one page.</p><p>Bounce rate = 1 ÷ 3 × 100% ≈ 33%</p><p>CHECK YOURSELF</p><p>A website received 200 visits, and 50 of them ended after the first page. Calculate the bounce rate.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-045-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-045-en.m4a"
+   },
+   {
+    "no": 46,
+    "title": "تابع: معدل الارتداد",
+    "image": "/learn/interactive/4-3/pages/page-046.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>يختلف تعريف معدل الارتداد بين الأدوات: في الأداة القديمة Universal Analytics كان يُحسب على أساس الزيارات ذات الصفحة الواحدة.</p><p>أما في Google Analytics 4 فهو نسبة الزيارات غير المتفاعلة.</p><p>الزيارة المتفاعلة في GA4 (يكفي شرط واحد)</p><p>استمرت أكثر من 10 ثوانٍ.</p><p>شاهد فيها المستخدم صفحتين أو أكثر.</p><p>حدث فيها إجراء مستهدف.</p>",
+    "enHtml": "<h3>Extra Insight</h3><p>The definition of bounce rate differs between tools: in the older tool, Universal Analytics, it was calculated from one-page visits.</p><p>In Google Analytics 4, it is the proportion of visits that were not engaged.</p><p>An Engaged Visit in GA4 (one condition is enough)</p><p>It lasted longer than 10 seconds.</p><p>The user viewed 2 or more pages.</p><p>A target action happened.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-046-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-046-en.m4a"
+   },
+   {
+    "no": 47,
+    "title": "تابع: معدل الارتداد",
+    "image": "/learn/interactive/4-3/pages/page-047.svg",
+    "arHtml": "<h3>لذلك قد يقرأ الزائر مقالة كاملة في صفحة واحدة لمدة 5 دقائق، فلا تُحسب زيارته ارتدادًا في GA4.</h3><p>معدل الارتداد المرتفع علامة تحتاج إلى فحص، وليس حكمًا نهائيًا.</p><p>اكتبها هكذا في الامتحان</p><p>معدل الارتداد: نسبة الزيارات التي انتهت بعد مشاهدة الصفحة الأولى فقط، وقد تختلف طريقة حسابه حسب أداة التحليلات.</p>",
+    "enHtml": "<h3>So a visitor may read a full article on one page for 5 minutes, and the visit is not counted as a bounce in GA4.</h3><p>A high bounce rate is a sign that needs checking, not a final verdict.</p><p>Write It Like This in the Exam</p><p>Bounce rate: the proportion of visits that ended after viewing only the first page; its calculation method may differ depending on the analytics tool.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-047-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-047-en.m4a"
+   },
+   {
+    "no": 48,
+    "title": "معدل التحويل CVR",
+    "image": "/learn/interactive/4-3/pages/page-048.svg",
+    "arHtml": "<h3>معدل التحويل CVR</h3><p>التحويل</p><p>الإجراء المستهدف أو التحويل Conversion: الفعل الذي صُمم الموقع من أجله، مثل الشراء أو التسجيل أو حجز مكان.</p><p>سُمّي «تحويلًا» لأن الزائر تحوّل من متفرّج إلى عميل، كما تتحول الشرنقة إلى فراشة.</p>",
+    "enHtml": "<h3>Conversion Rate (CVR)</h3><p>Conversion</p><p>Target action or conversion: the action the website was designed for, such as buying, registering, or booking a seat.</p><p>It is called a “conversion” because the visitor turned from a viewer into a customer, just as a cocoon turns into a butterfly.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-048-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-048-en.m4a"
+   },
+   {
+    "no": 49,
+    "title": "تابع: معدل التحويل CVR",
+    "image": "/learn/interactive/4-3/pages/page-049.svg",
+    "arHtml": "<h3>معدل التحويل CVR</h3><p>معدل التحويل CVR (Conversion Rate): نسبة الزيارات أو المستخدمين، حسب طريقة الحساب، التي حققت الإجراء المستهدف.</p><p>تعريف الكتاب: نسبة الزيارات التي حققت إجراءً مستهدفًا، مثل الشراء أو التسجيل.</p><p>معدل التحويل = (عدد التحويلات ÷ عدد الزيارات) × <bdi>100%</bdi></p><p>تذكّر: «من كل 100 داخل، كام اشترى؟»</p>",
+    "enHtml": "<h3>Conversion Rate (CVR)</h3><p>Conversion rate (CVR): the proportion of visits or users, depending on the calculation method, that achieved the target action.</p><p>Textbook definition: the proportion of visits that achieved a target action, such as a purchase or registration.</p><p>Conversion rate = (number of conversions ÷ number of visits) × 100%</p><p>Remember: “Out of every 100 who come in, how many bought?”</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-049-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-049-en.m4a"
+   },
+   {
+    "no": 50,
+    "title": "تابع: معدل التحويل CVR",
+    "image": "/learn/interactive/4-3/pages/page-050.svg",
+    "arHtml": "<h3>مثال 3: موقع كشري الزعيم استقبل 2000 زيارة، وجاءت منها 50 طلبية.</h3><p>بعد تعديل الموقع: 2000 زيارة و80 طلبية، فصار CVR = 80 ÷ 2000 × <bdi>100%</bdi> = <bdi>4%</bdi></p><p>توقّف وفكّر</p><p>عدد الزيارات لم يتغير، فما الذي تحسّن؟</p>",
+    "enHtml": "<h3>Example 3: the Al-Zaeem Koshary website received 2000 visits, and 50 orders came from them.</h3><p>CVR = 50 ÷ 2000 × 100% = 2.5%</p><p>After fixing the website: 2000 visits and 80 orders, so CVR = 80 ÷ 2000 × 100% = 4%.</p><p>PAUSE &amp; THINK</p><p>The number of visits did not change, so what improved?</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-050-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-050-en.m4a"
+   },
+   {
+    "no": 51,
+    "title": "مقاييس وأدوات كمية أخرى",
+    "image": "/learn/interactive/4-3/pages/page-051.svg",
+    "arHtml": "<h3>مقاييس وأدوات كمية أخرى</h3><p>الوقت المستغرق</p><p>الوقت المستغرق Time Spent: متوسط المدة التي يقضيها الزائر في الصفحة أو الموقع.</p><p>تحذير: الوقت الطويل ليس جيدًا دائمًا؛ قد يعني أن الزائر مستمتع، وقد يعني أنه تائه لا يجد الزر.</p>",
+    "enHtml": "<h3>Other Quantitative Metrics and Tools</h3><p>Time Spent</p><p>Time spent: the average time a visitor spends on a page or on the site.</p><p>Warning: a long time is not always good; it may mean the visitor is enjoying the site, or that they are lost and cannot find the button.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-051-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-051-en.m4a"
+   },
+   {
+    "no": 52,
+    "title": "تابع: مقاييس وأدوات كمية أخرى",
+    "image": "/learn/interactive/4-3/pages/page-052.svg",
+    "arHtml": "<h3>الرقم وحده لا يكفي لنعرف الفرق، وهنا نحتاج إلى كريم.</h3><p>عدد مرات الوصول</p><p>عدد مرات الوصول Access Count: عدد مرات دخول الموقع، وهو مقياس عام لحجم الحركة.</p><p>اختبار A/B</p><p>اختبار A/B: نعرض نسختين من الصفحة لمجموعتين متشابهتين من الزوار في الوقت نفسه، ونقارن بالأرقام أي نسخة تحقق نتيجة أفضل.</p>",
+    "enHtml": "<h3>The number alone is not enough to tell the difference; this is where we need Karim.</h3><p>Access Count</p><p>Access count: the number of times the site is entered; a general measure of traffic size.</p><p>A/B Testing</p><p>A/B testing: we show two versions of a page to two similar groups of visitors at the same time and compare with numbers which version gets better results.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-052-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-052-en.m4a"
+   },
+   {
+    "no": 53,
+    "title": "تابع: مقاييس وأدوات كمية أخرى",
+    "image": "/learn/interactive/4-3/pages/page-053.svg",
+    "arHtml": "<h3>تعريف الكتاب: مقارنة خيارين للتحقق من أيهما يؤدي إلى نتائج أفضل.</h3><p>مثال: نصف الزوار يرون زرًا أخضر عليه «اطلب الآن»، والنصف الآخر يرون زرًا برتقاليًا عليه «جعان؟ اطلب!».</p><p>فخ امتحان: اختبار A/B تقييم كمي؛ فهو مسابقة بين توأمين، والحَكَم فيها هو الأرقام.</p>",
+    "enHtml": "<h3>Textbook definition: compare two options to verify which leads to better results.</h3><p>Example: half the visitors see a green button saying “Order Now”, and the other half see an orange button saying “Hungry? Order!”.</p><p>Exam trap: A/B testing is quantitative; it is a contest between twins, and the numbers are the judge.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-053-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-053-en.m4a"
+   },
+   {
+    "no": 54,
+    "title": "اللغز الذهبي",
+    "image": "/learn/interactive/4-3/pages/page-054.svg",
+    "arHtml": "<h3>اللغز الذهبي</h3><p>اللغز الذهبي للدرس: موقع فيه مشاهدات PV كثيرة جدًا، لكن معدل التحويل CVR منخفض جدًا.</p><p>توقّف وفكّر</p><p>ماذا يعني ذلك؟ وما الخطوة التالية؟</p>",
+    "enHtml": "<h3>The Golden Puzzle</h3><p>The golden puzzle of the lesson: a website has very many page views (PV), but a very low conversion rate (CVR).</p><p>PAUSE &amp; THINK</p><p>What does this mean? And what is the next step?</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-054-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-054-en.m4a"
+   },
+   {
+    "no": 55,
+    "title": "تابع: اللغز الذهبي",
+    "image": "/learn/interactive/4-3/pages/page-055.svg",
+    "arHtml": "<h3>المعنى: الناس تأتي، لكنها لا تشتري.</h3><p>الأرقام تقول لنا أين المشكلة، ولا تقول لماذا.</p><p>الخطوة التالية: اختبار قابلية الاستخدام أو المقابلات لمعرفة السبب، ثم نُصلح ونعود إلى الأرقام لنتأكد.</p>",
+    "enHtml": "<h3>Meaning: people come, but they don&#x27;t buy.</h3><p>Numbers tell us where the problem is, but not why.</p><p>The next step: usability testing or interviews to find the cause; then we fix and return to the numbers to make sure.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-055-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-055-en.m4a"
+   },
+   {
+    "no": 56,
+    "title": "تابع: اللغز الذهبي",
+    "image": "/learn/interactive/4-3/pages/page-056.svg",
+    "arHtml": "<h3>حدود كل طريقة</h3><p>حدّ الكمي: الرقم وحده لا يفسّر السبب.</p><p>حدّ النوعي: الملاحظة على خمسة أشخاص لا تمثّل كل المستخدمين بالضرورة.</p><p>لذلك نجمع بينهما: الكمي يغطي الكثيرين، والنوعي يتعمق في القليلين.</p>",
+    "enHtml": "<h3>The Limits of Each Method</h3><p>Limit of quantitative: a number alone does not explain the cause.</p><p>Limit of qualitative: observing five people does not necessarily represent all users.</p><p>So we combine them: quantitative covers many people, and qualitative goes deep with a few.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-056-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-056-en.m4a"
+   },
+   {
+    "no": 57,
+    "title": "تابع: اللغز الذهبي",
+    "image": "/learn/interactive/4-3/pages/page-057.svg",
+    "arHtml": "<h3>لعبة: كم ولا ليه؟</h3><p>اكتب أمام كل جملة: «كم» إذا كانت كمية، أو «ليه» إذا كانت نوعية.</p><p>1 عدد مشاهدات الصفحة 3000.</p><p>2 زبونة قالت: «الألوان مزعجة».</p><p>3 مقارنة زرين وقياس أيهما يحقق مبيعات أكثر.</p>",
+    "enHtml": "<h3>Game: How Much or Why?</h3><p>Next to each sentence, write “how much” if it is quantitative, or “why” if it is qualitative.</p><p>1 The page has 3000 views.</p><p>2 A customer said: “The colors are annoying.”</p><p>3 Comparing two buttons and measuring which one gets more sales.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-057-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-057-en.m4a"
+   },
+   {
+    "no": 58,
+    "title": "تابع: اللغز الذهبي",
+    "image": "/learn/interactive/4-3/pages/page-058.svg",
+    "arHtml": "<h3>4 خبير راجع الموقع بقائمة قواعد.</h3><p>5 مراقبة طالب وهو يحاول التسجيل.</p><p>6 %40 من الزيارات انتهت بعد أول صفحة.</p><p>سؤال واحد يحسم الإجابة: هل الدليل رقم، أم كلام وملاحظة؟</p>",
+    "enHtml": "<h3>4 An expert reviewed the site with a list of rules.</h3><p>5 Watching a student trying to register.</p><p>6 40% of visits ended after the first page.</p><p>One question settles it: is the evidence a number, or words and observation?</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-058-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-058-en.m4a"
+   },
+   {
+    "no": 59,
+    "title": "فخاخ الامتحان",
+    "image": "/learn/interactive/4-3/pages/page-059.svg",
+    "arHtml": "<h3>فخاخ الامتحان</h3><p>هذه أشهر الفخاخ التي يقع فيها الطلاب؛ اقرأها جيدًا قبل الامتحان.</p><p>1 اختبار قابلية الاستخدام نوعي رغم كلمة «اختبار»، واختبار A/B كمي.</p><p>2 التقييم الإرشادي يجريه خبراء لا مستخدمون، وهو نوعي.</p><p>‏3 PV ليس عدد الأشخاص.</p>",
+    "enHtml": "<h3>Exam Traps</h3><p>These are the most common traps students fall into; read them carefully before the exam.</p><p>1 Usability testing is qualitative despite the word “testing”, and A/B testing is quantitative.</p><p>2 Heuristic evaluation is done by experts, not users, and it is qualitative.</p><p>3 PV is not the number of people.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-059-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-059-en.m4a"
+   },
+   {
+    "no": 60,
+    "title": "تابع: فخاخ الامتحان",
+    "image": "/learn/interactive/4-3/pages/page-060.svg",
+    "arHtml": "<h3>4 الارتداد = من خرج، والتحويل = من أنجز الإجراء؛ لا تخلط بينهما.</h3><p>5 معدل الارتداد المرتفع ليس دائمًا سيئًا، والوقت الطويل ليس دائمًا جيدًا.</p><p>6 الرقم وحده لا يفسّر السبب، وخمسة أشخاص لا يمثّلون الجميع بالضرورة.</p>",
+    "enHtml": "<h3>4 Bounce = who left; conversion = who completed the action. Don&#x27;t mix them up.</h3><p>5 A high bounce rate is not always bad, and a long time is not always good.</p><p>6 A number alone does not explain the cause, and five people do not necessarily represent everyone.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-060-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-060-en.m4a"
+   },
+   {
+    "no": 61,
+    "title": "تابع: فخاخ الامتحان",
+    "image": "/learn/interactive/4-3/pages/page-061.svg",
+    "arHtml": "<h3>اكتب التعريفات هكذا في الامتحان</h3><p>‏PV: العدد الإجمالي لمرات مشاهدة الصفحة، وليس عدد الأشخاص.</p><p>معدل الارتداد: نسبة الزيارات التي انتهت بعد مشاهدة الصفحة الأولى فقط، وقد تختلف طريقة حسابه حسب الأداة.</p><p>معدل التحويل: نسبة الزيارات التي حققت إجراءً مستهدفًا، مثل الشراء أو التسجيل.</p>",
+    "enHtml": "<h3>Write the Definitions Like This in the Exam</h3><p>PV: the total number of times a page has been viewed, not the number of people.</p><p>Bounce rate: the proportion of visits that ended after viewing only the first page; its calculation may differ by tool.</p><p>Conversion rate: the proportion of visits that achieved a target action, such as a purchase or registration.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-061-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-061-en.m4a"
+   },
+   {
+    "no": 62,
+    "title": "الإجابة النموذجية",
+    "image": "/learn/interactive/4-3/pages/page-062.svg",
+    "arHtml": "<h3>الإجابة النموذجية</h3><p>سؤال على نمط الامتحان</p><p>اشرح لماذا ينبغي لفريق موقع إلكتروني استخدام التقييم النوعي والكمي معًا بدلًا من أحدهما فقط. [6 درجات]</p><p>استخدم قالب الخطوات الثلاث، وكل خطوة تساوي درجتين.</p><p>كم</p><p>لماذا</p><p>مثال</p>",
+    "enHtml": "<h3>Model Answer</h3><p>EXAM-STYLE QUESTION</p><p>Explain why a website team should use both qualitative and quantitative evaluation rather than only one. [6 marks]</p><p>Use the three-step template; each step is worth two marks.</p><p>How much</p><p>Why</p><p>Example</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-062-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-062-en.m4a"
+   },
+   {
+    "no": 63,
+    "title": "تابع: الإجابة النموذجية",
+    "image": "/learn/interactive/4-3/pages/page-063.svg",
+    "arHtml": "<h3>الخطوة 1: الكمي وحدوده</h3><p>التقييم الكمي يستخدم بيانات عددية مثل PV ومعدل التحويل، ويغطي أعدادًا كبيرة من المستخدمين، ويبيّن ما يحدث ومقداره، لكنه لا يفسّر سبب سلوك المستخدمين.</p><p>الخطوة 2: النوعي وحدوده</p><p>التقييم النوعي، مثل اختبار قابلية الاستخدام والمقابلات، يكشف الأسباب وتجربة المستخدم، لكنه يعتمد على عدد قليل من الأشخاص، فلا يمثّل الجميع بالضرورة.</p>",
+    "enHtml": "<h3>Step 1: Quantitative and Its Limit</h3><p>Quantitative evaluation uses numerical data such as PV and the conversion rate; it covers large numbers of users and shows what is happening and how much, but it does not explain the reason for users&#x27; behavior.</p><p>Step 2: Qualitative and Its Limit</p><p>Qualitative evaluation, such as usability testing and interviews, reveals the reasons and the user experience, but it relies on a small number of people, so it does not necessarily represent everyone.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-063-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-063-en.m4a"
+   },
+   {
+    "no": 64,
+    "title": "تابع: الإجابة النموذجية",
+    "image": "/learn/interactive/4-3/pages/page-064.svg",
+    "arHtml": "<h3>الخطوة 3: الجمع بمثال</h3><p>مثلًا: إذا كان PV مرتفعًا ومعدل التحويل منخفضًا، فالأرقام تحدد مكان المشكلة، واختبار قابلية الاستخدام يكشف سببها، كأن يكون زر الشراء غير واضح.</p><p>بعد الإصلاح نقيس الأرقام مرة أخرى للتأكد من التحسن.</p><p>لذلك يعطي الجمع بينهما أدق صورة.</p><p>كم + حدوده، ليه + حدوده، مثال يجمعهم.</p>",
+    "enHtml": "<h3>Step 3: Combine with an Example</h3><p>For example: if PV is high and the conversion rate is low, the numbers locate the problem, and usability testing reveals its cause, such as an unclear buy button.</p><p>After the fix, we measure the numbers again to confirm the improvement.</p><p>Therefore, combining both gives the most accurate picture.</p><p>How much + its limit, why + its limit, an example that joins them.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-064-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-064-en.m4a"
+   },
+   {
+    "no": 65,
+    "title": "مراجعة ليلة الامتحان",
+    "image": "/learn/interactive/4-3/pages/page-065.svg",
+    "arHtml": "<h3>مراجعة ليلة الامتحان</h3><p>إذا نسيت كل شيء، فتذكّر هذه الجملة وحدها.</p><p>الأرقام تقول كم، والناس يقولون لماذا، والخبير بقواعده يقول أين الخطأ.</p><p>كم</p><p>لماذا</p><p>أين الخطأ</p>",
+    "enHtml": "<h3>Exam-Night Review</h3><p>If you forget everything, remember this sentence alone.</p><p>Numbers tell how much, people tell why, and the expert with rules tells where the mistake is.</p><p>How much</p><p>Why</p><p>Where the mistake is</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-065-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-065-en.m4a"
+   },
+   {
+    "no": 66,
+    "title": "تابع: مراجعة ليلة الامتحان",
+    "image": "/learn/interactive/4-3/pages/page-066.svg",
+    "arHtml": "<h3>القسمة الثنائية</h3><p>نوعي (لماذا؟)</p><p>كمي (كم؟)</p><p>اختبار قابلية الاستخدام</p><p>تحليلات الويب</p><p>المقابلات</p><p>اختبار A/B</p><p>التقييم الإرشادي</p><p>‏PV ومعدل الارتداد و CVR</p>",
+    "enHtml": "<h3>The Two-Way Split</h3><p>Qualitative (Why?)</p><p>Quantitative (How much?)</p><p>Usability testing</p><p>Web analytics</p><p>Interviews</p><p>A/B testing</p><p>Heuristic evaluation</p><p>PV, bounce rate, and CVR</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-066-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-066-en.m4a"
+   },
+   {
+    "no": 67,
+    "title": "تابع: مراجعة ليلة الامتحان",
+    "image": "/learn/interactive/4-3/pages/page-067.svg",
+    "arHtml": "<h3>المؤشرات الثلاثة: باب، كرة، فراشة</h3><p>‏PV هو الباب الدوّار: يعدّ كل دخول.</p><p>معدل الارتداد هو الكرة: تلمس الصفحة الأولى وترجع.</p><p>‏CVR هو الفراشة: زائر تحوّل إلى زبون.</p><p>معدل الارتداد</p>",
+    "enHtml": "<h3>The Three Indicators: Door, Ball, Butterfly</h3><p>PV is the revolving door: it counts every entry.</p><p>Bounce rate is the ball: it touches the first page and comes back.</p><p>CVR is the butterfly: a visitor who turned into a customer.</p><p>PV</p><p>Bounce rate</p><p>CVR</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-067-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-067-en.m4a"
+   },
+   {
+    "no": 68,
+    "title": "تابع: مراجعة ليلة الامتحان",
+    "image": "/learn/interactive/4-3/pages/page-068.svg",
+    "arHtml": "<h3>القواعد الإرشادية الثلاث: إشارة، فيشة، أسانسير</h3><p>الاتساق هو إشارة المرور: ألوانها ثابتة في كل مكان.</p><p>منع الأخطاء هو الفيشة: لا تدخل إلا بطريقة واحدة.</p><p>وضوح حالة النظام هو الأسانسير: يعرض لك رقم الدور.</p><p>الاتساق</p><p>منع الأخطاء</p><p>وضوح حالة النظام</p>",
+    "enHtml": "<h3>The Three Heuristics: Traffic Light, Plug, Elevator</h3><p>Consistency is the traffic light: its colors are the same everywhere.</p><p>Error prevention is the plug: it fits only one way.</p><p>Visibility of system status is the elevator: it shows you the floor number.</p><p>Consistency</p><p>Error prevention</p><p>Visibility of system status</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-068-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-068-en.m4a"
+   },
+   {
+    "no": 69,
+    "title": "تابع: مراجعة ليلة الامتحان",
+    "image": "/learn/interactive/4-3/pages/page-069.svg",
+    "arHtml": "<h3>كارت الملخص</h3><p>تقييم المواقع = أدلة من أكثر من مصدر.</p><p>كمي = كم؟ تحليلات الويب واختبار A/B، وأهم مؤشراته PV ومعدل الارتداد وCVR.</p><p>نوعي = لماذا؟ اختبار قابلية الاستخدام، والمقابلات، والتقييم الإرشادي.</p><p>القاعدة الذهبية: الأرقام تقول أين المشكلة، والناس يقولون لماذا، والجمع بينهما يعطي الصورة الكاملة.</p>",
+    "enHtml": "<h3>Summary Card</h3><p>Website evaluation = evidence from more than one source.</p><p>Quantitative = how much? Web analytics and A/B testing; its key indicators are PV, bounce rate, and CVR.</p><p>Qualitative = why? Usability testing, interviews, and heuristic evaluation.</p><p>Golden rule: numbers tell where the problem is, people tell why, and combining both gives the full picture.</p>",
+    "audioAr": "/learn/interactive/4-3/audio/page-069-ar.m4a",
+    "audioEn": "/learn/interactive/4-3/audio/page-069-en.m4a"
+   }
+  ],
+  "audioCount": 69
+ },
+ "quiz": {
+  "mcq": [
+   {
+    "stem": "موقع يبيع المنتجات ارتفع معدل ارتداده إلى 80%. ما التفسير الأقرب؟",
+    "options": [
+     "زيادة عدد الصفحات التي يشاهدها كل زائر",
+     "ارتفاع نسبة الزوار الذين أكملوا الشراء",
+     "إنهاء معظم الزيارات بعد صفحة واحدة لعدم مطابقة المحتوى",
+     "انخفاض عدد الزيارات القادمة من محركات البحث"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو أن معظم الزيارات تنتهي بعد صفحة واحدة؛ ومعدل الارتداد المرتفع يعني أن المحتوى لم يطابق توقع الزائر ولم يحفزه على متابعة الإجراء."
+   },
+   {
+    "stem": "أي زاوية من زوايا التقييم الاستدلالي ترتبط بمبدأ التكرار في التصميم؟",
+    "options": [
+     "منع وقوع الأخطاء في الواجهة",
+     "الاتساق بين عناصر الواجهة",
+     "وضوح حالة النظام للمستخدم",
+     "سرعة تحميل صفحات الموقع"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو الاتساق لأنه يعني توحيد التصميم والعمليات في كل أنحاء الموقع، وهو مبدأ التكرار نفسه منظورًا إليه من زاوية التقييم."
+   },
+   {
+    "stem": "أي أسلوب يُعد الأسلوب المركزي للتقييم الكمي للموقع؟",
+    "options": [
+     "أسلوب المقابلات مع المستخدمين",
+     "تحليلات الويب الرقمية",
+     "اختبار قابلية الاستخدام",
+     "التقييم الاستدلالي بالخبرة"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو تحليلات الويب لأنها تحلل طريقة الوصول للموقع بقيم رقمية؛ والمقابلات واختبار قابلية الاستخدام والتقييم الاستدلالي أساليب كيفية."
+   },
+   {
+    "stem": "شكا مستخدمون من صعوبة إتمام الشراء دون معرفة سبب المشكلة. أي أسلوب أنسب لتشخيص السبب؟",
+    "options": [
+     "قياس عدد مرات مشاهدة الصفحة",
+     "مقارنة معدل التحويل قبل التغيير وبعده",
+     "تحليل معدل الارتداد رقميًا بمعزل عن المستخدمين",
+     "ملاحظة المستخدمين أثناء الاستخدام ومقابلتهم"
+    ],
+    "answer": 3,
+    "explain": "الخيار الصحيح هو ملاحظة المستخدمين ومقابلتهم لأنه أسلوب كيفي يكشف سبب الصعوبة؛ أما المؤشرات الرقمية فتوضح حجم المشكلة لا سببها."
+   },
+   {
+    "stem": "ارتفع عدد مرات مشاهدة الصفحة بينما انخفض معدل التحويل. ما القراءة الصحيحة؟",
+    "options": [
+     "الموقع يجذب زوارًا ويحقق مبيعات أكثر",
+     "المحتوى لم يعد يظهر في محركات البحث",
+     "زيارة الصفحة زادت لكن الزوار لا يكملون الإجراء المستهدف",
+     "معدل الارتداد أصبح صفرًا بالضرورة"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو أن المشاهدة زادت لكن معدل التحويل انخفض، أي أن الزوار يصلون ولا يكملون الإجراء المستهدف؛ ولا يلزم من ذلك أن الارتداد صفر."
+   }
+  ],
+  "tf": [
+   {
+    "text": "معدل الارتداد يقيس نسبة الزيارات التي تنتهي بعد صفحة واحدة.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ ومعدل الارتداد المرتفع يعني أن المحتوى لم يطابق توقع المستخدم أو لم يحفزه على إجراءات إضافية."
+   },
+   {
+    "text": "التقييم الاستدلالي نوع ثالث مستقل عن التقييم الكيفي والتقييم الكمي.",
+    "answer": false,
+    "correction": "التقييم الاستدلالي شكل من أشكال التقييم الكيفي يعتمد على قواعد خبرة، وليس نوعًا ثالثًا مستقلًا."
+   },
+   {
+    "text": "يساعد الجمع بين التقييم الكيفي والكمي على تكوين صورة أدق عن أداء الموقع.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ الكمي يبين «قد إيه» والكيفي يفسر «ليه»، والجمع بينهما يكمل الصورة."
+   },
+   {
+    "text": "معدل التحويل يقيس نسبة الزيارات التي وصلت إلى الإجراء المستهدف.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ ومعدل التحويل مؤشر مهم لقياس مساهمة الموقع في نتائج العمل."
+   }
+  ],
+  "fill": [
+   {
+    "text": "المؤشر الذي يقيس نسبة الزيارات التي وصلت إلى الإجراء المستهدف هو معدل .........",
+    "answer": "التحويل"
+   },
+   {
+    "text": "أسلوب كيفي لسماع أصوات المستخدمين مباشرة وفهم أسباب عدم رضاهم هو .........",
+    "answer": "المقابلات"
+   },
+   {
+    "text": "أسلوب كمي يقارن خيارين من الصفحة لمعرفة الأكثر فعالية هو اختبار .........",
+    "answer": "A/B"
+   },
+   {
+    "text": "الأسلوب الذي يكتشف سبب مشكلة الاستخدام من أصوات المستخدمين وسلوكهم هو التقييم .........",
+    "answer": "الكيفي"
+   }
+  ],
+  "essay": [
+   {
+    "prompt": "قيّم كيف يكمل التقييم الكيفي التقييم الكمي في تحسين موقع تعليمي.",
+    "model": "التقييم الكمي يعطي أرقامًا واتجاهات: عدد الزيارات ونسبة الارتداد ومعدل إكمال الدرس ومدة البقاء، فيكشف أين توجد المشكلة وفي أي صفحة. والتقييم الكيفي يعطي الأسباب: مقابلات واختبار قابلية استخدام وملاحظة المستخدمين، فتوضح لماذا يترك الطالب الصفحة أو أين يتردد. والاثنان معًا يعطيان صورة أوضح لأن الأرقام تحدد موضع المشكلة والأسباب تفسرها. فمثلًا إذا ارتفع معدل الارتداد في صفحة الاختبارات، تلاحظ المقابلات أن الأسئلة تظهر تحت شاشة ضيقة ويصلح الفريق التخطيط."
+   }
+  ]
+ }
+}

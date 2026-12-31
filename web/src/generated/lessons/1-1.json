@@ -1,0 +1,566 @@
+{
+ "code": "1-1",
+ "unit": 1,
+ "title": "تطور تكنولوجيا المعلومات والتحول الاجتماعي",
+ "bookPages": "3–11",
+ "explanationHtml": "<p>ده أول درس في منهج البرمجة والذكاء الاصطناعي، وهو درس <strong>مفاهيمي مش برمجي</strong> — مفيش فيه كود. الهدف منه إنك تفهم إزاي تكنولوجيا المعلومات اتطورت على مراحل، وإزاي كل مرحلة غيّرت شكل حياة الناس.</p>\n<h2>أهداف الدرس</h2>\n<ul>\n<li>تشرح المراحل الكبرى في تطور تكنولوجيا المعلومات وتأثير كل مرحلة على المجتمع.</li>\n<li>تدّي أمثلة على التغيرات الاجتماعية والتقنيات الحديثة اللي جابتها تكنولوجيا المعلومات، وتشرح خصائصها.</li>\n</ul>\n<h2>أولًا: مراحل تطور تكنولوجيا المعلومات</h2>\n<p>الفكرة المركزية في الدرس: <strong>في كل مرحلة، التكنولوجيا مانزلتش تقنية جديدة وبس — كمان غيّرت طريقة الناس في التواصل والشغل والتجارة.</strong> الجدول ده هو عمود الدرس، ولو حفظته صح تكون خلّصت نص الدرس:</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>الفترة الزمنية</th>\n<th>التقنيات والأحداث الرئيسية</th>\n<th>التأثير على المجتمع</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>الأربعينيات – الستينيات</strong></td>\n<td>ميلاد الحاسوب (ENIAC، الصمامات المفرغة)</td>\n<td>استُخدم أساسًا في الحسابات العسكرية والعلمية</td>\n</tr>\n<tr>\n<td><strong>السبعينيات – الثمانينيات</strong></td>\n<td>انتشار الحواسب الشخصية (PCs)</td>\n<td>بداية استخدام الأفراد للحاسب</td>\n</tr>\n<tr>\n<td><strong>التسعينيات</strong></td>\n<td>إتاحة الإنترنت للاستخدام التجاري وظهور الويب</td>\n<td>عولمة المعلومات وانتشار البريد الإلكتروني</td>\n</tr>\n<tr>\n<td><strong>الألفية الأولى (2000s)</strong></td>\n<td>ظهور الهواتف الذكية (آيفون وغيره)</td>\n<td>انتشار سريع وواسع للإنترنت المحمول</td>\n</tr>\n<tr>\n<td><strong>من 2010 فصاعدًا</strong></td>\n<td>انتشار الحوسبة السحابية</td>\n<td>تحليل البيانات الضخمة والذكاء الاصطناعي، وتقديم موارد تكنولوجيا المعلومات كخدمات</td>\n</tr>\n</tbody>\n</table></div><figcaption>لاحظ الاتجاه: كل مرحلة الأجهزة فيها بتصغر أكتر وبتتوصل ببعض أكتر. أول الحواسب كانت بتملا أوضة كاملة.</figcaption>\n<div class=\"notice\"><strong>الخيط اللي بيربط الجدول كله:</strong> من «حاسب واحد ضخم لمؤسسة» ← «حاسب لكل بيت» ← «حاسب متوصل بالعالم» ← «حاسب في جيبك» ← «الحوسبة نفسها بقت خدمة بتشتريها». لو فهمت الاتجاه ده، أي سؤال ترتيب في الامتحان هتحله من غير حفظ.</div>\n<h2>ثانيًا: قانون مور</h2>\n<p><strong>قانون مور (Moore&#8217;s Law)</strong> ملاحظة تجريبية بتقول إن <strong>عدد الترانزستورات على الدائرة المتكاملة بيتضاعف كل سنتين تقريبًا</strong>.</p>\n<p>خد بالك من تلات حاجات بيتحاسب عليها الطالب:</p>\n<ul>\n<li>هو <strong>ملاحظة تجريبية</strong>، مش قانون فيزيائي زي قوانين نيوتن. اتقال بالمشاهدة مش بالإثبات.</li>\n<li>فضل دقيق لسنين طويلة، وقدرة الحوسبة زادت زيادة هائلة بسببه.</li>\n<li>في السنين الأخيرة <strong>بقى قريب من حدوده الفيزيائية</strong> — مفيش مجال تصغير غير محدود.</li>\n</ul>\n<h2>ثالثًا: التغيرات الاجتماعية الناتجة</h2>\n<p>الكتاب بيدّي أمثلة محددة، وكل واحد منهم ليه تعريف ممكن ييجي في الامتحان:</p>\n<ul>\n<li><strong>شبكات التواصل الاجتماعي (SNS)</strong> — خدمات بتخلي المستخدمين يتواصلوا وينشروا ويشاركوا المعلومات. صفتها المميزة إنها <strong>سريعة جدًا في نشر المعلومة</strong>.</li>\n<li><strong>التجارة الإلكترونية (EC)</strong> — بيع وشراء السلع والخدمات <strong>عن طريق الإنترنت</strong>.</li>\n<li><strong>العمل عن بُعد</strong> — الشغل من البيت أو أي مكان تاني عبر الإنترنت.</li>\n<li><strong>التعلّم الإلكتروني</strong> — حصص ومواد دراسية بتتقدّم عبر الإنترنت.</li>\n<li><strong>الدفع بدون نقود</strong> — الدفع من غير فلوس ورقية.</li>\n</ul>\n<p class=\"note\">فكّر في يوم عادي: بتفتح تطبيق تواصل، بتدفع فطارك من المحفظة الإلكترونية، بتحضر حصة أونلاين، وبتطلب كتاب من متجر إلكتروني. من عشرين سنة معظم ده ماكانش ممكن. ده بالظبط اللي الدرس عايز يوصّله.</p>\n<h2>رابعًا: تقنيات حديثة لازم تعرفها</h2>\n<p>دول بيتسألوا كتير في صورة «وصّل التعريف بالتقنية»:</p>\n<ul>\n<li><strong>الحوسبة الطرفية (Edge computing)</strong> — معالجة البيانات قريب من مصدرها بدل إرسالها كلها للسحابة.</li>\n<li><strong>القيادة الذاتية</strong> — ذكاء اصطناعي بيقود العربية من غير سائق.</li>\n<li><strong>الواقع المعزّز (AR)</strong> — بيضيف معلومات رقمية <em>فوق</em> العالم الحقيقي.</li>\n<li><strong>الواقع الافتراضي (VR)</strong> — بيحطك <em>جوّه</em> عالم الكمبيوتر عامله بالكامل.</li>\n<li><strong>الحوسبة الكمّية</strong> — بتستخدم مبادئ ميكانيكا الكم لحل مسائل معينة أسرع بكتير.</li>\n</ul>\n<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المصطلح</th>\n<th>English</th>\n<th>المعنى</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>قانون مور</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Moore&#8217;s Law</td>\n<td>ملاحظة تجريبية بتقول إن عدد الترانزستورات على الشريحة بيتضاعف كل سنتين تقريبًا.</td>\n</tr>\n<tr>\n<td><strong>شبكات التواصل الاجتماعي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">SNS — Social Networking Service</td>\n<td>خدمات بتخلي المستخدمين يتواصلوا وينشروا ويشاركوا المعلومات، وسريعة جدًا في نشرها.</td>\n</tr>\n<tr>\n<td><strong>التجارة الإلكترونية</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">E-commerce (EC)</td>\n<td>بيع وشراء السلع والخدمات عن طريق الإنترنت — زي أمازون و<span dir=\"ltr\">eBay</span>.</td>\n</tr>\n<tr>\n<td><strong>العمل عن بُعد</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Remote work</td>\n<td>أسلوب عمل بتأدي فيه شغلك من البيت أو أي مكان تاني باستخدام الإنترنت.</td>\n</tr>\n<tr>\n<td><strong>التعلّم الإلكتروني</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Online learning</td>\n<td>حصص ومواد دراسية بتتقدّم عن طريق الإنترنت.</td>\n</tr>\n<tr>\n<td><strong>الدفع بدون نقود</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Cashless payment</td>\n<td>الدفع من غير فلوس ورقية — محفظة إلكترونية أو كارت أو تطبيق.</td>\n</tr>\n<tr>\n<td><strong>الحوسبة الطرفية</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Edge computing</td>\n<td>معالجة البيانات قريب من مصدرها بدل ما تتبعت كلها للسحابة، فبتقل زمن الاستجابة.</td>\n</tr>\n<tr>\n<td><strong>القيادة الذاتية</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Autonomous driving</td>\n<td>تقنية بتستخدم الذكاء الاصطناعي عشان العربية تمشي من غير سائق.</td>\n</tr>\n<tr>\n<td><strong>الواقع المعزّز</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">AR — Augmented Reality</td>\n<td>تقنية بتضيف معلومات رقمية فوق صور العالم الحقيقي.</td>\n</tr>\n<tr>\n<td><strong>الواقع الافتراضي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">VR — Virtual Reality</td>\n<td>تقنية بتخليك تنغمس في فضاء افتراضي الكمبيوتر هو اللي عامله.</td>\n</tr>\n<tr>\n<td><strong>الحوسبة الكمّية</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Quantum computing</td>\n<td>حوسبة بتستخدم مبادئ ميكانيكا الكم عشان تحل مسائل معينة أسرع بكتير.</td>\n</tr>\n</tbody>\n</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>\n<h2>حل أسئلة الكتاب</h2>\n<p>دي أسئلة الدرس بصياغتنا، وكل إجابة معاها <strong>السبب</strong> — عشان تعرف تحل السؤال لو اتغيرت صيغته:</p>\n<h3>1) رتّب المراحل دي حسب ترتيبها الزمني الصحيح: ظهور الهواتف الذكية · ميلاد الحاسوب · انتشار الحوسبة السحابية · إتاحة الإنترنت للاستخدام التجاري.</h3>\n<p><strong>الترتيب الصحيح:</strong> ميلاد الحاسوب (الأربعينيات–الستينيات) ← إتاحة الإنترنت تجاريًا (التسعينيات) ← ظهور الهواتف الذكية (الألفية الأولى) ← انتشار الحوسبة السحابية (من 2010 فصاعدًا).</p>\n<p class=\"note\"><strong>ليه الترتيب ده؟</strong> كل مرحلة مبنية على اللي قبلها. الهواتف الذكية ماكانش ليها معنى من غير إنترنت تجاري، والسحابة محتاجة انتشار واسع للإنترنت المحمول الأول. لو حفظت المنطق ده مش هتحتاج تحفظ التواريخ.</p>\n<h3>2) صح ولا غلط: «قانون مور بيقول إن عدد الترانزستورات على الدائرة المتكاملة بيتضاعف كل سنتين تقريبًا».</h3>\n<p><strong>صح ✓</strong> — ده التعريف الحرفي للقانون.</p>\n<h3>3) صح ولا غلط: «قانون مور بقى قريب من حدوده الفيزيائية في السنين الأخيرة».</h3>\n<p><strong>صح ✓</strong> — كل ما الترانزستور يصغّر أكتر بتظهر مشاكل فيزيائية زي تسريب الإلكترونات والحرارة، فالتضاعف بقى أبطأ من الأول.</p>\n<h3>4) صح ولا غلط: «التجارة الإلكترونية معناها شراء السلع من المحلات بالفلوس الورقية».</h3>\n<p><strong>غلط ✗</strong> — التجارة الإلكترونية هي البيع والشراء <strong>عن طريق الإنترنت</strong>. الشراء من محل بالكاش هو العكس بالظبط.</p>\n<p class=\"note\">السؤال ده بيتكرر بصيغ مختلفة، والفكرة فيه دايمًا واحدة: الكلمة المفتاحية في التعريف هي «عن طريق الإنترنت».</p>\n<h3>5) وصّل كل وصف بالتقنية المناسبة: (أ) تقنية بتضيف معلومات رقمية فوق صور العالم الحقيقي. (ب) تقنية بتستخدم الذكاء الاصطناعي عشان العربية تمشي من غير سائق. (ج) تقنية بتخليك تنغمس في فضاء افتراضي من صنع الكمبيوتر. <br />الاختيارات: القيادة الذاتية · الواقع المعزّز · الواقع الافتراضي.</h3>\n<p><strong>أ ← الواقع المعزّز (AR)</strong> — كلمة «فوق العالم الحقيقي» هي المفتاح: بتضيف على الواقع، مش بتستبدله.</p>\n<p><strong>ب ← القيادة الذاتية</strong>.</p>\n<p><strong>ج ← الواقع الافتراضي (VR)</strong> — «تنغمس في فضاء افتراضي» يعني العالم كله من صنع الكمبيوتر.</p>\n<p class=\"note\"><strong>الفرق اللي بيتلخبط:</strong> <strong>AR</strong> بتزوّد على الواقع، و<strong>VR</strong> بتستبدله. لو افتكرت إن الـA في AR معناها Augmented يعني «مُعزَّز/مُضاف»، مش هتغلط تاني.</p>\n<h2>أكتر غلطتين في الدرس ده</h2>\n<ol>\n<li><strong>الخلط بين AR و VR.</strong> المعزّز بيضيف على الواقع، والافتراضي بيستبدله.</li>\n<li><strong>اعتبار قانون مور قانون فيزيائي.</strong> هو ملاحظة تجريبية، وده بالظبط اللي بيتسأل عليه.</li>\n</ol>\n<h2>تحميل الكتاب</h2>\n<ul>\n<li>كتاب البرمجة والذكاء الاصطناعي — الجزء الأول (عربي) — الدرس من صفحة 3</li>\n<li>Programming &amp; AI — Part 1 (English) — الدرس من صفحة 4</li>\n</ul>\n<h2>باقي الدروس</h2>\n<p>كل دروس المنهج &nbsp;·&nbsp; الدرس التالي 1-2 ←</p>\n<p class=\"ebc-subject-refs\"><strong>مراجع البرمجة:</strong> <strong>قاموس مصطلحات البرمجة</strong> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <strong>توزيع المنهج</strong> — خطة أسبوعية بصفحات الكتاب</p>\n<h2>جرّب نفسك في الفصل الأول</h2>\n<p><strong>25 سؤال اختيار من متعدد</strong> على الجزء ده — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>\n<h2>المصدر</h2>\n<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من المكتبة الإلكترونية. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في سياسة التصحيح.</p>",
+ "interactive": {
+  "pages": [
+   {
+    "no": 1,
+    "title": "الوحدة الأولى ـ الدرس الأول",
+    "image": "/learn/interactive/1-1/pages/page-001.svg",
+    "arHtml": "<h3>الوحدة الأولى ـ الدرس الأول</h3><h3>تطور تكنولوجيا المعلومات والتحول الاجتماعي</h3>",
+    "enHtml": "<h3>Lesson 1-1</h3><h3>Development of Information Technology and Social Transformation</h3>",
+    "audioAr": "/learn/interactive/1-1/audio/page-001-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-001-en.m4a"
+   },
+   {
+    "no": 2,
+    "title": "قبل أن نبدأ: يوم من غير إنترنت!",
+    "image": "/learn/interactive/1-1/pages/page-002.svg",
+    "arHtml": "<h3>قبل أن نبدأ: يوم من غير إنترنت!</h3><p>تخيّل أنك صحيت بكرة فوجدت كل شيء رجع إلى التسعينيات.</p><p>إيه أول حاجة هتفتقدها؟</p><p>رسائل أصحابي</p><p>الدفع بالموبايل</p><p>الدروس أونلاين</p><p>الطلب من المتاجر الإلكترونية</p>",
+    "enHtml": "<h3>Before We Start: A Day Without the Internet!</h3><p>Imagine you wake up tomorrow and find that everything has gone back to the 1990s.</p><p>What is the first thing you would miss?</p><p>Messages from my friends</p><p>Paying with my phone</p><p>Online lessons</p><p>Ordering from online shops</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-002-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-002-en.m4a"
+   },
+   {
+    "no": 3,
+    "title": "تابع: قبل أن نبدأ: يوم من غير إنترنت!",
+    "image": "/learn/interactive/1-1/pages/page-003.svg",
+    "arHtml": "<h3>كل الحاجات دي اسمها «تغيرات اجتماعية» أحدثتها تكنولوجيا المعلومات.</h3><p>تكنولوجيا المعلومات (IT)</p><p>استخدام الحواسيب والشبكات والبرمجيات لجمع المعلومات وتخزينها ومعالجتها ونقلها.</p><p>كل مرحلة جابت تقنية أو خدمة جديدة… وغيّرت معاها حياة الناس.</p><p>في هذه المذكرة سنسافر معًا عبر خمس محطات، ونكتشف في كل محطة ماذا تغيّر في حياة الناس.</p>",
+    "enHtml": "<h3>All of these are called &quot;social changes&quot; brought about by information technology.</h3><p>Information Technology (IT)</p><p>Using computers, networks, and software to collect, store, process, and transmit information.</p><p>Each stage brought a new technology or service… and changed people&#x27;s lives with it.</p><p>In these notes, we will travel together through five stations and discover what changed in people&#x27;s lives at each one.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-003-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-003-en.m4a"
+   },
+   {
+    "no": 4,
+    "title": "رحلة الكمبيوتر في خمس محطات",
+    "image": "/learn/interactive/1-1/pages/page-004.svg",
+    "arHtml": "<h3>رحلة الكمبيوتر في خمس محطات</h3><p>احفظ الجملة دي وهتفتكر ترتيب المراحل دائمًا:</p><p>الكمبيوتر ساب الأوضة، وقعد على المكتب، واتوصّل بالعالم، ودخل جيبك، وطار للسحابة.</p><p>الأوضة</p><p>المكتب</p><p>العالم</p><p>الجيب</p><p>السحابة</p><p>كل محطة أصغر حجمًا وأكثر اتصالًا من التي قبلها.</p>",
+    "enHtml": "<h3>The Computer&#x27;s Journey in Five Stations</h3><p>Memorize this sentence to always remember the order:</p><p>The computer left the room, sat on the desk, connected to the world, entered your pocket, and flew to the cloud.</p><p>The room</p><p>The desk</p><p>The world</p><p>The pocket</p><p>The cloud</p><p>Each station is smaller and more connected than the one before.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-004-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-004-en.m4a"
+   },
+   {
+    "no": 5,
+    "title": "المحطة 1: الأوضة — حاسوب بحجم غرفة",
+    "image": "/learn/interactive/1-1/pages/page-005.svg",
+    "arHtml": "<h3>المحطة 1: الأوضة — حاسوب بحجم غرفة</h3><p>في 14 فبراير 1946 عُرض حاسوب ENIAC على الجمهور، وهو من أوائل الحواسيب الإلكترونية للأغراض العامة.</p><p>الوزن: نحو 30 طنًا.</p><p>عدد الصمامات المفرغة: نحو 18,000 صمام.</p><p>المساحة: غرفة نحو 9 × 15 مترًا.</p>",
+    "enHtml": "<h3>Station 1: The Room — A Computer the Size of a Room</h3><p>On February 14, 1946, ENIAC was shown to the public; it was one of the first general-purpose electronic computers.</p><p>Weight: about 30 tons.</p><p>Vacuum tubes: about 18,000.</p><p>Size: a room of about 9 × 15 meters.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-005-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-005-en.m4a"
+   },
+   {
+    "no": 6,
+    "title": "احسبها بنفسك",
+    "image": "/learn/interactive/1-1/pages/page-006.svg",
+    "arHtml": "<h3>احسبها بنفسك</h3><p>30 طنًا تساوي وزن كم سيارة صغيرة تقريبًا؟ وكم يزن هاتفك؟</p><p>مصطلحات المحطة 1</p><p>الحاسوب الإلكتروني — آلة تعالج البيانات بإشارات كهربائية، لا بتروس ميكانيكية، لذلك هي أسرع بكثير.</p><p>الصمام المفرغ — أنبوب زجاجي مفرغ من الهواء يعمل كمفتاح للتيار، لكنه كبير وساخن ويحترق كثيرًا.</p>",
+    "enHtml": "<h3>WORK IT OUT</h3><p>30 tons equals the weight of about how many small cars? And how much does your phone weigh?</p><p>STATION 1 TERMS</p><p>electronic computer — a machine that processes data with electrical signals, not mechanical gears, so it is much faster.</p><p>vacuum tube — an air-free glass tube that works as a switch for current, but it is large, hot, and often burns out.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-006-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-006-en.m4a"
+   },
+   {
+    "no": 7,
+    "title": "مصطلحات المحطة 1",
+    "image": "/learn/interactive/1-1/pages/page-007.svg",
+    "arHtml": "<h3>مصطلحات المحطة 1</h3><p>الترانزستور — مفتاح إلكتروني صغير جدًا يفتح مرور التيار أو يغلقه، فيمثل 1 أو 0. حل محل الصمام لأنه أصغر وأبرد وأوفر في الطاقة.</p><p>الصمام المفرغ</p><p>الترانزستور</p><p>الشريحة</p><p>من مفتاح بحجم لمبة إلى مليارات المفاتيح على شريحة واحدة.</p>",
+    "enHtml": "<h3>STATION 1 TERMS</h3><p>transistor — a very small electronic switch that turns current on or off, representing 1 or 0. It replaced the vacuum tube because it is smaller, cooler, and uses less power.</p><p>Vacuum tube</p><p>Transistor</p><p>Chip</p><p>From a switch the size of a light bulb to billions of switches on one chip.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-007-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-007-en.m4a"
+   },
+   {
+    "no": 8,
+    "title": "المحطة 2: المكتب — الكمبيوتر الشخصي",
+    "image": "/learn/interactive/1-1/pages/page-008.svg",
+    "arHtml": "<h3>المحطة 2: المكتب — الكمبيوتر الشخصي</h3><p>في السبعينيات والثمانينيات صار الكمبيوتر صغيرًا ورخيصًا ليوضع على مكتب.</p><p>مصطلحات المحطة 2</p><p>الدائرة المتكاملة (الشريحة) — قطعة صغيرة من السيليكون تضم عددًا هائلًا من الترانزستورات وتوصيلاتها.</p><p>الكمبيوتر الشخصي (PC) — كمبيوتر يملكه فرد ويستخدمه وحده، بعد أن كان الكمبيوتر ملكًا للجيش والجامعات والشركات الكبرى.</p>",
+    "enHtml": "<h3>Station 2: The Desk — The Personal Computer</h3><p>In the 1970s and 1980s, the computer became small and cheap enough for a desk.</p><p>STATION 2 TERMS</p><p>integrated circuit (chip) — a small piece of silicon containing a huge number of transistors and their connections.</p><p>personal computer (PC) — a computer one person owns and uses alone, after computers had belonged to armies, universities, and large companies.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-008-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-008-en.m4a"
+   },
+   {
+    "no": 9,
+    "title": "لأول مرة، صار للفرد كمبيوتر شخصي.",
+    "image": "/learn/interactive/1-1/pages/page-009.svg",
+    "arHtml": "<h3>لأول مرة، صار للفرد كمبيوتر شخصي.</h3><p>فكّر</p><p>لماذا تعتقد أن صِغَر الكمبيوتر ورخصه غيّرا المجتمع أكثر من سرعته؟</p>",
+    "enHtml": "<h3>For the first time, an individual had a computer of their own.</h3><p>THINK</p><p>Why do you think the computer becoming small and cheap changed society more than its speed did?</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-009-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-009-en.m4a"
+   },
+   {
+    "no": 10,
+    "title": "المحطة 3: العالم — الإنترنت ليس هو الويب!",
+    "image": "/learn/interactive/1-1/pages/page-010.svg",
+    "arHtml": "<h3>المحطة 3: العالم — الإنترنت ليس هو الويب!</h3><p>في التسعينيات أُتيح الإنترنت تجاريًا وظهر الويب.</p><p>الإنترنت = شبكة الطرق والكباري. الويب = المحلات اللي على الطريق.</p><p>الإنترنت (الطرق)</p><p>الويب (المحلات)</p><p>البريد الإلكتروني</p><p>البريد الإلكتروني يسير على الطرق، لكنه ليس محلًا.</p>",
+    "enHtml": "<h3>Station 3: The World — The Internet Is Not the Web!</h3><p>In the 1990s, the Internet became commercial and the Web appeared.</p><p>The Internet = the network of roads and bridges. The Web = the shops along the road.</p><p>Internet (roads)</p><p>Web (shops)</p><p>Email</p><p>Email travels on the roads, but it is not a shop.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-010-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-010-en.m4a"
+   },
+   {
+    "no": 11,
+    "title": "مصطلحات المحطة 3",
+    "image": "/learn/interactive/1-1/pages/page-011.svg",
+    "arHtml": "<h3>مصطلحات المحطة 3</h3><p>الإنترنت — شبكة عالمية تربط ملايين الشبكات والأجهزة، وتنقل البيانات بينها.</p><p>الويب (World Wide Web) — خدمة تعمل فوق الإنترنت، من صفحات مرتبطة بروابط تفتحها بالمتصفح.</p><p>إتاحة الإنترنت تجاريًا — تحوّله من شبكة لجهات محدودة إلى شبكة تستخدمها الشركات والبيوت.</p>",
+    "enHtml": "<h3>STATION 3 TERMS</h3><p>Internet — a global network that links millions of networks and devices and carries data between them.</p><p>Web (World Wide Web) — a service that runs on top of the Internet, made of pages linked together that you open in a browser.</p><p>commercialization of the Internet — its change from a network for a few organizations into one used by companies and homes.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-011-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-011-en.m4a"
+   },
+   {
+    "no": 12,
+    "title": "مصطلحات المحطة 3",
+    "image": "/learn/interactive/1-1/pages/page-012.svg",
+    "arHtml": "<h3>مصطلحات المحطة 3</h3><p>البريد الإلكتروني — إرسال الرسائل والمرفقات عبر الإنترنت، وهو خدمة على الإنترنت وليس من الويب.</p><p>هل تعلم؟</p><p>اقترح Tim Berners-Lee الويب في مارس 1989 أثناء عمله في CERN، وفي 1991 أُتيح الويب خارج CERN.</p><p>وفي 30 أبريل 1993 أتاحت CERN برمجيات الويب للجميع دون مقابل، فانتشر في التسعينيات.</p>",
+    "enHtml": "<h3>STATION 3 TERMS</h3><p>email — sending messages and attachments over the Internet; it is an Internet service, not part of the Web.</p><p>DID YOU KNOW?</p><p>Tim Berners-Lee proposed the Web in March 1989 while working at CERN, and in 1991 the Web was made available outside CERN.</p><p>On April 30, 1993, CERN made the Web software freely available to everyone, so it spread in the 1990s.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-012-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-012-en.m4a"
+   },
+   {
+    "no": 13,
+    "title": "المحطتان 4 و5: الجيب ثم السحابة",
+    "image": "/learn/interactive/1-1/pages/page-013.svg",
+    "arHtml": "<h3>المحطتان 4 و5: الجيب ثم السحابة</h3><p>في العقد الأول من الألفية دخل الكمبيوتر جيبك في صورة هاتف ذكي، فصار الإنترنت معك في كل مكان.</p><p>مصطلحات المحطة 4</p><p>الهاتف الذكي — هاتف محمول يعمل كـ كمبيوتر صغير، فيه نظام تشغيل وتطبيقات وشاشة لمس واتصال بالإنترنت.</p><p>الإنترنت عبر الهاتف المحمول — الوصول إلى الإنترنت من الهاتف في أي مكان عبر شبكات المحمول.</p>",
+    "enHtml": "<h3>Stations 4 and 5: The Pocket, Then the Cloud</h3><p>In the 2000s, the computer entered your pocket as a smartphone, so the Internet went everywhere with you.</p><p>STATION 4 TERMS</p><p>smartphone — a mobile phone that works as a small computer, with an operating system, apps, a touchscreen, and Internet access.</p><p>mobile Internet — accessing the Internet from a phone anywhere through mobile networks.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-013-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-013-en.m4a"
+   },
+   {
+    "no": 14,
+    "title": "تابع: المحطتان 4 و5: الجيب ثم السحابة",
+    "image": "/learn/interactive/1-1/pages/page-014.svg",
+    "arHtml": "<h3>ثم «طار» الحاسوب إلى السحابة، فهل تعرف أين توجد السحابة فعلًا؟</h3><p>السحابة = كمبيوتر حد تاني، في مبنى حقيقي، بتأجّره بالإنترنت.</p><p>مركز بيانات حقيقي</p><p>أنت</p><p>الإنترنت</p><p>السحابة ليست في السماء، بل أجهزة حقيقية في مكان حقيقي.</p>",
+    "enHtml": "<h3>Then the computer &quot;flew&quot; to the cloud. Do you know where the cloud really is?</h3><p>The cloud = someone else&#x27;s computer, in a real building, that you rent over the Internet.</p><p>A real data center</p><p>You</p><p>The Internet</p><p>The cloud is not in the sky; it is real machines in a real place.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-014-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-014-en.m4a"
+   },
+   {
+    "no": 15,
+    "title": "مصطلحات المحطة 5",
+    "image": "/learn/interactive/1-1/pages/page-015.svg",
+    "arHtml": "<h3>مصطلحات المحطة 5</h3><p>الحوسبة السحابية — استخدام موارد حوسبة مثل التخزين والمعالجة والبرامج، موجودة في مراكز بيانات بعيدة، عبر الإنترنت وعند الحاجة، بدلًا من امتلاكها على جهازك.</p><p>تكنولوجيا المعلومات كخدمة — أن تستأجر التقنية وتدفع حسب استخدامك، بدلًا من شراء الأجهزة وإدارتها بنفسك.</p>",
+    "enHtml": "<h3>STATION 5 TERMS</h3><p>cloud computing — using computing resources such as storage, processing, and software in distant data centers, over the Internet and when needed, instead of owning them on your device.</p><p>IT as a service — renting technology and paying for what you use, instead of buying and managing the equipment yourself.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-015-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-015-en.m4a"
+   },
+   {
+    "no": 16,
+    "title": "تابع: المحطتان 4 و5: الجيب ثم السحابة",
+    "image": "/learn/interactive/1-1/pages/page-016.svg",
+    "arHtml": "<h3>تشبيه: بدل ما تشتري مولّد كهربا لبيتك، بتشترك في شركة الكهرباء وتدفع حسب استهلاكك.</h3><p>مصطلحات المحطة 5</p><p>البيانات الضخمة — كميات من البيانات أكبر وأسرع وأكثر تنوعًا من أن يعالجها جهاز عادي، وتحليلها يكشف أنماطًا مفيدة.</p><p>الذكاء الاصطناعي — أنظمة حاسوبية تؤدي مهام تحتاج عادة إلى ذكاء بشري، وغالبًا تتعلم من البيانات. ليس عقلًا بشريًا داخل الآلة.</p>",
+    "enHtml": "<h3>Analogy: Instead of buying a power generator for your home, you subscribe to the electricity company and pay for what you use.</h3><p>STATION 5 TERMS</p><p>big data — amounts of data too large, fast, and varied for an ordinary device to process; analyzing them reveals useful patterns.</p><p>AI — computer systems that perform tasks that usually need human intelligence, often by learning from data. It is not a human mind inside a machine.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-016-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-016-en.m4a"
+   },
+   {
+    "no": 17,
+    "title": "لغز للباحث",
+    "image": "/learn/interactive/1-1/pages/page-017.svg",
+    "arHtml": "<h3>لغز للباحث</h3><p>أطلقت Amazon Web Services خدمتها السحابية Amazon S3 في 14 مارس 2006، وأُعلن أول iPhone في 9 يناير 2007.</p><p>إذن السحابة ظهرت قبل الآيفون! فلماذا جاءت بعده في جدول المراحل؟</p><p>الحل</p><p>الجدول يرتب المراحل حسب انتشار التقنية في حياة الناس، لا حسب لحظة ظهورها. والسحابة انتشرت في العقد الثاني من الألفية.</p>",
+    "enHtml": "<h3>PUZZLE FOR THE RESEARCHER</h3><p>Amazon Web Services launched its cloud service Amazon S3 on March 14, 2006, and the first iPhone was announced on January 9, 2007.</p><p>So the cloud appeared before the iPhone! Why does it come after it in the table of stages?</p><p>Solution</p><p>The table orders the stages by when a technology spread in people&#x27;s lives, not when it first appeared. The cloud spread in the 2010s.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-017-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-017-en.m4a"
+   },
+   {
+    "no": 18,
+    "title": "قانون مور: لعبة طيّ الورقة",
+    "image": "/learn/interactive/1-1/pages/page-018.svg",
+    "arHtml": "<h3>قانون مور: لعبة طيّ الورقة</h3><p>جرّب الآن: هات ورقة واطوِها نصفين، ثم نصفين، وهكذا.</p><p>مع كل طيّة يتضاعف سُمك الورقة. وبعد 7 أو 8 طيات تقريبًا لن تستطيع أن تكمل!</p><p>التضاعف سريع جدًا… لكنه يصل إلى حد.</p>",
+    "enHtml": "<h3>Moore&#x27;s Law: The Paper-Folding Game</h3><p>Try it now: Take a sheet of paper and fold it in half, then in half again, and so on.</p><p>With each fold, the paper&#x27;s thickness doubles. After about 7 or 8 folds, you will not be able to continue!</p><p>Doubling is very fast… but it reaches a limit.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-018-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-018-en.m4a"
+   },
+   {
+    "no": 19,
+    "title": "والآن اربط اللعبة بالكمبيوتر:",
+    "image": "/learn/interactive/1-1/pages/page-019.svg",
+    "arHtml": "<h3>والآن اربط اللعبة بالكمبيوتر:</h3><p>التضاعف = عدد الترانزستورات في الشريحة يتضاعف تقريبًا كل عامين.</p><p>العجز عن الطي = التصغير يقترب الآن من حد فيزيائي.</p><p>مصطلحات أساسية</p><p>قانون مور (Moore&#x27;s Law) — ملاحظة تقول إن عدد الترانزستورات في الدائرة المتكاملة يتضاعف تقريبًا كل عامين.</p>",
+    "enHtml": "<h3>Now link the game to the computer:</h3><p>Doubling = the number of transistors on a chip roughly doubles about every two years.</p><p>Being unable to fold = miniaturization is now approaching a physical limit.</p><p>KEY TERMS</p><p>Moore&#x27;s Law — the observation that the number of transistors on an integrated circuit roughly doubles every two years.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-019-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-019-en.m4a"
+   },
+   {
+    "no": 20,
+    "title": "مصطلحات أساسية",
+    "image": "/learn/interactive/1-1/pages/page-020.svg",
+    "arHtml": "<h3>مصطلحات أساسية</h3><p>الملاحظة التجريبية — استنتاج مبني على ما رُصد وقيس في الواقع، لا على برهان نظري، لذلك قد يتوقف.</p><p>انتبه في الامتحان: اسمه «قانون» لكنه ليس قانونًا فيزيائيًا مثل الجاذبية، بل ملاحظة تجريبية لاتجاه استمر عقودًا.</p><p>توقّع Gordon Moore سنة 1965 أن يتضاعف العدد كل عام، ثم عدّل توقعه سنة 1975 إلى كل عامين.</p>",
+    "enHtml": "<h3>KEY TERMS</h3><p>empirical observation — a conclusion based on what was observed and measured, not on a theoretical proof, so it can stop being true.</p><p>Watch out in the exam: It is called a &quot;law,&quot; but it is not a physical law like gravity; it is an empirical observation of a trend that lasted for decades.</p><p>In 1965, Gordon Moore predicted the number would double every year; in 1975 he revised it to every two years.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-020-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-020-en.m4a"
+   },
+   {
+    "no": 21,
+    "title": "محقق قانون مور",
+    "image": "/learn/interactive/1-1/pages/page-021.svg",
+    "arHtml": "<h3>محقق قانون مور</h3><p>لا تحفظ القانون… اكتشفه بنفسك من أرقام حقيقية!</p><p>المعالج</p><p>عدد الترانزستورات</p><p>1. كم ضعفًا زاد العدد؟ اقسم 114,000,000,000 على 2,300.</p>",
+    "enHtml": "<h3>The Moore&#x27;s Law Detective</h3><p>Don&#x27;t memorize the law… discover it yourself from real numbers!</p><p>Processor</p><p>Transistor count</p><p>Intel 4004 (1971)</p><p>2,300</p><p>Apple M1 Ultra (2022)</p><p>114 billion</p><p>1. By how many times did the number increase? Divide 114,000,000,000 by 2,300.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-021-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-021-en.m4a"
+   },
+   {
+    "no": 22,
+    "title": "2. كم مرة يجب أن نضاعف العدد 1 لنصل إلى هذا الناتج؟",
+    "image": "/learn/interactive/1-1/pages/page-022.svg",
+    "arHtml": "<h3>2. كم مرة يجب أن نضاعف العدد 1 لنصل إلى هذا الناتج؟</h3><p>3. اقسم عدد السنوات (2022 − 1971 = 51 سنة) على عدد المضاعفات. ماذا تلاحظ؟</p><p>الحل</p><p>1. 114,000,000,000 ÷ 2,300 ≈ 50 مليون ضعف تقريبًا.</p><p>2. نحو 25 إلى 26 مضاعفة، لأن 2 أس 25 ≈ 33 مليونًا، و2 أس 26 ≈ 67 مليونًا.</p><p>3. 51 ÷ 25.6 ≈ سنتان. لقد اكتشفت قانون مور بنفسك!</p>",
+    "enHtml": "<h3>2. How many doublings take 1 up to this result?</h3><p>3. Divide the number of years (2022 − 1971 = 51 years) by the number of doublings. What do you notice?</p><p>Solution</p><p>1. 114,000,000,000 ÷ 2,300 ≈ about 50 million times.</p><p>2. About 25 to 26 doublings, because 2 to the power 25 ≈ 33 million, and 2 to the power 26 ≈ 67 million.</p><p>3. 51 ÷ 25.6 ≈ two years. You have discovered Moore&#x27;s Law yourself!</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-022-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-022-en.m4a"
+   },
+   {
+    "no": 23,
+    "title": "لماذا يتباطأ قانون مور؟",
+    "image": "/learn/interactive/1-1/pages/page-023.svg",
+    "arHtml": "<h3>لماذا يتباطأ قانون مور؟</h3><p>كلما صغُر الترانزستور، ظهرت مشكلات لم تكن موجودة من قبل.</p><p>مصطلحات أساسية</p><p>التصغير — جعل الترانزستورات أصغر فأصغر ليدخل عدد أكبر منها في الشريحة نفسها.</p><p>تيار التسرب — تيار يمر رغم أن الترانزستور «مغلق»، فيضيع جزء من الطاقة ويسخن الجهاز. مثل صنبور مغلق لكنه ينقّط.</p>",
+    "enHtml": "<h3>Why Is Moore&#x27;s Law Slowing Down?</h3><p>The smaller the transistor gets, the more new problems appear that did not exist before.</p><p>KEY TERMS</p><p>miniaturization — making transistors smaller and smaller so more of them fit on the same chip.</p><p>leakage current — current that flows even when the transistor is &quot;off,&quot; wasting energy and heating the device. Like a closed tap that still drips.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-023-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-023-en.m4a"
+   },
+   {
+    "no": 24,
+    "title": "مصطلحات أساسية",
+    "image": "/learn/interactive/1-1/pages/page-024.svg",
+    "arHtml": "<h3>مصطلحات أساسية</h3><p>النفق الكمومي — ظاهرة يعبر فيها الإلكترون حاجزًا رقيقًا جدًا ما كان ليعبره حسب الفيزياء التقليدية.</p><p>إلكترون</p><p>حاجز سميك</p><p>حاجز رقيق جدًا</p><p>تيار التسرب</p><p>في الترانزستور الصغير جدًا، تعبر الإلكترونات الحاجز الذي يُفترض أن يمنعها.</p>",
+    "enHtml": "<h3>KEY TERMS</h3><p>quantum tunneling — an effect in which an electron passes through a very thin barrier that classical physics says it could not cross.</p><p>Electron</p><p>Thick barrier</p><p>Very thin barrier</p><p>Leakage current</p><p>In a very small transistor, electrons pass through the barrier that is supposed to stop them.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-024-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-024-en.m4a"
+   },
+   {
+    "no": 25,
+    "title": "إذن ما الحل؟",
+    "image": "/learn/interactive/1-1/pages/page-025.svg",
+    "arHtml": "<h3>إذن ما الحل؟</h3><p>مصطلحات أساسية</p><p>تعدد الأنوية والمعالجة المتوازية — النواة وحدة معالجة داخل المعالج. بدلًا من نواة واحدة أسرع، نضع عدة أنوية تعمل معًا على أجزاء من المهمة.</p><p>التصميمات المتخصصة — شرائح مصممة لنوع واحد من المهام، فتؤديه بكفاءة أعلى من المعالج العام.</p><p>تشبيه: 4 طباخين في المطبخ بدل طباخ واحد سريع!</p>",
+    "enHtml": "<h3>So what is the solution?</h3><p>KEY TERMS</p><p>multi-core and parallel processing — a core is a processing unit inside the processor. Instead of one faster core, several cores work together on parts of the task.</p><p>specialized designs — chips designed for one type of task, so they do it more efficiently than a general processor.</p><p>Analogy: 4 cooks in the kitchen instead of one fast cook!</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-025-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-025-en.m4a"
+   },
+   {
+    "no": 26,
+    "title": "خمسة تغيرات في حياتك",
+    "image": "/learn/interactive/1-1/pages/page-026.svg",
+    "arHtml": "<h3>خمسة تغيرات في حياتك</h3><p>افتكر لعبة «يوم من غير إنترنت»؟ كل حاجة افتقدتها هي تغيّر من هذه التغيرات الخمسة.</p><p>مصطلحات أساسية</p><p>شبكات التواصل الاجتماعي (SNS) — خدمات تتيح للمستخدمين التواصل ونشر المحتوى ومشاركته، وتنشر المعلومات بسرعة كبيرة.</p>",
+    "enHtml": "<h3>Five Changes in Your Life</h3><p>Remember the &quot;day without the Internet&quot; game? Everything you missed is one of these five changes.</p><p>KEY TERMS</p><p>SNS (Social Networking Service) — services that let users connect, post, and share content, spreading information very fast.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-026-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-026-en.m4a"
+   },
+   {
+    "no": 27,
+    "title": "تابع: خمسة تغيرات في حياتك",
+    "image": "/learn/interactive/1-1/pages/page-027.svg",
+    "arHtml": "<h3>انتبه: السرعة سلاح ذو حدين؛ فالشائعة تنتشر بالسرعة نفسها التي ينتشر بها الخبر الصحيح.</h3><p>مصطلحات أساسية</p><p>التجارة الإلكترونية (EC) — بيع السلع والخدمات وشراؤها عبر الإنترنت.</p><p>العمل عن بُعد — أداء العمل من المنزل أو من مكان بعيد عن مقر العمل باستخدام الإنترنت.</p><p>التعلم عبر الإنترنت — تقديم الدروس والمواد التعليمية عبر الإنترنت، مباشرة أو مسجلة.</p>",
+    "enHtml": "<h3>Careful: Speed is a double-edged sword; a rumor spreads as fast as true news.</h3><p>KEY TERMS</p><p>e-commerce (EC) — buying and selling goods and services through the Internet.</p><p>remote work — doing your work from home or a place away from the workplace using the Internet.</p><p>online learning — delivering lessons and study materials over the Internet, live or recorded.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-027-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-027-en.m4a"
+   },
+   {
+    "no": 28,
+    "title": "صح أم خطأ؟",
+    "image": "/learn/interactive/1-1/pages/page-028.svg",
+    "arHtml": "<h3>صح أم خطأ؟</h3><p>اشتريت كتابًا من محل في شارعك ودفعت نقدًا. هل هذه تجارة إلكترونية؟</p><p>مصطلحات أساسية</p><p>الدفع غير النقدي — دفع ثمن السلع والخدمات دون نقود ورقية أو معدنية، مثل البطاقات والنقود الإلكترونية وتطبيقات الهاتف ورموز QR.</p>",
+    "enHtml": "<h3>TRUE OR FALSE?</h3><p>You bought a book from a shop on your street and paid cash. Is this e-commerce?</p><p>KEY TERMS</p><p>cashless payment — paying for goods and services without paper or coin money, such as cards, electronic money, phone apps, and QR codes.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-028-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-028-en.m4a"
+   },
+   {
+    "no": 29,
+    "title": "من مصر",
+    "image": "/learn/interactive/1-1/pages/page-029.svg",
+    "arHtml": "<h3>من مصر</h3><p>أطلق البنك المركزي المصري شبكة المدفوعات اللحظية (IPN) في 22 مارس 2022، ومن تطبيقاتها InstaPay.</p><p>مصطلحات أساسية</p><p>النقود الإلكترونية — قيمة مالية مخزنة إلكترونيًا في بطاقة أو تطبيق، يُدفع بها بدلًا من النقد.</p><p>رمز QR — مربع من نقاط سوداء وبيضاء تقرؤه كاميرا الهاتف لتفتح معلومة، مثل رابط أو بيانات دفع.</p>",
+    "enHtml": "<h3>FROM EGYPT</h3><p>The Central Bank of Egypt launched the Instant Payment Network (IPN) on March 22, 2022, and InstaPay is one of its apps.</p><p>KEY TERMS</p><p>electronic money — money value stored electronically on a card or in an app, used instead of cash.</p><p>QR code — a square of black and white dots that a phone camera reads to open information, such as a link or payment details.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-029-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-029-en.m4a"
+   },
+   {
+    "no": 30,
+    "title": "بطاقة الخصم",
+    "image": "/learn/interactive/1-1/pages/page-030.svg",
+    "arHtml": "<h3>بطاقة الخصم</h3><p>بطاقة الائتمان</p><p>تسحب من رصيدك الموجود في البنك</p><p>يدفع البنك عنك وتسدد له لاحقًا</p><p>«من جيبك»</p><p>«سُلفة» يجب سدادها</p><p>بطاقة الخصم</p><p>بطاقة الائتمان</p><p>البنك</p>",
+    "enHtml": "<h3>Debit card</h3><p>Credit card</p><p>Takes money from your bank balance</p><p>The bank pays for you, and you repay it later</p><p>&quot;From your pocket&quot;</p><p>&quot;A loan&quot; you must repay</p><p>Debit card</p><p>Credit card</p><p>Bank</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-030-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-030-en.m4a"
+   },
+   {
+    "no": 31,
+    "title": "التقنيات الناشئة: القيادة الذاتية",
+    "image": "/learn/interactive/1-1/pages/page-031.svg",
+    "arHtml": "<h3>التقنيات الناشئة: القيادة الذاتية</h3><p>مصطلحات أساسية</p><p>التقنية الناشئة — تقنية جديدة نسبيًا ما زالت تتطور ولم تنتشر بالكامل، ويُتوقع أن يكون لها أثر كبير.</p><p>لذلك البريد الإلكتروني والحاسب الشخصي ليسا تقنيتين ناشئتين، فهما منتشران منذ عقود.</p>",
+    "enHtml": "<h3>Emerging Technologies: Autonomous Driving</h3><p>KEY TERMS</p><p>emerging technology — a relatively new technology that is still developing, has not fully spread, and is expected to have a big impact.</p><p>So email and personal computers are not emerging technologies; they have been widespread for decades.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-031-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-031-en.m4a"
+   },
+   {
+    "no": 32,
+    "title": "تابع: التقنيات الناشئة: القيادة الذاتية",
+    "image": "/learn/interactive/1-1/pages/page-032.svg",
+    "arHtml": "<h3>القيادة الذاتية تقنية تستخدم الذكاء الاصطناعي مع الكاميرات والمستشعرات لتدرك المركبة محيطها، وتتخذ قرارات القيادة، وتتحكم في المركبة.</h3><p>مصطلحات أساسية</p><p>المستشعر — جهاز يقيس شيئًا من الواقع، مثل المسافة أو الضوء أو الحركة، ويحوّله إلى بيانات. إنه «حواس» السيارة.</p>",
+    "enHtml": "<h3>Autonomous driving is a technology that uses AI with cameras and sensors so the vehicle can sense its surroundings, make driving decisions, and control the vehicle.</h3><p>KEY TERMS</p><p>sensor — a device that measures something in the real world, such as distance, light, or motion, and turns it into data. It is the car&#x27;s &quot;senses.&quot;</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-032-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-032-en.m4a"
+   },
+   {
+    "no": 33,
+    "title": "هل تعلم؟ مستويات أتمتة القيادة",
+    "image": "/learn/interactive/1-1/pages/page-033.svg",
+    "arHtml": "<h3>هل تعلم؟ مستويات أتمتة القيادة</h3><p>يقسم معيار SAE J3016 أتمتة القيادة إلى 6 مستويات.</p><p>المستوى 0: السائق يقود كل شيء</p><p>المستوى 1</p><p>المستوى 2</p><p>المستوى 3</p><p>المستوى 4</p><p>المستوى 5: أتمتة كاملة في كل الظروف</p><p>كلما صعدت درجة، قلّ ما يفعله السائق وزاد ما تفعله السيارة.</p><p>في الامتحان اكتب تعريف الكتاب، لكن افهم أن التدخل البشري يختلف بحسب المستوى.</p>",
+    "enHtml": "<h3>Did you know? Levels of driving automation</h3><p>The SAE J3016 standard divides driving automation into 6 levels.</p><p>Level 0: The driver does everything</p><p>Level 1</p><p>Level 2</p><p>Level 3</p><p>Level 4</p><p>Level 5: Full automation in all conditions</p><p>With each step up, the driver does less and the car does more.</p><p>In the exam, write the textbook definition, but know that human involvement depends on the level.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-033-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-033-en.m4a"
+   },
+   {
+    "no": 34,
+    "title": "الحوسبة الطرفية: لماذا لا تنتظر السيارة السحابة؟",
+    "image": "/learn/interactive/1-1/pages/page-034.svg",
+    "arHtml": "<h3>الحوسبة الطرفية: لماذا لا تنتظر السيارة السحابة؟</h3><p>احسبها: سيارة تسير بسرعة 100 كم/ساعة تقطع نحو 27.8 مترًا في الثانية.</p><p>إذن في 0.1 ثانية فقط تتحرك نحو 2.8 متر، أي قرابة ثلاثة أرباع طول سيارة صغيرة، قبل أن «تفكر»!</p><p>0.1 ثانية</p><p>2.8 متر</p><p>السحابة</p><p>لو انتظرت السيارة السحابة، قد يتأخر القرار.</p>",
+    "enHtml": "<h3>Edge Computing: Why Doesn&#x27;t the Car Wait for the Cloud?</h3><p>Calculate: A car moving at 100 km/h covers about 27.8 meters per second.</p><p>So in just 0.1 seconds it moves about 2.8 meters, about three-quarters of a small car&#x27;s length, before it &quot;thinks&quot;!</p><p>0.1 seconds</p><p>2.8 meters</p><p>The cloud</p><p>If the car waited for the cloud, the decision could come too late.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-034-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-034-en.m4a"
+   },
+   {
+    "no": 35,
+    "title": "تابع: الحوسبة الطرفية: لماذا لا تنتظر السيارة السحابة؟",
+    "image": "/learn/interactive/1-1/pages/page-035.svg",
+    "arHtml": "<h3>السحابة = مكالمة لمستشار بعيد. الطرفية = رد فعل إيدك لما تلمس حاجة سخنة.</h3><p>مصطلحات أساسية</p><p>الحوسبة الطرفية — معالجة البيانات قريبًا من مكان إنتاجها، على الجهاز نفسه أو بجانبه، بدلًا من إرسالها كلها إلى السحابة، لتقليل زمن الاستجابة.</p><p>زمن الاستجابة (Latency) — الوقت بين إرسال البيانات ووصول الرد. في الألعاب الإلكترونية تسميه «البينج»!</p>",
+    "enHtml": "<h3>The cloud = a call to a faraway advisor. Edge = your hand&#x27;s reflex when you touch something hot.</h3><p>KEY TERMS</p><p>edge computing — processing data close to where it is produced, on the device itself or near it, instead of sending all of it to the cloud, to reduce response time.</p><p>latency — the time between sending data and receiving the reply. In online games, you call it &quot;ping&quot;!</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-035-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-035-en.m4a"
+   },
+   {
+    "no": 36,
+    "title": "الواقع المعزز والواقع الافتراضي",
+    "image": "/learn/interactive/1-1/pages/page-036.svg",
+    "arHtml": "<h3>الواقع المعزز والواقع الافتراضي</h3><p>‏AR بتضيف على الواقع… VR بتستبدل الواقع.</p><p>مصطلحات أساسية</p><p>الواقع المعزز (AR) — تقنية تضيف عناصر أو معلومات رقمية فوق مشهد من العالم الحقيقي، وأنت ما زلت ترى عالمك.</p>",
+    "enHtml": "<h3>Augmented Reality and Virtual Reality</h3><p>AR adds to reality… VR replaces reality.</p><p>KEY TERMS</p><p>AR (Augmented Reality) — a technology that adds digital elements or information on top of a real-world scene, while you still see your world.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-036-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-036-en.m4a"
+   },
+   {
+    "no": 37,
+    "title": "مصطلحات أساسية",
+    "image": "/learn/interactive/1-1/pages/page-037.svg",
+    "arHtml": "<h3>مصطلحات أساسية</h3><p>الواقع الافتراضي (VR) — تقنية تضع المستخدم داخل بيئة رقمية كاملة يولّدها الكمبيوتر، غالبًا بنظارة تغطي العينين، فيختفي العالم الحقيقي.</p><p>حيلة الحفظ: AR = Add (يضيف)، وVR = Virtual (يستبدل).</p><p>أيهما؟</p><p>لعبة على الهاتف تُظهر شخصيات كرتونية في شارعك الحقيقي: AR أم VR؟</p>",
+    "enHtml": "<h3>KEY TERMS</h3><p>VR (Virtual Reality) — a technology that places the user inside a complete computer-generated digital world, usually with a headset covering the eyes, so the real world disappears.</p><p>Memory trick: AR = Add, and VR = Replace.</p><p>WHICH ONE?</p><p>A phone game that shows cartoon characters on your real street: AR or VR?</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-037-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-037-en.m4a"
+   },
+   {
+    "no": 38,
+    "title": "الحوسبة الكمومية: عملة تدور في الهواء",
+    "image": "/learn/interactive/1-1/pages/page-038.svg",
+    "arHtml": "<h3>الحوسبة الكمومية: عملة تدور في الهواء</h3><p>مصطلحات أساسية</p><p>ميكانيكا الكم — فرع من الفيزياء يدرس سلوك الأشياء الصغيرة جدًا كالإلكترونات والذرات.</p><p>البت — أصغر وحدة معلومات في الكمبيوتر التقليدي، قيمته 0 أو 1، كمفتاح نور.</p><p>الكيوبت (Qubit) — وحدة المعلومات في الكمبيوتر الكمومي، ويمكن أن يكون في مزيج من 0 و1 معًا، لكنه عند القياس يعطي نتيجة واحدة.</p>",
+    "enHtml": "<h3>Quantum Computing: A Coin Spinning in the Air</h3><p>KEY TERMS</p><p>quantum mechanics — a branch of physics that studies how very small things, such as electrons and atoms, behave.</p><p>bit — the smallest unit of information in a traditional computer: 0 or 1, like a light switch.</p><p>qubit — the unit of information in a quantum computer; it can be in a combination of 0 and 1 together, but when measured it gives one result.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-038-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-038-en.m4a"
+   },
+   {
+    "no": 39,
+    "title": "البت: 0 أو 1",
+    "image": "/learn/interactive/1-1/pages/page-039.svg",
+    "arHtml": "<h3>البت: 0 أو 1</h3><p>الكيوبت: مزيج من 0 و1</p><p>يشبه التراكب عملة تدور في الهواء: ليست «صورة» ولا «كتابة» حتى تسقط.</p><p>مصطلحات أساسية</p><p>التراكب (Superposition) — قدرة الكيوبت على أن يكون في مزيج من الحالات معًا حتى لحظة القياس.</p>",
+    "enHtml": "<h3>Bit: 0 or 1</h3><p>Qubit: a combination of 0 and 1</p><p>Superposition is like a coin spinning in the air: neither &quot;heads&quot; nor &quot;tails&quot; until it lands.</p><p>KEY TERMS</p><p>superposition — a qubit&#x27;s ability to be in a combination of states at once until it is measured.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-039-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-039-en.m4a"
+   },
+   {
+    "no": 40,
+    "title": "تشبيه العملة للتقريب فقط، والفيزياء الحقيقية أعمق منه.",
+    "image": "/learn/interactive/1-1/pages/page-040.svg",
+    "arHtml": "<h3>تشبيه العملة للتقريب فقط، والفيزياء الحقيقية أعمق منه.</h3><p>مصطلحات أساسية</p><p>الحوسبة الكمومية — نهج حوسبي يستخدم خصائص ميكانيكا الكم، مثل التراكب، لمعالجة المعلومات، وقد يتفوق تفوقًا كبيرًا في أنواع محددة من المسائل.</p><p>انتبه: الحاسوب الكمومي ليس أسرع في كل شيء، ولن يستبدل هاتفك أو حاسوبك.</p>",
+    "enHtml": "<h3>The coin analogy is only an approximation; the real physics goes deeper.</h3><p>KEY TERMS</p><p>quantum computing — a computing approach that uses properties of quantum mechanics, such as superposition, to process information; it may greatly outperform in specific kinds of problems.</p><p>Careful: A quantum computer is not faster at everything, and it will not replace your phone or computer.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-040-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-040-en.m4a"
+   },
+   {
+    "no": 41,
+    "title": "أصحاب المصلحة والفجوة الرقمية",
+    "image": "/learn/interactive/1-1/pages/page-041.svg",
+    "arHtml": "<h3>أصحاب المصلحة والفجوة الرقمية</h3><p>أي تقنية جديدة لا تؤثر في الجميع بالطريقة نفسها.</p><p>مصطلحات أساسية</p><p>أصحاب المصلحة (Stakeholders) — كل من يتأثر بقرار أو تقنية، مثل العميل وصاحب المتجر.</p><p>الفجوة الرقمية (Digital Divide) — الفرق بين من يستطيع الوصول إلى التقنية واستخدامها ومن لا يستطيع.</p>",
+    "enHtml": "<h3>Stakeholders and the Digital Divide</h3><p>A new technology does not affect everyone in the same way.</p><p>KEY TERMS</p><p>stakeholders — everyone affected by a decision or technology, such as the customer and the shop owner.</p><p>digital divide — the gap between people who can access and use technology and those who cannot.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-041-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-041-en.m4a"
+   },
+   {
+    "no": 42,
+    "title": "عميل",
+    "image": "/learn/interactive/1-1/pages/page-042.svg",
+    "arHtml": "<h3>عميل</h3><p>صاحب متجر</p><p>شخص بلا بطاقة أو هاتف</p><p>فكّر</p><p>في مجتمع خالٍ تمامًا من النقد، من الشخص الذي قد يُترك خلف الفجوة الرقمية؟ وكيف نساعده؟</p>",
+    "enHtml": "<h3>Customer</h3><p>Shop owner</p><p>Person with no card or phone</p><p>THINK</p><p>In a fully cashless society, who might be left behind by the digital divide? And how can we help them?</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-042-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-042-en.m4a"
+   },
+   {
+    "no": 43,
+    "title": "فخاخ الامتحان",
+    "image": "/learn/interactive/1-1/pages/page-043.svg",
+    "arHtml": "<h3>فخاخ الامتحان</h3><p>إذا رأيت…</p><p>تذكّر أن…</p><p>قانون مور قانون فيزيائي</p><p>خطأ: هو ملاحظة تجريبية</p><p>الإنترنت هو الويب</p><p>خطأ: الويب خدمة فوق الإنترنت</p><p>الشراء من محل بالنقد تجارة إلكترونية</p><p>خطأ: التجارة الإلكترونية عبر الإنترنت</p>",
+    "enHtml": "<h3>Exam Traps</h3><p>If you see…</p><p>Remember that…</p><p>Moore&#x27;s Law is a physical law</p><p>False: it is an empirical observation</p><p>The Internet is the Web</p><p>False: the Web is a service on the Internet</p><p>Buying at a shop with cash is e-commerce</p><p>False: e-commerce happens through the Internet</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-043-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-043-en.m4a"
+   },
+   {
+    "no": 44,
+    "title": "إذا رأيت…",
+    "image": "/learn/interactive/1-1/pages/page-044.svg",
+    "arHtml": "<h3>إذا رأيت…</h3><p>تذكّر أن…</p><p>الواقع الافتراضي يسرّع المعالجة</p><p>خطأ: VR بيئة افتراضية فقط</p><p>‏AR أم VR؟</p><p>يضيف للواقع = AR، يستبدله = VR</p><p>لماذا الحوسبة الطرفية في السيارة؟</p><p>لأن تأخير 0.1 ثانية قد يسبب حادثًا</p>",
+    "enHtml": "<h3>If you see…</h3><p>Remember that…</p><p>VR speeds up processing</p><p>False: VR is only a virtual environment</p><p>AR or VR?</p><p>Adds to reality = AR; replaces it = VR</p><p>Why edge computing in a car?</p><p>Because a 0.1-second delay can cause an accident</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-044-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-044-en.m4a"
+   },
+   {
+    "no": 45,
+    "title": "إذا رأيت…",
+    "image": "/learn/interactive/1-1/pages/page-045.svg",
+    "arHtml": "<h3>إذا رأيت…</h3><p>تذكّر أن…</p><p>ترتيب المراحل</p><p>الأوضة ← المكتب ← العالم ← الجيب ← السحابة</p><p>البريد الإلكتروني والحاسب الشخصي</p><p>ليسا تقنيتين ناشئتين</p><p>سؤال السحابة (6 درجات)</p><p>اذكر: البيانات الضخمة، والذكاء الاصطناعي، وتكنولوجيا المعلومات كخدمة</p>",
+    "enHtml": "<h3>If you see…</h3><p>Remember that…</p><p>Order of the stages</p><p>Room → Desk → World → Pocket → Cloud</p><p>Email and personal computers</p><p>Are not emerging technologies</p><p>The cloud question (6 marks)</p><p>Mention: big data, AI, and IT as a service</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-045-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-045-en.m4a"
+   },
+   {
+    "no": 46,
+    "title": "أنشطة الباحث الصغير",
+    "image": "/learn/interactive/1-1/pages/page-046.svg",
+    "arHtml": "<h3>أنشطة الباحث الصغير</h3><p>الهدف من هذا الدرس أن تبحث وتفكر، لا أن تحفظ فقط. جرّب هذه الأنشطة:</p><p>1 مقابلة مع العيلة</p><p>اسأل أحد والديك أو أجدادك: كيف كنت تدفع الفواتير، وتبحث عن معلومة، وتراسل أحدًا عندما كنت في عمري؟</p><p>ثم ضع كل إجابة في محطة من المحطات الخمس.</p>",
+    "enHtml": "<h3>Young Researcher Activities</h3><p>The goal of this lesson is to research and think, not just memorize. Try these activities:</p><p>1 Interview your family</p><p>Ask one of your parents or grandparents: How did you pay bills, look up information, and message someone when you were my age?</p><p>Then place each answer in one of the five stations.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-046-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-046-en.m4a"
+   },
+   {
+    "no": 47,
+    "title": "2 صياد المبالغات",
+    "image": "/learn/interactive/1-1/pages/page-047.svg",
+    "arHtml": "<h3>2 صياد المبالغات</h3><p>اجمع عنوانين من الإنترنت عن الحوسبة الكمومية أو السيارات ذاتية القيادة.</p><p>احكم على كل عنوان: هل يبالغ؟ وما الصياغة الأدق؟</p>",
+    "enHtml": "<h3>2 The Exaggeration Hunter</h3><p>Collect two Internet headlines about quantum computing or self-driving cars.</p><p>Judge each headline: Does it exaggerate? What is the more accurate wording?</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-047-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-047-en.m4a"
+   },
+   {
+    "no": 48,
+    "title": "الخلاصة في 30 ثانية",
+    "image": "/learn/interactive/1-1/pages/page-048.svg",
+    "arHtml": "<h3>الخلاصة في 30 ثانية</h3><p>للمراجعة ليلة الامتحان</p><p>الأوضة: ENIAC، صمامات مفرغة، أغراض عسكرية وعلمية.</p><p>المكتب: الحاسب الشخصي، والأفراد بدأوا يستخدمونه.</p><p>العالم: إنترنت تجاري، وويب، وبريد إلكتروني.</p><p>الجيب: هاتف ذكي وإنترنت محمول.</p><p>السحابة: بيانات ضخمة، وذكاء اصطناعي، وتقنية كخدمة.</p>",
+    "enHtml": "<h3>The Summary in 30 Seconds</h3><p>NIGHT-BEFORE-THE-EXAM REVIEW</p><p>The room: ENIAC, vacuum tubes, military and scientific use.</p><p>The desk: the PC; individuals started using computers.</p><p>The world: the commercial Internet, the Web, and email.</p><p>The pocket: smartphones and mobile Internet.</p><p>The cloud: big data, AI, and IT as a service.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-048-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-048-en.m4a"
+   },
+   {
+    "no": 49,
+    "title": "تابع: الخلاصة في 30 ثانية",
+    "image": "/learn/interactive/1-1/pages/page-049.svg",
+    "arHtml": "<h3>وطوال الرحلة، ظل عدد الترانزستورات يتضاعف كل عامين تقريبًا (قانون مور)، لكن التصغير يقترب الآن من حد فيزيائي.</h3><p>5 تغيرات في حياتنا: التواصل، والتسوق، والعمل، والتعلم، والدفع.</p><p>4 تقنيات ناشئة: القيادة الذاتية، وAR، وVR، والحوسبة الكمومية.</p><p>كل مرحلة جابت تقنية جديدة… وغيّرت معاها حياة الناس.</p>",
+    "enHtml": "<h3>Along the journey, the number of transistors kept doubling about every two years (Moore&#x27;s Law), but miniaturization is now approaching a physical limit.</h3><p>5 changes in our lives: communicating, shopping, working, learning, and paying.</p><p>4 emerging technologies: autonomous driving, AR, VR, and quantum computing.</p><p>Each stage brought a new technology… and changed people&#x27;s lives with it.</p>",
+    "audioAr": "/learn/interactive/1-1/audio/page-049-ar.m4a",
+    "audioEn": "/learn/interactive/1-1/audio/page-049-en.m4a"
+   }
+  ],
+  "audioCount": 49
+ },
+ "quiz": {
+  "mcq": [
+   {
+    "stem": "ما الدلالة الصحيحة لقانون مور؟",
+    "options": [
+     "قانون فيزيائي يحدد الحد الأقصى لسرعة المعالجات الحديثة",
+     "ملاحظة تجريبية بأن عدد الترانزستورات يتضاعف كل عامين تقريبًا",
+     "قاعدة أمنية تحدد عدد كلمات المرور المطلوبة لكل حساب",
+     "نموذج اقتصادي يفسر انخفاض أسعار الحواسيب الشخصية"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو ملاحظة تجريبية بأن عدد الترانزستورات يتضاعف كل عامين تقريبًا؛ فهي وصف تاريخي للمشاهدة وليست قانونًا فيزيائيًا ولا قاعدة أمنية ولا نموذجًا اقتصاديًا."
+   },
+   {
+    "stem": "سيارة ذاتية القيادة تعالج صور الرادار على متنها لتقرر الفرملة فورًا. أي تقنية تمثل ذلك؟",
+    "options": [
+     "الحوسبة الطرفية التي تعالج البيانات قرب مصدرها",
+     "الحوسبة الكمومية التي تعتمد على مبادئ ميكانيكا الكم",
+     "التجارة الإلكترونية التي تعقد الصفقات عبر الإنترنت",
+     "التعلّم الإلكتروني الذي يقدم الدروس عبر الشبكة"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو الحوسبة الطرفية لأن المعالجة تحدث على المركبة نفسها قريبًا من مصدر البيانات فتقل زمن الاستجابة؛ والحوسبة الكمومية والتجارة الإلكترونية والتعلّم الإلكتروني مفاهيم أخرى لا تنطبق."
+   },
+   {
+    "stem": "أي مرحلة شهدت تقديم موارد تكنولوجيا المعلومات على شكل خدمات عبر الإنترنت؟",
+    "options": [
+     "مرحلة انتشار الحواسيب الشخصية في السبعينيات والثمانينيات",
+     "مرحلة ميلاد الحاسوب الإلكتروني في الأربعينيات والستينيات",
+     "مرحلة انتشار الحوسبة السحابية من العقد الثاني للألفية",
+     "مرحلة إتاحة الإنترنت للاستخدام التجاري في التسعينيات"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو مرحلة الحوسبة السحابية إذ تُقدَّم موارد الحوسبة والتخزين كخدمات عبر الإنترنت؛ أما الخيارات الأخرى فمراحل سابقة مرتبطة بالحواسيب الشخصية وميلاد الحاسوب والإنترنت التجاري."
+   },
+   {
+    "stem": "أي مثال يمثل تطبيقًا للحوسبة الطرفية بدل الحوسبة السحابية؟",
+    "options": [
+     "نظام يرسل صور الأشعة من مستشفى إلى مركز بيانات بعيد لتحليلها",
+     "تطبيق يخزن ملفات المستخدم على خوادم الشركة لفتحها من أي جهاز",
+     "نظام يستخدم متصفح الويب لتشغيل برنامج دون تثبيت على الجهاز",
+     "كاميرا ذكية تحلل المشهد على متنها وتصدر إنذارًا فوريًا"
+    ],
+    "answer": 3,
+    "explain": "الخيار الصحيح هو الكاميرا الذكية التي تحلل المشهد على متنها لأن المعالجة تحدث قرب مصدر البيانات لا في السحابة؛ أما إرسال الصور لمركز بعيد وتخزين الملفات على الخوادم فحوسبة سحابية."
+   },
+   {
+    "stem": "أي مرحلة من مراحل تطور تكنولوجيا المعلومات جعلت الحاسب متاحًا للأفراد في المنزل؟",
+    "options": [
+     "انتشار الحواسيب الشخصية في السبعينيات والثمانينيات",
+     "استخدام الصمامات المفرغة في الحوسبة العسكرية",
+     "تحليل البيانات الضخمة عبر الحوسبة السحابية",
+     "تخصيص شبكات المنزل لخدمة الهاتف الأرضي"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو انتشار الحواسيب الشخصية في السبعينيات والثمانينيات إذ بدأ الأفراد يستخدمونها؛ أما الصمامات المفرغة فمرحلة ميلاد الحاسوب للمؤسسات، والحوسبة السحابية مرحلة لاحقة للمنظومة نفسها."
+   }
+  ],
+  "tf": [
+   {
+    "text": "أصبح الإنترنت متاحًا للاستخدام التجاري في تسعينيات القرن الماضي.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ في التسعينيات أُتيح الإنترنت للاستخدام التجاري فظهر الويب وانتشر البريد الإلكتروني وعولمة المعلومات."
+   },
+   {
+    "text": "الحوسبة الكمومية تقنية واعدة لتسريع فئات محددة من المسائل، وليست بديلًا عامًا لكل الحواسيب التقليدية.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ الحوسبة الكمومية تفيد في مسائل محددة وتعد نهجًا مختلفًا وليست بديلًا شاملًا للحواسيب التقليدية."
+   },
+   {
+    "text": "تنتمي الهواتف الذكية إلى مرحلة إتاحة الإنترنت للاستخدام التجاري في التسعينيات.",
+    "answer": false,
+    "correction": "ظهرت الهواتف الذكية في العقد الأول من الألفية الأولى، أما إتاحة الإنترنت للاستخدام التجاري فمرحلة التسعينيات."
+   },
+   {
+    "text": "الاتجاه العام في تطور تكنولوجيا المعلومات أن الأجهزة أصبحت أكبر حجمًا وأقل اتصالًا بالشبكات.",
+    "answer": false,
+    "correction": "الاتجاه العام أن الأجهزة تصغر وتتصل أكثر؛ فانتقل الحاسب من غرفة كاملة إلى جهاز يحمله الفرد ثم إلى خدمات سحابية عبر الشبكة."
+   }
+  ],
+  "fill": [
+   {
+    "text": "استخدم الحاسوب القديم ENIAC ......... المفرغة، وكان يشغل غرفة كاملة.",
+    "answer": "الصمامات"
+   },
+   {
+    "text": "أُتيح الإنترنت للاستخدام ......... في التسعينيات فظهر الويب وانتشر البريد الإلكتروني.",
+    "answer": "التجاري"
+   },
+   {
+    "text": "ظهرت الحواسب ......... في السبعينيات والثمانينيات وبدأ الأفراد يستخدمونها في المنازل.",
+    "answer": "الشخصية"
+   },
+   {
+    "text": "في التسعينيات ظهر ......... العالمي (WWW) وانتشر البريد الإلكتروني حول العالم.",
+    "answer": "الويب"
+   }
+  ],
+  "essay": [
+   {
+    "prompt": "اشرح كيف غيّرت مرحلة انتشار الحواسيب الشخصية طبيعة استخدام الحاسوب مقارنة بمرحلة ميلاد الحاسوب، مع مثالين من التغيرات الاجتماعية.",
+    "model": "في مرحلة الميلاد كانت الحواسيب أجهزة ضخمة غالية تشغل غرفًا في المؤسسات والجامعات، فكان الاستخدام مؤسسيًا ومحدودًا. وفي مرحلة انتشار الحواسيب الشخصية صار الجهاز في البيت والمكتب وفي متناول الفرد، فانتقل الاستخدام من المؤسسات إلى الأفراد. ومن التغيرات الاجتماعية: ظهور العمل والتعلم من المنزل، وتكوّن مجتمعات افتراضية وطرق تواصل جديدة، واتساع التجارة الإلكترونية والحصول على الخدمات عبر الإنترنت."
+   },
+   {
+    "prompt": "حلّل كيف يفسّر قانون مور التطور السريع في قدرات الحوسبة، ولماذا لا يمكن استمراره إلى ما لا نهاية بالتصغير التقليدي.",
+    "model": "قانون مور ملاحظة تجريبية بأن عدد الترانزستورات على الدائرة المتكاملة يتضاعف كل سنتين تقريبًا، وزيادة عددها تعني قدرة حوسبة أكبر وسرعة أعلى وحجمًا أصغر. لكن التصغير التقليدي يقترب من حدود فيزيائية: الترانزستورات تصبح قريبة من حجم الذرات فتظهر تسربات كمومية وحرارة يصعب تبريدها. لذلك اتجه المجال إلى الحوسبة الكمومية والمعالجات المتخصصة وتكديس الشرائح لمواصلة الزيادة بطرق أخرى."
+   },
+   {
+    "prompt": "حلّل العلاقة بين تطور الأجهزة من الحاسب الذي يشغل غرفة إلى الجهاز المحمول، وتطور الخدمات من حاسب للمؤسسة إلى الحوسبة باعتبارها خدمة، مع مثال على كل اتجاه.",
+    "model": "اتجهت الأجهزة إلى التصغير المستمر: من حاسب يشغل غرفة كاملة إلى حاسوب شخصي ثم هاتف ذكي في الجيب، ومثاله الهاتف الذي يتصل بالإنترنت ويشغّل التطبيقات. وفي المقابل تحولت الخدمات من حاسب تملكه المؤسسة إلى الحوسبة السحابية كخدمة تُطلب عند الحاجة وتُدفع حسب الاستخدام، ومثاله بريد إلكتروني أو تخزين سحابي بدل شراء خوادم. والفكرة الجامعة أن تكنولوجيا المعلومات تنتقل من شيء تملكه إلى خدمة تستخدمها، مع اعتماد متزايد على الاتصال بالشبكة."
+   }
+  ]
+ }
+}

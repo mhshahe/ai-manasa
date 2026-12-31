@@ -1,0 +1,526 @@
+{
+ "code": "1-2",
+ "unit": 1,
+ "title": "كيف يعمل الذكاء الاصطناعي",
+ "bookPages": "12–17",
+ "explanationHtml": "<p>الدرس ده بيجاوب على سؤال واحد: <strong>الكلمات اللي بنسمعها كل يوم — ذكاء اصطناعي، تعلّم آلي، تعلّم عميق، ذكاء توليدي — علاقتها ببعض إيه؟</strong> وهو من أكتر دروس المنهج اللي بتتسأل فيه أسئلة ترتيب ومقارنة.</p>\n<p>ده تاني درس في منهج البرمجة والذكاء الاصطناعي، ولسه مفيش كود — الدرس مفاهيمي.</p>\n<h2>أهداف الدرس</h2>\n<ul>\n<li>تشرح إيه هو الذكاء الاصطناعي.</li>\n<li>تشرح موقع الذكاء الاصطناعي التوليدي جوّه منظومة تقنيات الذكاء الاصطناعي.</li>\n</ul>\n<h2>أولًا: يعني إيه ذكاء اصطناعي؟</h2>\n<p><strong>الذكاء الاصطناعي (AI)</strong> مصطلح عام للتقنيات اللي <strong>بتحاكي أو بتأدي السلوك الذكي للإنسان</strong> — زي التعلّم والاستدلال والحكم — على الحاسب.</p>\n<p><strong>أمثلة من الكتاب:</strong> التعرّف على الكلام، التعرّف على الصور، الترجمة.</p>\n<p>فكّر في موبايلك: فلتر الرسائل المزعجة بيرتّب بريدك، والمتجر بيرشّحلك منتجات، وتطبيق الترجمة بيحوّل لغة للغة، وChatGPT بيكتبلك نص. كلهم ذكاء اصطناعي — <strong>بس مش كلهم نفس النوع</strong>.</p>\n<div class=\"notice\"><strong>نقطة مهمة:</strong> الذكاء الاصطناعي النهارده <strong>ضيّق (narrow)</strong> — يعني شاطر جدًا في مهمة واحدة بس. مفيش نظام واحد بيعمل كل حاجة.</div>\n<h2>ثانيًا: العلاقة بين المصطلحات الأربعة</h2>\n<p>دي أهم فكرة في الدرس، وأسهل طريقة تفتكرها إنها <strong>دواير جوّه بعض</strong>:</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المستوى</th>\n<th>المصطلح</th>\n<th>التعريف</th>\n<th>مثال</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1 — الأوسع</td>\n<td><strong>الذكاء الاصطناعي</strong></td>\n<td>تقنيات بتحاكي السلوك الذكي للإنسان</td>\n<td>التعرّف على الكلام والصور، الترجمة</td>\n</tr>\n<tr>\n<td>2</td>\n<td><strong>التعلّم الآلي</strong></td>\n<td>بيتعلم أنماط من البيانات عشان يتنبأ ويحكم</td>\n<td>فلتر الرسائل المزعجة، ترشيح المنتجات</td>\n</tr>\n<tr>\n<td>3</td>\n<td><strong>التعلّم العميق</strong></td>\n<td>تقنية متقدمة جوّه التعلّم الآلي بتستخدم الشبكات العصبية</td>\n<td>التعرّف على الصور المعقدة</td>\n</tr>\n<tr>\n<td>4 — الأضيق</td>\n<td><strong>الذكاء التوليدي</strong></td>\n<td>بيستخدم التعلّم العميق عشان يولّد بيانات جديدة</td>\n<td>توليد نصوص وصور وصوت</td>\n</tr>\n</tbody>\n</table></div><figcaption>كل ما تنزل مستوى، التقنية بتبقى أكثر تخصصًا — والعكس مش صحيح: كل تعلّم عميق هو تعلّم آلي، لكن مش كل تعلّم آلي تعلّم عميق.</figcaption>\n<h2>ثالثًا: الفرق الجوهري — قواعد مكتوبة ولا متعلَّمة؟</h2>\n<p>ده الفرق اللي بيفصل البرمجة التقليدية عن التعلّم الآلي:</p>\n<ul>\n<li><strong>البرمجة التقليدية:</strong> المبرمج بيكتب القواعد بإيده. «لو الرسالة فيها الكلمة الفلانية، اعتبرها مزعجة».</li>\n<li><strong>التعلّم الآلي:</strong> بنّدي النظام أمثلة كتير، <strong>وهو اللي بيستنتج القواعد من البيانات</strong>.</li>\n</ul>\n<p class=\"note\">وده بيفسّر سؤال بيتكرر: <strong>ليه الذكاء الاصطناعي بيتلخبط في حاجة نادرة؟</strong> لأنه بيتعلم من البيانات، ولو حاجة ماظهرتش كتير في بياناته فهو ماتعلّمهاش كويس.</p>\n<h2>رابعًا: الذكاء التوليدي والهلوسة</h2>\n<p><strong>الذكاء الاصطناعي التوليدي</strong> بيستخدم التعلّم العميق عشان يولّد بيانات جديدة — نص أو صورة أو صوت.</p>\n<p>ولازم تعرف مشكلته الأساسية: <strong>الهلوسة (hallucination)</strong> — إنه يطلّع كلام <em>شكله مقنع جدًا لكنه غلط</em>.</p>\n<div class=\"notice\"><strong>ليه ده خطر في بحث المدرسة؟</strong> لأن النص بيبان سليم ومترابط، فمحدش بيشك فيه. الصح إنك <strong>تراجع أي معلومة من مصدر موثوق</strong> قبل ما تسلّمها، وتستخدم المخرجات كنقطة بداية مش كإجابة نهائية.</div>\n<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المصطلح</th>\n<th>English</th>\n<th>المعنى</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>الذكاء الاصطناعي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">AI — Artificial Intelligence</td>\n<td>مصطلح عام للتقنيات اللي بتحاكي أو بتأدي السلوك الذكي للإنسان (التعلّم، الاستدلال، الحكم) على الحاسب.</td>\n</tr>\n<tr>\n<td><strong>التعلّم الآلي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Machine Learning</td>\n<td>واحدة من تقنيات التعلّم اللي بتشغّل الذكاء الاصطناعي — بتتعلم أنماط من البيانات عشان تتنبأ وتحكم.</td>\n</tr>\n<tr>\n<td><strong>التعلّم العميق</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Deep Learning</td>\n<td>تقنية متقدمة <em>جوّه</em> التعلّم الآلي، بتستخدم الشبكات العصبية.</td>\n</tr>\n<tr>\n<td><strong>الشبكة العصبية</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Neural network</td>\n<td>نظام متصمّم على غرار الخلايا العصبية في المخ البشري، بيتعلم من البيانات وبياخد قرارات معقدة.</td>\n</tr>\n<tr>\n<td><strong>الذكاء الاصطناعي التوليدي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Generative AI</td>\n<td>ذكاء اصطناعي بيستخدم التعلّم العميق عشان يولّد بيانات جديدة — نصوص وصور وصوت.</td>\n</tr>\n<tr>\n<td><strong>الهلوسة</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Hallucination</td>\n<td>لما النموذج التوليدي يطلّع كلام شكله مقنع لكنه غلط في الحقيقة.</td>\n</tr>\n</tbody>\n</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>\n<h2>حل أسئلة الكتاب</h2>\n<p>الأسئلة بصياغتنا، وكل إجابة معاها السبب:</p>\n<h3>1) إيه المصطلح العام — بحرفين — للتقنيات اللي بتحاكي السلوك الذكي للإنسان على الحاسب؟</h3>\n<p><strong>AI</strong> (الذكاء الاصطناعي — Artificial Intelligence).</p>\n<h3>2) إيه اسم تقنية التعلّم اللي بتشغّل الذكاء الاصطناعي عن طريق تعلّم أنماط من البيانات؟</h3>\n<p><strong>التعلّم الآلي (Machine Learning)</strong>.</p>\n<h3>3) إيه اسم التقنية المتقدمة جوّه التعلّم الآلي اللي بتستخدم الشبكات العصبية؟</h3>\n<p><strong>التعلّم العميق (Deep Learning)</strong>.</p>\n<h3>4) إيه اسم التقنية اللي بتستخدم التعلّم العميق عشان تولّد بيانات جديدة؟</h3>\n<p><strong>الذكاء الاصطناعي التوليدي (Generative AI)</strong>.</p>\n<h3>5) اختار الترتيب الصحيح للعلاقة بين المصطلحات الأربعة:<br />أ) ذكاء اصطناعي &gt; تعلّم عميق &gt; تعلّم آلي &gt; توليدي<br />ب) تعلّم آلي &gt; ذكاء اصطناعي &gt; توليدي &gt; تعلّم عميق<br />ج) ذكاء اصطناعي &gt; تعلّم آلي &gt; تعلّم عميق &gt; توليدي<br />د) توليدي &gt; تعلّم عميق &gt; تعلّم آلي &gt; ذكاء اصطناعي</h3>\n<p><strong>الإجابة: ج</strong> — الذكاء الاصطناعي &gt; التعلّم الآلي &gt; التعلّم العميق &gt; الذكاء التوليدي.</p>\n<p class=\"note\">تخيلها <strong>دواير جوّه بعض</strong>: أوسع دايرة هي الذكاء الاصطناعي، وجوّاها التعلّم الآلي، وجوّاه التعلّم العميق، وجوّاه الذكاء التوليدي. كل ما تدخل لجوّه بتبقى التقنية أكثر تخصصًا. أي سؤال ترتيب في الدرس ده بيتحل من الصورة دي.</p>\n<h3>6) صح ولا غلط: «التعلّم العميق نوع منفصل عن التعلّم الآلي».</h3>\n<p><strong>غلط ✗</strong> — التعلّم العميق <strong>جزء من</strong> التعلّم الآلي، مش موازي ليه.</p>\n<h3>7) صح ولا غلط: «الذكاء الاصطناعي والتعلّم الآلي مصطلحان بنفس المعنى».</h3>\n<p><strong>غلط ✗</strong> — الذكاء الاصطناعي مفهوم واسع، والتعلّم الآلي <strong>واحدة من</strong> التقنيات اللي جوّاه.</p>\n<p class=\"note\">الغلطة دي بتتكرر كتير عشان الكلمتين بيتقالوا مع بعض في الكلام العادي. في الامتحان همّا مش نفس الحاجة.</p>\n<h3>8) وصّل: (أ) تتعلم أنماط من البيانات · (ب) بتستخدم الشبكات العصبية · (ج) بتولّد بيانات جديدة.</h3>\n<p><strong>أ ← التعلّم الآلي</strong> · <strong>ب ← التعلّم العميق</strong> · <strong>ج ← الذكاء الاصطناعي التوليدي</strong>.</p>\n<h2>أكتر تلات غلطات في الدرس ده</h2>\n<ol>\n<li><strong>عكس ترتيب التعلّم الآلي والتعلّم العميق.</strong> العميق جوّه الآلي، مش العكس.</li>\n<li><strong>اعتبار «ذكاء اصطناعي» و«تعلّم آلي» نفس الكلمة.</strong> الأول مفهوم واسع، والتاني تقنية جوّاه.</li>\n<li><strong>نسيان إن الذكاء التوليدي مبني على التعلّم العميق</strong> — وده بالظبط اللي الهدف التاني للدرس بيسأل عنه.</li>\n</ol>\n<h2>تحميل الكتاب</h2>\n<ul>\n<li>كتاب البرمجة والذكاء الاصطناعي — الجزء الأول (عربي) — الدرس من صفحة 12</li>\n<li>Programming &amp; AI — Part 1 (English) — الدرس من صفحة 12</li>\n</ul>\n<h2>باقي الدروس</h2>\n<p>→ الدرس السابق 1-1 &nbsp;·&nbsp; كل دروس المنهج &nbsp;·&nbsp; الدرس التالي 1-3 ←</p>\n<p class=\"ebc-subject-refs\"><strong>مراجع البرمجة:</strong> <strong>قاموس مصطلحات البرمجة</strong> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <strong>توزيع المنهج</strong> — خطة أسبوعية بصفحات الكتاب</p>\n<h2>جرّب نفسك في الفصل الأول</h2>\n<p><strong>25 سؤال اختيار من متعدد</strong> على الجزء ده — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>\n<h2>المصدر</h2>\n<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من المكتبة الإلكترونية. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في سياسة التصحيح.</p>",
+ "interactive": {
+  "pages": [
+   {
+    "no": 1,
+    "title": "الوحدة الأولى ـ الدرس الثاني",
+    "image": "/learn/interactive/1-2/pages/page-001.svg",
+    "arHtml": "<h3>الوحدة الأولى ـ الدرس الثاني</h3><h3>كيف يعمل الذكاء الاصطناعي</h3>",
+    "enHtml": "<h3>Lesson 1-2</h3><h3>How AI Works</h3>",
+    "audioAr": "/learn/interactive/1-2/audio/page-001-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-001-en.m4a"
+   },
+   {
+    "no": 2,
+    "title": "الذكاء الاصطناعي بيت كبير",
+    "image": "/learn/interactive/1-2/pages/page-002.svg",
+    "arHtml": "<h3>الذكاء الاصطناعي بيت كبير</h3><p>هل الذكاء الاصطناعي تقنية واحدة؟ تخيّله معي بيتًا كبيرًا.</p><p>الذكاء الاصطناعي</p><p>التعلّم الآلي</p><p>التعلم العميق</p><p>الذكاء الاصطناعي التوليدي</p><p>بيت ← أوضة ← دولاب ← درج</p><p>ذكاء اصطناعي ← تعلّم آلي ← تعلّم عميق ← توليدي</p>",
+    "enHtml": "<h3>AI Is a Big House</h3><p>Is AI one single technology? Imagine it with me as a big house.</p><p>AI</p><p>Machine learning</p><p>Deep learning</p><p>Generative AI</p><p>House → room → closet → drawer</p><p>AI → machine learning → deep learning → generative AI</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-002-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-002-en.m4a"
+   },
+   {
+    "no": 3,
+    "title": "البيت هو الذكاء الاصطناعي: المجال الأوسع.",
+    "image": "/learn/interactive/1-2/pages/page-003.svg",
+    "arHtml": "<h3>البيت هو الذكاء الاصطناعي: المجال الأوسع.</h3><p>داخل البيت أوضة اسمها التعلّم الآلي.</p><p>داخل الأوضة دولاب اسمه التعلم العميق.</p><p>داخل الدولاب درج اسمه الذكاء الاصطناعي التوليدي.</p><p>لو أنت في الدرج، فأنت في البيت أكيد.</p><p>لكن ليس كل من في البيت في الدرج؛ فليس كل ذكاء اصطناعي توليديًا.</p>",
+    "enHtml": "<h3>The house is AI: the broadest field.</h3><p>Inside the house is a room: machine learning.</p><p>Inside the room is a closet: deep learning.</p><p>Inside the closet is a drawer: generative AI.</p><p>If you are in the drawer, you are surely in the house.</p><p>But not everyone in the house is in the drawer; not all AI is generative.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-003-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-003-en.m4a"
+   },
+   {
+    "no": 4,
+    "title": "مصطلحات أساسية",
+    "image": "/learn/interactive/1-2/pages/page-004.svg",
+    "arHtml": "<h3>مصطلحات أساسية</h3><p>الفئات المتداخلة Nested Categories — فئات توجد إحداها داخل الأخرى، مثل البيت والأوضة والدولاب والدرج.</p><p>وهذه هي الفكرة التي سيطلبها منك سؤال الست درجات.</p>",
+    "enHtml": "<h3>KEY TERMS</h3><p>Nested categories — categories that sit one inside another, like the house, room, closet, and drawer.</p><p>This is the idea the 6-mark question will ask you to use.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-004-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-004-en.m4a"
+   },
+   {
+    "no": 5,
+    "title": "استخدم البيت في الامتحان",
+    "image": "/learn/interactive/1-2/pages/page-005.svg",
+    "arHtml": "<h3>استخدم البيت في الامتحان</h3><p>«الذكاء الاصطناعي والتعلّم الآلي لهما المعنى نفسه» ×، فالبيت ليس الأوضة.</p><p>«التعلم العميق مختلف تمامًا عن التعلّم الآلي» ×، فالدولاب داخل الأوضة.</p><p>الترتيب الصحيح يبدأ بالأكبر: ذكاء اصطناعي &gt; تعلّم آلي &gt; تعلّم عميق &gt; توليدي.</p>",
+    "enHtml": "<h3>Use the house in the exam</h3><p>&quot;AI and machine learning have the same meaning&quot; ×: the house is not the room.</p><p>&quot;Deep learning is completely different from machine learning&quot; ×: the closet is inside the room.</p><p>The correct order starts with the biggest: AI &gt; machine learning &gt; deep learning &gt; generative AI.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-005-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-005-en.m4a"
+   },
+   {
+    "no": 6,
+    "title": "المحطة 1: كيف يعرف الكمبيوتر القطة؟",
+    "image": "/learn/interactive/1-2/pages/page-006.svg",
+    "arHtml": "<h3>المحطة 1: كيف يعرف الكمبيوتر القطة؟</h3><p>تحدٍّ: اكتب قواعد تجعل الكمبيوتر يفرّق بين صورة قطة وصورة كلب.</p><p>أربع أرجل وذيل وأذنان؟ الكلب أيضًا عنده أربع أرجل وذيل وأذنان!</p><p>وكلما أضفت قاعدة، ظهر استثناء: قطة بلا ذيل، أو كلب صغير يشبه القطة.</p><p>أربع أرجل</p><p>ذيل</p><p>أذنان</p>",
+    "enHtml": "<h3>Stop 1: How Does a Computer Know a Cat?</h3><p>Challenge: Write rules that help a computer tell a cat photo from a dog photo.</p><p>Four legs, a tail, and ears? A dog also has four legs, a tail, and ears!</p><p>Every new rule meets an exception: a cat without a tail, or a small dog that looks like a cat.</p><p>Four legs</p><p>Tail</p><p>Ears</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-006-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-006-en.m4a"
+   },
+   {
+    "no": 7,
+    "title": "تابع: المحطة 1: كيف يعرف الكمبيوتر القطة؟",
+    "image": "/learn/interactive/1-2/pages/page-007.svg",
+    "arHtml": "<h3>والآن: كيف تعلّمت أنت التفريق بينهما وأنت صغير؟ هل كتب لك أحد قواعد؟</h3><p>لا، لقد رأيت قططًا وكلابًا كثيرة، فتعلّمت الفرق بنفسك.</p><p>البرمجة التقليدية: نكتب القواعد بأيدينا. التعلّم الآلي: نعطي الكمبيوتر أمثلة كثيرة فيستخرج الأنماط بنفسه.</p>",
+    "enHtml": "<h3>Now: how did you learn to tell them apart as a child? Did anyone write rules for you?</h3><p>No. You saw many cats and dogs, and learned the difference yourself.</p><p>Traditional programming: we write the rules by hand. Machine learning: we give the computer many examples, and it finds the patterns itself.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-007-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-007-en.m4a"
+   },
+   {
+    "no": 8,
+    "title": "مثال: مرشح الرسائل المزعجة",
+    "image": "/learn/interactive/1-2/pages/page-008.svg",
+    "arHtml": "<h3>مثال: مرشح الرسائل المزعجة</h3><p>بالقواعد: «إذا وُجدت عبارة &quot;مبروك كسبت&quot; فالرسالة مزعجة».</p><p>فيكتب المحتال «مبرووك كسـبت»، وتمرّ رسالته!</p><p>بالتعلّم: نعطي النموذج آلاف الرسائل المصنّفة «مزعجة» و«سليمة»، فيلتقط أنماطًا لم نكن لنكتبها بأيدينا.</p>",
+    "enHtml": "<h3>Example: The spam filter</h3><p>With rules: &quot;If the message contains &#x27;Congrats, you won&#x27;, it is spam.&quot;</p><p>So the scammer writes &quot;Congratss, you wonn&quot;, and the message gets through!</p><p>With learning: we give the model thousands of messages labeled &quot;spam&quot; or &quot;not spam&quot;, and it picks up patterns we could never write by hand.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-008-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-008-en.m4a"
+   },
+   {
+    "no": 9,
+    "title": "مصطلحات أساسية",
+    "image": "/learn/interactive/1-2/pages/page-009.svg",
+    "arHtml": "<h3>مصطلحات أساسية</h3><p>الخوارزمية Algorithm — خطوات مرتبة لحل مشكلة، مثل وصفة الطبخ.</p><p>البرمجة الصريحة Explicit Programming — يكتب المبرمج كل قاعدة بنفسه: «إذا حدث كذا، فافعل كذا».</p><p>التعلّم الآلي Machine Learning — فرع من الذكاء الاصطناعي يتعلم الأنماط من البيانات بدلًا من برمجة كل قاعدة.</p>",
+    "enHtml": "<h3>KEY TERMS</h3><p>Algorithm — ordered steps to solve a problem, like a recipe.</p><p>Explicit programming — the programmer writes every rule: &quot;If this happens, then do that.&quot;</p><p>Machine learning — a branch of AI that learns patterns from data instead of programming every rule.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-009-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-009-en.m4a"
+   },
+   {
+    "no": 10,
+    "title": "مصطلحات أساسية",
+    "image": "/learn/interactive/1-2/pages/page-010.svg",
+    "arHtml": "<h3>مصطلحات أساسية</h3><p>البيانات Data — الأمثلة التي يتعلم منها النموذج: صور ونصوص وأرقام.</p><p>بيانات التدريب Training Data — الجزء من البيانات الذي نعلّم به النموذج.</p><p>القاعدة الذهبية: جودة النموذج من جودة بياناته.</p>",
+    "enHtml": "<h3>KEY TERMS</h3><p>Data — the examples a model learns from: images, text, and numbers.</p><p>Training data — the part of the data we use to teach the model.</p><p>Golden rule: a model is only as good as its data.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-010-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-010-en.m4a"
+   },
+   {
+    "no": 11,
+    "title": "مصطلحات أساسية",
+    "image": "/learn/interactive/1-2/pages/page-011.svg",
+    "arHtml": "<h3>مصطلحات أساسية</h3><p>البيانات المصنفة Labeled Data — أمثلة معها الإجابة الصحيحة، مثل صورة مكتوب عليها «ورقة مصابة».</p><p>النمط Pattern — انتظام يتكرر في البيانات، مثل روابط غريبة وعبارات استعجال في الرسائل المزعجة.</p><p>ورقة سليمة</p><p>ورقة مصابة</p>",
+    "enHtml": "<h3>KEY TERMS</h3><p>Labeled data — examples that come with the correct answer, like a photo marked &quot;diseased leaf&quot;.</p><p>Pattern — something that repeats in data, like strange links and urgent words in spam messages.</p><p>Healthy leaf</p><p>Diseased leaf</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-011-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-011-en.m4a"
+   },
+   {
+    "no": 12,
+    "title": "مصطلحات أساسية",
+    "image": "/learn/interactive/1-2/pages/page-012.svg",
+    "arHtml": "<h3>مصطلحات أساسية</h3><p>النموذج Model — ما نحصل عليه بعد التدريب: يستقبل مدخلات ويعطي مخرجات حسب ما تعلّمه، مثل طالب أنهى المذاكرة.</p><p>التدريب Training — يرى النموذج البيانات، ويقارن إجاباته بالصحيحة، ثم يعدّل نفسه ليقلل أخطاءه.</p><p>حاول</p><p>أخطئ</p><p>صحّح</p>",
+    "enHtml": "<h3>KEY TERMS</h3><p>Model — what we get after training: it takes inputs and gives outputs based on what it learned, like a student who has finished studying.</p><p>Training — the model sees data, compares its answers with the correct ones, and adjusts itself to reduce its errors.</p><p>Try</p><p>Make a mistake</p><p>Correct</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-012-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-012-en.m4a"
+   },
+   {
+    "no": 13,
+    "title": "مصطلحات أساسية",
+    "image": "/learn/interactive/1-2/pages/page-013.svg",
+    "arHtml": "<h3>مصطلحات أساسية</h3><p>التنبؤ Prediction — توقّع قيمة أو نتيجة، مثل سعر شقة أو طقس الغد.</p><p>التصنيف Classification — وضع الشيء في فئة محددة: «مزعجة» أو «سليمة»، «قطة» أو «كلب».</p><p>تنبؤ</p><p>تصنيف</p>",
+    "enHtml": "<h3>KEY TERMS</h3><p>Prediction — estimating a value or result, like an apartment price or tomorrow&#x27;s weather.</p><p>Classification — putting something into a fixed category: &quot;spam&quot; or &quot;not spam&quot;, &quot;cat&quot; or &quot;dog&quot;.</p><p>Prediction</p><p>Classification</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-013-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-013-en.m4a"
+   },
+   {
+    "no": 14,
+    "title": "المحطة 2: الشبكة العصبية… تاخد رأي مين؟",
+    "image": "/learn/interactive/1-2/pages/page-014.svg",
+    "arHtml": "<h3>المحطة 2: الشبكة العصبية… تاخد رأي مين؟</h3><p>أنت محتار: هل تذهب إلى السينما؟ تسأل ثلاثة أصحاب:</p><p>صاحبك الجاد ذوقه مضبوط، فرأيه يفرق معك جدًا.</p><p>صاحبك المرِح رأيه يفرق قليلًا.</p><p>صاحبك الذي يقول «لا» دائمًا، رأيه لا يكاد يفرق.</p>",
+    "enHtml": "<h3>Stop 2: The Neural Network… Whose Opinion Counts?</h3><p>Cinema today or not? You ask three friends:</p><p>Your serious friend has great taste, so his opinion matters a lot.</p><p>Your funny friend&#x27;s opinion matters a little.</p><p>Your friend who always says &quot;no&quot; hardly matters.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-014-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-014-en.m4a"
+   },
+   {
+    "no": 15,
+    "title": "تجمع آراءهم، كل رأي على قدر أهميته، ثم تقرر.",
+    "image": "/learn/interactive/1-2/pages/page-015.svg",
+    "arHtml": "<h3>تجمع آراءهم، كل رأي على قدر أهميته، ثم تقرر.</h3><p>هذا بالضبط ما يفعله العصبون الاصطناعي:</p><p>آراء الأصحاب هي المدخلات Inputs.</p><p>أهمية رأي كل صاحب هي الوزن Weight.</p><p>قرارك النهائي هو المخرَج Output.</p><p>المدخلات</p><p>الأوزان</p><p>المخرَج</p>",
+    "enHtml": "<h3>You combine their opinions, each by its importance, then decide.</h3><p>This is exactly what an artificial neuron does:</p><p>The friends&#x27; opinions are the inputs.</p><p>How much each opinion matters is the weight.</p><p>Your final decision is the output.</p><p>Inputs</p><p>Weights</p><p>Output</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-015-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-015-en.m4a"
+   },
+   {
+    "no": 16,
+    "title": "تابع: المحطة 2: الشبكة العصبية… تاخد رأي مين؟",
+    "image": "/learn/interactive/1-2/pages/page-016.svg",
+    "arHtml": "<h3>ذهبت بناءً على رأي صاحبك المرِح، وكان الفيلم مملًا؟ في المرة القادمة ستقلل أهمية رأيه.</h3><p>هذا هو التدريب: تعديل الأوزان بعد كل خطأ.</p>",
+    "enHtml": "<h3>You went because of your funny friend, and the movie was boring? Next time, you will give his opinion less weight.</h3><p>This is training: adjusting the weights after every mistake.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-016-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-016-en.m4a"
+   },
+   {
+    "no": 17,
+    "title": "مصطلحات أساسية",
+    "image": "/learn/interactive/1-2/pages/page-017.svg",
+    "arHtml": "<h3>مصطلحات أساسية</h3><p>العصبون الاصطناعي Artificial Neuron — الوحدة الأصغر في الشبكة: يضرب كل مدخل في وزنه، ويجمع النتائج، ثم يقرر ماذا يمرّر.</p><p>الوزن Weight — رقم يحدد أهمية كل مدخل؛ والتعلّم كله هو ضبط هذه الأوزان.</p><p>مدخل</p><p>وزن</p><p>جمع</p><p>مخرَج</p>",
+    "enHtml": "<h3>KEY TERMS</h3><p>Artificial neuron — the smallest unit in a network: it multiplies each input by its weight, adds the results, then decides what to pass on.</p><p>Weight — a number that sets how important each input is; learning is really adjusting these weights.</p><p>Input</p><p>Weight</p><p>Sum</p><p>Output</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-017-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-017-en.m4a"
+   },
+   {
+    "no": 18,
+    "title": "مصطلحات أساسية",
+    "image": "/learn/interactive/1-2/pages/page-018.svg",
+    "arHtml": "<h3>مصطلحات أساسية</h3><p>الشبكة العصبية الاصطناعية Artificial Neural Network (ANN) — نموذج حاسوبي مستوحى بصورة مبسطة من ترابط الخلايا العصبية، من وحدات متصلة في طبقات تتغير أوزانها أثناء التدريب.</p><p>انتبه: مستوحاة من الدماغ، وليست نسخة منه.</p>",
+    "enHtml": "<h3>KEY TERMS</h3><p>Artificial neural network (ANN) — a computer model loosely inspired by connected nerve cells, made of units connected in layers whose weights change during training.</p><p>Note: it is inspired by the brain; it is not a copy of it.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-018-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-018-en.m4a"
+   },
+   {
+    "no": 19,
+    "title": "طبقات الشبكة",
+    "image": "/learn/interactive/1-2/pages/page-019.svg",
+    "arHtml": "<h3>طبقات الشبكة</h3><p>طبقة الإدخال Input Layer — تستقبل البيانات الخام، مثل بكسلات الصورة.</p><p>الطبقة المخفية Hidden Layer — بين الإدخال والإخراج، تعالج البيانات وتستخرج خصائصها.</p><p>طبقة الإخراج Output Layer — تعطي النتيجة النهائية، مثل «قطة بنسبة <bdi>95%</bdi>».</p><p>طبقة الإدخال</p><p>طبقة مخفية</p><p>طبقة مخفية</p><p>طبقة الإخراج</p>",
+    "enHtml": "<h3>Network layers</h3><p>Input layer — receives the raw data, like the pixels of an image.</p><p>Hidden layer — between input and output; it processes data and extracts its features.</p><p>Output layer — gives the final result, like &quot;cat: 95%&quot;.</p><p>Input layer</p><p>Hidden layer</p><p>Hidden layer</p><p>Output layer</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-019-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-019-en.m4a"
+   },
+   {
+    "no": 20,
+    "title": "المحطة 3: التعلم العميق… خط إنتاج في مصنع",
+    "image": "/learn/interactive/1-2/pages/page-020.svg",
+    "arHtml": "<h3>المحطة 3: التعلم العميق… خط إنتاج في مصنع</h3><p>الشبكة «العميقة» فيها طبقات مخفية كثيرة، وكل طبقة تفهم أكثر مما قبلها.</p><p>تابع صورة قطة وهي تدخل الشبكة:</p><p>الطبقة الأولى تلاحظ خطوطًا وحوافّ.</p><p>الطبقة التالية تجمع الخطوط في أشكال.</p><p>التي بعدها ترى عيونًا وآذانًا وشوارب.</p><p>الطبقة الأخيرة تقرر: «قطة».</p>",
+    "enHtml": "<h3>Stop 3: Deep Learning… A Factory Line</h3><p>A &quot;deep&quot; network has many hidden layers; each one understands more than the last.</p><p>Follow a cat photo as it enters the network:</p><p>The first layer notices lines and edges.</p><p>The next layer combines lines into shapes.</p><p>The one after sees eyes, ears, and whiskers.</p><p>The last layer decides: &quot;cat&quot;.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-020-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-020-en.m4a"
+   },
+   {
+    "no": 21,
+    "title": "لماذا يحتاج إلى بيانات كثيرة؟",
+    "image": "/learn/interactive/1-2/pages/page-021.svg",
+    "arHtml": "<h3>لماذا يحتاج إلى بيانات كثيرة؟</h3><p>لأن فيه ملايين الأوزان التي يجب ضبطها.</p><p>تخيّل طالبًا ذاكر من سؤال واحد فقط؛ إذا جاءه في الامتحان سؤال مختلف، فلن يعرف حلّه.</p><p>وكذلك النموذج: يتعثّر مع الشيء الذي نادرًا ما رآه في بياناته، لأنه لم يتعلّم نمطه.</p>",
+    "enHtml": "<h3>Why does it need so much data?</h3><p>Because it has millions of weights that must be adjusted.</p><p>Imagine a student who studied only one question; if a different question comes in the exam, he won&#x27;t know how to solve it.</p><p>The same goes for a model: it struggles with things it has rarely seen in its data, because it never learned their pattern.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-021-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-021-en.m4a"
+   },
+   {
+    "no": 22,
+    "title": "مصطلحات أساسية",
+    "image": "/learn/interactive/1-2/pages/page-022.svg",
+    "arHtml": "<h3>مصطلحات أساسية</h3><p>التعلم العميق Deep Learning — أسلوب من التعلّم الآلي يستخدم شبكات عصبية بطبقات مخفية كثيرة، ويحتاج غالبًا إلى بيانات كثيرة وقدرة حاسوبية كبيرة.</p><p>التمثيل Representation — طريقة وصف النموذج للبيانات داخليًا بالأرقام: خطوط، ثم أشكال، ثم ملامح.</p>",
+    "enHtml": "<h3>KEY TERMS</h3><p>Deep learning — a type of machine learning that uses neural networks with many hidden layers; it usually needs a lot of data and computing power.</p><p>Representation — how a model describes data inside itself using numbers: lines, then shapes, then features.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-022-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-022-en.m4a"
+   },
+   {
+    "no": 23,
+    "title": "المحطة 4: الذكاء الاصطناعي التوليدي… الكيبورد العملاق",
+    "image": "/learn/interactive/1-2/pages/page-023.svg",
+    "arHtml": "<h3>المحطة 4: الذكاء الاصطناعي التوليدي… الكيبورد العملاق</h3><p>جرّب الآن: اكتب في هاتفك «أنا ذاهب إلى» ولاحظ الكلمة التي يقترحها الكيبورد.</p><p>نماذج مثل ChatGPT تفعل الشيء نفسه بقدرة أكبر بكثير.</p><p>تعلّمت من كمّ هائل من النصوص ما الكلمة الأرجح بعد الكلمات السابقة، فتولّد نصًا جديدًا كلمة بعد كلمة.</p>",
+    "enHtml": "<h3>Stop 4: Generative AI… The Giant Keyboard</h3><p>Try it now: type &quot;I am going to&quot; on your phone and notice the word the keyboard suggests.</p><p>Models like ChatGPT do the same thing with far more power.</p><p>They learned from huge amounts of text which word most likely comes next, so they generate new text word by word.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-023-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-023-en.m4a"
+   },
+   {
+    "no": 24,
+    "title": "التعلّم الآلي التقليدي",
+    "image": "/learn/interactive/1-2/pages/page-024.svg",
+    "arHtml": "<h3>التعلّم الآلي التقليدي</h3><p>الذكاء الاصطناعي التوليدي</p><p>يحكم ويصنّف</p><p>يُنشئ محتوى جديدًا</p><p>«هل هذه الرسالة مزعجة؟»</p><p>«اكتب لي رسالة» أو «ارسم لي صورة»</p>",
+    "enHtml": "<h3>Traditional machine learning</h3><p>Generative AI</p><p>Judges and classifies</p><p>Creates new content</p><p>&quot;Is this message spam?&quot;</p><p>&quot;Write me a message&quot; or &quot;Draw me a picture&quot;</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-024-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-024-en.m4a"
+   },
+   {
+    "no": 25,
+    "title": "لذلك مرشح الرسائل المزعجة ليس ذكاءً اصطناعيًا توليديًا.",
+    "image": "/learn/interactive/1-2/pages/page-025.svg",
+    "arHtml": "<h3>لذلك مرشح الرسائل المزعجة ليس ذكاءً اصطناعيًا توليديًا.</h3><p>مصطلحات أساسية</p><p>الذكاء الاصطناعي التوليدي Generative AI — أنظمة تُنشئ محتوى جديدًا (نصوصًا وصورًا وصوتًا وبرمجيات) من الأنماط التي تعلّمتها، ومعظم أنظمته الحديثة مبنية على التعلم العميق.</p>",
+    "enHtml": "<h3>That is why a spam filter is not generative AI.</h3><p>KEY TERMS</p><p>Generative AI — systems that create new content (text, images, audio, and code) from the patterns they learned; most modern systems are built on deep learning.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-025-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-025-en.m4a"
+   },
+   {
+    "no": 26,
+    "title": "مصطلحات أساسية",
+    "image": "/learn/interactive/1-2/pages/page-026.svg",
+    "arHtml": "<h3>مصطلحات أساسية</h3><p>النموذج اللغوي الكبير Large Language Model (LLM) — نموذج توليدي دُرِّب على نصوص هائلة، ويولّد النص بالتنبؤ بالكلمة التالية، وعليه بُني ChatGPT.</p><p>الطلب Prompt — التعليمات التي تكتبها للنظام التوليدي؛ كلما كان أوضح، كانت النتيجة أفضل.</p>",
+    "enHtml": "<h3>KEY TERMS</h3><p>Large language model (LLM) — a generative model trained on huge amounts of text that generates text by predicting the next word; ChatGPT is built on one.</p><p>Prompt — the instructions you write to a generative system; the clearer it is, the better the result.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-026-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-026-en.m4a"
+   },
+   {
+    "no": 27,
+    "title": "المحطة 5: الهلوسة… الطالب الذي يؤلّف في الامتحان",
+    "image": "/learn/interactive/1-2/pages/page-027.svg",
+    "arHtml": "<h3>المحطة 5: الهلوسة… الطالب الذي يؤلّف في الامتحان</h3><p>كلنا نعرف الطالب الذي لا يعرف الإجابة، لكنه يكتب صفحة كاملة بثقة وبخط جميل وكلام مرتب…</p><p>ثم يقرأ المصحح، فيجد الكلام كله خطأ!</p><p>هذه هي الهلوسة: كلام يبدو مقنعًا وواثقًا، لكنه خاطئ أو مختلق.</p>",
+    "enHtml": "<h3>Stop 5: Hallucination… The Student Who Makes Things Up</h3><p>We all know the student who doesn&#x27;t know the answer, but writes a full page confidently, in neat handwriting and well-ordered sentences…</p><p>Then the teacher reads it and finds it is all wrong!</p><p>This is hallucination: text that sounds convincing and confident, but is wrong or made up.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-027-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-027-en.m4a"
+   },
+   {
+    "no": 28,
+    "title": "لماذا يحدث ذلك؟",
+    "image": "/learn/interactive/1-2/pages/page-028.svg",
+    "arHtml": "<h3>لماذا يحدث ذلك؟</h3><p>النموذج التوليدي مصمَّم ليُنتج كلامًا محتملًا لغويًا، لا ليتحقق من أنه صحيح واقعيًا.</p><p>لذلك قد يخترع معلومة أو تاريخًا أو حتى مرجعًا غير موجود.</p>",
+    "enHtml": "<h3>Why does it happen?</h3><p>A generative model is designed to produce text that is likely in language, not to check that it is true in fact.</p><p>So it may invent a fact, a date, or even a source that does not exist.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-028-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-028-en.m4a"
+   },
+   {
+    "no": 29,
+    "title": "الحل: تحقّق دائمًا",
+    "image": "/learn/interactive/1-2/pages/page-029.svg",
+    "arHtml": "<h3>الحل: تحقّق دائمًا</h3><p>راجع المعلومة في مصدر موثوق.</p><p>اطلب المصدر، ثم افتحه بنفسك.</p><p>لا تنسخ الناتج كما هو أبدًا.</p><p>بيتكلم بثقة… بس مش لازم يكون صح.</p>",
+    "enHtml": "<h3>The fix: always verify</h3><p>Check the information in a reliable source.</p><p>Ask for the source, then open it yourself.</p><p>Never copy the output as it is.</p><p>It speaks confidently… but it is not always right.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-029-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-029-en.m4a"
+   },
+   {
+    "no": 30,
+    "title": "المحطة 6: الذكاء الاصطناعي الضيق… الشيف المتخصص",
+    "image": "/learn/interactive/1-2/pages/page-030.svg",
+    "arHtml": "<h3>المحطة 6: الذكاء الاصطناعي الضيق… الشيف المتخصص</h3><p>شيف البيتزا العالمي، لو طلبت منه أن يصلح سيارتك، هل سيعرف؟</p><p>هكذا معظم أنظمة الذكاء الاصطناعي اليوم: النظام الذي يلعب الشطرنج كبطل العالم لا يستطيع أن يترجم جملة.</p><p>وصورة الأفلام غير صحيحة: لا يوجد حتى الآن ذكاء اصطناعي «عام» يفهم كل شيء مثل الإنسان.</p>",
+    "enHtml": "<h3>Stop 6: Narrow AI… The Specialist Chef</h3><p>A world-famous pizza chef: if you ask him to fix your car, will he know how?</p><p>Most AI systems today are like this: a system that plays chess like a world champion cannot translate a sentence.</p><p>The movie picture is not true: there is still no &quot;general&quot; AI that understands everything like a human.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-030-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-030-en.m4a"
+   },
+   {
+    "no": 31,
+    "title": "مصطلحات أساسية",
+    "image": "/learn/interactive/1-2/pages/page-031.svg",
+    "arHtml": "<h3>مصطلحات أساسية</h3><p>الذكاء الاصطناعي الضيق Narrow AI — نظام مصمَّم لمهمة محددة أو مجموعة محدودة من المهام، وهو ما نستخدمه اليوم.</p><p>الذكاء الاصطناعي العام Artificial General Intelligence (AGI) — فكرة نظرية لنظام يؤدي أي مهمة فكرية يؤديها الإنسان، ولم يتحقق حتى الآن.</p>",
+    "enHtml": "<h3>KEY TERMS</h3><p>Narrow AI — a system designed for a specific task or a limited set of tasks; it is what we use today.</p><p>Artificial general intelligence (AGI) — a theoretical system that could do any intellectual task a human can; it has not been achieved yet.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-031-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-031-en.m4a"
+   },
+   {
+    "no": 32,
+    "title": "الذكاء الاصطناعي من حولك",
+    "image": "/learn/interactive/1-2/pages/page-032.svg",
+    "arHtml": "<h3>الذكاء الاصطناعي من حولك</h3><p>التعرف على الكلام Speech Recognition: تحويل الصوت المنطوق إلى نص، كما تملي رسالة على هاتفك.</p><p>توليد الكلام Speech Synthesis: تحويل النص إلى صوت منطوق، مثل صوت تطبيق الخرائط.</p><p>صوت</p><p>نص</p>",
+    "enHtml": "<h3>AI Around You</h3><p>Speech recognition: turning spoken sound into text, like dictating a message to your phone.</p><p>Speech synthesis: turning text into spoken sound, like the voice of a maps app.</p><p>Sound</p><p>Text</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-032-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-032-en.m4a"
+   },
+   {
+    "no": 33,
+    "title": "تابع: الذكاء الاصطناعي من حولك",
+    "image": "/learn/interactive/1-2/pages/page-033.svg",
+    "arHtml": "<h3>التعرف على الصور Image Recognition: تحديد ما في الصورة، مثل وجه أو مشاة أو ورقة نبات مصابة.</h3><p>الترجمة الآلية Machine Translation: تحويل نص من لغة إلى أخرى آليًا.</p><p>مرشح الرسائل المزعجة Spam Filter: نظام تعلّم آلي يصنّف الرسائل إلى مزعجة وسليمة.</p>",
+    "enHtml": "<h3>Image recognition: identifying what is in an image, like a face, pedestrians, or a diseased leaf.</h3><p>Machine translation: automatically changing text from one language to another.</p><p>Spam filter: a machine learning system that sorts messages into spam and not spam.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-033-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-033-en.m4a"
+   },
+   {
+    "no": 34,
+    "title": "تابع: الذكاء الاصطناعي من حولك",
+    "image": "/learn/interactive/1-2/pages/page-034.svg",
+    "arHtml": "<h3>نظام التوصية Recommender System: يقترح منتجات أو فيديوهات بناءً على سلوكك السابق وسلوك من يشبهونك.</h3><p>القيادة الذاتية Autonomous Driving: سيارات تحلّل بالتعلم العميق صور الكاميرات والحساسات، فتتعرف على الطريق والمشاة وتتخذ قرارات القيادة.</p>",
+    "enHtml": "<h3>Recommender system: suggests products or videos based on your past behavior and that of people like you.</h3><p>Autonomous driving: cars that use deep learning to analyze camera and sensor images, recognize the road and pedestrians, and make driving decisions.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-034-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-034-en.m4a"
+   },
+   {
+    "no": 35,
+    "title": "حيل الامتحان",
+    "image": "/learn/interactive/1-2/pages/page-035.svg",
+    "arHtml": "<h3>حيل الامتحان</h3><p>1. قاعدة الفعل</p><p>لكل مصطلح فعل واحد يميّزه:</p><p>الذكاء الاصطناعي يؤدي مهام ذكية.</p><p>التعلّم الآلي يتعلّم من البيانات.</p><p>التعلم العميق يتعمّق بطبقات كثيرة.</p><p>التوليدي يولّد محتوى جديدًا.</p><p>يؤدي</p><p>يتعلّم</p><p>يتعمّق</p><p>يولّد</p>",
+    "enHtml": "<h3>Exam Tricks</h3><p>1. The verb rule</p><p>Each term has one verb that marks it:</p><p>AI performs intelligent tasks.</p><p>Machine learning learns from data.</p><p>Deep learning goes deep with many layers.</p><p>Generative AI generates new content.</p><p>Performs</p><p>Learns</p><p>Goes deep</p><p>Generates</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-035-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-035-en.m4a"
+   },
+   {
+    "no": 36,
+    "title": "2. أسئلة الحسم في التصنيف",
+    "image": "/learn/interactive/1-2/pages/page-036.svg",
+    "arHtml": "<h3>2. أسئلة الحسم في التصنيف</h3><p>اسأل نفسك بالترتيب:</p><p>هل ينشئ النظام شيئًا جديدًا؟ إذن هو توليدي.</p><p>هل يتعامل مع صور أو صوت معقّد؟ إذن هو تعلّم عميق.</p><p>هل يصنّف أو يقترح بناءً على بيانات؟ إذن هو تعلّم آلي.</p><p>توليدي</p><p>تعلّم عميق</p><p>تعلّم آلي</p>",
+    "enHtml": "<h3>2. Deciding questions for classifying</h3><p>Ask yourself in order:</p><p>Does the system create something new? Then it is generative AI.</p><p>Does it handle complex images or sound? Then it is deep learning.</p><p>Does it classify or suggest based on data? Then it is machine learning.</p><p>Generative AI</p><p>Deep learning</p><p>Machine learning</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-036-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-036-en.m4a"
+   },
+   {
+    "no": 37,
+    "title": "طبّقها على تمرين الكتاب",
+    "image": "/learn/interactive/1-2/pages/page-037.svg",
+    "arHtml": "<h3>طبّقها على تمرين الكتاب</h3><p>تصنيف الرسائل المزعجة ← تعلّم آلي</p><p>التعرف على المشاة في القيادة الذاتية ← تعلّم عميق</p><p>توليد صور جديدة من نص ← توليدي</p><p>التوصية بالمنتجات ← تعلّم آلي</p><p>تعلّم آلي</p><p>تعلّم عميق</p><p>توليدي</p>",
+    "enHtml": "<h3>Apply it to the book exercise</h3><p>Sorting spam emails → machine learning</p><p>Recognizing pedestrians in autonomous driving → deep learning</p><p>Generating new images from text → generative AI</p><p>Recommending products → machine learning</p><p>Machine learning</p><p>Deep learning</p><p>Generative AI</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-037-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-037-en.m4a"
+   },
+   {
+    "no": 38,
+    "title": "فخاخ الامتحان",
+    "image": "/learn/interactive/1-2/pages/page-038.svg",
+    "arHtml": "<h3>فخاخ الامتحان</h3><p>احذر هذه العبارات</p><p>«الذكاء الاصطناعي = التعلّم الآلي» ×</p><p>«التعلم العميق مختلف تمامًا عن التعلّم الآلي» ×</p><p>«مرشح الرسائل المزعجة مثال على الذكاء الاصطناعي التوليدي» ×</p><p>«التوليدي يعمل دون تعلّم آلي» ×</p>",
+    "enHtml": "<h3>Exam Traps</h3><p>Watch out for these statements</p><p>&quot;AI = machine learning&quot; ×</p><p>&quot;Deep learning is completely different from machine learning&quot; ×</p><p>&quot;A spam filter is an example of generative AI&quot; ×</p><p>&quot;Generative AI works without machine learning&quot; ×</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-038-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-038-en.m4a"
+   },
+   {
+    "no": 39,
+    "title": "نموذج إجابة سؤال الست درجات",
+    "image": "/learn/interactive/1-2/pages/page-039.svg",
+    "arHtml": "<h3>نموذج إجابة سؤال الست درجات</h3><p>السؤال</p><p>حلّل العلاقة بين الذكاء الاصطناعي والتعلّم الآلي والتعلم العميق والذكاء الاصطناعي التوليدي، مستخدمًا فكرة الفئات المتداخلة، ومثالًا على كل منها. [6 درجات]</p><p>الترجمة</p><p>مرشح الرسائل المزعجة</p><p>التعرف على المشاة</p><p>توليد النصوص</p>",
+    "enHtml": "<h3>Model Answer: The 6-Mark Question</h3><p>The question</p><p>Analyze the relationship between AI, machine learning, deep learning, and generative AI, using the idea of nested categories and one example of each. [6 marks]</p><p>Translation</p><p>Spam filter</p><p>Pedestrian recognition</p><p>Text generation</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-039-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-039-en.m4a"
+   },
+   {
+    "no": 40,
+    "title": "تابع: نموذج إجابة سؤال الست درجات",
+    "image": "/learn/interactive/1-2/pages/page-040.svg",
+    "arHtml": "<h3>الذكاء الاصطناعي هو المجال الأوسع، ويضم الأنظمة التي تؤدي مهام تحتاج إلى ذكاء، مثل الترجمة.</h3><p>بداخله التعلّم الآلي، الذي يتعلم الأنماط من البيانات بدلًا من القواعد المكتوبة، مثل مرشح الرسائل المزعجة.</p><p>وبداخل التعلّم الآلي التعلم العميق، الذي يستخدم شبكات عصبية متعددة الطبقات، مثل التعرف على المشاة في القيادة الذاتية.</p>",
+    "enHtml": "<h3>AI is the broadest field; it includes systems that perform tasks that need intelligence, such as translation.</h3><p>Inside it is machine learning, which learns patterns from data instead of written rules, such as a spam filter.</p><p>Inside machine learning is deep learning, which uses multi-layer neural networks, such as recognizing pedestrians in autonomous driving.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-040-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-040-en.m4a"
+   },
+   {
+    "no": 41,
+    "title": "تابع: نموذج إجابة سؤال الست درجات",
+    "image": "/learn/interactive/1-2/pages/page-041.svg",
+    "arHtml": "<h3>وأغلب أنظمة الذكاء الاصطناعي التوليدي مبنية على التعلم العميق لإنشاء محتوى جديد، مثل ChatGPT.</h3><p>فهي فئات متداخلة، كل واحدة أكثر تخصصًا من التي قبلها.</p><p>نصيحة: لكل فئة جملة فيها تعريف ومثال، واختم بجملة «فئات متداخلة».</p>",
+    "enHtml": "<h3>Most generative AI systems are built on deep learning to create new content, such as ChatGPT.</h3><p>So they are nested categories, each more specialized than the one before.</p><p>Tip: give each category one sentence with a definition and an example, and end with &quot;nested categories.&quot;</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-041-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-041-en.m4a"
+   },
+   {
+    "no": 42,
+    "title": "فكّر أبعد من الكتاب",
+    "image": "/learn/interactive/1-2/pages/page-042.svg",
+    "arHtml": "<h3>فكّر أبعد من الكتاب</h3><p>الكتاب يضع التوليدي داخل التعلم العميق، وهذا هو ترتيب الامتحان.</p><p>لكن الحقيقة العلمية أدق: معظم أنظمة التوليد الحديثة مبنية على التعلم العميق، وليست كلها.</p><p>النماذج التعليمية تبسيط مفيد للواقع، وليست صورة كاملة له.</p>",
+    "enHtml": "<h3>Think Beyond the Book</h3><p>The book puts generative AI inside deep learning; that is the exam order.</p><p>But science is more precise: most modern generative systems use deep learning, not all.</p><p>Teaching models are useful simplifications of reality, not a complete picture of it.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-042-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-042-en.m4a"
+   },
+   {
+    "no": 43,
+    "title": "دورك الآن: فكّر وتواصل",
+    "image": "/learn/interactive/1-2/pages/page-043.svg",
+    "arHtml": "<h3>دورك الآن: فكّر وتواصل</h3><p>تحدّي الـ30 ثانية</p><p>اشرح لزميلك الفرق بين التعلّم الآلي والتوليدي في 30 ثانية، دون استخدام أي مصطلح تقني.</p><p>اشرحها كأنك تشرح لجدّتك!</p><p>ثم يخبرك زميلك: هل فهم شرحك؟</p>",
+    "enHtml": "<h3>Your Turn: Think and Communicate</h3><p>The 30-second challenge</p><p>Explain the difference between machine learning and generative AI to a classmate in 30 seconds, without using any technical term.</p><p>Explain it as if to your grandmother!</p><p>Then your classmate tells you: did they understand?</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-043-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-043-en.m4a"
+   },
+   {
+    "no": 44,
+    "title": "محكمة الذكاء الاصطناعي",
+    "image": "/learn/interactive/1-2/pages/page-044.svg",
+    "arHtml": "<h3>محكمة الذكاء الاصطناعي</h3><p>فريق يدافع عن السماح بالذكاء الاصطناعي التوليدي في الواجبات، وفريق يعارض، ولكل فريق دقيقتان.</p><p>ثم يتفق الفصل على قاعدة واحدة، مثل: «مسموح بشرط التحقق من المصادر وذكر الأداة».</p>",
+    "enHtml": "<h3>The AI court</h3><p>One team argues for allowing generative AI in homework, the other argues against; each team has two minutes.</p><p>Then the class agrees on one rule, like: &quot;Allowed, as long as you check the sources and name the tool.&quot;</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-044-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-044-en.m4a"
+   },
+   {
+    "no": 45,
+    "title": "تذكرة الخروج",
+    "image": "/learn/interactive/1-2/pages/page-045.svg",
+    "arHtml": "<h3>تذكرة الخروج</h3><p>قبل أن تغادر، اكتب على ورقة صغيرة جملة واحدة وأكمل التشبيه بأسلوبك:</p><p>«الذكاء الاصطناعي بيت، و...»</p><p>ما تخرج به من هذا الدرس</p><p>صورة واضحة: البيت والأوضة والدولاب والدرج.</p><p>فعل واحد يميز كل مصطلح.</p><p>الهلوسة: كلام واثق، لكنه ليس صحيحًا دائمًا.</p>",
+    "enHtml": "<h3>Exit ticket</h3><p>Before you leave, write one sentence on a small slip and finish the comparison in your own words:</p><p>&quot;AI is a house, and...&quot;</p><p>What you take from this lesson</p><p>A clear picture: the house, the room, the closet, and the drawer.</p><p>One verb that marks each term.</p><p>Hallucination: confident words that are not always right.</p>",
+    "audioAr": "/learn/interactive/1-2/audio/page-045-ar.m4a",
+    "audioEn": "/learn/interactive/1-2/audio/page-045-en.m4a"
+   }
+  ],
+  "audioCount": 45
+ },
+ "quiz": {
+  "mcq": [
+   {
+    "stem": "أي تعريف يعبّر عن الذكاء الاصطناعي التوليدي؟",
+    "options": [
+     "نظام يصنّف الصور الطبية إلى سليمة ومريضة بدقة عالية",
+     "برنامج يسترجع الوثائق المخزنة ويقارنها بمدخلات المستخدم",
+     "خوارزمية ترتّب نتائج البحث وفق عدد مرات مشاهدة الصفحة",
+     "نظام يستخدم التعلّم العميق لإنتاج نصوص وصور وصوت جديدة"
+    ],
+    "answer": 3,
+    "explain": "الخيار الصحيح هو نظام يستخدم التعلّم العميق لإنتاج نصوص وصور وصوت جديدة؛ فالتوليد خاصية إنتاج محتوى جديد، أما التصنيف الطبي والاسترجاع وترتيب البحث فمهام تحليلية لا توليدية."
+   },
+   {
+    "stem": "ما العلاقة الصحيحة بين الذكاء الاصطناعي والتعلّم الآلي؟",
+    "options": [
+     "التعلّم الآلي إحدى تقنيات التعلّم التي تشغّل الذكاء الاصطناعي",
+     "الذكاء الاصطناعي تقنية فرعية مبنية على التعلّم الآلي حصرًا",
+     "التعلّم الآلي مرادف للذكاء الاصطناعي التوليدي في كل تطبيقاته",
+     "الذكاء الاصطناعي فرع من الشبكات العصبية المخصصة للتصنيف"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو أن التعلّم الآلي إحدى تقنيات التعلّم التي تشغّل الذكاء الاصطناعي؛ فالذكاء الاصطناعي هو المفهوم الأوسع، والذكاء التوليدي أضيق من التعلّم الآلي وليس مرادفًا له."
+   },
+   {
+    "stem": "طالب يسأل مساعدًا ذكيًا عن مصادر تاريخية، فيقدّم له أسماء كتب غير موجودة بصياغة واثقة. ما وصف هذه المشكلة؟",
+    "options": [
+     "تحيّز خوارزمي ناتج عن بيانات تدريب غير متوازنة",
+     "إفراط في التوفيق بين النموذج وبيانات التدريب",
+     "هلوسة النموذج التوليدي لأنه أنتج معلومة مقنعة لكنها خاطئة",
+     "تأخر زمني في الاستجابة بسبب معالجة البيانات سحابيًا"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو الهلوسة لأن النموذج التوليدي أنتج نصًا مقنع الصياغة لكنه مخالف للواقع؛ وليس تحيّزًا في البيانات ولا إفراطًا في التوفيق ولا تأخرًا في زمن الاستجابة."
+   },
+   {
+    "stem": "لماذا يعد التعلّم العميق أقدر على معالجة الصور المعقدة من الخوارزميات التقليدية؟",
+    "options": [
+     "لأنه لا يحتاج إلى أي بيانات تدريب لبناء قاعدة معرفة ثابتة",
+     "لأنه يستخرج سمات متدرجة من الطبقات المتعددة تلقائيًا من البيانات",
+     "لأنه يعمل على الأجهزة الطرفية دون حاجة إلى معالجات قوية",
+     "لأنه يعتمد على قواعد منطقية يكتبها الخبراء ويحدثونها يدويًا"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو أنه يستخرج سمات متدرجة تلقائيًا عبر طبقات الشبكة العصبية؛ أما الخيار الأول فخطأ لأن التعلّم يحتاج بيانات، والثالث والرابع يصفان مفاهيم لا علاقة لها بقوة التعلّم العميق."
+   },
+   {
+    "stem": "لماذا يتلخبط نظام ذكاء اصطناعي في حالات نادرة لم يرها كثيرًا في بياناته؟",
+    "options": [
+     "لأن قواعد البرمجة التقليدية مكتوبة بشكل غير صحيح",
+     "لأنه لا يعتمد على الشبكات العصبية في التدريب",
+     "لأنه يستنتج القواعد من البيانات فلا يتعلم ما لم يظهر فيها كثيرًا",
+     "لأن زمن استجابة الحاسب السحابي يزداد مع كل طلب"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو أن النظام يستنتج القواعد من البيانات، فما لم يظهر فيها بكثرة لا يتعلمه جيدًا؛ وليس السبب خطأ في القواعد المكتوبة ولا غياب الشبكات العصبية ولا زمن الاستجابة."
+   }
+  ],
+  "tf": [
+   {
+    "text": "التعلّم العميق مجرد اسم آخر للبرمجة التقليدية التي يكتب فيها المبرمج القواعد يدويًا.",
+    "answer": false,
+    "correction": "التعلّم العميق تقنية متقدمة داخل التعلّم الآلي تعتمد على الشبكات العصبية، أما البرمجة التقليدية فيكتب فيها المبرمج القواعد يدويًا."
+   },
+   {
+    "text": "التعلّم العميق نوع من الذكاء الاصطناعي التوليدي.",
+    "answer": false,
+    "correction": "التعلّم العميق تقنية داخل التعلّم الآلي تعتمد الشبكات العصبية، والذكاء التوليدي تطبيق يستفيد من التعلّم العميق لتوليد محتوى جديد."
+   },
+   {
+    "text": "كل نظام تعلّم آلي هو بالضرورة نظام تعلّم عميق.",
+    "answer": false,
+    "correction": "كل تعلّم عميق هو تعلّم آلي، لكن ليس كل تعلّم آلي تعلّمًا عميقًا؛ فالعميق يستخدم شبكات عصبية متعددة الطبقات."
+   },
+   {
+    "text": "قدرة النظام على استنتاج القواعد من الأمثلة بدل كتابتها يدويًا هي جوهر الفرق بين التعلّم الآلي والبرمجة التقليدية.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ في البرمجة التقليدية يكتب المبرمج القواعد، أما التعلّم الآلي فيستنتجها من بيانات كثيرة."
+   }
+  ],
+  "fill": [
+   {
+    "text": "حين يقدم نموذج توليدي نصًا متماسكًا لكنه مخالف للحقيقة نسمي ذلك ......... النموذج.",
+    "answer": "هلوسة"
+   },
+   {
+    "text": "نظام متصمم على غرار الخلايا العصبية في الدماغ يعرف بـ ......... العصبية.",
+    "answer": "الشبكة"
+   },
+   {
+    "text": "تطلق كلمة الذكاء الاصطناعي ......... على الأنظمة التي تولّد نصوصًا وصورًا وصوتًا جديدة.",
+    "answer": "التوليدي"
+   },
+   {
+    "text": "تحاكي أنظمة الذكاء الاصطناعي قدرات بشرية مثل التعلّم و......... والحكم على الحاسب.",
+    "answer": "الاستدلال"
+   }
+  ],
+  "essay": [
+   {
+    "prompt": "فسّر كيف تؤدي جودة بيانات التدريب إلى ظهور الهلوسة والتحيّز في مخرجات أنظمة الذكاء الاصطناعي، مع اقتراح إجراءين للتحقق من الجودة.",
+    "model": "بيانات التدريب هي مادة تعلّم النموذج؛ فإن كانت ناقصة أو مغلوطة أو غير ممثلة للواقع تعلّم النموذج أنماطًا خاطئة. والهلوسة تنتج لأن النموذج التوليدي يولّد كلامًا مقنعًا بالتنبؤ بالكلمة التالية دون التحقق من الحقيقة، فتظهر معلومات ملفقة. والتحيّز ينتج حين تمثّل فئة أكثر من غيرها أو تحمل البيانات أحكامًا مسبقة، فيعمّم النموذج ذلك على الفئات الأقل تمثيلًا. وللتحقق: مراجعة المصدر وتنقية البيانات من التكرار والقيم الشاذة، وقياس أداء النموذج على فئات مختلفة ومقارنته بمصادر موثوقة."
+   },
+   {
+    "prompt": "حلّل لماذا يعد التحقق من مخرجات الذكاء الاصطناعي التوليدي مسؤولية المستخدم، مع إجراءين عمليين.",
+    "model": "النماذج التوليدية تتعلّم أنماط اللغة وتولّد نصًا محتملًا، فهي قد تخرج معلومات ملفقة تبدو مقنعة (الهلوسة) لأنها لا تتحقق من الحقيقة. لهذا تبقى مسؤولية قبول المخرج على المستخدم، خاصة في البحث والدراسة. والإجراءان: مراجعة كل معلومة من مصدر موثوق مستقل، ومقارنة المعلومة بأكثر من مصدر قبل النشر. والمخرج نقطة بداية للصياغة والتفكير لا إجابة نهائية."
+   }
+  ]
+ }
+}

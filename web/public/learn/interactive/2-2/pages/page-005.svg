@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1080"
+     height="1350"
+     viewBox="0 0 1080 1350"
+     preserveAspectRatio="xMidYMid meet"
+     style="width:100%;height:auto;max-width:1080px;display:block;margin:0 auto;">
+  <title>كلمات الأساس</title>
+  <desc>كلمات الأساس</desc>
+<defs>
+  <linearGradient id="pmDesk" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#b07a45"/>
+    <stop offset="1" stop-color="#7d4f28"/>
+  </linearGradient>
+  <pattern id="pmRules" x="0" y="120" width="1080" height="40" patternUnits="userSpaceOnUse">
+    <line x1="0" y1="39.5" x2="1080" y2="39.5" stroke="#cfe0f0" stroke-width="1.4"/>
+  </pattern>
+  <linearGradient id="ilSky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#dff1f7"/>
+    <stop offset="1" stop-color="#ffffff"/>
+  </linearGradient>
+  <linearGradient id="ilCloud" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="1" stop-color="#dff1f7"/>
+  </linearGradient>
+  <linearGradient id="ilHouse" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="1" stop-color="#dff1f7"/>
+  </linearGradient>
+  <linearGradient id="ilRoof" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#2f7fb5"/>
+    <stop offset="1" stop-color="#17457f"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="1080" height="1350" fill="url(#pmDesk)"/>
+<path d="M0 420 C 300 380, 700 470, 1080 410" fill="none" stroke="#3a2411" stroke-width="3" opacity=".12"/>
+<path d="M0 980 C 350 940, 720 1030, 1080 960" fill="none" stroke="#3a2411" stroke-width="3" opacity=".12"/>
+<rect x="40" y="38" width="1012" height="1290" fill="#3a2411" opacity=".18"/>
+<rect x="34" y="30" width="1012" height="1290" fill="#fffdf7"/>
+<rect x="67" y="120" width="946" height="1152" fill="url(#pmRules)"/>
+<rect x="67" y="64" width="946" height="1222" fill="none" stroke="#c0392b" stroke-width="2.4"/>
+
+<!-- Title divider -->
+<g>
+  <path d="M440 182 H518 M562 182 H640" fill="none" stroke="#8fc9f2" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="540,174 548,182 540,190 532,182" fill="#ffd24a" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+
+<!-- Icon: lock -->
+<g transform="translate(122 198)">
+  <path d="M14 24 V16 Q14 4 26 4 Q38 4 38 16 V24" fill="none" stroke="#22303f" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="8" y="22" width="36" height="28" rx="6" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="26" cy="33" r="4" fill="#22303f"/>
+  <rect x="24.5" y="34" width="3" height="9" fill="#22303f"/>
+</g>
+
+<!-- Icon: star -->
+<g transform="translate(900 324)">
+  <polygon points="0,-26 6.5,-8.9 24.7,-8 10.5,3.4 15.3,21 0,11 -15.3,21 -10.5,3.4 -24.7,-8 -6.5,-8.9" fill="#ffd24a" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+</g>
+
+<!-- Icon: connected nodes -->
+<g transform="translate(122 400)">
+  <path d="M10 42 L26 12 L42 42 Z" fill="none" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="26" cy="12" r="9" fill="#2f7fb5" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="10" cy="42" r="9" fill="#2e7d32" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="42" cy="42" r="9" fill="#c96a1b" stroke="#22303f" stroke-width="2.5"/>
+</g>
+
+<!-- Icon: globe -->
+<g transform="translate(196 458)">
+  <circle cx="26" cy="26" r="24" fill="#8fc9f2" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M2 26 H50 M7 14 H45 M7 38 H45" fill="none" stroke="#17457f" stroke-width="2.5" stroke-linecap="round"/>
+  <ellipse cx="26" cy="26" rx="10" ry="24" fill="none" stroke="#17457f" stroke-width="2.5"/>
+</g>
+
+<!-- Face: smile -->
+<g transform="translate(900 590)">
+  <circle cx="0" cy="0" r="26" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="-9" cy="-6" r="3.5" fill="#22303f"/>
+  <circle cx="9" cy="-6" r="3.5" fill="#22303f"/>
+  <path d="M -11 7 Q 0 17 11 7" fill="none" stroke="#22303f" stroke-width="3" stroke-linecap="round"/>
+</g>
+
+<!-- Icon: document stack -->
+<g transform="translate(122 680)">
+  <rect x="16" y="2" width="30" height="38" rx="4" fill="#dff1f7" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="10" y="8" width="30" height="38" rx="4" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="4" y="14" width="30" height="38" rx="4" fill="#ffffff" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M10 26 H28 M10 34 H28 M10 42 H22" stroke="#7f95ab" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+
+<!-- Icon: light bulb -->
+<g transform="translate(876 824)">
+  <path d="M-6 22 H0 M52 22 H58 M3 1 L7 5 M49 1 L45 5" fill="none" stroke="#c96a1b" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="26" cy="22" r="18" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M19 22 Q26 32 33 22" fill="none" stroke="#c96a1b" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="17" y="38" width="18" height="7" rx="2" fill="#e8dfd1" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="19" y="45" width="14" height="8" rx="3" fill="#7f95ab" stroke="#22303f" stroke-width="2.5"/>
+</g>
+
+<!-- Illustration: the organization (house) and the street, with packets travelling between them -->
+<g>
+  <rect x="109" y="912" width="866" height="334" rx="24" fill="#22303f" opacity=".18"/>
+  <rect x="105" y="906" width="866" height="334" rx="24" fill="url(#ilSky)" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M528 920 V926 M528 978 V984 M496 952 H502 M554 952 H560 M505 929 L509 933 M547 971 L551 975 M551 929 L547 933 M509 971 L505 975" fill="none" stroke="#c96a1b" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="528" cy="952" r="20" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M205 1012 Q165 1012 168 984 Q172 958 208 962 Q214 932 258 934 Q288 914 330 930 Q370 914 400 946 Q448 944 452 980 Q456 1012 420 1012 Z" fill="url(#ilCloud)" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M250 984 L298 962 L346 986 L396 966" fill="none" stroke="#2f7fb5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="250" cy="984" r="7" fill="#4fc3e8" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="298" cy="962" r="7" fill="#4fc3e8" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="346" cy="986" r="7" fill="#4fc3e8" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="396" cy="966" r="7" fill="#4fc3e8" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="150" y="1064" width="66" height="114" fill="#8fc9f2" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="224" y="1034" width="80" height="144" fill="#7f95ab" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="312" y="1078" width="62" height="100" fill="#8fc9f2" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="382" y="1048" width="76" height="130" fill="#7f95ab" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="466" y="1088" width="58" height="90" fill="#8fc9f2" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M162 1078h12v14h-12z M190 1078h12v14h-12z M162 1104h12v14h-12z M190 1130h12v14h-12z M236 1048h12v14h-12z M280 1048h12v14h-12z M258 1076h12v14h-12z M236 1104h12v14h-12z M280 1104h12v14h-12z M258 1132h12v14h-12z M324 1092h12v14h-12z M350 1120h12v14h-12z M394 1062h12v14h-12z M440 1062h12v14h-12z M417 1090h12v14h-12z M394 1118h12v14h-12z M478 1102h12v14h-12z M502 1130h12v14h-12z" fill="#ffffff"/>
+  <path d="M190 1104h12v14h-12z M162 1130h12v14h-12z M258 1048h12v14h-12z M236 1076h12v14h-12z M280 1076h12v14h-12z M258 1104h12v14h-12z M350 1092h12v14h-12z M324 1120h12v14h-12z M417 1062h12v14h-12z M394 1090h12v14h-12z M440 1090h12v14h-12z M440 1118h12v14h-12z M502 1102h12v14h-12z M478 1130h12v14h-12z" fill="#ffd24a"/>
+  <path d="M106.5 1178 H969.5 V1216 Q969.5 1238.5 946 1238.5 H130 Q106.5 1238.5 106.5 1216 Z" fill="#a9dcbe"/>
+  <rect x="134" y="1132" width="8" height="48" fill="#7d4f28" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="138" cy="1114" r="22" fill="#a9dcbe" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="146" cy="1108" r="7" fill="#2e7d32"/>
+  <rect x="548" y="1140" width="8" height="40" fill="#7d4f28" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="552" cy="1122" r="20" fill="#2e7d32" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="545" cy="1116" r="6" fill="#a9dcbe"/>
+  <rect x="116" y="1178" width="474" height="14" rx="4" fill="#e8dfd1" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="590" y="1032" width="362" height="200" fill="url(#ilHouse)" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="576,1036 771,944 966,1036" fill="url(#ilRoof)" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="771" cy="1002" r="15" fill="#ffd24a" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M771 987 V1017 M756 1002 H786" fill="none" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="676" y="1050" width="58" height="42" rx="5" fill="#17457f" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="740" y="1050" width="58" height="42" rx="5" fill="#17457f" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="804" y="1050" width="58" height="42" rx="5" fill="#17457f" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="681" y="1055" width="48" height="32" rx="3" fill="#4fc3e8"/>
+  <rect x="745" y="1055" width="48" height="32" rx="3" fill="#4fc3e8"/>
+  <rect x="809" y="1055" width="48" height="32" rx="3" fill="#4fc3e8"/>
+  <path d="M686 1064 H710 M686 1073 H702 M750 1064 H774 M750 1073 H766 M814 1064 H838 M814 1073 H830" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="699" y="1092" width="12" height="12" fill="#7f95ab"/>
+  <rect x="763" y="1092" width="12" height="12" fill="#7f95ab"/>
+  <rect x="827" y="1092" width="12" height="12" fill="#7f95ab"/>
+  <rect x="687" y="1104" width="36" height="8" rx="3" fill="#7f95ab" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="751" y="1104" width="36" height="8" rx="3" fill="#7f95ab" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="815" y="1104" width="36" height="8" rx="3" fill="#7f95ab" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="670" y="1112" width="200" height="10" rx="3" fill="#b07a45" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="676" y="1122" width="8" height="108" fill="#7d4f28" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="856" y="1122" width="8" height="108" fill="#7d4f28" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M705 1122 V1138 H833 V1122 M769 1122 V1138" fill="none" stroke="#2e7d32" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="705" cy="1138" r="5" fill="#2e7d32"/>
+  <circle cx="769" cy="1138" r="5" fill="#2e7d32"/>
+  <circle cx="833" cy="1138" r="5" fill="#2e7d32"/>
+  <rect x="884" y="1128" width="56" height="104" rx="4" fill="#e8dfd1" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M884 1162 H940 M884 1196 H940" fill="none" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="904" y="1141" width="16" height="5" rx="2" fill="#7f95ab"/>
+  <rect x="904" y="1175" width="16" height="5" rx="2" fill="#7f95ab"/>
+  <rect x="904" y="1209" width="16" height="5" rx="2" fill="#7f95ab"/>
+  <rect x="116" y="1192" width="488" height="40" rx="8" fill="#7f95ab" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="602" y="1140" width="54" height="92" fill="#ffd24a" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="602,1140 628,1146 628,1228 602,1232" fill="#7d4f28" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="622" cy="1188" r="3.5" fill="#ffd24a"/>
+  <path d="M128 1204 H142 M132 1214 H142 M230 1204 H244 M234 1214 H244 M332 1204 H346 M336 1214 H346 M434 1204 H448 M438 1214 H448 M536 1204 H550 M540 1214 H550" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="150" y="1198" width="34" height="22" rx="5" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="252" y="1198" width="34" height="22" rx="5" fill="#c96a1b" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="354" y="1198" width="34" height="22" rx="5" fill="#a9dcbe" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="456" y="1198" width="34" height="22" rx="5" fill="#f0c48c" stroke="#22303f" stroke-width="2.5"/>
+  <rect x="558" y="1198" width="34" height="22" rx="5" fill="#c96a1b" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M156 1204 L167 1211 L178 1204 M258 1204 L269 1211 L280 1204 M360 1204 L371 1211 L382 1204 M462 1204 L473 1211 L484 1204 M564 1204 L575 1211 L586 1204" fill="none" stroke="#22303f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="159" cy="1224" r="4" fill="#22303f"/>
+  <circle cx="175" cy="1224" r="4" fill="#22303f"/>
+  <circle cx="261" cy="1224" r="4" fill="#22303f"/>
+  <circle cx="277" cy="1224" r="4" fill="#22303f"/>
+  <circle cx="363" cy="1224" r="4" fill="#22303f"/>
+  <circle cx="379" cy="1224" r="4" fill="#22303f"/>
+  <circle cx="465" cy="1224" r="4" fill="#22303f"/>
+  <circle cx="481" cy="1224" r="4" fill="#22303f"/>
+  <circle cx="567" cy="1224" r="4" fill="#22303f"/>
+  <circle cx="583" cy="1224" r="4" fill="#22303f"/>
+  <path d="M190 1150 L182 1180 M202 1150 L210 1180" fill="none" stroke="#22303f" stroke-width="3" stroke-linecap="round"/>
+  <rect x="182" y="1110" width="28" height="44" rx="10" fill="#2f7fb5" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M204 1120 L214 1142" fill="none" stroke="#22303f" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="196" cy="1096" r="12" fill="#e8b98d" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M184 1094 Q196 1076 208 1094 Z" fill="#2b211c"/>
+  <circle cx="201" cy="1098" r="2" fill="#22303f"/>
+  <path d="M294 1152 L288 1180 M306 1152 L312 1180" fill="none" stroke="#22303f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M284 1114 Q300 1106 316 1114 L320 1158 H280 Z" fill="#2e7d32" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M286 1116 Q284 1080 300 1080 Q316 1080 314 1116 Z" fill="#17457f" stroke="#22303f" stroke-width="2.5" stroke-linejoin="round"/>
+  <circle cx="300" cy="1098" r="9" fill="#d59f6f" stroke="#22303f" stroke-width="2.5"/>
+  <circle cx="304" cy="1097" r="2" fill="#22303f"/>
+  <path d="M310 1124 L318 1144" fill="none" stroke="#22303f" stroke-width="3" stroke-linecap="round"/>
+  <rect x="390" y="1114" width="12" height="30" rx="4" fill="#17457f" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M404 1150 L398 1180 M416 1150 L424 1180" fill="none" stroke="#22303f" stroke-width="3" stroke-linecap="round"/>
+  <rect x="396" y="1110" width="28" height="44" rx="10" fill="#c96a1b" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M418 1120 L428 1142" fill="none" stroke="#22303f" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="410" cy="1096" r="12" fill="#b57e50" stroke="#22303f" stroke-width="2.5"/>
+  <path d="M398 1094 Q410 1076 422 1094 Z" fill="#2b211c"/>
+  <circle cx="415" cy="1098" r="2" fill="#22303f"/>
+</g>
+
+<!-- Titles -->
+<text x="540" y="116" direction="rtl" unicode-bidi="plaintext" text-anchor="middle" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="44" font-weight="bold" fill="#1a4f8a">كلمات الأساس</text>
+<text x="540" y="154" direction="ltr" unicode-bidi="plaintext" text-anchor="middle" font-family="Segoe Print, Comic Sans MS, Arial, sans-serif" font-size="28" font-weight="normal" fill="#152b42">The Basic Words</text>
+
+<!-- Paragraph 1 -->
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="950" y="234"><tspan x="950"><tspan font-weight="bold" fill="#c0392b">الشبكة الداخلية</tspan> Internal Network:</tspan></text>
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="950" y="274"><tspan x="950">جزء المؤسسة الخاص، أي <tspan font-weight="bold" fill="#17457f">«داخل البيت».</tspan></tspan></text>
+<text x="120" y="314" direction="ltr" unicode-bidi="plaintext" text-anchor="start" font-family="Segoe Print, Comic Sans MS, Arial, sans-serif" font-size="29" fill="#152b42">
+  <tspan x="120" dy="0"><tspan font-weight="bold" fill="#c0392b">Internal network:</tspan> the organization's</tspan>
+  <tspan x="120" dy="40">private part — <tspan font-weight="bold" fill="#17457f">"inside the house."</tspan></tspan>
+</text>
+
+<!-- Paragraph 2 -->
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="950" y="434"><tspan x="950"><tspan font-weight="bold" fill="#c0392b">الشبكة الخارجية</tspan> External Network:</tspan></text>
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="950" y="474"><tspan x="950">كل ما خارج سيطرة المؤسسة،</tspan></text>
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="950" y="514"><tspan x="950">مثل الإنترنت، أي <tspan font-weight="bold" fill="#17457f">«الشارع».</tspan></tspan></text>
+<text x="120" y="554" direction="ltr" unicode-bidi="plaintext" text-anchor="start" font-family="Segoe Print, Comic Sans MS, Arial, sans-serif" font-size="29" fill="#152b42">
+  <tspan x="120" dy="0"><tspan font-weight="bold" fill="#c0392b">External network:</tspan> everything outside</tspan>
+  <tspan x="120" dy="40">the organization's control, like the</tspan>
+  <tspan x="120" dy="40">Internet — <tspan font-weight="bold" fill="#17457f">"the street."</tspan></tspan>
+</text>
+
+<!-- Paragraph 3 -->
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="950" y="714"><tspan x="950"><tspan font-weight="bold" fill="#c0392b">حركة مرور الشبكة</tspan> Network Traffic:</tspan></text>
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="950" y="754"><tspan x="950">بيانات تتنقل بين الأجهزة في وحدات صغيرة</tspan></text>
+  <text direction="rtl" unicode-bidi="plaintext" text-anchor="start" font-family="Tahoma, Arial, Segoe UI, sans-serif" font-size="30" fill="#225f9c" x="950" y="794"><tspan x="950">اسمها <tspan font-weight="bold" fill="#17457f">الحزم</tspan> Packets.</tspan></text>
+<text x="120" y="834" direction="ltr" unicode-bidi="plaintext" text-anchor="start" font-family="Segoe Print, Comic Sans MS, Arial, sans-serif" font-size="29" fill="#152b42">
+  <tspan x="120" dy="0"><tspan font-weight="bold" fill="#c0392b">Network traffic:</tspan> data moving between</tspan>
+  <tspan x="120" dy="40">devices in small units called <tspan font-weight="bold" fill="#17457f">packets.</tspan></tspan>
+</text>
+</svg>

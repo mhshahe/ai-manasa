@@ -1,0 +1,868 @@
+{
+ "code": "4-4",
+ "unit": 4,
+ "title": "عملية التحسين التكراري للمواقع",
+ "bookPages": "88–91",
+ "explanationHtml": "<p><strong>الموقع مابيخلصش أبدًا.</strong> النسخة الأولى مجرد أفضل تخمين، والفريق مابيعرفش إيه اللي بيشتغل فعلًا إلا بعد ما ناس حقيقية تستخدمه.</p>\n<p>عشان كده الفرق الكويسة بتحسّن في <strong>دورات</strong>: تخطّط تغيير، تعمله، تقيس النتيجة، وتتصرّف حسب اللي اتعلمته.</p>\n<p>ده رابع وآخر درس في الفصل الرابع — و<strong>آخر درس في الجزء الأول</strong> من منهج البرمجة والذكاء الاصطناعي.</p>\n<h2>أهداف الدرس</h2>\n<ul>\n<li>تشرح دورة PDCA وخطوات التفكير التصميمي كطرق لتحسين الموقع.</li>\n<li>توصف إزاي اختبار A/B بيقارن خيارين ببيانات حقيقية، وتشرح ليه التحسين بيتكرّر في دورات.</li>\n</ul>\n<h2>أولًا: دورة PDCA</h2>\n<p><strong>دورة PDCA</strong> أسلوب بيدفع التحسين باستمرار عن طريق تكرار أربع خطوات. وهي مستخدمة في مجالات كتير — تحسين الأعمال وإدارة الجودة — مش المواقع بس.</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>الخطوة</th>\n<th>English</th>\n<th>الوصف</th>\n<th>مثال في تحسين موقع</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>خطّط</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Plan</td>\n<td>تحديد الأهداف ووضع خطة للتحسين</td>\n<td>هدف «تقليل معدل الارتداد 10%» وخطة لإعادة تصميم الصفحة الرئيسية</td>\n</tr>\n<tr>\n<td><strong>نفّذ</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Do</td>\n<td>التنفيذ حسب الخطة</td>\n<td>تغيير تصميم الصفحة الرئيسية</td>\n</tr>\n<tr>\n<td><strong>افحص</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Check</td>\n<td>قياس النتائج وتقييم مستوى تحقيق الهدف</td>\n<td>قياس معدل الارتداد بعد التغيير وتقييم تحقّق الـ10%</td>\n</tr>\n<tr>\n<td><strong>تصرّف</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Act</td>\n<td>بناءً على التقييم، دراسة إجراءات التحسين التالية</td>\n<td>لو الأثر كافي تكمّل، ولو لأ تراجع العناوين أو أماكن الصور</td>\n</tr>\n</tbody>\n</table></div>\n<div class=\"notice\"><strong>أهم نقطة في PDCA:</strong> الهدف <strong>مش الاكتمال من جولة واحدة</strong>، لكن التحسّن التدريجي <strong>بالتكرار</strong>. وده اللي بيتسأل عليه في صورة «صح ولا غلط».</div>\n<h2>ثانيًا: التفكير التصميمي</h2>\n<p><strong>التفكير التصميمي</strong> طريقة تفكير بتوصل لاكتشاف المشاكل وتوليد الحلول <strong>من منظور المستخدم</strong>، على خمس خطوات:</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>#</th>\n<th>الخطوة</th>\n<th>English</th>\n<th>الوصف</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td><strong>التعاطف</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Empathize</td>\n<td>تحطّ نفسك مكان المستخدم وتفهم تحدياته واحتياجاته</td>\n</tr>\n<tr>\n<td>2</td>\n<td><strong>التحديد</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Define</td>\n<td>بناءً على اللي فهمته، توضّح المشكلة المطلوب حلها</td>\n</tr>\n<tr>\n<td>3</td>\n<td><strong>توليد الأفكار</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Ideate</td>\n<td>تولّد أفكار كتير لحل المشكلة</td>\n</tr>\n<tr>\n<td>4</td>\n<td><strong>النموذج الأولي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Prototype</td>\n<td>تعمل نموذج أولي بسرعة بناءً على الأفكار</td>\n</tr>\n<tr>\n<td>5</td>\n<td><strong>الاختبار</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Test</td>\n<td>المستخدمون يجرّبوا النموذج وتاخد منهم تغذية راجعة</td>\n</tr>\n</tbody>\n</table></div><figcaption>وبناءً على نتائج الاختبار ممكن ترجع لخطوة التعاطف أو التحديد — التحسين بيروح ويجي، <strong>مش في اتجاه واحد</strong>.</figcaption>\n<h2>ثالثًا: اختبار A/B</h2>\n<p><strong>اختبار A/B</strong> أسلوب بتجهّز فيه <strong>نمطين</strong> (خيار A وخيار B)، وتعرض كل واحد على مستخدمين حقيقيين، وتفحص البيانات عشان تحدّد الأكثر فعالية.</p>\n<p><strong>مثال من الكتاب:</strong> مقارنة خيار A بزرار شراء أحمر مع خيار B بزرار أزرق، لمعرفة أنهي واحد بيتضغط أكتر.</p>\n<h3>نقطتان أساسيتان</h3>\n<ol>\n<li><strong>غيّر عنصر واحد بس في المرة</strong> — لو غيّرت أكتر من عنصر، مش هيبقى واضح أنهي تغيير هو اللي عمل الأثر.</li>\n<li><strong>ماتقرّرش غير بعد جمع بيانات كافية.</strong></li>\n</ol>\n<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المصطلح</th>\n<th>English</th>\n<th>المعنى</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>دورة PDCA</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">PDCA cycle</td>\n<td>خطّط ← نفّذ ← افحص ← تصرّف، وتتكرّر باستمرار.</td>\n</tr>\n<tr>\n<td><strong>خطّط</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Plan</td>\n<td>تحديد الأهداف ووضع خطة للتحسين.</td>\n</tr>\n<tr>\n<td><strong>نفّذ</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Do</td>\n<td>التنفيذ حسب الخطة.</td>\n</tr>\n<tr>\n<td><strong>افحص</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Check</td>\n<td>قياس النتائج وتقييم مستوى تحقيق الهدف.</td>\n</tr>\n<tr>\n<td><strong>تصرّف</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Act</td>\n<td>بناءً على التقييم، تدرس إجراءات التحسين التالية.</td>\n</tr>\n<tr>\n<td><strong>التحسين المستمر</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Continuous improvement</td>\n<td>التحسّن شوية بشوية بدل انتظار إطلاق مثالي واحد.</td>\n</tr>\n<tr>\n<td><strong>التفكير التصميمي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Design thinking</td>\n<td>طريقة تفكير بتوصل لاكتشاف المشاكل وتوليد الحلول <strong>من منظور المستخدم</strong>، على خمس خطوات.</td>\n</tr>\n<tr>\n<td><strong>التعاطف</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Empathize</td>\n<td>تحطّ نفسك مكان المستخدم وتفهم تحدياته واحتياجاته.</td>\n</tr>\n<tr>\n<td><strong>التحديد</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Define</td>\n<td>توضيح المشكلة المطلوب حلها.</td>\n</tr>\n<tr>\n<td><strong>توليد الأفكار</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Ideate</td>\n<td>توليد أفكار كتير لحل المشكلة.</td>\n</tr>\n<tr>\n<td><strong>النموذج الأولي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Prototype</td>\n<td>عمل نموذج أولي بسرعة بناءً على الأفكار.</td>\n</tr>\n<tr>\n<td><strong>الاختبار</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Test</td>\n<td>المستخدمون يجرّبوا النموذج وتاخد منهم تغذية راجعة.</td>\n</tr>\n<tr>\n<td><strong>اختبار A/B</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">A/B testing</td>\n<td>تجهّز نمطين وتعرض كل واحد على مستخدمين حقيقيين، وتفحص البيانات عشان تحدّد الأكثر فعالية.</td>\n</tr>\n</tbody>\n</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>\n<h2>حل أسئلة الكتاب</h2>\n<h3>1) إيه هي خطوات دورة PDCA؟</h3>\n<p><strong>خطّط (Plan) ← نفّذ (Do) ← افحص (Check) ← تصرّف (Act)</strong>، وتتكرّر.</p>\n<h3>2) صح ولا غلط: «دورة PDCA أسلوب بيكتمل بعد تنفيذ واحد».</h3>\n<p><strong>غلط ✗</strong> — النقطة المهمة في PDCA إنها <strong>مش بتهدف للاكتمال من جولة واحدة</strong>، لكن للتحسّن التدريجي <strong>بالتكرار</strong>.</p>\n<h3>3) صح ولا غلط: «التفكير التصميمي بيحل المشاكل من منظور المطوّر».</h3>\n<p><strong>غلط ✗</strong> — من منظور <strong>المستخدم</strong>، مش المطوّر.</p>\n<p class=\"note\">ده امتداد مباشر لفكرة الدرس 4-2 — التصميم المتمركز حول المستخدم.</p>\n<h3>4) صح ولا غلط: «في اختبار A/B، المهم إنك تغيّر عنصر واحد بس في المرة».</h3>\n<p><strong>صح ✓</strong>.</p>\n<h3>5) وصّل خطوات التفكير التصميمي: (أ) تفهم تحديات المستخدم واحتياجاته · (ب) توضّح المشكلة المطلوب حلها · (ج) تولّد أفكار كتير · (د) تعمل نموذج أولي بسرعة · (هـ) المستخدمون يجرّبوا النموذج.</h3>\n<p><strong>أ ← التعاطف</strong> · <strong>ب ← التحديد</strong> · <strong>ج ← توليد الأفكار</strong> · <strong>د ← النموذج الأولي</strong> · <strong>هـ ← الاختبار</strong>.</p>\n<h3>6) أنهي خطوة في PDCA بتقول لك إذا كان التغيير اشتغل فعلًا؟</h3>\n<p><strong>افحص (Check)</strong> — هي اللي بتقيس النتائج وتقيّم مستوى تحقيق الهدف.</p>\n<p class=\"note\">في اختبار «نفّذ» و«افحص» بيتلخبطوا. «نفّذ» بتعمل التغيير، و«افحص» <strong>بتقيس</strong> إذا كان نجح.</p>\n<h3>7) في اختبار A/B، ليه بنغيّر عنصر واحد بس في المرة؟</h3>\n<p>لأنك لو غيّرت أكتر من عنصر، <strong>مش هتعرف أنهي تغيير هو اللي عمل الفرق</strong>.</p>\n<p>لو غيّرت لون الزرار <em>و</em> نصّه مع بعض وزادت النقرات، مش هتعرف اللون ولا النص هو السبب — ومش هتعرف تكرّر النجاح.</p>\n<p class=\"note\">والنقطة التانية اللي بيذكرها الكتاب: <strong>ماتقرّرش غير بعد ما تجمّع بيانات كافية.</strong> عشرة نقرات مش عيّنة.</p>\n<h3>8) اذكر مثال على دورة PDCA في تحسين موقع.</h3>\n<ul>\n<li><strong>خطّط:</strong> تحطّ هدف «تقليل معدل الارتداد 10%» وتخطّط لإعادة تصميم الصفحة الرئيسية.</li>\n<li><strong>نفّذ:</strong> تغيّر تصميم الصفحة الرئيسية.</li>\n<li><strong>افحص:</strong> تقيس معدل الارتداد بعد التغيير وتقيّم إذا كان الهدف اتحقّق.</li>\n<li><strong>تصرّف:</strong> لو الأثر كافي تكمّل، ولو لأ تدرس خطوات تانية زي تعديل العناوين أو أماكن الصور.</li>\n</ul>\n<h2>خلاصة الفصل الرابع</h2>\n<ul>\n<li>4-1 — <strong>ليه موقع؟</strong> مقارنة الوسائط واختيار المناسب.</li>\n<li>4-2 — <strong>تخطّطه إزاي؟</strong> بيرسونا وإطار سلكي ومبادئ التصميم.</li>\n<li>4-3 — <strong>تعرف إنه نجح إزاي؟</strong> تقييم كيفي وكمّي.</li>\n<li><strong>4-4</strong> — <strong>تحسّنه إزاي؟</strong> دورات متكرّرة بدل إطلاق واحد.</li>\n</ul>\n<h2>وبكده الجزء الأول خلص</h2>\n<p>أربعتاشر درس في أربع فصول، وكلها متشرّحة عندنا:</p>\n<ul>\n<li><strong>الفصل 1 — تكنولوجيا المعلومات والمجتمع:</strong> 1-1 · 1-2 · 1-3 · 1-4</li>\n<li><strong>الفصل 2 — الأمن السيبراني:</strong> 2-1 · 2-2 · 2-3</li>\n<li><strong>الفصل 3 — تطبيقات الويب:</strong> 3-1 · 3-2 · 3-3</li>\n<li><strong>الفصل 4 — تصميم الويب والوسائط:</strong> 4-1 · 4-2 · 4-3 · <strong>4-4</strong></li>\n</ul>\n<p>والجزء التاني (الفصول 5 إلى 7 — جمع البيانات، التحليل والتواصل، التعلّم الآلي) بنشتغل عليه ونضيفه أول بأول.</p>\n<h2>تحميل الكتاب</h2>\n<ul>\n<li>كتاب البرمجة والذكاء الاصطناعي — الجزء الأول (عربي) — الدرس من صفحة 87</li>\n<li>Programming &amp; AI — Part 1 (English) — الدرس من صفحة 95</li>\n</ul>\n<h2>باقي الدروس</h2>\n<p>→ الدرس السابق 4-3 &nbsp;·&nbsp; كل دروس المنهج &nbsp;·&nbsp; الدرس التالي 5-1 ←</p>\n<p class=\"ebc-subject-refs\"><strong>مراجع البرمجة:</strong> <strong>قاموس مصطلحات البرمجة</strong> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <strong>توزيع المنهج</strong> — خطة أسبوعية بصفحات الكتاب</p>\n<h2>جرّب نفسك في الفصل الرابع</h2>\n<p><strong>25 سؤال اختيار من متعدد</strong> على الجزء ده — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>\n<h2>المصدر</h2>\n<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من المكتبة الإلكترونية. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في سياسة التصحيح.</p>",
+ "interactive": {
+  "pages": [
+   {
+    "no": 1,
+    "title": "الوحدة الرابعة ـ الدرس الرابع",
+    "image": "/learn/interactive/4-4/pages/page-001.svg",
+    "arHtml": "<h3>الوحدة الرابعة ـ الدرس الرابع</h3><h3>عملية التحسين التكراري للمواقع الإلكترونية</h3>",
+    "enHtml": "<h3>Lesson 4-4</h3><h3>The Iterative Improvement Process for Websites</h3>",
+    "audioAr": "/learn/interactive/4-4/audio/page-001-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-001-en.m4a"
+   },
+   {
+    "no": 2,
+    "title": "قبل أن نبدأ",
+    "image": "/learn/interactive/4-4/pages/page-002.svg",
+    "arHtml": "<h3>قبل أن نبدأ</h3><p>تخيّل أنك فتحت محل كشري جديدًا.</p><p>هل سيكون أول طبق تصنعه أفضل طبق في مصر؟</p><p>بالطبع لا، لكنك ستعرف كيف تحسّنه: تسأل الزبائن، وتلاحظ الأطباق التي تعود ممتلئة، وتعدّ الزبائن الذين يعودون مرة أخرى.</p>",
+    "enHtml": "<h3>Before We Start</h3><p>Imagine that you have just opened a new koshari shop.</p><p>Will the first dish you make be the best dish in Egypt?</p><p>Of course not, but you will know how to improve it: you ask your customers, notice the dishes that come back full, and count the customers who come back again.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-002-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-002-en.m4a"
+   },
+   {
+    "no": 3,
+    "title": "تابع: قبل أن نبدأ",
+    "image": "/learn/interactive/4-4/pages/page-003.svg",
+    "arHtml": "<h3>والموقع الإلكتروني يشبه محل الكشري تمامًا: أول نسخة منه ليست أفضل نسخة.</h3><p>الهدف الأساسي من الدرس: لا تخمّن… قِس، ثم جرّب، ثم كرّر.</p><p>القرار الجيد يُبنى على دليل لا على رأي، وأول نسخة من أي عمل ليست الأخيرة.</p><p>رأي</p><p>دليل</p>",
+    "enHtml": "<h3>A website is just like the koshari shop: its first version is not its best version.</h3><p>The main goal of this lesson: Don&#x27;t guess… measure, then try, then repeat.</p><p>A good decision is built on evidence, not on opinion, and the first version of any work is not the last.</p><p>Opinion</p><p>Evidence</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-003-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-003-en.m4a"
+   },
+   {
+    "no": 4,
+    "title": "تابع: قبل أن نبدأ",
+    "image": "/learn/interactive/4-4/pages/page-004.svg",
+    "arHtml": "<h3>في هذا الدرس معك ثلاث أدوات.</h3><p>العين — التفكير التصميمي: ما المشكلة الحقيقية عند المستخدم؟</p><p>الميزان — اختبار A/B: أي الحلّين أفضل فعلًا؟</p><p>العجلة — دورة PDCA: كيف ننظّم التحسين ونكرّره؟</p><p>العين</p><p>الميزان</p><p>العجلة</p>",
+    "enHtml": "<h3>In this lesson, you have three tools.</h3><p>The eye — design thinking: What is the user&#x27;s real problem?</p><p>The scale — A/B testing: Which of the two solutions is really better?</p><p>The wheel — the PDCA cycle: How do we organize and repeat improvement?</p><p>The eye</p><p>The scale</p><p>The wheel</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-004-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-004-en.m4a"
+   },
+   {
+    "no": 5,
+    "title": "تابع: قبل أن نبدأ",
+    "image": "/learn/interactive/4-4/pages/page-005.svg",
+    "arHtml": "<h3>احفظ هذه الجملة: العين تكتشف، والميزان يحكم، والعجلة تكرّر.</h3><p>توقّف وفكّر</p><p>فكّر في تطبيق تستخدمه كل يوم: هل تغيّر شكله منذ أول مرة استخدمته فيها؟ ولماذا تظن أن صانعيه غيّروه؟</p>",
+    "enHtml": "<h3>Remember this sentence: The eye discovers, the scale judges, and the wheel repeats.</h3><p>PAUSE &amp; THINK</p><p>Think of an app you use every day: has its look changed since the first time you used it? Why do you think its makers changed it?</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-005-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-005-en.m4a"
+   },
+   {
+    "no": 6,
+    "title": "لماذا يحتاج الموقع إلى تحسين مستمر؟",
+    "image": "/learn/interactive/4-4/pages/page-006.svg",
+    "arHtml": "<h3>لماذا يحتاج الموقع إلى تحسين مستمر؟</h3><p>النسخة الأولى من أي موقع إلكتروني هي مجرد أفضل تخمين لدى الفريق.</p><p>ولا يعرف الفريق ما يناسب المستخدمين فعلًا إلا بعد أن يستخدم الموقعَ أشخاصٌ حقيقيون.</p><p>لذلك يجمع الفريق نوعين مهمين من الدليل: ملاحظات المستخدمين، وبيانات الاستخدام.</p><p>النسخة 1</p><p>النسخة 2</p><p>النسخة 3</p>",
+    "enHtml": "<h3>Why Does a Website Need Continuous Improvement?</h3><p>The first version of any website is only the team&#x27;s best guess.</p><p>The team learns what truly suits users only after real people use the site.</p><p>So the team collects two important kinds of evidence: user feedback and usage data.</p><p>Version 1</p><p>Version 2</p><p>Version 3</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-006-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-006-en.m4a"
+   },
+   {
+    "no": 7,
+    "title": "تابع: لماذا يحتاج الموقع إلى تحسين مستمر؟",
+    "image": "/learn/interactive/4-4/pages/page-007.svg",
+    "arHtml": "<h3>تعريف</h3><p>التحسين التكراري (Iterative Improvement): تطوير المنتج على دفعات متتالية؛ في كل دفعة تغيير، ثم قياس، ثم قرار، بدل محاولة الوصول إلى الكمال مرة واحدة.</p><p>مثال: تعدّل طائرتك الورقية جولة بعد جولة حتى تطير أبعد.</p>",
+    "enHtml": "<h3>DEFINITION</h3><p>Iterative Improvement: developing a product in successive rounds; each round has a change, then a measurement, then a decision, instead of trying to reach perfection all at once.</p><p>Example: you adjust your paper plane round after round until it flies farther.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-007-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-007-en.m4a"
+   },
+   {
+    "no": 8,
+    "title": "تابع: لماذا يحتاج الموقع إلى تحسين مستمر؟",
+    "image": "/learn/interactive/4-4/pages/page-008.svg",
+    "arHtml": "<h3>تعريفات</h3><p>التكرار (Iteration): تنفيذ الحلقة نفسها أكثر من مرة، وكل مرة تبني على ما تعلمته في المرة السابقة.</p><p>التحسين المستمر (Continuous Improvement): فلسفة ترى أن التحسين لا يتوقف، وأن التحسينات الصغيرة المتراكمة تصنع فرقًا كبيرًا.</p>",
+    "enHtml": "<h3>DEFINITIONS</h3><p>Iteration: carrying out the same loop more than once, with each time building on what you learned the time before.</p><p>Continuous Improvement: a philosophy that sees improvement as never-ending, where small improvements that add up make a big difference.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-008-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-008-en.m4a"
+   },
+   {
+    "no": 9,
+    "title": "تابع: لماذا يحتاج الموقع إلى تحسين مستمر؟",
+    "image": "/learn/interactive/4-4/pages/page-009.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>لو تحسّنت <bdi>1%</bdi> فقط كل يوم، فبعد سنة ستصل إلى نحو 37 ضعف نقطة بدايتك، لأن ناتج ضرب 1.01 في نفسه 365 مرة يقارب 37.8.</p><p>الدليل أم الرأي؟</p><p>الدليل (Evidence): معلومة حقيقية مقاسة أو ملاحظة موثقة تُبنى عليها القرارات.</p>",
+    "enHtml": "<h3>DID YOU KNOW?</h3><p>If you improve by only 1% every day, after one year you will reach about 37 times your starting point, because multiplying 1.01 by itself 365 times gives about 37.8.</p><p>Evidence or Opinion?</p><p>Evidence: real, measured information or a recorded observation that decisions are built on.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-009-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-009-en.m4a"
+   },
+   {
+    "no": 10,
+    "title": "تابع: لماذا يحتاج الموقع إلى تحسين مستمر؟",
+    "image": "/learn/interactive/4-4/pages/page-010.svg",
+    "arHtml": "<h3>رأي</h3><p>دليل</p><p>«أشعر أن الصفحة سيئة.»</p><p>«غادر <bdi>70%</bdi> من الزوار الصفحة خلال 10 ثوانٍ.»</p><p>لاحظ أن الرأي يبدأ غالبًا بـ «أشعر» أو «أظن»، أما الدليل فيبدأ برقم أو ملاحظة.</p>",
+    "enHtml": "<h3>Opinion</h3><p>Evidence</p><p>“I feel the page is bad.”</p><p>“70% of visitors left the page within 10 seconds.”</p><p>Notice that an opinion often starts with “I feel” or “I think”, while evidence starts with a number or an observation.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-010-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-010-en.m4a"
+   },
+   {
+    "no": 11,
+    "title": "تابع: لماذا يحتاج الموقع إلى تحسين مستمر؟",
+    "image": "/learn/interactive/4-4/pages/page-011.svg",
+    "arHtml": "<h3>جرّب بنفسك</h3><p>صنّف كل عبارة: رأي أم دليل؟</p><p>«أظن أن الزر الأزرق أجمل.»</p><p>«نقر 60 زائرًا من كل 1000 على الزر الأزرق، و40 على الأحمر.»</p><p>«قال 7 من 10 مستخدمين إنهم لم يجدوا زر التسجيل.»</p>",
+    "enHtml": "<h3>TRY IT YOURSELF</h3><p>Classify each statement: opinion or evidence?</p><p>“I think the blue button is nicer.”</p><p>“60 of every 1,000 visitors clicked the blue button, and 40 clicked the red one.”</p><p>“7 out of 10 users said they could not find the sign-up button.”</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-011-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-011-en.m4a"
+   },
+   {
+    "no": 12,
+    "title": "تابع: لماذا يحتاج الموقع إلى تحسين مستمر؟",
+    "image": "/learn/interactive/4-4/pages/page-012.svg",
+    "arHtml": "<h3>نوعان من الدليل</h3><p>ملاحظات المستخدمين (User Feedback): ما يقوله المستخدمون أو يكتبونه عن تجربتهم، مثل التعليقات والاستبيانات.</p><p>بيانات الاستخدام (Usage Data): أرقام تسجّل ما يفعله المستخدمون فعلًا على الموقع، مثل النقرات ومدة البقاء والصفحات التي يزورونها.</p>",
+    "enHtml": "<h3>TWO KINDS OF EVIDENCE</h3><p>User Feedback: what users say or write about their experience, such as comments and surveys.</p><p>Usage Data: numbers that record what users actually do on the site, such as clicks, time spent, and the pages they visit.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-012-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-012-en.m4a"
+   },
+   {
+    "no": 13,
+    "title": "تابع: لماذا يحتاج الموقع إلى تحسين مستمر؟",
+    "image": "/learn/interactive/4-4/pages/page-013.svg",
+    "arHtml": "<h3>الملاحظات تخبرك «لماذا»، وبيانات الاستخدام تخبرك «ماذا حدث».</h3><p>تعريف</p><p>تجربة المستخدم (User Experience - UX): الإحساس الكامل للمستخدم أثناء استخدام المنتج: هل هو سهل وواضح ومريح؟</p><p>سؤال سريع: هل تعرف تطبيقًا تستخدمه دون أن يشرحه لك أحد؟ هذه تجربة مستخدم جيدة.</p>",
+    "enHtml": "<h3>Feedback tells you “why”; usage data tells you “what happened”.</h3><p>DEFINITION</p><p>User Experience (UX): the user&#x27;s whole experience while using a product: is it easy, clear, and comfortable?</p><p>Quick question: do you know an app you use without anyone explaining it to you? That is a good user experience.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-013-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-013-en.m4a"
+   },
+   {
+    "no": 14,
+    "title": "لغة الأرقام: كيف نقيس التحسن؟",
+    "image": "/learn/interactive/4-4/pages/page-014.svg",
+    "arHtml": "<h3>لغة الأرقام: كيف نقيس التحسن؟</h3><p>تعريفات</p><p>تحليل الاستخدام (Web Analytics): جمع بيانات الاستخدام العددية وتحليلها لفهم سلوك زوار الموقع.</p><p>المقياس (Metric): رقم محدد نتابعه لنعرف هل تحسّن الوضع أم لا، مثل عدد التسجيلات.</p>",
+    "enHtml": "<h3>The Language of Numbers: How Do We Measure Improvement?</h3><p>DEFINITIONS</p><p>Web Analytics: collecting and analyzing numerical usage data to understand the behavior of a site&#x27;s visitors.</p><p>Metric: a specific number we track to know whether things improved, such as the number of sign-ups.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-014-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-014-en.m4a"
+   },
+   {
+    "no": 15,
+    "title": "تابع: لغة الأرقام: كيف نقيس التحسن؟",
+    "image": "/learn/interactive/4-4/pages/page-015.svg",
+    "arHtml": "<h3>تعريف</h3><p>خط الأساس (Baseline): قيمة المقياس قبل التغيير، وهي نقطة المقارنة؛ ومن دونه لن تعرف هل تحسّنت أم لا.</p><p>مثال: وزنك قبل أن تبدأ الرياضة هو خط الأساس الذي تقارن به وزنك بعد شهر.</p><p>قبل</p><p>بعد</p><p>خط الأساس</p>",
+    "enHtml": "<h3>DEFINITION</h3><p>Baseline: the value of the metric before the change; it is the point of comparison, and without it you cannot know whether you improved.</p><p>Example: your weight before you start exercising is the baseline you compare with your weight after a month.</p><p>Before</p><p>After</p><p>Baseline</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-015-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-015-en.m4a"
+   },
+   {
+    "no": 16,
+    "title": "تابع: لغة الأرقام: كيف نقيس التحسن؟",
+    "image": "/learn/interactive/4-4/pages/page-016.svg",
+    "arHtml": "<h3>الهدف القابل للقياس (Measurable Goal): هدف مكتوب برقم محدد يمكن قياسه، لا بكلمات عامة.</h3><p>هدف عام</p><p>هدف قابل للقياس</p><p>«نجعل الموقع أسهل.»</p><p>«8 من 10 طلاب يجدون رابط التسجيل خلال 5 ثوانٍ.»</p>",
+    "enHtml": "<h3>Measurable Goal: a goal written with a specific number that can be measured, not in general words.</h3><p>General goal</p><p>Measurable goal</p><p>“Make the site easier.”</p><p>“8 of 10 students find the sign-up link within 5 seconds.”</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-016-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-016-en.m4a"
+   },
+   {
+    "no": 17,
+    "title": "تابع: لغة الأرقام: كيف نقيس التحسن؟",
+    "image": "/learn/interactive/4-4/pages/page-017.svg",
+    "arHtml": "<h3>معدل الارتداد</h3><p>معدل الارتداد (Bounce Rate): نسبة الزيارات التي يغادر فيها الزائر الموقع بعد صفحة واحدة دون أن يتفاعل معه.</p><p>كلما قلّ معدل الارتداد كان ذلك أفضل غالبًا.</p><p>مثال: تدخل محلًا ثم تخرج فورًا دون أن تشتري أو تسأل عن شيء.</p>",
+    "enHtml": "<h3>BOUNCE RATE</h3><p>Bounce Rate: the percentage of visits in which the visitor leaves the site after one page without interacting with it.</p><p>The lower the bounce rate, the better it usually is.</p><p>Example: you walk into a shop and leave right away without buying or asking about anything.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-017-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-017-en.m4a"
+   },
+   {
+    "no": 18,
+    "title": "تابع: لغة الأرقام: كيف نقيس التحسن؟",
+    "image": "/learn/interactive/4-4/pages/page-018.svg",
+    "arHtml": "<h3>نسبة النقر</h3><p>نسبة النقر (Click-Through Rate - CTR): عدد من نقروا على عنصر ÷ عدد من رأوه × <bdi>100%</bdi>.</p><p>مثال: رأى الزرَّ 1000 زائر، ونقر عليه 50، فنسبة النقر <bdi>5%</bdi>.</p><p>1000 رأوا</p><p>50 نقروا</p>",
+    "enHtml": "<h3>CLICK-THROUGH RATE</h3><p>Click-Through Rate (CTR): the number of people who clicked an element ÷ the number who saw it × 100%.</p><p>Example: 1,000 visitors saw the button and 50 clicked it, so the CTR is 5%.</p><p>1000 saw</p><p>50 clicked</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-018-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-018-en.m4a"
+   },
+   {
+    "no": 19,
+    "title": "تابع: لغة الأرقام: كيف نقيس التحسن؟",
+    "image": "/learn/interactive/4-4/pages/page-019.svg",
+    "arHtml": "<h3>معدل التحويل</h3><p>معدل التحويل (Conversion Rate): نسبة الزوار الذين أتموا الهدف المطلوب، مثل التسجيل أو الشراء.</p><p>مثال: فتح نموذجَ التسجيل 100 زائر، وأكمله 40، فمعدل التحويل <bdi>40%</bdi>.</p><p>100 فتحوا</p><p>40 أكملوا</p>",
+    "enHtml": "<h3>CONVERSION RATE</h3><p>Conversion Rate: the percentage of visitors who complete the desired goal, such as signing up or buying.</p><p>Example: 100 visitors opened the sign-up form and 40 completed it, so the conversion rate is 40%.</p><p>100 opened</p><p>40 completed</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-019-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-019-en.m4a"
+   },
+   {
+    "no": 20,
+    "title": "تابع: لغة الأرقام: كيف نقيس التحسن؟",
+    "image": "/learn/interactive/4-4/pages/page-020.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>عبارة «خفض معدل الارتداد بنسبة <bdi>10%</bdi>» قد تحمل معنيين.</p><p>إذا كان المعدل <bdi>50%</bdi>، فقد تعني أن يصبح <bdi>40%</bdi> (نقص 10 نقاط مئوية)، وقد تعني أن يصبح <bdi>45%</bdi> (نقص <bdi>10%</bdi> من قيمته).</p><p>لذلك اكتب الهدف دائمًا بالرقم النهائي، مثل «من <bdi>50%</bdi> إلى <bdi>40%</bdi>».</p>",
+    "enHtml": "<h3>DID YOU KNOW?</h3><p>The phrase “reduce the bounce rate by 10%” can have two meanings.</p><p>If the rate is 50%, it may mean it becomes 40% (a drop of 10 percentage points), or it may mean it becomes 45% (a drop of 10% of its value).</p><p>So always write the goal with the final number, such as “from 50% to 40%”.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-020-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-020-en.m4a"
+   },
+   {
+    "no": 21,
+    "title": "تابع: لغة الأرقام: كيف نقيس التحسن؟",
+    "image": "/learn/interactive/4-4/pages/page-021.svg",
+    "arHtml": "<h3>احسبها أنت</h3><p>1 رأى إعلانًا 200 شخص، ونقر عليه 10. ما نسبة النقر؟</p><p>2 كانت نسبة إكمال التسجيل <bdi>40%</bdi> (خط الأساس)، والهدف <bdi>50%</bdi>، وبعد التغيير صارت <bdi>46%</bdi>. هل تحقق الهدف؟ وهل تحسّن الموقع؟</p>",
+    "enHtml": "<h3>CALCULATE IT YOURSELF</h3><p>1 200 people saw an ad, and 10 clicked it. What is the CTR?</p><p>2 The sign-up completion rate was 40% (the baseline), the goal was 50%, and after the change it became 46%. Was the goal reached? Did the site improve?</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-021-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-021-en.m4a"
+   },
+   {
+    "no": 22,
+    "title": "دورة PDCA: العجلة التي لا تتوقف",
+    "image": "/learn/interactive/4-4/pages/page-022.svg",
+    "arHtml": "<h3>دورة PDCA: العجلة التي لا تتوقف</h3><p>تعريف</p><p>دورة PDCA: طريقة منظمة للتحسين المستمر تكرر أربع خطوات: خطّط ← نفّذ ← تحقّق ← تصرّف، ثم تبدأ من جديد.</p><p>اسمها مكوّن من الحروف الأولى لأربع كلمات إنجليزية: Plan و Do و Check و Act</p><p>خطّط</p><p>نفّذ</p><p>تحقّق</p><p>تصرّف</p>",
+    "enHtml": "<h3>The PDCA Cycle: The Wheel That Never Stops</h3><p>DEFINITION</p><p>PDCA cycle: an organized method for continuous improvement that repeats four steps: Plan → Do → Check → Act, and then starts again.</p><p>Its name is made of the first letters of four English words: Plan, Do, Check, and Act.</p><p>Plan</p><p>Do</p><p>Check</p><p>Act</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-022-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-022-en.m4a"
+   },
+   {
+    "no": 23,
+    "title": "تابع: دورة PDCA: العجلة التي لا تتوقف",
+    "image": "/learn/interactive/4-4/pages/page-023.svg",
+    "arHtml": "<h3>وهي لا تُستخدم في المواقع فقط، بل في المصانع والشركات والمستشفيات، وفي مذاكرتك أيضًا.</h3><p>الخطوتان الأولى والثانية</p><p>خطّط (Plan): حدّد المشكلة، وضع هدفًا قابلًا للقياس، واختر تغييرًا مناسبًا.</p><p>نفّذ (Do): طبّق التغيير المخطط له فعلًا، ويُفضَّل أن تبدأ على نطاق صغير.</p>",
+    "enHtml": "<h3>It is used not only for websites, but also in factories, companies, and hospitals, and in your studying too.</h3><p>STEPS 1 AND 2</p><p>Plan: identify the problem, set a measurable goal, and choose a suitable change.</p><p>Do: actually apply the planned change; it is better to start on a small scale.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-023-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-023-en.m4a"
+   },
+   {
+    "no": 24,
+    "title": "تابع: دورة PDCA: العجلة التي لا تتوقف",
+    "image": "/learn/interactive/4-4/pages/page-024.svg",
+    "arHtml": "<h3>الخطوتان الثالثة والرابعة</h3><p>تحقّق (Check): قِس النتيجة، وقارنها بخط الأساس وبالهدف.</p><p>تصرّف (Act): قرّر بناءً على النتيجة: اعتمد ما نجح وعمّمه، أو عدّل الخطة، ثم حدّد الخطوة التالية.</p><p>بعد «تصرّف» تعود إلى «خطّط» من جديد؛ ولهذا هي دورة، لا خط مستقيم.</p>",
+    "enHtml": "<h3>STEPS 3 AND 4</h3><p>Check: measure the result and compare it with the baseline and the goal.</p><p>Act: decide based on the result: adopt what worked and spread it, or revise the plan, then decide the next step.</p><p>After “Act”, you return to “Plan” again; that is why it is a cycle, not a straight line.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-024-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-024-en.m4a"
+   },
+   {
+    "no": 25,
+    "title": "تابع: دورة PDCA: العجلة التي لا تتوقف",
+    "image": "/learn/interactive/4-4/pages/page-025.svg",
+    "arHtml": "<h3>مثال 1: مذاكرتك</h3><p>خطّط: «سأحصل على 8 من 10 في امتحان الوحدة، وسأذاكر ساعة كل يوم.»</p><p>نفّذ: تذاكر ساعة كل يوم فعلًا.</p><p>تحقّق: تحل امتحانًا تجريبيًا فتجد درجتك 6 من 10.</p><p>تصرّف: تكتشف أن المسائل نقطة ضعفك، فتعدّل خطتك لتخصص نصف الساعة للمسائل.</p>",
+    "enHtml": "<h3>Example 1: Your Studying</h3><p>Plan: “I will score 8 out of 10 on the unit test, and I will study for one hour every day.”</p><p>Do: you actually study for one hour every day.</p><p>Check: you take a practice test and find that your score is 6 out of 10.</p><p>Act: you discover that problems are your weak point, so you revise your plan to spend half the hour on problems.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-025-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-025-en.m4a"
+   },
+   {
+    "no": 26,
+    "title": "تابع: دورة PDCA: العجلة التي لا تتوقف",
+    "image": "/learn/interactive/4-4/pages/page-026.svg",
+    "arHtml": "<h3>مثال 2: الموقع الإلكتروني</h3><p>خطّط: نرفع نسبة إكمال التسجيل من <bdi>30%</bdi> إلى <bdi>40%</bdi> بتقليل خانات النموذج.</p><p>نفّذ: نحذف الخانات غير الضرورية من النموذج.</p><p>تحقّق: نقيس النسبة بعد التغيير فنجدها <bdi>36%</bdi>: أفضل من خط الأساس، لكنها أقل من الهدف.</p><p>تصرّف: نعتمد التغيير لأنه حسّن النتيجة، ونخطط لتغيير جديد في الدورة التالية.</p>",
+    "enHtml": "<h3>Example 2: The Website</h3><p>Plan: we raise the sign-up completion rate from 30% to 40% by reducing the form&#x27;s fields.</p><p>Do: we remove the unnecessary fields from the form.</p><p>Check: we measure the rate after the change and find it is 36%: better than the baseline, but below the goal.</p><p>Act: we keep the change because it improved the result, and plan a new change for the next cycle.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-026-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-026-en.m4a"
+   },
+   {
+    "no": 27,
+    "title": "تابع: دورة PDCA: العجلة التي لا تتوقف",
+    "image": "/learn/interactive/4-4/pages/page-027.svg",
+    "arHtml": "<h3>أشهر خطأ</h3><p>يخلط كثير من الطلاب بين خطوتي «تحقّق» و«تصرّف».</p><p>تحقّق = ترمومتر: يقيس فقط، ويجيب عن سؤال «ماذا حدث؟».</p><p>تصرّف = طبيب: يقرر، ويجيب عن سؤال «ماذا سنفعل بعد ذلك؟».</p><p>الترمومتر لا يكتب الروشتة أبدًا.</p>",
+    "enHtml": "<h3>MOST COMMON MISTAKE</h3><p>Many students mix up the “Check” and “Act” steps.</p><p>Check = a thermometer: it only measures and answers the question “What happened?”</p><p>Act = a doctor: it decides and answers the question “What will we do next?”</p><p>A thermometer never writes the prescription.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-027-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-027-en.m4a"
+   },
+   {
+    "no": 28,
+    "title": "تابع: دورة PDCA: العجلة التي لا تتوقف",
+    "image": "/learn/interactive/4-4/pages/page-028.svg",
+    "arHtml": "<h3>طريقة للحفظ</h3><p>بالإنجليزية: Please Do Check Again، أي «من فضلك تحقّق مرة أخرى».</p><p>الجملة نفسها معناها التكرار، وهذا هو جوهر الدورة.</p><p>بالعربية: «خطّط على الورق، نفّذ على الأرض، تحقّق بالأرقام، تصرّف بالقرار.»</p><p>خطّط</p><p>نفّذ</p><p>تحقّق</p><p>تصرّف</p>",
+    "enHtml": "<h3>MEMORY TRICK</h3><p>In English: Please Do Check Again — that is, “please check one more time”.</p><p>The sentence itself means repeating, and that is the heart of the cycle.</p><p>In Arabic: “Plan on paper, do on the ground, check with numbers, act with a decision.”</p><p>Plan</p><p>Do</p><p>Check</p><p>Act</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-028-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-028-en.m4a"
+   },
+   {
+    "no": 29,
+    "title": "تابع: دورة PDCA: العجلة التي لا تتوقف",
+    "image": "/learn/interactive/4-4/pages/page-029.svg",
+    "arHtml": "<h3>جرّب بيدك: تحدّي الطائرة الورقية</h3><p>نفّذوا هذه التجربة في مجموعات لتعيشوا دورة PDCA بأيديكم.</p><p>1 خطّط: اكتبوا هدفًا برقم، مثل «تطير الطائرة 4 أمتار»، واختاروا تعديلًا واحدًا ستجربونه.</p><p>2 نفّذ: اصنعوا الطائرة وارموها.</p><p>3 تحقّق: قيسوا المسافة بالخطوات أو بشريط القياس، واكتبوها.</p>",
+    "enHtml": "<h3>Hands-On: The Paper Plane Challenge</h3><p>Do this experiment in groups to experience the PDCA cycle with your own hands.</p><p>1 Plan: write a goal with a number, such as “the plane flies 4 meters”, and choose one change you will try.</p><p>2 Do: make the plane and throw it.</p><p>3 Check: measure the distance in steps or with a measuring tape, and write it down.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-029-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-029-en.m4a"
+   },
+   {
+    "no": 30,
+    "title": "تابع: دورة PDCA: العجلة التي لا تتوقف",
+    "image": "/learn/interactive/4-4/pages/page-030.svg",
+    "arHtml": "<h3>4 تصرّف: إذا حققتم الهدف فثبّتوا التصميم، وإن لم تحققوه فغيّروا شيئًا واحدًا فقط، مثل طول الجناح أو ثنية المقدمة.</h3><p>5 كرّروا الدورة مرتين أو ثلاثًا، وسجّلوا المسافة في كل مرة.</p><p>توقّف وفكّر</p><p>المجموعة التي غيّرت ثلاثة أشياء مرة واحدة، هل تستطيع أن تعرف أيها حسّن الطائرة؟</p>",
+    "enHtml": "<h3>4 Act: if you reach the goal, keep the design; if not, change only one thing, such as the wing length or the nose fold.</h3><p>5 Repeat the cycle two or three times, and record the distance each time.</p><p>PAUSE &amp; THINK</p><p>Can the group that changed three things at once tell which one improved the plane?</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-030-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-030-en.m4a"
+   },
+   {
+    "no": 31,
+    "title": "تابع: دورة PDCA: العجلة التي لا تتوقف",
+    "image": "/learn/interactive/4-4/pages/page-031.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>تعود فكرة هذه الدورة إلى العالم الأمريكي والتر شيوهارت (Walter Shewhart) في مجال ضبط الجودة في المصانع.</p><p>ثم عرضها إدوارد ديمنج (W. Edwards Deming) في محاضراته باليابان عام 1950، فطوّرها اليابانيون إلى دورة PDCA، ولهذا تُسمّى أحيانًا «عجلة ديمنج».</p>",
+    "enHtml": "<h3>DID YOU KNOW?</h3><p>The idea of this cycle goes back to the American scientist Walter Shewhart, in the field of quality control in factories.</p><p>Then W. Edwards Deming presented it in his lectures in Japan in 1950, and the Japanese developed it into the PDCA cycle, which is why it is sometimes called the “Deming wheel”.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-031-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-031-en.m4a"
+   },
+   {
+    "no": 32,
+    "title": "تابع: دورة PDCA: العجلة التي لا تتوقف",
+    "image": "/learn/interactive/4-4/pages/page-032.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>كان ديمنج نفسه يفضّل لاحقًا اسم PDSA، فوضع «ادرس» (Study) بدل «تحقّق» (Check)، ليؤكد أن الهدف هو التعلم من النتائج لا مجرد فحصها.</p><p>تحقّق</p><p>ادرس</p>",
+    "enHtml": "<h3>DID YOU KNOW?</h3><p>Deming himself later preferred the name PDSA, putting “Study” in place of “Check” to stress that the goal is to learn from the results, not just to inspect them.</p><p>Check</p><p>Study</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-032-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-032-en.m4a"
+   },
+   {
+    "no": 33,
+    "title": "تابع: دورة PDCA: العجلة التي لا تتوقف",
+    "image": "/learn/interactive/4-4/pages/page-033.svg",
+    "arHtml": "<h3>كايزن</h3><p>كايزن (Kaizen) كلمة يابانية معناها «التغيير للأفضل»، وهي فلسفة للتحسين المستمر بخطوات صغيرة يشارك فيها الجميع.</p><p>ودورة PDCA من أشهر الأدوات المستخدمة داخل هذه الفلسفة.</p><p>تذكّر قاعدة <bdi>1%</bdi> يوميًا التي تعلمتها: إنها روح كايزن نفسها.</p>",
+    "enHtml": "<h3>KAIZEN</h3><p>Kaizen is a Japanese word meaning “change for the better”; it is a philosophy of continuous improvement in small steps in which everyone takes part.</p><p>The PDCA cycle is one of the best-known tools used within this philosophy.</p><p>Remember the 1% daily rule you learned: it is the very spirit of Kaizen.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-033-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-033-en.m4a"
+   },
+   {
+    "no": 34,
+    "title": "تابع: دورة PDCA: العجلة التي لا تتوقف",
+    "image": "/learn/interactive/4-4/pages/page-034.svg",
+    "arHtml": "<h3>جرّب بنفسك</h3><p>حدّد خطوة PDCA التي تنتمي إليها كل عبارة:</p><p>«قسنا عدد التسجيلات بعد أسبوع من التغيير.»</p><p>«قررنا تعميم الزر الجديد على كل صفحات الموقع.»</p><p>«حددنا هدف رفع التسجيلات من 20 إلى 30 يوميًا.»</p><p>«غيّرنا لون زر التسجيل.»</p>",
+    "enHtml": "<h3>TRY IT YOURSELF</h3><p>Identify the PDCA step that each statement belongs to:</p><p>“We measured the number of sign-ups one week after the change.”</p><p>“We decided to apply the new button to every page of the site.”</p><p>“We set the goal of raising sign-ups from 20 to 30 a day.”</p><p>“We changed the color of the sign-up button.”</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-034-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-034-en.m4a"
+   },
+   {
+    "no": 35,
+    "title": "التفكير التصميمي: انظر بعين المستخدم",
+    "image": "/learn/interactive/4-4/pages/page-035.svg",
+    "arHtml": "<h3>التفكير التصميمي: انظر بعين المستخدم</h3><p>تعريف</p><p>التفكير التصميمي (Design Thinking): طريقة مرنة لحل المشكلات تبدأ من فهم المستخدم، ثم تولّد حلولًا وتجرّبها وتحسّنها، مع إمكان الرجوع بين مراحلها.</p><p>القاعدة الذهبية: المطوّر ليس هو المستخدم.</p>",
+    "enHtml": "<h3>Design Thinking: See Through the User&#x27;s Eyes</h3><p>DEFINITION</p><p>Design Thinking: a flexible way of solving problems that starts with understanding the user, then generates solutions, tries them, and improves them, with the option of going back between its stages.</p><p>The golden rule: the developer is not the user.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-035-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-035-en.m4a"
+   },
+   {
+    "no": 36,
+    "title": "تابع: التفكير التصميمي: انظر بعين المستخدم",
+    "image": "/learn/interactive/4-4/pages/page-036.svg",
+    "arHtml": "<h3>ما تراه أنت سهلًا لأنك صنعته، قد يكون صعبًا على غيرك.</h3><p>تعريف</p><p>منظور المستخدم (User&#x27;s Perspective): النظر إلى المنتج كما يراه من يستخدمه، لا كما يراه من صنعه.</p><p>مثال: تطبيق تراه أنت سهلًا جدًا، قد يحتار فيه جدّك لأن أزراره صغيرة وكلماته غير مألوفة له.</p>",
+    "enHtml": "<h3>What looks easy to you because you made it may be hard for someone else.</h3><p>DEFINITION</p><p>User&#x27;s Perspective: looking at a product the way the person who uses it sees it, not the way the person who made it sees it.</p><p>Example: an app that seems very easy to you may confuse your grandfather, because its buttons are small and its words are unfamiliar to him.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-036-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-036-en.m4a"
+   },
+   {
+    "no": 37,
+    "title": "تابع: التفكير التصميمي: انظر بعين المستخدم",
+    "image": "/learn/interactive/4-4/pages/page-037.svg",
+    "arHtml": "<h3>الخطوات الخمس في لمحة</h3><p>يستخدم الدرس نموذجًا شائعًا من خمسة أنماط: التعاطف، والتعريف، وتوليد الأفكار، والنموذج الأولي، والاختبار.</p><p>وسنفهمها معًا بمثال واحد: تطبيق جدول الحصص لمدرستك.</p><p>التعاطف</p><p>التعريف</p><p>توليد الأفكار</p><p>النموذج الأولي</p><p>الاختبار</p>",
+    "enHtml": "<h3>The Five Steps at a Glance</h3><p>The lesson uses a common model of five modes: Empathize, Define, Ideate, Prototype, and Test.</p><p>We will understand them together with one example: a class timetable app for your school.</p><p>Empathize</p><p>Define</p><p>Ideate</p><p>Prototype</p><p>Test</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-037-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-037-en.m4a"
+   },
+   {
+    "no": 38,
+    "title": "تابع: التفكير التصميمي: انظر بعين المستخدم",
+    "image": "/learn/interactive/4-4/pages/page-038.svg",
+    "arHtml": "<h3>الخطوة 1: التعاطف (Empathize)</h3><p>تعريف</p><p>التعاطف: فهم مشاعر المستخدم واحتياجاته ومشكلاته من خلال الملاحظة والأسئلة والبحث المناسب.</p><p>في مثالنا: تراقب زملاءك وهم يبحثون عن الجدول، وتسألهم عمّا يضايقهم، فتكتشف أنهم يفتحونه من الموبايل في الطابور وأن الخط صغير.</p>",
+    "enHtml": "<h3>Step 1: Empathize</h3><p>DEFINITION</p><p>Empathize: understanding the user&#x27;s feelings, needs, and problems through observation, questions, and suitable research.</p><p>In our example: you watch your classmates looking for the timetable and ask them what bothers them, and you discover that they open it on their phones in the morning line and that the text is small.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-038-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-038-en.m4a"
+   },
+   {
+    "no": 39,
+    "title": "تابع: التفكير التصميمي: انظر بعين المستخدم",
+    "image": "/learn/interactive/4-4/pages/page-039.svg",
+    "arHtml": "<h3>الخطوة 2: التعريف (Define)</h3><p>تعريف</p><p>التعريف: صياغة المشكلة الحقيقية في جملة واضحة ومحددة، بناءً على ما اكتشفته في التعاطف.</p><p>في مثالنا: «الطالب يحتاج أن يعرف حصته القادمة خلال 3 ثوانٍ من الموبايل.»</p><p>لاحظ أن الجملة تذكر المستخدم وحاجته، ولا تذكر الحل بعد.</p>",
+    "enHtml": "<h3>Step 2: Define</h3><p>DEFINITION</p><p>Define: stating the real problem in one clear, specific sentence, based on what you discovered while empathizing.</p><p>In our example: “The student needs to know their next class within 3 seconds on a phone.”</p><p>Notice that the sentence names the user and their need, and does not name the solution yet.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-039-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-039-en.m4a"
+   },
+   {
+    "no": 40,
+    "title": "تابع: التفكير التصميمي: انظر بعين المستخدم",
+    "image": "/learn/interactive/4-4/pages/page-040.svg",
+    "arHtml": "<h3>الخطوة 3: توليد الأفكار (Ideate)</h3><p>تعريف</p><p>توليد الأفكار: إنتاج أكبر عدد ممكن من الأفكار قبل الحكم عليها؛ الكمية أولًا، ثم الاختيار.</p><p>في مثالنا: أداة صغيرة على الشاشة الرئيسية، أو إشعار قبل كل حصة، أو زر كبير بعنوان «حصتي الجاية».</p><p>لا تنتقد أي فكرة أثناء العصف الذهني، فالفكرة الغريبة قد تقود إلى فكرة رائعة.</p>",
+    "enHtml": "<h3>Step 3: Ideate</h3><p>DEFINITION</p><p>Ideate: producing as many ideas as possible before judging them; quantity first, then choosing.</p><p>In our example: a small widget on the home screen, a notification before each class, or a big button called “My Next Class”.</p><p>Do not criticize any idea during brainstorming, because a strange idea may lead to a great one.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-040-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-040-en.m4a"
+   },
+   {
+    "no": 41,
+    "title": "تابع: التفكير التصميمي: انظر بعين المستخدم",
+    "image": "/learn/interactive/4-4/pages/page-041.svg",
+    "arHtml": "<h3>الخطوة 4: النموذج الأولي (Prototype)</h3><p>تعريف</p><p>النموذج الأولي: نسخة سريعة ورخيصة من الحل نجرّبها، وليست المنتج النهائي.</p><p>في مثالنا: ترسم شاشة «حصتي الجاية» على ورقة في 5 دقائق، دون أي برمجة.</p><p>لماذا الورقة؟ لأن تعديل رسمة أسهل كثيرًا من تعديل كود كامل.</p>",
+    "enHtml": "<h3>Step 4: Prototype</h3><p>DEFINITION</p><p>Prototype: a quick, cheap version of the solution that we try out; it is not the final product.</p><p>In our example: you draw the “My Next Class” screen on paper in 5 minutes, without any programming.</p><p>Why paper? Because changing a sketch is much easier than changing a whole program.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-041-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-041-en.m4a"
+   },
+   {
+    "no": 42,
+    "title": "تابع: التفكير التصميمي: انظر بعين المستخدم",
+    "image": "/learn/interactive/4-4/pages/page-042.svg",
+    "arHtml": "<h3>الخطوة 5: الاختبار (Test)</h3><p>تعريف</p><p>الاختبار: تجربة النموذج الأولي مع مستخدمين حقيقيين، وجمع ملاحظاتهم، ومراقبة ما يفعلونه.</p><p>في مثالنا: تعطي الورقة لزميل، وتطلب منه أن يجد حصته القادمة، وتلاحظ أين يتردد دون أن تساعده.</p><p>نصيحة: راقب ما يفعله المستخدم، لا ما يقوله فقط.</p>",
+    "enHtml": "<h3>Step 5: Test</h3><p>DEFINITION</p><p>Test: trying the prototype with real users, collecting their feedback, and watching what they do.</p><p>In our example: you give the sheet to a classmate, ask them to find their next class, and notice where they hesitate without helping them.</p><p>Tip: watch what the user does, not only what they say.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-042-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-042-en.m4a"
+   },
+   {
+    "no": 43,
+    "title": "تابع: التفكير التصميمي: انظر بعين المستخدم",
+    "image": "/learn/interactive/4-4/pages/page-043.svg",
+    "arHtml": "<h3>طريقة للحفظ</h3><p>بالعربية: «حِسّ وحدّد، فكّر واصنع وجرّب.»</p><p>بالإنجليزية: Every Detective ‏Investigates Problems Thoroughly، أي «كل محقق يفحص المشكلات بدقة».</p><p>الحروف الأولى E-D-I-P-T هي الحروف الأولى من أسماء الخطوات الخمس.</p><p>والمصمم يشبه المحقق فعلًا: يبحث عن الدليل قبل أن يحكم.</p>",
+    "enHtml": "<h3>MEMORY TRICK</h3><p>In Arabic: “Feel and define, think, make, and try.”</p><p>In English: Every Detective Investigates Problems Thoroughly.</p><p>The first letters E-D-I-P-T are the first letters of the names of the five steps.</p><p>A designer really is like a detective: they look for evidence before they judge.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-043-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-043-en.m4a"
+   },
+   {
+    "no": 44,
+    "title": "تابع: التفكير التصميمي: انظر بعين المستخدم",
+    "image": "/learn/interactive/4-4/pages/page-044.svg",
+    "arHtml": "<h3>ليست سلّمًا في اتجاه واحد</h3><p>الخطوات الخمس ليست سلّمًا تصعده مرة واحدة؛ يمكنك الرجوع بينها في أي وقت.</p><p>مثال: إذا فشل زميلك في استخدام نموذجك، فقد تعود إلى التعاطف لأنك لم تفهم المستخدم جيدًا، أو إلى التعريف لأنك عرّفت المشكلة خطأ.</p><p>التفكير التصميمي مثل GPS: إذا أخطأت الطريق، يعيد حساب المسار.</p>",
+    "enHtml": "<h3>Not a One-Way Ladder</h3><p>The five steps are not a ladder you climb once; you can go back between them at any time.</p><p>Example: if your classmate fails to use your prototype, you may go back to Empathize because you did not understand the user well, or to Define because you stated the problem wrongly.</p><p>Design thinking is like a GPS: if you take a wrong turn, it recalculates the route.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-044-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-044-en.m4a"
+   },
+   {
+    "no": 45,
+    "title": "تابع: التفكير التصميمي: انظر بعين المستخدم",
+    "image": "/learn/interactive/4-4/pages/page-045.svg",
+    "arHtml": "<h3>درجات النموذج الأولي</h3><p>منخفض الدقة (Low-fidelity)</p><p>عالي الدقة (High-fidelity)</p><p>رسم بسيط بالورقة والقلم</p><p>قريب من الشكل النهائي بالألوان والتفاعل</p><p>لاختبار الفكرة بسرعة في البداية</p><p>لاختبار التفاصيل قبل البرمجة النهائية</p>",
+    "enHtml": "<h3>Levels of Prototype</h3><p>Low-fidelity</p><p>High-fidelity</p><p>A simple pen-and-paper sketch</p><p>Close to the final look, with colors and interaction</p><p>To test the idea quickly at the start</p><p>To test details before final programming</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-045-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-045-en.m4a"
+   },
+   {
+    "no": 46,
+    "title": "تابع: التفكير التصميمي: انظر بعين المستخدم",
+    "image": "/learn/interactive/4-4/pages/page-046.svg",
+    "arHtml": "<h3>تعريف</h3><p>المخطط الهيكلي (Wireframe): رسم تخطيطي يوضح أماكن العناصر في صفحة الويب، دون ألوان أو صور أو تفاصيل.</p><p>يشبه المخطط الهيكلي رسم المهندس لتوزيع الغرف قبل بناء البيت.</p><p>العنوان</p><p>صورة</p><p>زر</p>",
+    "enHtml": "<h3>DEFINITION</h3><p>Wireframe: a layout sketch that shows where the elements go on a web page, without colors, images, or details.</p><p>A wireframe is like an engineer&#x27;s plan of the rooms before building a house.</p><p>Heading</p><p>Image</p><p>Button</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-046-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-046-en.m4a"
+   },
+   {
+    "no": 47,
+    "title": "تابع: التفكير التصميمي: انظر بعين المستخدم",
+    "image": "/learn/interactive/4-4/pages/page-047.svg",
+    "arHtml": "<h3>تعريف</h3><p>التقييم الاستدلالي (Heuristic Evaluation): أن يفحص خبراءُ واجهةَ المستخدم ويكتشفوا مشكلاتها اعتمادًا على قواعد عملية معروفة.</p><p>مثال: خبير يقول: «الزر صغير، ولا يظهر بوضوح على هذه الخلفية.»</p>",
+    "enHtml": "<h3>DEFINITION</h3><p>Heuristic Evaluation: experts examine a user interface and find its problems based on well-known rules of thumb.</p><p>Example: an expert says, “The button is small and does not stand out on this background.”</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-047-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-047-en.m4a"
+   },
+   {
+    "no": 48,
+    "title": "تابع: التفكير التصميمي: انظر بعين المستخدم",
+    "image": "/learn/interactive/4-4/pages/page-048.svg",
+    "arHtml": "<h3>انتبه في الامتحان</h3><p>في سؤال يطلب الوصف الأفضل للتفكير التصميمي، قد تجد بين الخيارات الخاطئة وصفًا لهذه الطرق الثلاث:</p><p>تحليل الاستخدام = أرقام عن سلوك الزوار.</p><p>التقييم الاستدلالي = خبراء وقواعد عملية.</p><p>المخطط الهيكلي = رسم لأماكن العناصر.</p><p>التفكير التصميمي = منظور المستخدم.</p>",
+    "enHtml": "<h3>EXAM ALERT</h3><p>In a question asking for the best description of design thinking, you may find these three methods among the wrong options:</p><p>Web analytics = numbers about visitor behavior.</p><p>Heuristic evaluation = experts and rules of thumb.</p><p>Wireframe = a sketch of where elements go.</p><p>Design thinking = the user&#x27;s perspective.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-048-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-048-en.m4a"
+   },
+   {
+    "no": 49,
+    "title": "تابع: التفكير التصميمي: انظر بعين المستخدم",
+    "image": "/learn/interactive/4-4/pages/page-049.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>اشتهر نموذج الأنماط الخمسة عن طريق معهد التصميم في جامعة ستانفورد (d.school).</p><p>وتوجد نماذج أخرى للتفكير التصميمي بثلاث مراحل أو أربع أو ست؛ ولهذا يقول درسك إنه «نموذج شائع»، لا النموذج الوحيد.</p>",
+    "enHtml": "<h3>DID YOU KNOW?</h3><p>The five-mode model became famous through the design institute at Stanford University (the d.school).</p><p>There are other design thinking models with three, four, or six stages; that is why your lesson calls it “a common model”, not the only model.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-049-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-049-en.m4a"
+   },
+   {
+    "no": 50,
+    "title": "تابع: التفكير التصميمي: انظر بعين المستخدم",
+    "image": "/learn/interactive/4-4/pages/page-050.svg",
+    "arHtml": "<h3>جرّب بنفسك</h3><p>حدّد خطوة التفكير التصميمي في كل عبارة:</p><p>«رسمنا الشاشة على ورقة في 5 دقائق.»</p><p>«سألنا 6 طلاب عن أصعب شيء في الموقع.»</p><p>«كتبنا 15 فكرة دون أن ننتقد أيًّا منها.»</p><p>«كتبنا: الطالب يحتاج أن يجد رابط التسجيل من الموبايل بسرعة.»</p><p>«طلبنا من زميل أن يجرب الرسمة، ولاحظنا أين تردد.»</p>",
+    "enHtml": "<h3>TRY IT YOURSELF</h3><p>Identify the design thinking step in each statement:</p><p>“We drew the screen on paper in 5 minutes.”</p><p>“We asked 6 students about the hardest thing on the site.”</p><p>“We wrote 15 ideas without criticizing any of them.”</p><p>“We wrote: the student needs to find the sign-up link on a phone quickly.”</p><p>“We asked a classmate to try the sketch and noticed where they hesitated.”</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-050-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-050-en.m4a"
+   },
+   {
+    "no": 51,
+    "title": "اختبار A/B: الميزان الذي يحكم بالأرقام",
+    "image": "/learn/interactive/4-4/pages/page-051.svg",
+    "arHtml": "<h3>اختبار A/B: الميزان الذي يحكم بالأرقام</h3><p>تعريف</p><p>اختبار A/B: تجربة تقارن نسختين بينهما فرق محدد، تُعرضان على مستخدمين حقيقيين موزعين عشوائيًا، ثم يُحكم بينهما بمقياس حُدِّد مسبقًا.</p><p>الأرقام هي التي تقرر، لا الذوق.</p>",
+    "enHtml": "<h3>A/B Testing: The Scale That Judges with Numbers</h3><p>DEFINITION</p><p>A/B testing: an experiment that compares two versions with a specific difference between them, shown to real users divided at random, and then judged by a metric set in advance.</p><p>Numbers decide, not taste.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-051-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-051-en.m4a"
+   },
+   {
+    "no": 52,
+    "title": "تابع: اختبار A/B: الميزان الذي يحكم بالأرقام",
+    "image": "/learn/interactive/4-4/pages/page-052.svg",
+    "arHtml": "<h3>تعريفات</h3><p>النسخة الضابطة (Control - A): النسخة الحالية الأصلية، وهي التي نقارن بها.</p><p>النسخة التجريبية (Variant - B): النسخة الجديدة التي فيها التغيير.</p><p>مثال: الزر الأحمر الموجود حاليًا هو النسخة A، والزر الأزرق الجديد هو النسخة B.</p>",
+    "enHtml": "<h3>DEFINITIONS</h3><p>Control (A): the current, original version; it is the one we compare against.</p><p>Variant (B): the new version that contains the change.</p><p>Example: the red button that exists now is version A, and the new blue button is version B.</p><p>A</p><p>B</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-052-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-052-en.m4a"
+   },
+   {
+    "no": 53,
+    "title": "تابع: اختبار A/B: الميزان الذي يحكم بالأرقام",
+    "image": "/learn/interactive/4-4/pages/page-053.svg",
+    "arHtml": "<h3>تعريف</h3><p>الفرضية (Hypothesis): توقّع مكتوب قبل التجربة، يمكن أن تثبته النتائج أو تنفيه.</p><p>مثال: «الزر الأزرق سيرفع نسبة النقر، لأنه أوضح على الخلفية البيضاء.»</p><p>لاحظ أن الفرضية الجيدة فيها توقّع وسبب.</p>",
+    "enHtml": "<h3>DEFINITION</h3><p>Hypothesis: a written prediction made before the experiment, which the results can prove or disprove.</p><p>Example: “The blue button will raise the click-through rate, because it stands out more on the white background.”</p><p>Notice that a good hypothesis has a prediction and a reason.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-053-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-053-en.m4a"
+   },
+   {
+    "no": 54,
+    "title": "تابع: اختبار A/B: الميزان الذي يحكم بالأرقام",
+    "image": "/learn/interactive/4-4/pages/page-054.svg",
+    "arHtml": "<h3>مثال: الصورة المصغرة للفيديو</h3><p>صانع محتوى على منصة فيديو لديه صورتان مصغرتان لفيديو واحد: الصورة A وهو مبتسم، والصورة B وهو متفاجئ.</p><p>بدل أن يسأل أصحابه «أيهما أجمل؟»، يعرض الصورة A على نصف المشاهدين، والصورة B على النصف الآخر، ثم يقارن نسبة النقر في الحالتين.</p>",
+    "enHtml": "<h3>Example: The Video Thumbnail</h3><p>A content creator on a video platform has two thumbnails for one video: image A with him smiling, and image B with him surprised.</p><p>Instead of asking his friends “Which one is nicer?”, he shows image A to half of the viewers and image B to the other half, then compares the click-through rate in both cases.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-054-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-054-en.m4a"
+   },
+   {
+    "no": 55,
+    "title": "تابع: اختبار A/B: الميزان الذي يحكم بالأرقام",
+    "image": "/learn/interactive/4-4/pages/page-055.svg",
+    "arHtml": "<h3>لماذا نغيّر عنصرًا واحدًا؟</h3><p>زادت أمك الملح والشطة والجبنة في طبق المكرونة مرة واحدة، فصار الطبق رائعًا.</p><p>أيّ الثلاثة كان السبب؟ لن تعرف!</p><p>تعريف</p><p>حزمة التغييرات (Bundle of Changes): تغيير عدة عناصر معًا في النسخة B؛ فتعرف أثر المجموعة كلها، لا أثر كل عنصر وحده.</p>",
+    "enHtml": "<h3>Why Change One Element?</h3><p>Your mother added more salt, chili, and cheese to the pasta dish all at once, and the dish became delicious.</p><p>Which of the three was the reason? You will not know!</p><p>DEFINITION</p><p>Bundle of Changes: changing several elements together in version B; you learn the effect of the whole group, not the effect of each element alone.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-055-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-055-en.m4a"
+   },
+   {
+    "no": 56,
+    "title": "تابع: اختبار A/B: الميزان الذي يحكم بالأرقام",
+    "image": "/learn/interactive/4-4/pages/page-056.svg",
+    "arHtml": "<h3>القاعدة الدقيقة: لتعرف أثر عنصر واحد، غيّر عنصرًا واحدًا فقط بين النسختين.</h3><p>أما إذا أردت أن تعرف هل التصميم الجديد كله أفضل من القديم، فيمكنك اختبار حزمة تغييرات، لكنك لن تعرف أي جزء منها صنع الفرق.</p><p>إذن القاعدة مرتبطة بسؤالك: ماذا تريد أن تعرف؟</p>",
+    "enHtml": "<h3>The precise rule: to know the effect of one element, change only one element between the two versions.</h3><p>But if you want to know whether the whole new design is better than the old one, you can test a bundle of changes, though you will not know which part made the difference.</p><p>So the rule depends on your question: what do you want to know?</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-056-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-056-en.m4a"
+   },
+   {
+    "no": 57,
+    "title": "تابع: اختبار A/B: الميزان الذي يحكم بالأرقام",
+    "image": "/learn/interactive/4-4/pages/page-057.svg",
+    "arHtml": "<h3>قاعدة «العينات الأربع» لاختبار A/B سليم</h3><p>عنصر: فرق واحد واضح، لتعرف سبب النتيجة.</p><p>عدّاد: مقياس يُحدَّد قبل الاختبار، حتى لا تختار بعده الرقم الذي يعجبك.</p><p>عشوائية: توزيع الزوار بالقرعة، لتكون المجموعتان متشابهتين.</p><p>عيّنة كافية: عدد كافٍ من المستخدمين، لأن 5 زوار لا يكفون للحكم.</p>",
+    "enHtml": "<h3>The Four E&#x27;s of a Sound A/B Test</h3><p>Element: one clear difference, so you know the cause of the result.</p><p>Exact metric: a metric set before the test, so you do not pick the number you like afterwards.</p><p>Even split: assigning visitors at random, so the two groups are alike.</p><p>Enough users: a large enough number of users, because 5 visitors are not enough to judge.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-057-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-057-en.m4a"
+   },
+   {
+    "no": 58,
+    "title": "تابع: اختبار A/B: الميزان الذي يحكم بالأرقام",
+    "image": "/learn/interactive/4-4/pages/page-058.svg",
+    "arHtml": "<h3>تعريف</h3><p>التوزيع العشوائي (Randomization): توزيع الزوار على النسختين بالصدفة، مثل القرعة، لتكون المجموعتان متشابهتين.</p><p>مثال على الخطأ: لو عرضت النسخة A على زوار الصباح والنسخة B على زوار الليل، فقد يكون الفرق سببه الوقت لا التصميم.</p>",
+    "enHtml": "<h3>DEFINITION</h3><p>Randomization: assigning visitors to the two versions by chance, like a lottery, so the two groups are alike.</p><p>An example of a mistake: if you show version A to morning visitors and version B to night visitors, the difference may be caused by the time, not the design.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-058-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-058-en.m4a"
+   },
+   {
+    "no": 59,
+    "title": "تابع: اختبار A/B: الميزان الذي يحكم بالأرقام",
+    "image": "/learn/interactive/4-4/pages/page-059.svg",
+    "arHtml": "<h3>تعريف</h3><p>العينة الكافية (Sufficient Sample): عدد من المستخدمين يكفي لتكون النتيجة موثوقة، لا مجرد صدفة.</p><p>لو رميت عملة 4 مرات فظهرت «صورة» 3 مرات، فهل العملة مغشوشة؟ لا، فالعدد أقل من أن يكفي للحكم.</p><p>لذلك حدّد حجم العينة قبل الاختبار، ولا توقف الاختبار مبكرًا لمجرد أن إحدى النسختين تتقدم.</p>",
+    "enHtml": "<h3>DEFINITION</h3><p>Sufficient Sample: a number of users large enough for the result to be reliable, not just chance.</p><p>If you toss a coin 4 times and get “heads” 3 times, is the coin unfair? No, the number is too small to judge.</p><p>So set the sample size before the test, and do not stop the test early just because one version is ahead.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-059-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-059-en.m4a"
+   },
+   {
+    "no": 60,
+    "title": "تابع: اختبار A/B: الميزان الذي يحكم بالأرقام",
+    "image": "/learn/interactive/4-4/pages/page-060.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>الدلالة الإحصائية (Statistical Significance): أن يكون الفرق بين النسختين كبيرًا بما يكفي لنستبعد أنه حدث صدفة.</p><p>ويحكم المحللون عليها بأدوات إحصائية؛ ولهذا لا يكفي أن تكون إحدى النسختين أعلى قليلًا.</p>",
+    "enHtml": "<h3>DID YOU KNOW?</h3><p>Statistical Significance: when the difference between the two versions is large enough for us to rule out that it happened by chance.</p><p>Analysts judge it with statistical tools; that is why it is not enough for one version to be slightly higher.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-060-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-060-en.m4a"
+   },
+   {
+    "no": 61,
+    "title": "تابع: اختبار A/B: الميزان الذي يحكم بالأرقام",
+    "image": "/learn/interactive/4-4/pages/page-061.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>الاختبار متعدد المتغيرات (Multivariate Testing): تجربة تختبر تركيبات من عدة عناصر معًا، مثل 4 ألوان × 3 عناوين = 12 نسخة.</p><p>ولهذا يحتاج إلى عدد أكبر بكثير من الزوار مقارنة باختبار A/B.</p>",
+    "enHtml": "<h3>DID YOU KNOW?</h3><p>Multivariate Testing: an experiment that tests combinations of several elements together, such as 4 colors × 3 headings = 12 versions.</p><p>That is why it needs many more visitors than an A/B test.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-061-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-061-en.m4a"
+   },
+   {
+    "no": 62,
+    "title": "تابع: اختبار A/B: الميزان الذي يحكم بالأرقام",
+    "image": "/learn/interactive/4-4/pages/page-062.svg",
+    "arHtml": "<h3>العين تكتشف، والميزان يحكم</h3><p>التفكير التصميمي يساعدك على اكتشاف المشكلة وتوليد الحلول، واختبار A/B يساعدك على الحكم بين حلّين بالأرقام.</p><p>مثال: اكتشفت بالتعاطف أن الزر صعب الرؤية، فولّدت فكرتين، ثم حسمت بينهما باختبار A/B.</p>",
+    "enHtml": "<h3>The Eye Discovers, the Scale Judges</h3><p>Design thinking helps you discover the problem and generate solutions, and A/B testing helps you judge between two solutions with numbers.</p><p>Example: through empathy you discovered that the button is hard to see, so you came up with two ideas, then settled between them with an A/B test.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-062-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-062-en.m4a"
+   },
+   {
+    "no": 63,
+    "title": "تابع: اختبار A/B: الميزان الذي يحكم بالأرقام",
+    "image": "/learn/interactive/4-4/pages/page-063.svg",
+    "arHtml": "<h3>جرّب بنفسك: اكتشف الخطأ</h3><p>أي قاعدة من «العينات الأربع» خالفتها كل تجربة؟ أم أنها سليمة؟</p><p>«عرضنا النسخة A يوم الجمعة، والنسخة B يوم الاثنين.»</p><p>«غيّرنا اللون والعنوان والصورة معًا لنعرف أثر اللون.»</p><p>«أوقفنا الاختبار بعد 20 زائرًا لأن B كانت متقدمة.»</p><p>«حددنا المقياس قبل الاختبار، ووزعنا عددًا كافيًا من الزوار بالقرعة، وغيّرنا عنصرًا واحدًا.»</p>",
+    "enHtml": "<h3>TRY IT YOURSELF: SPOT THE MISTAKE</h3><p>Which of the Four E&#x27;s did each experiment break? Or is it sound?</p><p>“We showed version A on Friday and version B on Monday.”</p><p>“We changed the color, the heading, and the image together to find the effect of the color.”</p><p>“We stopped the test after 20 visitors because B was ahead.”</p><p>“We set the metric before the test, assigned enough visitors at random, and changed one element.”</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-063-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-063-en.m4a"
+   },
+   {
+    "no": 64,
+    "title": "الأدوات الثلاث معًا",
+    "image": "/learn/interactive/4-4/pages/page-064.svg",
+    "arHtml": "<h3>الأدوات الثلاث معًا</h3><p>الأدوات الثلاث لا تعمل منفصلة، بل تتعاون في قصة واحدة.</p><p>يمكنك أن تستخدم العين في خطوة «خطّط» لتفهم المشكلة وتولّد الأفكار، والميزان في خطوتي «نفّذ» و«تحقّق» لتقارن بين فكرتين بالأرقام.</p><p>خطّط</p><p>نفّذ</p><p>تحقّق</p><p>تصرّف</p>",
+    "enHtml": "<h3>The Three Tools Together</h3><p>The three tools do not work separately; they work together in one story.</p><p>You can use the eye in the “Plan” step to understand the problem and generate ideas, and the scale in the “Do” and “Check” steps to compare two ideas with numbers.</p><p>Plan</p><p>Do</p><p>Check</p><p>Act</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-064-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-064-en.m4a"
+   },
+   {
+    "no": 65,
+    "title": "تابع: الأدوات الثلاث معًا",
+    "image": "/learn/interactive/4-4/pages/page-065.svg",
+    "arHtml": "<h3>العجلة هي الإطار الكبير، والعين والميزان يعملان داخلها.</h3><p>قصة كاملة: صفحة فعالية النادي</p><p>صفحة الفعالية السنوية لناديك المدرسي يسجّل من خلالها عدد قليل من الطلاب.</p><p>تبدأ بالقياس: 3 فقط من كل 10 زملاء يجدون رابط التسجيل خلال 5 ثوانٍ؛ وهذا هو خط الأساس.</p>",
+    "enHtml": "<h3>The wheel is the big frame, and the eye and the scale work inside it.</h3><p>A Full Story: The Club Event Page</p><p>Few students sign up through your school club&#x27;s yearly event page.</p><p>You start by measuring: only 3 of every 10 classmates find the sign-up link within 5 seconds; this is the baseline.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-065-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-065-en.m4a"
+   },
+   {
+    "no": 66,
+    "title": "تابع: الأدوات الثلاث معًا",
+    "image": "/learn/interactive/4-4/pages/page-066.svg",
+    "arHtml": "<h3>1 العين (خطّط): تراقب زملاءك فتكتشف أن رابط التسجيل مختفٍ أسفل الصفحة على شاشة الموبايل.</h3><p>2 تولّد فكرتين: زر تسجيل كبير أعلى الصفحة، أو زر ثابت يظهر دائمًا أسفل الشاشة.</p>",
+    "enHtml": "<h3>1 The eye (Plan): you watch your classmates and discover that the sign-up link is hidden at the bottom of the page on a phone screen.</h3><p>2 You come up with two ideas: a big sign-up button at the top of the page, or a fixed button always shown at the bottom of the screen.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-066-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-066-en.m4a"
+   },
+   {
+    "no": 67,
+    "title": "تابع: الأدوات الثلاث معًا",
+    "image": "/learn/interactive/4-4/pages/page-067.svg",
+    "arHtml": "<h3>3 الميزان (نفّذ وتحقّق): تختبر الفكرتين باختبار A/B على زوار موزعين عشوائيًا، والمقياس هو نسبة النقر على زر التسجيل.</h3><p>4 العجلة (تصرّف): تعتمد الزر الفائز، ثم تقيس من جديد، وتبدأ دورة جديدة لمشكلة أخرى.</p><p>لاحظ: العين اكتشفت، والميزان حكم، والعجلة كرّرت.</p>",
+    "enHtml": "<h3>3 The scale (Do and Check): you test the two ideas with an A/B test on randomly assigned visitors, and the metric is the click-through rate on the sign-up button.</h3><p>4 The wheel (Act): you adopt the winning button, measure again, and start a new cycle for another problem.</p><p>Notice: the eye discovered, the scale judged, and the wheel repeated.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-067-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-067-en.m4a"
+   },
+   {
+    "no": 68,
+    "title": "فخاخ الامتحان: لا تقع فيها",
+    "image": "/learn/interactive/4-4/pages/page-068.svg",
+    "arHtml": "<h3>فخاخ الامتحان: لا تقع فيها</h3><p>هذه أشهر الأخطاء في أسئلة الدرس، ومع كل فخ جملة تنقذك.</p><p>«قِس معدل الارتداد بعد التغيير» خطوة تصرّف؟ خطأ، بل تحقّق؛ تذكّر: قِس = تحقّق دائمًا.</p><p>«فكّر في إجراء تحسين آخر» خطوة تحقّق؟ خطأ، بل تصرّف؛ تذكّر: قرار أو خطوة تالية = تصرّف.</p>",
+    "enHtml": "<h3>Exam Traps: Don&#x27;t Fall for Them</h3><p>Here are the most common mistakes in this lesson&#x27;s questions, each with a sentence that saves you.</p><p>“Measure the bounce rate after the change” is Act? Wrong, it is Check; remember: measure = always Check.</p><p>“Consider another improvement measure” is Check? Wrong, it is Act; remember: a decision or next step = Act.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-068-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-068-en.m4a"
+   },
+   {
+    "no": 69,
+    "title": "تابع: فخاخ الامتحان: لا تقع فيها",
+    "image": "/learn/interactive/4-4/pages/page-069.svg",
+    "arHtml": "<h3>«حدّد هدف خفض معدل الارتداد بنسبة <bdi>10%</bdi>» خطوة نفّذ؟ خطأ، بل خطّط؛ تذكّر: هدف = خطة.</h3><p>«دورة PDCA تكتمل بعد تنفيذ واحد»؟ خطأ؛ تذكّر: العجلة لا تدور مرة واحدة فقط.</p><p>«التفكير التصميمي يحل المشكلات من منظور المطوّر»؟ خطأ، بل من منظور المستخدم؛ تذكّر: العين عين المستخدم.</p>",
+    "enHtml": "<h3>“Set the goal of reducing the bounce rate by 10%” is Do? Wrong, it is Plan; remember: goal = plan.</h3><p>“The PDCA cycle is complete after one execution”? Wrong; remember: the wheel does not turn just once.</p><p>“Design thinking solves problems from the developer&#x27;s perspective”? Wrong, it is the user&#x27;s perspective; remember: the eye is the user&#x27;s eye.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-069-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-069-en.m4a"
+   },
+   {
+    "no": 70,
+    "title": "تابع: فخاخ الامتحان: لا تقع فيها",
+    "image": "/learn/interactive/4-4/pages/page-070.svg",
+    "arHtml": "<h3>«خطوات التفكير التصميمي صارمة في اتجاه واحد»؟ خطأ، فيمكن الرجوع بينها؛ تذكّر: GPS يعيد حساب المسار.</h3><p>«تغيير عدة عناصر معًا يكشف أثر كل عنصر»؟ خطأ، بل يكشف أثر الحزمة كلها؛ تذكّر: طبق المكرونة.</p><p>«نحكم على اختبار A/B بعد عدد قليل من الزوار»؟ خطأ، بل بعد عينة كافية؛ تذكّر: العملة المرمية 4 مرات.</p>",
+    "enHtml": "<h3>“Design thinking steps are strict and one-way”? Wrong, you can go back between them; remember: a GPS recalculates the route.</h3><p>“Changing several elements together shows the effect of each one”? Wrong, it shows the effect of the whole bundle; remember: the pasta dish.</p><p>“We judge an A/B test after only a few visitors”? Wrong, only after a sufficient sample; remember: the coin tossed 4 times.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-070-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-070-en.m4a"
+   },
+   {
+    "no": 71,
+    "title": "تابع: فخاخ الامتحان: لا تقع فيها",
+    "image": "/learn/interactive/4-4/pages/page-071.svg",
+    "arHtml": "<h3>«الموقع المثالي من البداية لا يحتاج إلى تحسين»؟ خطأ؛ تذكّر: أول طبق كشري ليس أفضل طبق.</h3><p>«يكفي تحسين الشكل البصري فقط»؟ خطأ، فالتحسين يشمل السهولة والمحتوى والسرعة أيضًا.</p>",
+    "enHtml": "<h3>“A perfect website from the start needs no improvement”? Wrong; remember: the first koshari dish is not the best dish.</h3><p>“Improving only the visual design is enough”? Wrong, improvement also covers ease of use, content, and speed.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-071-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-071-en.m4a"
+   },
+   {
+    "no": 72,
+    "title": "تابع: فخاخ الامتحان: لا تقع فيها",
+    "image": "/learn/interactive/4-4/pages/page-072.svg",
+    "arHtml": "<h3>قاعدة الكلمات المطلقة</h3><p>في أسئلة الاختيار من متعدد، ضع موضع الشك أي خيار فيه كلمات مثل «فقط» أو «وحده» أو «لا حاجة» أو «مرة واحدة».</p><p>لأن الدرس كله ضد الحلول المطلقة: التحسين يتكرر ولا يتوقف.</p><p>مثال: «ينبغي أن تتم جميع التحسينات باختبار A/B وحده» خيار خاطئ.</p>",
+    "enHtml": "<h3>THE ABSOLUTE WORDS RULE</h3><p>In multiple-choice questions, be suspicious of any option with words like “only”, “alone”, “no need”, or “once”.</p><p>Because the whole lesson is against absolute answers: improvement repeats and does not stop.</p><p>Example: “All improvements should be done with A/B testing alone” is a wrong option.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-072-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-072-en.m4a"
+   },
+   {
+    "no": 73,
+    "title": "الإجابة النموذجية لسؤال الـ 6 درجات",
+    "image": "/learn/interactive/4-4/pages/page-073.svg",
+    "arHtml": "<h3>الإجابة النموذجية لسؤال الـ 6 درجات</h3><p>سؤال على نمط الامتحان</p><p>اشرح لماذا يحسّن فريق موقع إلكتروني عمله عبر دورات PDCA متكررة بدلًا من محاولة بناء موقع مثالي دفعة واحدة. [6 درجات]</p><p>إجابتك تتكون من 6 أفكار، ولكل فكرة درجة واحدة.</p>",
+    "enHtml": "<h3>Model Answer for the 6-Mark Question</h3><p>EXAM-STYLE QUESTION</p><p>Explain why a website team improves in repeated PDCA cycles instead of trying to build a perfect site in one go. [6]</p><p>Your answer has 6 ideas, and each idea earns one mark.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-073-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-073-en.m4a"
+   },
+   {
+    "no": 74,
+    "title": "تابع: الإجابة النموذجية لسؤال الـ 6 درجات",
+    "image": "/learn/interactive/4-4/pages/page-074.svg",
+    "arHtml": "<h3>1 النسخة الأولى من الموقع مجرد تخمين، ولا يعرف الفريق ما يناسب المستخدمين قبل الاستخدام الفعلي.</h3><p>2 في خطوة «خطّط» يحدد الفريق هدفًا قابلًا للقياس، ويختار تغييرًا محددًا.</p><p>3 في خطوة «نفّذ» يطبّق الفريق التغيير على الموقع.</p><p>4 في خطوة «تحقّق» يقيس النتيجة ويقارنها بخط الأساس وبالهدف، فيعرف بالدليل لا بالرأي هل نجح التغيير.</p>",
+    "enHtml": "<h3>1 The first version of the site is only a guess, and the team does not know what suits users before actual use.</h3><p>2 In the “Plan” step, the team sets a measurable goal and chooses a specific change.</p><p>3 In the “Do” step, the team applies the change to the site.</p><p>4 In the “Check” step, it measures the result and compares it with the baseline and the goal, so it knows from evidence, not opinion, whether the change worked.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-074-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-074-en.m4a"
+   },
+   {
+    "no": 75,
+    "title": "تابع: الإجابة النموذجية لسؤال الـ 6 درجات",
+    "image": "/learn/interactive/4-4/pages/page-075.svg",
+    "arHtml": "<h3>5 في خطوة «تصرّف» يعتمد ما نجح، أو يعدّل الخطة، ويحدد الخطوة التالية.</h3><p>6 التكرار يجعل التحسينات الصغيرة تتراكم، ويقلل خطر إضاعة الوقت والجهد على تغيير كبير قد يفشل.</p><p>نصيحة: اكتب اسم كل خطوة بوضوح، لأن المصحح يبحث عن الكلمات المفتاحية: قياس النتائج، والتصرف بناءً عليها.</p>",
+    "enHtml": "<h3>5 In the “Act” step, it adopts what worked or revises the plan, and decides the next step.</h3><p>6 Repetition lets small improvements add up and reduces the risk of wasting time and effort on a big change that may fail.</p><p>Tip: write the name of each step clearly, because the marker looks for the key words: measuring results and acting on them.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-075-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-075-en.m4a"
+   },
+   {
+    "no": 76,
+    "title": "خذ الدرس معك",
+    "image": "/learn/interactive/4-4/pages/page-076.svg",
+    "arHtml": "<h3>خذ الدرس معك</h3><p>مشروعك الشخصي: PDCA على نفسك</p><p>طبّق الدورة على نفسك هذا الأسبوع، لتتحول المعلومة من درس للامتحان إلى مهارة للحياة.</p><p>1 اختر عادة واحدة تريد تحسينها، مثل وقت نومك، أو ساعات استخدام الموبايل، أو درجتك في مادة.</p>",
+    "enHtml": "<h3>Take the Lesson With You</h3><p>Your Personal Project: PDCA on Yourself</p><p>Apply the cycle to yourself this week, so the lesson turns from exam information into a life skill.</p><p>1 Choose one habit you want to improve, such as your bedtime, your phone hours, or your grade in a subject.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-076-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-076-en.m4a"
+   },
+   {
+    "no": 77,
+    "title": "تابع: خذ الدرس معك",
+    "image": "/learn/interactive/4-4/pages/page-077.svg",
+    "arHtml": "<h3>2 اكتب خط الأساس اليوم برقم، مثل «أستخدم الموبايل 5 ساعات يوميًا».</h3><p>3 اكتب هدفًا برقم (خطّط)، وطبّق تغييرًا واحدًا فقط طوال الأسبوع (نفّذ).</p><p>4 بعد أسبوع، قِس النتيجة وقارنها بخط الأساس وبالهدف (تحقّق).</p><p>5 قرّر: اعتمد التغيير إن نجح، أو عدّله، ثم ابدأ دورة جديدة (تصرّف).</p>",
+    "enHtml": "<h3>2 Write today&#x27;s baseline as a number, such as “I use my phone 5 hours a day”.</h3><p>3 Write a goal as a number (Plan), and apply only one change all week (Do).</p><p>4 After a week, measure the result and compare it with the baseline and the goal (Check).</p><p>5 Decide: keep the change if it worked or adjust it, then start a new cycle (Act).</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-077-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-077-en.m4a"
+   },
+   {
+    "no": 78,
+    "title": "تابع: خذ الدرس معك",
+    "image": "/learn/interactive/4-4/pages/page-078.svg",
+    "arHtml": "<h3>بطاقة الحفظ</h3><p>العين = التفكير التصميمي: حِسّ وحدّد، فكّر واصنع وجرّب.</p><p>الميزان = اختبار A/B: عنصر، عدّاد، عشوائية، عيّنة كافية.</p><p>العجلة = دورة PDCA: خطّط، نفّذ، تحقّق، تصرّف… ثم كرّر.</p><p>القاعدة الذهبية: لا تخمّن… قِس، جرّب، كرّر.</p>",
+    "enHtml": "<h3>MEMORY CARD</h3><p>The eye = design thinking: Empathize, Define, Ideate, Prototype, Test.</p><p>The scale = A/B testing: Element, Exact metric, Even split, Enough users.</p><p>The wheel = the PDCA cycle: Plan, Do, Check, Act… then repeat.</p><p>The golden rule: Don&#x27;t guess… measure, try, repeat.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-078-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-078-en.m4a"
+   },
+   {
+    "no": 79,
+    "title": "إجابات «جرّب بنفسك»",
+    "image": "/learn/interactive/4-4/pages/page-079.svg",
+    "arHtml": "<h3>إجابات «جرّب بنفسك»</h3><p>رأي أم دليل؟ (الصفحة 11)</p><p>1 رأي، لأنه يبدأ بـ «أظن» ولا يحتوي على رقم.</p><p>2 دليل من بيانات الاستخدام، لأنه أرقام تسجّل ما فعله الزوار.</p><p>3 دليل من ملاحظات المستخدمين، لأنه ما قاله المستخدمون مع عدد محدد.</p><p>رأي</p><p>دليل</p>",
+    "enHtml": "<h3>Answers to “Try It Yourself”</h3><p>Opinion or Evidence? (Page 11)</p><p>1 Opinion, because it starts with “I think” and has no number.</p><p>2 Evidence from usage data, because it is numbers that record what visitors did.</p><p>3 Evidence from user feedback, because it is what users said, with a specific count.</p><p>Opinion</p><p>Evidence</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-079-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-079-en.m4a"
+   },
+   {
+    "no": 80,
+    "title": "تابع: إجابات «جرّب بنفسك»",
+    "image": "/learn/interactive/4-4/pages/page-080.svg",
+    "arHtml": "<h3>احسبها أنت (الصفحة 21)</h3><p>1 نسبة النقر = 10 ÷ 200 × <bdi>100%</bdi> = <bdi>5%</bdi>.</p><p>2 لم يتحقق الهدف، لأن <bdi>46%</bdi> أقل من <bdi>50%</bdi>.</p><p>لكن الموقع تحسّن، لأن <bdi>46%</bdi> أعلى من خط الأساس <bdi>40%</bdi> بـ 6 نقاط مئوية.</p>",
+    "enHtml": "<h3>Calculate It Yourself (Page 21)</h3><p>1 CTR = 10 ÷ 200 × 100% = 5%.</p><p>2 The goal was not reached, because 46% is less than 50%.</p><p>But the site improved, because 46% is 6 percentage points above the 40% baseline.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-080-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-080-en.m4a"
+   },
+   {
+    "no": 81,
+    "title": "تابع: إجابات «جرّب بنفسك»",
+    "image": "/learn/interactive/4-4/pages/page-081.svg",
+    "arHtml": "<h3>تحدّي الطائرة الورقية (الصفحة 30)</h3><p>لا تستطيع؛ لأنها غيّرت ثلاثة أشياء معًا، فعرفت أثر الحزمة كلها، لا أثر كل تغيير وحده.</p><p>خطوات PDCA (الصفحة 34)</p><p>1 «قسنا عدد التسجيلات» ← تحقّق</p><p>2 «قررنا تعميم الزر الجديد» ← تصرّف</p><p>3 «حددنا هدف رفع التسجيلات» ← خطّط</p><p>4 «غيّرنا لون زر التسجيل» ← نفّذ</p>",
+    "enHtml": "<h3>The Paper Plane Challenge (Page 30)</h3><p>No, it cannot; it changed three things at once, so it learned the effect of the whole bundle, not the effect of each change alone.</p><p>PDCA Steps (Page 34)</p><p>1 “We measured the number of sign-ups” → Check</p><p>2 “We decided to apply the new button” → Act</p><p>3 “We set the goal of raising sign-ups” → Plan</p><p>4 “We changed the color of the sign-up button” → Do</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-081-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-081-en.m4a"
+   },
+   {
+    "no": 82,
+    "title": "تابع: إجابات «جرّب بنفسك»",
+    "image": "/learn/interactive/4-4/pages/page-082.svg",
+    "arHtml": "<h3>خطوات التفكير التصميمي (الصفحة 50)</h3><p>1 «رسمنا الشاشة على ورقة» ← النموذج الأولي</p><p>2 «سألنا 6 طلاب» ← التعاطف</p><p>3 «كتبنا 15 فكرة» ← توليد الأفكار</p><p>4 «الطالب يحتاج أن يجد رابط التسجيل» ← التعريف</p><p>5 «طلبنا من زميل أن يجرب الرسمة» ← الاختبار</p>",
+    "enHtml": "<h3>Design Thinking Steps (Page 50)</h3><p>1 “We drew the screen on paper” → Prototype</p><p>2 “We asked 6 students” → Empathize</p><p>3 “We wrote 15 ideas” → Ideate</p><p>4 “The student needs to find the sign-up link” → Define</p><p>5 “We asked a classmate to try the sketch” → Test</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-082-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-082-en.m4a"
+   },
+   {
+    "no": 83,
+    "title": "تابع: إجابات «جرّب بنفسك»",
+    "image": "/learn/interactive/4-4/pages/page-083.svg",
+    "arHtml": "<h3>اكتشف الخطأ (الصفحة 63)</h3><p>1 خالفت «العشوائية»: الفرق قد يكون سببه اليوم، لا التصميم.</p><p>2 خالفت «عنصر»: تغيّرت ثلاثة عناصر، فلن نعرف أثر اللون وحده.</p><p>3 خالفت «عيّنة كافية»: 20 زائرًا لا يكفون، ولا نوقف الاختبار مبكرًا لأن نسخة متقدمة.</p><p>4 سليمة: تحققت فيها العينات الأربع كلها.</p>",
+    "enHtml": "<h3>Spot the Mistake (Page 63)</h3><p>1 It broke “Even split”: the difference may come from the day, not the design.</p><p>2 It broke “Element”: three elements changed, so we cannot know the effect of the color alone.</p><p>3 It broke “Enough users”: 20 visitors are not enough, and we do not stop a test early because one version is ahead.</p><p>4 Sound: it meets all of the Four E&#x27;s.</p>",
+    "audioAr": "/learn/interactive/4-4/audio/page-083-ar.m4a",
+    "audioEn": "/learn/interactive/4-4/audio/page-083-en.m4a"
+   }
+  ],
+  "audioCount": 83
+ },
+ "quiz": {
+  "mcq": [
+   {
+    "stem": "ما الخطوة التالية مباشرة بعد الانتهاء من مرحلة نفّذ في دورة PDCA؟",
+    "options": [
+     "افحص: قياس النتائج وتقييم تحقيق الهدف",
+     "خطّط: تحديد أهداف جديدة للتحسين",
+     "تصرّف: دراسة إجراءات التحسين التالية",
+     "التعاطف: فهم المستخدمين من جديد"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو افحص لأنها تأتي بعد التنفيذ لقياس النتائج وتقييم مستوى تحقيق الهدف، ثم تأتي تصرّف لدراسة الإجراءات التالية."
+   },
+   {
+    "stem": "فريق يريد اختبار أثر لون زرار الشراء. ما الإجراء الصحيح في اختبار A/B؟",
+    "options": [
+     "تغيير لون الزر وعنوان الصفحة والصور معًا",
+     "إطلاق التغيير للجميع دون جمع بيانات",
+     "مقارنة الزر الجديد ببيانات سنة قديمة",
+     "تغيير لون الزر فقط وعرض النسختين على مستخدمين حقيقيين"
+    ],
+    "answer": 3,
+    "explain": "الخيار الصحيح هو تغيير لون الزر فقط وعرض النسختين على مستخدمين حقيقيين؛ فتغيير عنصر واحد يعزل الأثر، وتغيير عدة عناصر أو إطلاق التغيير دون بيانات يمنع الاستنتاج."
+   },
+   {
+    "stem": "في أي مرحلة من التفكير التصميمي يعود الفريق إلى خطوة سابقة بعد نتائج الاختبار؟",
+    "options": [
+     "لا يعود الفريق أبدًا لأن الخطوات متتابعة",
+     "يعود إلى التعاطف أو التحديد لتحسين الحل",
+     "يعود إلى النموذج الأولي فقط مهما كانت النتائج",
+     "ينتقل مباشرة إلى دورة PDCA دون تحسين"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو العودة إلى التعاطف أو التحديد؛ فنتائج الاختبار قد تكشف أن الفهم الأول للمشكلة ناقص، فيعود الفريق لتحسين الحل قبل نموذج جديد."
+   },
+   {
+    "stem": "ما الهدف الأساسي من تكرار دورة PDCA بدل إطلاق حل واحد نهائي؟",
+    "options": [
+     "التحسين التدريجي المستمر بناءً على القياس",
+     "إنهاء المشروع بسرعة دون قياس",
+     "إرضاء أذواق الإدارة دون بيانات",
+     "منع الرجوع إلى أي مراحل سابقة"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو التحسين التدريجي المستمر؛ فالهدف ليس الاكتمال من جولة واحدة بل قياس الأثر والتحسن خطوة بعد خطوة."
+   },
+   {
+    "stem": "بعد مرحلة افحص تبيّن أن تغيير التصميم حسّن الهدف بنسبة ضئيلة. ما الخطوة المناسبة في تصرّف؟",
+    "options": [
+     "إلغاء الهدف وإيقاف التحسين نهائيًا",
+     "إطلاق التغيير للجمهور دون مراجعة",
+     "دراسة إجراءات تحسين تالية ومراجعة العناوين أو أماكن الصور",
+     "تغيير كل عناصر الصفحة في مرة واحدة"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو دراسة إجراءات تحسين تالية؛ فإذا لم يكن الأثر كافيًا تُجرى تعديلات جديدة مثل مراجعة العناوين أو أماكن الصور، مع تجنب تغيير كل العناصر مرة واحدة."
+   }
+  ],
+  "tf": [
+   {
+    "text": "تعد دورة PDCA من أدوات التحسين المستخدمة في المواقع فقط دون غيرها.",
+    "answer": false,
+    "correction": "PDCA مستخدمة في مجالات كثيرة مثل تحسين الأعمال وإدارة الجودة، وليست خاصة بالمواقع."
+   },
+   {
+    "text": "في اختبار A/B يُغيَّر أكثر من عنصر في المرة لاختصار الوقت.",
+    "answer": false,
+    "correction": "يُغيَّر عنصر واحد فقط في المرة حتى يُنسب الأثر إلى التغيير، ولا يُقرَّر إلا بعد بيانات كافية."
+   },
+   {
+    "text": "مراحل التفكير التصميمي الخمس تُنفذ في خط مستقيم دون رجوع لخطوات سابقة.",
+    "answer": false,
+    "correction": "التفكير التصميمي يسمح بالرجوع من الاختبار إلى التعاطف أو التحديد لتحسين الحل، فهو عملية تذهب وتجيء."
+   },
+   {
+    "text": "وفق PDCA يكون الهدف اكتمال التحسين من جولة واحدة لا التحسن التدريجي.",
+    "answer": false,
+    "correction": "الهدف هو التحسن التدريجي بالتكرار لا الاكتمال من جولة واحدة؛ كل دورة تبدأ من قياس الدورة السابقة."
+   }
+  ],
+  "fill": [
+   {
+    "text": "في خطوة ......... يصنع الفريق نسخة أولية سريعة من الحل ليجربها المستخدمون.",
+    "answer": "النموذج الأولي"
+   },
+   {
+    "text": "الخطوة التي يجرب فيها المستخدمون النموذج الأولي ويعطون تغذية راجعة تسمى .........",
+    "answer": "الاختبار"
+   },
+   {
+    "text": "الخطوة التي توضح فيها المشكلة المطلوب حلها بعد التعاطف تسمى .........",
+    "answer": "التحديد"
+   },
+   {
+    "text": "الخطوة التي تُتخذ بعد التقييم لدراسة إجراءات التحسين التالية تسمى .........",
+    "answer": "تصرّف"
+   }
+  ],
+  "essay": [
+   {
+    "prompt": "حلّل كيف يقلل اختبار A/B المخاطرة عند تعديل الصفحة الرئيسية لموقع تجاري.",
+    "model": "اختبار A/B يعرض نسختين من الصفحة (A الأصلية وB المعدلة) على مجموعتين متشابهتين من الزوار في الوقت نفسه، مع تغيير عنصر واحد فقط مثل العنوان أو لون الزر، حتى يُنسب الفرق في النتائج إلى هذا العنصر. ثم تُقاس النتائج كمعدل النقر أو التحويل وتُحلل إحصائيًا قبل التعميم، فإذا تفوقت B تُعتمد وإن لم تتفوق يبقى الأصل. وبذلك يستند قرار التعديل إلى دليل تجريبي من زوار حقيقيين بدل الرأي، فتقل مخاطرة تعميم تغيير قد يضر المبيعات."
+   },
+   {
+    "prompt": "حلّل مراحل التفكير التصميمي الخمس وبيّن متى يعود الفريق إلى خطوة سابقة.",
+    "model": "مراحل التفكير التصميمي: التعاطف لفهم المستخدم، ثم التحديد لتوضيح المشكلة، ثم توليد الأفكار لاقتراح حلول كثيرة، ثم النموذج الأولي لبناء نسخة سريعة، ثم الاختبار لتجربة المستخدمين وجمع التغذية الراجعة. والاختبار هو الذي يغذي الرجوع، لأن ملاحظات المستخدمين تكشف إن كانت المشكلة قد حُددت خطأً أو إن كان الفهم ناقصًا. فعندما تظهر الحاجة إلى معلومات جديدة عن المستخدم أو تتغير صياغة المشكلة يعود الفريق إلى التعاطف أو التحديد ثم يتكرر المسار؛ فالتحسين دائري لا اتجاه واحد."
+   }
+  ]
+ }
+}

@@ -1,0 +1,611 @@
+{
+ "code": "2-1",
+ "unit": 2,
+ "title": "تقنيات التشفير والمصادقة",
+ "bookPages": "31–37",
+ "explanationHtml": "<p>كل ما تفتح تطبيق البنك أو تشتري حاجة أونلاين وتشوف علامة القفل الصغيرة في شريط العنوان، في تقنيات شغالة ورا الكواليس. الدرس ده بيفكّها: <strong>إزاي بيتشفّر الاتصال، وإزاي الموقع بيثبت إنه أصلي، وإزاي بيتم التأكد إنك أنت.</strong></p>\n<p>ده أول درس في الفصل التاني (الأمن السيبراني) من منهج البرمجة والذكاء الاصطناعي، وهو <strong>أغنى درس في المنهج بالمصطلحات الإنجليزية</strong> — فخد بالك من جدول المصطلحات تحت.</p>\n<h2>أهداف الدرس</h2>\n<ul>\n<li>تشرح إزاي HTTPS بيأمّن الاتصال: إزاي مصافحة TLS بتستخدم التشفير غير المتماثل عشان تتشارك المفتاح بأمان، وإزاي التشفير المتماثل بعد كده بيحمي البيانات.</li>\n<li>توصف إزاي المصادقة — ومنها المصادقة متعددة العوامل — بتُستخدم في الخدمات الحقيقية، وتشرح ليه بنجمع بين تقنيات الأمان.</li>\n</ul>\n<h2>أولًا: يعني إيه HTTPS؟</h2>\n<p><strong>HTTPS</strong> هو بروتوكول اتصال بيضيف <strong>تشفير TLS</strong> على HTTP. وبيوفّر تلات حاجات:</p>\n<ul>\n<li><strong>تشفير</strong> — محدش تاني يقدر يقرا المحتوى.</li>\n<li><strong>كشف التلاعب</strong> — لو حد غيّر البيانات في الطريق، بيبان.</li>\n<li><strong>التحقق من الطرف التاني</strong> — تتأكد إن الموقع هو اللي بيدّعيه.</li>\n</ul>\n<p>وبكده بيحميك من: <strong>التنصّت</strong> و<strong>التلاعب</strong> و<strong>انتحال الشخصية</strong>.</p>\n<p>والإجراء اللي بيتعمل في الأول عشان الاتصال الآمن يتأسّس اسمه <strong>مصافحة TLS (TLS handshake)</strong>.</p>\n<h2>ثانيًا: مراحل مصافحة TLS</h2>\n<p>ده الجدول اللي بيتسأل عليه أكتر من أي حاجة في الدرس:</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المرحلة</th>\n<th>بيحصل إيه</th>\n<th>نوع التشفير</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>1) الاتصال</strong></td>\n<td>السيرفر بيبعت للمتصفح <strong>شهادة رقمية</strong> و<strong>مفتاح عام</strong>. المتصفح بيتحقق من أصالة السيرفر عن طريق سلطة إصدار الشهادات (CA).</td>\n<td>غير متماثل</td>\n</tr>\n<tr>\n<td><strong>2) تبادل المفتاح</strong></td>\n<td>المتصفح بيعمل <strong>مفتاح متماثل</strong> للاتصال، ويشفّره بالمفتاح العام بتاع السيرفر ويبعته. السيرفر بيفك التشفير بمفتاحه الخاص فيحصل على المفتاح المتماثل.</td>\n<td>غير متماثل</td>\n</tr>\n<tr>\n<td><strong>3) تبادل البيانات</strong></td>\n<td>البيانات بتتشفّر وتتبادل باستخدام المفتاح المتماثل المشترك.</td>\n<td>متماثل</td>\n</tr>\n</tbody>\n</table></div><figcaption>لاحظ: أول مرحلتين غير متماثل، والتالتة متماثل.</figcaption>\n<div class=\"notice\"><strong>الجملة اللي تحفظها وتحل بيها نص الدرس:</strong><br />التشفير <strong>غير المتماثل</strong> بيستخدم عشان «تتشارك المفتاح بأمان».<br />والتشفير <strong>المتماثل</strong> بيستخدم عشان «تتبادل كميات بيانات كبيرة بسرعة».<br />وتقسيم الأدوار ده بيحقّق <strong>الأمان والسرعة مع بعض</strong>.</div>\n<p class=\"note\"><strong>ملاحظة من الكتاب نفسه:</strong> الطريقة اللي فوق هي <em>إحدى</em> طرق مشاركة المفتاح المتماثل. إصدارات TLS الحالية بتستخدم <strong>تبادل مفاتيح ديفي-هيلمان</strong> بدلًا منها. الكتاب ذكر ده صراحةً، فمتستغربش لو لقيت الشرح مختلف في مصادر تانية.</p>\n<h2>ثالثًا: التوقيع الرقمي والاتجاه المعكوس</h2>\n<p>في التشفير العادي: <strong>المفتاح العام بيقفل، والخاص بيفتح</strong>.</p>\n<p>في التوقيع الرقمي <strong>الاتجاه بينعكس</strong>: <strong>المفتاح الخاص بيوقّع، والعام بيتحقّق</strong>.</p>\n<p>والتوقيع الرقمي بيعمل تلات حاجات: يكشف التلاعب، يكشف انتحال شخصية المرسل، ويحقّق <strong>عدم الإنكار</strong> — يعني المرسل ماينفعش ينكر بعدين إنه بعت.</p>\n<h2>رابعًا: المصادقة متعددة العوامل</h2>\n<p>عوامل المصادقة تلاتة:</p>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>العامل</th>\n<th>English</th>\n<th>أمثلة</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>المعرفة</strong> — حاجة بتعرفها</td>\n<td dir=\"ltr\" style=\"text-align:left\">Knowledge</td>\n<td>كلمة السر، رقم سري</td>\n</tr>\n<tr>\n<td><strong>الحيازة</strong> — حاجة معاك</td>\n<td dir=\"ltr\" style=\"text-align:left\">Possession</td>\n<td>الموبايل، توكن، كارت</td>\n</tr>\n<tr>\n<td><strong>البيومترية</strong> — حاجة أنت</td>\n<td dir=\"ltr\" style=\"text-align:left\">Biometric</td>\n<td>بصمة، وش، قزحية</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>المصادقة متعددة العوامل</strong> هي الجمع بين <strong>اتنين أو أكتر</strong> من العوامل دي.</p>\n<p><strong>وليه؟</strong> لو استخدمت عامل واحد بس، كسره معناه دخول. لما تجمع عوامل، حتى لو واحد اتكسر، اللي بعده لسه بيمنع الدخول.</p>\n<h2>خامسًا: كل تقنية بتحل تهديد إيه</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>التقنية</th>\n<th>الأثر</th>\n<th>التهديد اللي بتمنعه</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>التشفير</strong> (متماثل وغير متماثل)</td>\n<td>يمنع أطراف تالتة من قراءة محتوى الاتصال</td>\n<td>التنصّت</td>\n</tr>\n<tr>\n<td><strong>التوقيع الرقمي</strong></td>\n<td>يكشف التلاعب بالبيانات أو انتحال شخصية المرسل، ويمنع المرسل من إنكار الإرسال</td>\n<td>التلاعب · الانتحال · الإنكار</td>\n</tr>\n<tr>\n<td><strong>الشهادة الرقمية</strong></td>\n<td>تتحقق إن الطرف التاني أصلي</td>\n<td>انتحال هوية الموقع</td>\n</tr>\n<tr>\n<td><strong>المصادقة متعددة العوامل</strong></td>\n<td>تمنع الدخول غير المصرّح به</td>\n<td>سرقة الحساب</td>\n</tr>\n</tbody>\n</table></div><figcaption>الجدول ده هو مفتاح كل أسئلة «وصّل» في الدرس.</figcaption>\n<h2>مصطلحات الدرس بالعربي والإنجليزي</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>المصطلح</th>\n<th>English</th>\n<th>المعنى</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>HTTPS</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">HTTPS — HTTP Secure</td>\n<td>بروتوكول اتصال بيضيف تشفير TLS على HTTP، فبيوفّر تشفير وكشف تلاعب والتحقق من الطرف التاني.</td>\n</tr>\n<tr>\n<td><strong>مصافحة TLS</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">TLS handshake</td>\n<td>الإجراء اللي بيتعمل في الأول عشان يتأسّس اتصال آمن.</td>\n</tr>\n<tr>\n<td><strong>التشفير المتماثل</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Common-key / Symmetric-key cryptography</td>\n<td>مفتاح واحد بيشفّر وبيفك التشفير — سريع، فبيستخدم لتبادل كميات البيانات الكبيرة.</td>\n</tr>\n<tr>\n<td><strong>التشفير غير المتماثل</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Public-key cryptography</td>\n<td>مفتاح عام بيقفل ومفتاح خاص مختلف بيفتح — بيستخدم عشان <strong>تتشارك المفتاح بأمان</strong>.</td>\n</tr>\n<tr>\n<td><strong>المفتاح العام</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Public key</td>\n<td>المفتاح المنشور اللي أي حد يقدر يستخدمه في التشفير.</td>\n</tr>\n<tr>\n<td><strong>المفتاح الخاص</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Private key</td>\n<td>المفتاح السري اللي عند صاحبه بس، وبيفك اللي المفتاح العام شفّره.</td>\n</tr>\n<tr>\n<td><strong>التوقيع الرقمي</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Digital signature</td>\n<td>بيكشف التلاعب بالبيانات وانتحال شخصية المرسل، وبيمنعه إنه ينكر إنه بعت البيانات بعد كده.</td>\n</tr>\n<tr>\n<td><strong>الشهادة الرقمية</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Digital certificate</td>\n<td>بتتحقق إن الطرف اللي بتتواصل معاه أصلي.</td>\n</tr>\n<tr>\n<td><strong>سلطة إصدار الشهادات</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Certificate Authority (CA)</td>\n<td>جهة موثوقة بتشهد إن الموقع أصلي.</td>\n</tr>\n<tr>\n<td><strong>عدم الإنكار</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Non-repudiation</td>\n<td>إن المرسل ماينفعش ينكر بعدين إنه هو اللي بعت.</td>\n</tr>\n<tr>\n<td><strong>المصادقة متعددة العوامل</strong></td>\n<td dir=\"ltr\" style=\"text-align:left\">Multi-factor authentication (MFA)</td>\n<td>الجمع بين اتنين أو أكتر من عوامل المصادقة التلاتة: معرفة · حيازة · بيومترية.</td>\n</tr>\n</tbody>\n</table></div><figcaption>الكتاب منشور بنسختين، والامتحان ممكن ييجي بأي مصطلح منهم — عشان كده بنكتب الاتنين.</figcaption>\n<h2>حل أسئلة الكتاب</h2>\n<h3>1) صح ولا غلط: «اتصال HTTPS بيستخدم التشفير غير المتماثل عشان يتشارك المفتاح بأمان، والتشفير المتماثل عشان يتبادل البيانات».</h3>\n<p><strong>صح ✓</strong> — ده تقسيم الأدوار اللي الدرس كله مبني عليه. غير المتماثل <strong>لمشاركة المفتاح</strong>، والمتماثل <strong>للبيانات الكتير بسرعة</strong>.</p>\n<h3>2) وصّل: (أ) عايز أمنع طرف تالت إنه يقرا محتوى الاتصال · (ب) عايز أكشف التلاعب بالبيانات وأمنع المرسل إنه ينكر · (ج) عايز أتأكد إن الطرف اللي بتواصل معاه أصلي.<br />الاختيارات: التشفير · التوقيع الرقمي · الشهادة الرقمية.</h3>\n<p><strong>أ ← التشفير</strong> (متماثل أو غير متماثل).</p>\n<p><strong>ب ← التوقيع الرقمي</strong> — لاحظ إن «يمنع الإنكار» كلمة مفتاحية بتشاور على التوقيع بالذات.</p>\n<p><strong>ج ← الشهادة الرقمية</strong>.</p>\n<p class=\"note\">الوصلة دي بتيجي كل سنة تقريبًا. اربطها بالتهديد: <strong>تنصّت ← تشفير</strong> · <strong>تلاعب ← توقيع</strong> · <strong>انتحال ← شهادة</strong> · <strong>دخول غير مصرّح ← مصادقة متعددة العوامل</strong>.</p>\n<h3>3) إيه هي عوامل المصادقة التلاتة؟</h3>\n<p><strong>المعرفة</strong> (حاجة بتعرفها — باسورد) · <strong>الحيازة</strong> (حاجة معاك — موبايل أو توكن) · <strong>البيومترية</strong> (حاجة أنت — بصمة أو وش).</p>\n<h3>4) لو الباسورد اتسرّب، ليه العامل التاني اللي بيتبعت على الموبايل لسه بيحمي الحساب؟</h3>\n<p>لأن الباسورد عامل <strong>معرفة</strong> بس. المهاجم اللي عرف الباسورد لسه ماعندوش <strong>الموبايل نفسه</strong>، وده عامل <strong>حيازة</strong> مختلف تمامًا.</p>\n<p class=\"note\">دي فكرة الدرس المركزية: لما تستخدم عامل واحد، كسره معناه دخول. لما تجمع عوامل، كسر واحد منهم <strong>مايكفيش</strong> — لأن اللي بعده نوعه مختلف.</p>\n<h3>5) ليه الأمان بيعتمد على <strong>الجمع</strong> بين تقنيات مش على تقنية واحدة؟</h3>\n<p>لأن كل تقنية بتحل تهديد واحد بس:</p>\n<ul>\n<li>التشفير بيمنع <strong>التنصّت</strong> — لكن مش بيمنع التلاعب.</li>\n<li>التوقيع الرقمي بيكشف <strong>التلاعب</strong> — لكن مش بيخفي المحتوى.</li>\n<li>الشهادة بتتحقق من <strong>هوية الموقع</strong> — لكن مش بتأمّن الدخول.</li>\n<li>المصادقة متعددة العوامل بتمنع <strong>الدخول غير المصرّح</strong>.</li>\n</ul>\n<p>وبالجمع بينهم، التهديدات الأربعة بتتعالج مع بعض.</p>\n<h2>أكتر تلات غلطات في الدرس ده</h2>\n<ol>\n<li><strong>عكس دور نوعي التشفير.</strong> غير المتماثل <em>لمشاركة المفتاح</em>، والمتماثل <em>للبيانات</em>. والسبب: غير المتماثل أبطأ، فمينفعش للبيانات الكتير.</li>\n<li><strong>الخلط بين التوقيع الرقمي والشهادة الرقمية.</strong> التوقيع بيتكلم عن <em>البيانات</em> (اتلاعب فيها ولا لأ)، والشهادة بتتكلم عن <em>الطرف</em> (هو أصلي ولا لأ).</li>\n<li><strong>اعتبار باسورد طويل = مصادقة متعددة العوامل.</strong> لأ — الباسورد مهما طال يفضل عامل <em>معرفة</em> واحد. العوامل لازم تكون من <strong>أنواع مختلفة</strong>.</li>\n</ol>\n<h2>تحميل الكتاب</h2>\n<ul>\n<li>كتاب البرمجة والذكاء الاصطناعي — الجزء الأول (عربي) — الدرس من صفحة 31</li>\n<li>Programming &amp; AI — Part 1 (English) — الدرس من صفحة 33</li>\n</ul>\n<h2>باقي الدروس</h2>\n<p>→ الدرس السابق 1-4 &nbsp;·&nbsp; كل دروس المنهج &nbsp;·&nbsp; الدرس التالي 2-2 ←</p>\n<p class=\"ebc-subject-refs\"><strong>مراجع البرمجة:</strong> <strong>قاموس مصطلحات البرمجة</strong> — إنجليزي وعربي مع المصطلحات اللي بتتلخبط &nbsp;·&nbsp; <strong>توزيع المنهج</strong> — خطة أسبوعية بصفحات الكتاب</p>\n<h2>جرّب نفسك في الفصل الثاني</h2>\n<p><strong>25 سؤال اختيار من متعدد</strong> على الجزء ده — تضغط إجابتك فتعرف صح ولا غلط على طول، ومع كل سؤال <strong>تفسير ليه باقي الاختيارات غلط</strong>. امتحان البكالوريا نصه اختيار من متعدد.</p>\n<h2>المصدر</h2>\n<p>الدرس مبني على كتاب وزارة التربية والتعليم الرسمي بنسختيه العربية والإنجليزية، من المكتبة الإلكترونية. أرقام الصفحات مقروءة من الكتاب نفسه. الشرح والحلول من كتابتنا — مش منقولة من الكتاب — وأي تصحيح بنكتبه في سياسة التصحيح.</p>",
+ "interactive": {
+  "pages": [
+   {
+    "no": 1,
+    "title": "الوحدة الثانية ـ الدرس الأول",
+    "image": "/learn/interactive/2-1/pages/page-001.svg",
+    "arHtml": "<h3>الوحدة الثانية ـ الدرس الأول</h3><h3>تقنيات التشفير والمصادقة</h3>",
+    "enHtml": "<h3>Lesson 2-1</h3><h3>Cryptographic Technologies and Authentication</h3>",
+    "audioAr": "/learn/interactive/2-1/audio/page-001-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-001-en.m4a"
+   },
+   {
+    "no": 2,
+    "title": "الأمان طبقات",
+    "image": "/learn/interactive/2-1/pages/page-002.svg",
+    "arHtml": "<h3>الأمان طبقات</h3><p>هل تساءلت يومًا ماذا يحدث في الثانية التي تلي ضغطك على زر «تسجيل الدخول»؟</p><p>في هذه الثانية تعمل أربع تقنيات معًا.</p><p>لا توجد تقنية واحدة تحمينا؛ الأمان طبقات، وكل طبقة تجيب عن سؤال مختلف.</p><p>التشفير</p><p>التوقيع الرقمي</p><p>الشهادة الرقمية</p><p>المصادقة متعددة العوامل</p>",
+    "enHtml": "<h3>Security Comes in Layers</h3><p>Have you ever wondered what happens in the second after you press the &quot;Log in&quot; button?</p><p>In that second, four technologies work together.</p><p>No single technology protects us; security comes in layers, and each layer answers a different question.</p><p>Encryption</p><p>Digital signature</p><p>Digital certificate</p><p>Multi-factor authentication</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-002-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-002-en.m4a"
+   },
+   {
+    "no": 3,
+    "title": "تابع: الأمان طبقات",
+    "image": "/learn/interactive/2-1/pages/page-003.svg",
+    "arHtml": "<h3>الأسئلة الأربعة</h3><p>لكل تهديد سؤال، ولكل سؤال تقنية تجيب عنه.</p><p>مين يقرأ كلامي؟ ← التشفير</p><p>مين غيّر الرسالة؟ ومين بعتها؟ ← التوقيع الرقمي</p><p>إنت مين يا موقع؟ ← الشهادة الرقمية</p><p>إنت مين يا مستخدم؟ ← المصادقة متعددة العوامل</p><p>جرّب بنفسك 1</p><p>رسالة من «البنك» تطلب كلمة مرورك، ورابطها يختلف عن اسم البنك بحرف واحد. أي سؤال من الأربعة تسأله؟</p>",
+    "enHtml": "<h3>The Four Questions</h3><p>Each threat has a question, and each question has a technology that answers it.</p><p>Who can read my messages? → Encryption</p><p>Who changed the message, and who sent it? → Digital signature</p><p>Who are you, website? → Digital certificate</p><p>Who are you, user? → Multi-factor authentication</p><p>TRY IT 1</p><p>A message from &quot;the bank&quot; asks for your password, and its link differs from the bank&#x27;s name by one letter. Which of the four questions do you ask?</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-003-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-003-en.m4a"
+   },
+   {
+    "no": 4,
+    "title": "تابع: الأمان طبقات",
+    "image": "/learn/interactive/2-1/pages/page-004.svg",
+    "arHtml": "<h3>التنصت Eavesdropping: قراءة البيانات أثناء انتقالها.</h3><p>التلاعب Tampering: تعديل البيانات أثناء انتقالها.</p><p>انتحال الهوية Impersonation: التظاهر بأنك شخص آخر أو موقع آخر.</p><p>الدخول غير المصرح به Unauthorized login: دخول حساب ببيانات مسروقة.</p><p>مقهى وشبكة Wi-Fi مشتركة</p><p>1 كيلو صار 10</p><p>اسم يختلف بحرف</p><p>كلمة مرور مسروقة</p>",
+    "enHtml": "<h3>Eavesdropping: reading data while it travels.</h3><p>Tampering: changing data while it travels.</p><p>Impersonation: pretending to be another person or another site.</p><p>Unauthorized login: entering an account with stolen details.</p><p>Café with shared Wi-Fi</p><p>1 kilo became 10</p><p>Name off by one letter</p><p>Stolen password</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-004-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-004-en.m4a"
+   },
+   {
+    "no": 5,
+    "title": "لماذا نشفّر؟",
+    "image": "/learn/interactive/2-1/pages/page-005.svg",
+    "arHtml": "<h3>لماذا نشفّر؟</h3><p>حكاية سمير الفضولي</p><p>أحمد (المتصفح) يرسل ورقة إلى منى (الخادم)، والورقة تمر بيد سمير الفضولي (المتنصت).</p><p>يكتب أحمد: «كلمة المرور 1234»، فيقرؤها سمير بصوت عالٍ. هذا هو HTTP.</p><p>أحمد: المتصفح</p><p>سمير: المتنصت</p><p>منى: الخادم</p>",
+    "enHtml": "<h3>Why Do We Encrypt?</h3><p>The Story of Nosy Samir</p><p>Ahmed (the browser) sends a note to Mona (the server), and the note passes through the hands of Nosy Samir (the eavesdropper).</p><p>Ahmed writes: &quot;The password is 1234,&quot; and Samir reads it out loud. This is HTTP.</p><p>Ahmed: Browser</p><p>Samir: Eavesdropper</p><p>Mona: Server</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-005-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-005-en.m4a"
+   },
+   {
+    "no": 6,
+    "title": "تابع: لماذا نشفّر؟",
+    "image": "/learn/interactive/2-1/pages/page-006.svg",
+    "arHtml": "<h3>البروتوكول Protocol: مجموعة قواعد متفق عليها تحدد طريقة تواصل جهازين.</h3><p>‏HTTP: بروتوكول نقل صفحات الويب، وبياناته تنتقل دون تشفير.</p><p>‏HTTPS: هو HTTP منقولًا عبر اتصال TLS مؤمَّن.</p><p>‏HTTP: كارت بوستال مكشوف</p><p>‏HTTPS: ظرف مقفول ومختوم</p>",
+    "enHtml": "<h3>Protocol: a set of agreed rules that defines how two devices communicate.</h3><p>HTTP: the protocol that carries web pages; its data travels without encryption.</p><p>HTTPS: HTTP carried over a secured TLS connection.</p><p>HTTP: an open postcard</p><p>HTTPS: a sealed, stamped envelope</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-006-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-006-en.m4a"
+   },
+   {
+    "no": 7,
+    "title": "تابع: لماذا نشفّر؟",
+    "image": "/learn/interactive/2-1/pages/page-007.svg",
+    "arHtml": "<h3>بروتوكول TLS (Transport Layer Security)‎: بروتوكول أمان يعمل تحت HTTP، ويوفر السرية والسلامة والتحقق من هوية الخادم.</h3><p>السرية Confidentiality: ألا يطّلع على البيانات إلا المصرح لهم.</p><p>السلامة Integrity: أن تصل البيانات كما أُرسلت، وأن يُكتشف أي تعديل عليها.</p><p>السرية: محدش يقرأ غيرنا</p><p>السلامة: الرسالة توصل زي ما هي</p>",
+    "enHtml": "<h3>TLS (Transport Layer Security): a security protocol that works beneath HTTP and provides confidentiality, integrity, and verification of the server&#x27;s identity.</h3><p>Confidentiality: only authorized people can see the data.</p><p>Integrity: the data arrives as it was sent, and any change to it is detected.</p><p>Confidentiality: no one else reads it</p><p>Integrity: the message arrives unchanged</p><p>TLS</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-007-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-007-en.m4a"
+   },
+   {
+    "no": 8,
+    "title": "تابع: لماذا نشفّر؟",
+    "image": "/learn/interactive/2-1/pages/page-008.svg",
+    "arHtml": "<h3>التشفير Encryption: تحويل البيانات المقروءة إلى صورة غير مفهومة باستخدام مفتاح.</h3><p>فك التشفير Decryption: إعادة البيانات المشفرة إلى صورتها الأصلية بالمفتاح المناسب.</p><p>المفتاح Key: قيمة تستخدمها خوارزمية التشفير؛ فطريقة التشفير قد تكون معروفة للجميع، والسر كله في المفتاح.</p><p>النص الأصلي</p><p>تشفير بالمفتاح</p><p>النص المشفر</p><p>فك التشفير بالمفتاح</p>",
+    "enHtml": "<h3>Encryption: turning readable data into an unreadable form using a key.</h3><p>Decryption: returning encrypted data to its original form with the right key.</p><p>Key: a value used by the encryption algorithm; the method can be known to everyone, and the whole secret is in the key.</p><p>Plaintext</p><p>Encrypt with the key</p><p>Ciphertext</p><p>Decrypt with the key</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-008-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-008-en.m4a"
+   },
+   {
+    "no": 9,
+    "title": "مفتاح واحد أم مفتاحان؟",
+    "image": "/learn/interactive/2-1/pages/page-009.svg",
+    "arHtml": "<h3>مفتاح واحد أم مفتاحان؟</h3><p>يتفق أحمد ومنى على شفرة: كل حرف يتحرك 3 خطوات، فلا يفهم سمير الرسالة.</p><p>كل حرف يتحرك 3 خطوات</p><p>شفرة بسيطة للتوضيح فقط</p><p>توقّع 1</p><p>أحمد ومنى لا يعرفان بعضهما أصلًا. كيف يتفقان على الشفرة دون أن يسمع سمير؟</p>",
+    "enHtml": "<h3>One Key or Two?</h3><p>Ahmed and Mona agree on a code: every letter moves 3 steps, so Samir cannot understand the message.</p><p>Each letter moves 3 steps</p><p>HELLO</p><p>KHOOR</p><p>A simple code for illustration only</p><p>PREDICT 1</p><p>Ahmed and Mona have never met. How can they agree on the code without Samir hearing?</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-009-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-009-en.m4a"
+   },
+   {
+    "no": 10,
+    "title": "تابع: مفتاح واحد أم مفتاحان؟",
+    "image": "/learn/interactive/2-1/pages/page-010.svg",
+    "arHtml": "<h3>التشفير المتماثل Common-key (Symmetric): المفتاح نفسه يشفّر ويفك التشفير، فلا بد أن يكون عند الطرفين.</h3><p>ميزته: سريع جدًا مع البيانات الكثيرة. ومشكلته: كيف يصل المفتاح إلى الطرف الآخر بأمان أول مرة؟</p><p>زي مفتاح الشقة: نفس المفتاح يقفل ويفتح.</p><p>نفس المفتاح</p><p>يقفل</p><p>يفتح</p>",
+    "enHtml": "<h3>Common-key (symmetric) cryptography: the same key encrypts and decrypts, so both sides must have it.</h3><p>Its strength: very fast with large amounts of data. Its problem: how does the key reach the other side safely the first time?</p><p>Like a flat key: the same key locks and unlocks.</p><p>Same key</p><p>Locks</p><p>Unlocks</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-010-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-010-en.m4a"
+   },
+   {
+    "no": 11,
+    "title": "تابع: مفتاح واحد أم مفتاحان؟",
+    "image": "/learn/interactive/2-1/pages/page-011.svg",
+    "arHtml": "<h3>التشفير بالمفتاح العام Public-key (Asymmetric): يستخدم زوجًا من المفاتيح المرتبطة رياضيًا: مفتاحًا عامًا يُنشر للجميع، ومفتاحًا خاصًا لا يغادر صاحبه أبدًا.</h3><p>ما يُشفَّر بالمفتاح العام لا يفكه إلا المفتاح الخاص المقابل له.</p><p>ميزته: لا يحتاج إلى سر مشترك مسبقًا. وعيبه: أبطأ بكثير من التشفير المتماثل.</p><p>المفتاح العام: يُنشر للجميع</p><p>المفتاح الخاص: لا يغادر صاحبه</p>",
+    "enHtml": "<h3>Public-key (asymmetric) cryptography: it uses a pair of mathematically linked keys: a public key shared with everyone, and a private key that never leaves its owner.</h3><p>What is encrypted with the public key can only be decrypted by its matching private key.</p><p>Its strength: it needs no shared secret in advance. Its drawback: it is much slower than common-key cryptography.</p><p>Public key: shared with everyone</p><p>Private key: never leaves its owner</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-011-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-011-en.m4a"
+   },
+   {
+    "no": 12,
+    "title": "تابع: مفتاح واحد أم مفتاحان؟",
+    "image": "/learn/interactive/2-1/pages/page-012.svg",
+    "arHtml": "<h3>زي قفل مفتوح «تِك» توزّع نسخه على الناس كلها: أي حد يقفل بيه، لكن المفتاح اللي يفتحه في جيبك إنت بس.</h3><p>المفتاح العام: القفل اللي مع الكل</p><p>المفتاح الخاص: في جيبك وحدك</p><p>جرّب بنفسك 2</p><p>لو نشرت منى قفلها للجميع، هل يستطيع سمير أن يفتح صندوقًا قفله أحمد بهذا القفل؟ لماذا؟</p>",
+    "enHtml": "<h3>Like an open snap padlock you hand out to everyone: anyone can lock with it, but only you hold the key that opens it.</h3><p>Public key: the padlock everyone has</p><p>Private key: only in your pocket</p><p>TRY IT 2</p><p>If Mona gives her padlock to everyone, can Samir open a box that Ahmed locked with it? Why?</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-012-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-012-en.m4a"
+   },
+   {
+    "no": 13,
+    "title": "تابع: مفتاح واحد أم مفتاحان؟",
+    "image": "/learn/interactive/2-1/pages/page-013.svg",
+    "arHtml": "<h3>في التشفير: المرسل يقفل بالمفتاح العام للمستقبل، والمستقبل يفتح بمفتاحه الخاص.</h3><p>في التوقيع: صاحب التوقيع يوقّع بمفتاحه الخاص، وأي شخص يتحقق بمفتاحه العام.</p><p>الخاص دايمًا عند صاحبه: يفتح رسايله، ويمضي باسمه.</p><p>يقفل بالعام</p><p>يفتح بالخاص</p><p>يوقّع بالخاص</p><p>يتحقق بالعام</p>",
+    "enHtml": "<h3>In encryption: the sender locks with the receiver&#x27;s public key, and the receiver opens with their private key.</h3><p>In signing: the signer signs with their private key, and anyone verifies with the signer&#x27;s public key.</p><p>The private key always stays with its owner: it opens their messages and signs in their name.</p><p>Locks with public</p><p>Opens with private</p><p>Signs with private</p><p>Verifies with public</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-013-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-013-en.m4a"
+   },
+   {
+    "no": 14,
+    "title": "كيف يتفق غريبان على سر؟",
+    "image": "/learn/interactive/2-1/pages/page-014.svg",
+    "arHtml": "<h3>كيف يتفق غريبان على سر؟</h3><p>مصافحة TLS (TLS handshake): الخطوات الأولى قبل إرسال أي بيانات؛ يقدّم فيها الخادم شهادته، ويتحقق المتصفح منها، ويتفق الطرفان على مفاتيح الجلسة.</p><p>مفتاح الجلسة Session key: مفتاح متماثل مؤقت يُنشأ لاتصال واحد، ثم يُهمَل بعد انتهائه.</p><p>مصافحة</p><p>مفتاح الجلسة: صالح لاتصال واحد</p>",
+    "enHtml": "<h3>How Do Two Strangers Agree on a Secret?</h3><p>TLS handshake: the first steps before any data is sent; the server presents its certificate, the browser checks it, and both sides agree on session keys.</p><p>Session key: a temporary common key created for one connection and discarded when it ends.</p><p>Handshake</p><p>Session key: valid for one connection</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-014-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-014-en.m4a"
+   },
+   {
+    "no": 15,
+    "title": "تابع: كيف يتفق غريبان على سر؟",
+    "image": "/learn/interactive/2-1/pages/page-015.svg",
+    "arHtml": "<h3>الحل الأول: القفل المفتوح</h3><p>منى تعطي أحمد قفلًا مفتوحًا، وتحتفظ بمفتاحه. يضع أحمد مفتاح الشفرة في صندوق، ويقفله بقفل منى، ويرسله.</p><p>يرى سمير الصندوق ولا يستطيع فتحه، ومنى وحدها تفتحه. هذه هي الطريقة التي يشرحها الكتاب.</p><p>قفل منى (المفتاح العام)</p><p>مفتاح منى (المفتاح الخاص)</p><p>مفتاح الشفرة</p>",
+    "enHtml": "<h3>Solution 1: The Open Padlock</h3><p>Mona gives Ahmed an open padlock and keeps its key. Ahmed puts the code key in a box, locks it with Mona&#x27;s padlock, and sends it.</p><p>Samir sees the box but cannot open it; only Mona can. This is the method the book explains.</p><p>Mona&#x27;s padlock (public key)</p><p>Mona&#x27;s key (private key)</p><p>Code key</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-015-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-015-en.m4a"
+   },
+   {
+    "no": 16,
+    "title": "تابع: كيف يتفق غريبان على سر؟",
+    "image": "/learn/interactive/2-1/pages/page-016.svg",
+    "arHtml": "<h3>الحل الثاني: خلط الألوان</h3><p>1 يتفق أحمد ومنى علنًا على اللون الأصفر، وسمير يسمع.</p><p>2 يختار أحمد لونًا سريًا أحمر، وتختار منى لونًا سريًا أزرق.</p><p>3 كلٌّ منهما يخلط لونه السري بالأصفر، ويرسل الخليط علنًا: برتقالي من أحمد، وأخضر من منى.</p><p>اللون العام</p><p>سر أحمد</p><p>سر منى</p><p>خليط يُرسَل علنًا</p>",
+    "enHtml": "<h3>Solution 2: Mixing Colors</h3><p>1 Ahmed and Mona openly agree on yellow, and Samir hears.</p><p>2 Ahmed picks a secret red, and Mona picks a secret blue.</p><p>3 Each one mixes their secret color with yellow and sends the mix openly: orange from Ahmed, green from Mona.</p><p>Public color</p><p>Ahmed&#x27;s secret</p><p>Mona&#x27;s secret</p><p>Mix sent openly</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-016-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-016-en.m4a"
+   },
+   {
+    "no": 17,
+    "title": "تابع: كيف يتفق غريبان على سر؟",
+    "image": "/learn/interactive/2-1/pages/page-017.svg",
+    "arHtml": "<h3>4 يضيف أحمد لونه السري إلى خليط منى، وتضيف منى لونها السري إلى خليط أحمد، فيصل الاثنان إلى لون نهائي واحد.</h3><p>5 مع سمير الأصفر والخليطان، لكنه لا يستطيع فصل الألوان ليصل إلى اللون النهائي.</p><p>المفتاح ما اتبعتش أصلًا… اتحسب عند كل واحد.</p><p>اللون النهائي نفسه</p><p>سمير لا يستطيع</p>",
+    "enHtml": "<h3>4 Ahmed adds his secret color to Mona&#x27;s mix, and Mona adds hers to Ahmed&#x27;s mix, so both reach the same final color.</h3><p>5 Samir has the yellow and both mixes, but he cannot separate the colors to reach the final color.</p><p>The key was never sent… each side calculated it.</p><p>The same final color</p><p>Samir cannot</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-017-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-017-en.m4a"
+   },
+   {
+    "no": 18,
+    "title": "تابع: كيف يتفق غريبان على سر؟",
+    "image": "/learn/interactive/2-1/pages/page-018.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>هذه فكرة اتفاق المفاتيح Diffie-Hellman. والإصدار TLS 1.3 ألغى طريقة إرسال المفتاح داخل صندوق، ويستخدم هذه الطريقة في كل اتصال.</p><p>ولأن مفاتيح الجلسة تُحسب من جديد في كل اتصال ثم تُهمل، فإن سرقة مفتاح الخادم لاحقًا لا تكشف الاتصالات القديمة. وهذا اسمه السرية الأمامية Forward Secrecy.</p>",
+    "enHtml": "<h3>BEYOND THE BOOK</h3><p>This is the idea of Diffie-Hellman key agreement. TLS 1.3 removed the key-in-a-box method and uses this method in every connection.</p><p>Because session keys are calculated fresh for each connection and then discarded, stealing the server&#x27;s key later does not expose old connections. This is called Forward Secrecy.</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-018-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-018-en.m4a"
+   },
+   {
+    "no": 19,
+    "title": "تابع: كيف يتفق غريبان على سر؟",
+    "image": "/learn/interactive/2-1/pages/page-019.svg",
+    "arHtml": "<h3>الشاحنة المصفحة والموتوسيكل</h3><p>التشفير بالمفتاح العام شاحنة مصفحة: آمنة جدًا، لكنها بطيئة. والتشفير المتماثل موتوسيكل دليفري: سريع جدًا، لكنه يحتاج إلى مفتاح مشترك.</p><p>الحل: أرسل مفتاح الموتوسيكل مرة واحدة في الشاحنة، ثم وزّع كل الطلبات بالموتوسيكل.</p><p>شاحنة مصفحة: المفتاح العام</p><p>موتوسيكل: التشفير المتماثل</p>",
+    "enHtml": "<h3>The Armored Truck and the Motorbike</h3><p>Public-key cryptography is an armored truck: very safe, but slow. Common-key cryptography is a delivery motorbike: very fast, but it needs a shared key.</p><p>The solution: send the motorbike&#x27;s key once in the truck, then deliver all the orders by motorbike.</p><p>Armored truck: public-key</p><p>Motorbike: common-key</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-019-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-019-en.m4a"
+   },
+   {
+    "no": 20,
+    "title": "تابع: كيف يتفق غريبان على سر؟",
+    "image": "/learn/interactive/2-1/pages/page-020.svg",
+    "arHtml": "<h3>العام يوصّل المفتاح… والمتماثل يشيل البيانات.</h3><p>جرّب بنفسك 3</p><p>لو استخدم HTTPS الشاحنة المصفحة لكل البيانات، ماذا سيحدث لسرعة تحميل صفحة فيها فيديو؟</p><p>سريع</p><p>بطيء</p>",
+    "enHtml": "<h3>Public-key delivers the key… common-key carries the data.</h3><p>TRY IT 3</p><p>If HTTPS used the armored truck for all the data, what would happen to the loading speed of a page with a video?</p><p>Fast</p><p>Slow</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-020-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-020-en.m4a"
+   },
+   {
+    "no": 21,
+    "title": "إنت مين يا موقع؟",
+    "image": "/learn/interactive/2-1/pages/page-021.svg",
+    "arHtml": "<h3>إنت مين يا موقع؟</h3><p>الشهادة الرقمية Digital certificate: وثيقة إلكترونية تربط اسم نطاق بمفتاح عام، وتوقّعها جهة موثوقة.</p><p>جهة إصدار الشهادات CA (Certificate Authority): جهة يثق بها المتصفح، تتحقق من صاحب النطاق ثم توقّع شهادته.</p><p>جهة إصدار الشهادات</p><p>الشهادة: بطاقة هوية الموقع</p><p>اسم النطاق + المفتاح العام</p>",
+    "enHtml": "<h3>Who Are You, Website?</h3><p>Digital certificate: an electronic document that links a domain name to a public key, signed by a trusted authority.</p><p>Certificate authority (CA): an organization the browser trusts; it checks the domain owner and then signs their certificate.</p><p>Certificate authority</p><p>Certificate: the site&#x27;s ID card</p><p>Domain name + public key</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-021-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-021-en.m4a"
+   },
+   {
+    "no": 22,
+    "title": "تابع: إنت مين يا موقع؟",
+    "image": "/learn/interactive/2-1/pages/page-022.svg",
+    "arHtml": "<h3>اسم النطاق Domain name: الاسم المكتوب في شريط العنوان، مثل example.com.</h3><p>الشهادة هي بطاقة الرقم القومي بتاعة الموقع، وجهة الإصدار هي السجل المدني اللي طلّعها.</p><p>جرّب بنفسك 4</p><p>افتح أي موقع واضغط على القفل بجوار العنوان. ما اسم الجهة التي أصدرت شهادته؟</p>",
+    "enHtml": "<h3>Domain name: the name written in the address bar, like example.com.</h3><p>The certificate is the site&#x27;s national ID card, and the authority is the civil registry that issued it.</p><p>TRY IT 4</p><p>Open any site and click the padlock next to the address. What is the name of the authority that issued its certificate?</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-022-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-022-en.m4a"
+   },
+   {
+    "no": 23,
+    "title": "تابع: إنت مين يا موقع؟",
+    "image": "/learn/interactive/2-1/pages/page-023.svg",
+    "arHtml": "<h3>سلسلة الثقة Chain of trust: الشهادة موقّعة من جهة، وهذه الجهة موقّعة من جهة أعلى، حتى نصل إلى جهة جذرية مخزنة مسبقًا في المتصفح أو نظام التشغيل.</h3><p>القفل في شريط العنوان يعني أن الاتصال مشفر، وأن الشهادة صالحة لاسم الموقع.</p><p>شهادة الموقع</p><p>جهة وسيطة</p><p>الجهة الجذرية</p>",
+    "enHtml": "<h3>Chain of trust: the certificate is signed by an authority, which is signed by a higher authority, up to a root authority already stored in the browser or the operating system.</h3><p>The padlock in the address bar means the connection is encrypted and the certificate is valid for the site&#x27;s name.</p><p>Site certificate</p><p>Intermediate authority</p><p>Root authority</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-023-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-023-en.m4a"
+   },
+   {
+    "no": 24,
+    "title": "تابع: إنت مين يا موقع؟",
+    "image": "/learn/interactive/2-1/pages/page-024.svg",
+    "arHtml": "<h3>انتبه</h3><p>القفل لا يعني أن الموقع أمين؛ فموقع محتال قد يملك قفلًا وشهادة صحيحة لاسمه هو. راجع اسم النطاق حرفًا حرفًا.</p><p>الاسم الحقيقي</p><p>اسم يختلف بحرف</p>",
+    "enHtml": "<h3>WATCH OUT</h3><p>The padlock does not mean the site is honest; a scam site can have a padlock and a valid certificate for its own name. Check the domain name letter by letter.</p><p>Real name</p><p>Name off by one letter</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-024-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-024-en.m4a"
+   },
+   {
+    "no": 25,
+    "title": "مين غيّر الرسالة؟",
+    "image": "/learn/interactive/2-1/pages/page-025.svg",
+    "arHtml": "<h3>مين غيّر الرسالة؟</h3><p>البصمة (دالة التجزئة) Hash: دالة تحوّل أي بيانات، مهما طالت، إلى بصمة قصيرة ثابتة الطول.</p><p>بيانات بأي طول</p><p>بصمة قصيرة ثابتة الطول</p><p>توقّع 2</p><p>لو غيّر سمير الرقم 1 إلى 10 في الطلب، هل تبقى البصمة كما هي؟</p>",
+    "enHtml": "<h3>Who Changed the Message?</h3><p>Hash: a function that turns any data, however long, into a short fingerprint of fixed length.</p><p>Data of any length</p><p>Short fixed-length fingerprint</p><p>PREDICT 2</p><p>If Samir changes 1 to 10 in the order, will the fingerprint stay the same?</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-025-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-025-en.m4a"
+   },
+   {
+    "no": 26,
+    "title": "تابع: مين غيّر الرسالة؟",
+    "image": "/learn/interactive/2-1/pages/page-026.svg",
+    "arHtml": "<h3>التوقيع الرقمي Digital signature: يحسب المرسل بصمة الرسالة ويوقّعها بمفتاحه الخاص، ويتحقق المستقبل منها بالمفتاح العام للمرسل.</h3><p>إذا فشل التحقق، فالرسالة عُدّلت أو لم تصدر عن صاحب المفتاح.</p><p>البصمة</p><p>يوقّع بالمفتاح الخاص</p><p>يتحقق بالمفتاح العام</p>",
+    "enHtml": "<h3>Digital signature: the sender calculates the message&#x27;s hash and signs it with their private key, and the receiver checks it with the sender&#x27;s public key.</h3><p>If the check fails, the message was changed or did not come from the key&#x27;s owner.</p><p>Hash</p><p>Signs with private key</p><p>Verifies with public key</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-026-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-026-en.m4a"
+   },
+   {
+    "no": 27,
+    "title": "تابع: مين غيّر الرسالة؟",
+    "image": "/learn/interactive/2-1/pages/page-027.svg",
+    "arHtml": "<h3>عدم التنصل Non-repudiation: ألا يستطيع الموقّع أن ينكر توقيعه لاحقًا، لأن مفتاحه الخاص وحده ينتج هذا التوقيع، ما دام قد حافظ على سريته.</h3><p>الشهادة تسأل: مين ده؟ والتوقيع يسأل: الكلام اتغيّر؟ ومين قاله؟</p><p>«مش أنا!» ← مرفوض</p><p>التوقيع يثبت المرسل</p>",
+    "enHtml": "<h3>Non-repudiation: the signer cannot later deny signing, because only their private key produces this signature, as long as they kept it secret.</h3><p>The certificate asks: Who is this? The signature asks: Was it changed? Who said it?</p><p>&quot;Not me!&quot; → rejected</p><p>The signature proves the sender</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-027-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-027-en.m4a"
+   },
+   {
+    "no": 28,
+    "title": "تابع: مين غيّر الرسالة؟",
+    "image": "/learn/interactive/2-1/pages/page-028.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>الشهادة نفسها تحمل توقيعًا رقميًا من جهة الإصدار؛ فهي توقيع يضمن هوية الموقع.</p><p>وفي HTTPS يحمي TLS سلامة البيانات أثناء النقل، أما التوقيع الرقمي فيحمي رسالة أو وثيقة بعينها حتى بعد وصولها وحفظها.</p><p>TLS: أثناء النقل</p><p>التوقيع: حتى بعد الحفظ</p>",
+    "enHtml": "<h3>BEYOND THE BOOK</h3><p>The certificate itself carries a digital signature from the authority; it is a signature that guarantees the site&#x27;s identity.</p><p>In HTTPS, TLS protects data integrity in transit, while a digital signature protects a specific message or document even after it arrives and is stored.</p><p>TLS: in transit</p><p>Signature: even after storage</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-028-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-028-en.m4a"
+   },
+   {
+    "no": 29,
+    "title": "إثبت إنك إنت",
+    "image": "/learn/interactive/2-1/pages/page-029.svg",
+    "arHtml": "<h3>إثبت إنك إنت</h3><p>المصادقة Authentication: التحقق من أن من يطلب الدخول هو فعلًا من يدّعي أنه هو.</p><p>اللي في دماغك: المعرفة</p><p>اللي في جيبك: الحيازة</p><p>اللي هو إنت: السمات الحيوية</p><p>العوامل الثلاثة</p><p>المعرفة Knowledge: شيء تعرفه، مثل كلمة المرور أو الرقم السري PIN أو إجابة سؤال سري.</p>",
+    "enHtml": "<h3>Prove It&#x27;s You</h3><p>Authentication: checking that the person asking to log in really is who they claim to be.</p><p>What&#x27;s in your head: Knowledge</p><p>What&#x27;s in your pocket: Possession</p><p>What you are: Biometric</p><p>The Three Factors</p><p>Knowledge: something you know, like a password, a PIN, or the answer to a secret question.</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-029-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-029-en.m4a"
+   },
+   {
+    "no": 30,
+    "title": "تابع: إثبت إنك إنت",
+    "image": "/learn/interactive/2-1/pages/page-030.svg",
+    "arHtml": "<h3>الحيازة Possession: شيء تملكه، مثل الهاتف أو البطاقة الذكية أو مفتاح الأمان.</h3><p>السمات الحيوية Biometric: صفة في جسمك، مثل بصمة الإصبع أو الوجه أو قزحية العين.</p><p>المصادقة الثنائية 2FA: عاملان من فئتين مختلفتين. والمصادقة متعددة العوامل MFA: عاملان أو أكثر من فئات مختلفة؛ فالثنائية حالة خاصة منها.</p>",
+    "enHtml": "<h3>Possession: something you have, like a phone, a smart card, or a security key.</h3><p>Biometric: something you are, like a fingerprint, your face, or the iris of your eye.</p><p>Two-factor authentication (2FA): two factors from two different categories. Multi-factor authentication (MFA): two or more factors from different categories; so 2FA is a special case of it.</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-030-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-030-en.m4a"
+   },
+   {
+    "no": 31,
+    "title": "تابع: إثبت إنك إنت",
+    "image": "/learn/interactive/2-1/pages/page-031.svg",
+    "arHtml": "<h3>مثال تعرفه: ماكينة الصراف الآلي ATM تطلب البطاقة (حيازة) والرقم السري (معرفة).</h3><p>أما خطوتان من العامل نفسه، مثل كلمتي مرور، فليستا مصادقة متعددة العوامل.</p><p>عِدّ الفئات… مش الخطوات.</p><p>البطاقة: حيازة</p><p>الرقم السري: معرفة</p>",
+    "enHtml": "<h3>An example you know: the ATM asks for the card (possession) and the PIN (knowledge).</h3><p>But two steps from the same factor, like two passwords, are not multi-factor authentication.</p><p>Count the categories… not the steps.</p><p>Card: possession</p><p>PIN: knowledge</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-031-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-031-en.m4a"
+   },
+   {
+    "no": 32,
+    "title": "تابع: إثبت إنك إنت",
+    "image": "/learn/interactive/2-1/pages/page-032.svg",
+    "arHtml": "<h3>لعبة: فئة ولا خطوة؟</h3><p>ضع ○ إذا كانت التركيبة مصادقة متعددة العوامل، و× إذا لم تكن.</p><p>أ كلمة مرور + كلمة مرور ثانية</p><p>ب كلمة مرور + سؤال سري</p><p>جـ كلمة مرور + رمز على الهاتف</p><p>د بصمة الإصبع + بطاقة ذكية</p><p>هـ بصمة الإصبع + الوجه</p>",
+    "enHtml": "<h3>Game: Category or Step?</h3><p>Put ○ if the combination is multi-factor authentication, and × if it is not.</p><p>a Password + a second password</p><p>b Password + secret question</p><p>c Password + a code on the phone</p><p>d Fingerprint + smart card</p><p>e Fingerprint + face</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-032-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-032-en.m4a"
+   },
+   {
+    "no": 33,
+    "title": "تابع: إثبت إنك إنت",
+    "image": "/learn/interactive/2-1/pages/page-033.svg",
+    "arHtml": "<h3>كلمة المرور لمرة واحدة OTP: رمز مؤقت يصلح مرة واحدة، ويثبت أنك تملك الجهاز؛ لذلك هو عامل حيازة.</h3><p>الأمان ثلاثي النطاقات ‎3-D Secure: طبقة تحقق إضافية عند الدفع بالبطاقة عبر الإنترنت، يطلب فيها البنك رمزًا أو تأكيدًا منك.</p><p>رمز لمرة واحدة</p><p>يحترق بعد الاستخدام</p>",
+    "enHtml": "<h3>One-time password (OTP): a temporary code that works only once and proves you own the device; so it is a possession factor.</h3><p>3-D Secure: an extra check when paying by card online, where the bank asks you for a code or a confirmation.</p><p>One-time code</p><p>Burns after use</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-033-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-033-en.m4a"
+   },
+   {
+    "no": 34,
+    "title": "تابع: إثبت إنك إنت",
+    "image": "/learn/interactive/2-1/pages/page-034.svg",
+    "arHtml": "<h3>معلومة تميّزك</h3><p>رمز الرسائل القصيرة SMS عامل حيازة، لكنه من أضعف الخيارات؛ لذلك تصنّفه هيئة المعايير الأمريكية NIST «مقيّدًا»، وتطبيقات المصادقة ومفاتيح الأمان أقوى منه.</p><p>SMS: أضعف</p><p>تطبيق مصادقة</p><p>مفتاح أمان: أقوى</p>",
+    "enHtml": "<h3>BEYOND THE BOOK</h3><p>An SMS code is a possession factor, but one of the weakest options; so the US standards body NIST classifies it as &quot;restricted,&quot; and authenticator apps and security keys are stronger.</p><p>SMS: weaker</p><p>Authenticator app</p><p>Security key: stronger</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-034-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-034-en.m4a"
+   },
+   {
+    "no": 35,
+    "title": "القصة كاملة: منى تشتري سماعة",
+    "image": "/learn/interactive/2-1/pages/page-035.svg",
+    "arHtml": "<h3>القصة كاملة: منى تشتري سماعة</h3><p>1 تكتب منى اسم المتجر فيظهر القفل، وتبدأ مصافحة TLS.</p><p>2 يقدّم المتجر شهادته، ويسأل المتصفح: هل وقّعتها جهة أثق بها؟ وهل الاسم مطابق للعنوان؟ ← الشهادة الرقمية.</p><p>منى</p><p>فحص الشهادة</p>",
+    "enHtml": "<h3>The Whole Story: Mona Buys Headphones</h3><p>1 Mona types the shop&#x27;s name, the padlock appears, and the TLS handshake begins.</p><p>2 The shop presents its certificate, and the browser asks: Did an authority I trust sign it? Does the name match the address? → Digital certificate.</p><p>Mona</p><p>Certificate check</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-035-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-035-en.m4a"
+   },
+   {
+    "no": 36,
+    "title": "تابع: القصة كاملة: منى تشتري سماعة",
+    "image": "/learn/interactive/2-1/pages/page-036.svg",
+    "arHtml": "<h3>3 يحسب الطرفان مفتاح جلسة مشتركًا، ثم تنتقل البيانات مشفرة بسرعة ← التشفير.</h3><p>4 تكتب منى كلمة المرور، فيصلها رمز على هاتفها ← المصادقة متعددة العوامل.</p><p>5 عند الدفع، يطلب البنك تأكيدًا عبر ‎3-D Secure ← طبقة إضافية.</p><p>نفق مشفر</p><p>رمز على الهاتف</p><p>تأكيد البنك</p>",
+    "enHtml": "<h3>3 Both sides calculate a shared session key, then the data travels encrypted and fast → Encryption.</h3><p>4 Mona types her password, and a code reaches her phone → Multi-factor authentication.</p><p>5 At payment, the bank asks for confirmation through 3-D Secure → an extra layer.</p><p>Encrypted tunnel</p><p>Code on the phone</p><p>Bank confirmation</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-036-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-036-en.m4a"
+   },
+   {
+    "no": 37,
+    "title": "تابع: القصة كاملة: منى تشتري سماعة",
+    "image": "/learn/interactive/2-1/pages/page-037.svg",
+    "arHtml": "<h3>6 في بعض الأنظمة يُوقَّع الطلب رقميًا، فيُكتشف أي تعديل عليه، ولا يستطيع أحد إنكاره ← التوقيع الرقمي.</h3><p>جرّب بنفسك 5</p><p>شيل طبقة واحدة: لو اختفت الشهادة الرقمية، ماذا يمكن أن يحدث لمنى حتى لو كان الاتصال مشفرًا؟</p>",
+    "enHtml": "<h3>6 In some systems the order is digitally signed, so any change to it is detected and no one can deny it → Digital signature.</h3><p>TRY IT 5</p><p>Remove one layer: if the digital certificate disappeared, what could happen to Mona even if the connection were encrypted?</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-037-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-037-en.m4a"
+   },
+   {
+    "no": 38,
+    "title": "تابع: القصة كاملة: منى تشتري سماعة",
+    "image": "/learn/interactive/2-1/pages/page-038.svg",
+    "arHtml": "<h3>هل منى في أمان <bdi>100%</bdi>؟</h3><p>لا. لو اتصل بها شخص يدّعي أنه من البنك، وأعطته الرمز، فلن تحميها أي تقنية.</p><p>الهندسة الاجتماعية</p><p>الهندسة الاجتماعية Social engineering: خداع الإنسان نفسه ليكشف كلمة مروره أو رمزه. البنك لا يطلب منك الرمز أبدًا في مكالمة.</p><p>«اديني الكود»</p><p>لا تعطِ الرمز لأحد</p>",
+    "enHtml": "<h3>Is Mona 100% Safe?</h3><p>No. If someone calls her pretending to be from the bank and she gives him the code, no technology will protect her.</p><p>SOCIAL ENGINEERING</p><p>Social engineering: tricking the person into revealing their password or code. Your bank never asks you for the code in a call.</p><p>&quot;Give me the code&quot;</p><p>Never share the code</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-038-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-038-en.m4a"
+   },
+   {
+    "no": 39,
+    "title": "ركن الامتحان",
+    "image": "/learn/interactive/2-1/pages/page-039.svg",
+    "arHtml": "<h3>ركن الامتحان</h3><p>فخاخ تتكرر</p><p>الفخ 1</p><p>‏«HTTPS يشفّر كل البيانات بالمفتاح العام» ← خطأ؛ لأنه بطيء، والبيانات تُشفَّر بالتشفير المتماثل.</p><p>الفخ 2</p><p>«كلمة مرور + سؤال سري = مصادقة متعددة العوامل» ← خطأ؛ لأن الاثنين معرفة.</p>",
+    "enHtml": "<h3>Exam Corner</h3><p>Common Traps</p><p>TRAP 1</p><p>&quot;HTTPS encrypts all data with public-key cryptography&quot; → false; it is slow, and the data is encrypted with common-key cryptography.</p><p>TRAP 2</p><p>&quot;Password + secret question = multi-factor authentication&quot; → false; both are knowledge.</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-039-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-039-en.m4a"
+   },
+   {
+    "no": 40,
+    "title": "تابع: ركن الامتحان",
+    "image": "/learn/interactive/2-1/pages/page-040.svg",
+    "arHtml": "<h3>الفخ 3</h3><p>«التوقيع الرقمي يحسّن سرعة الاتصال» ← خطأ؛ فالتوقيع للسلامة والهوية لا للسرعة.</p><p>الفخ 4</p><p>«القفل يعني أن الموقع أمين» ← خطأ؛ فالقفل يعني أن الاتصال مشفر وأن الشهادة مطابقة للاسم فقط.</p><p>نصيحة الامتحان: في أي سؤال «طابِق التهديد بالتقنية»، اسأل نفسك: أي سؤال من الأسئلة الأربعة؟</p>",
+    "enHtml": "<h3>TRAP 3</h3><p>&quot;A digital signature improves communication speed&quot; → false; the signature is for integrity and identity, not speed.</p><p>TRAP 4</p><p>&quot;The padlock means the site is honest&quot; → false; it only means the connection is encrypted and the certificate matches the name.</p><p>Exam tip: in any &quot;match the threat to the technology&quot; question, ask yourself: which of the four questions is it?</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-040-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-040-en.m4a"
+   },
+   {
+    "no": 41,
+    "title": "تابع: ركن الامتحان",
+    "image": "/learn/interactive/2-1/pages/page-041.svg",
+    "arHtml": "<h3>سؤال الدرجات الست</h3><p>اشرح لماذا يستخدم HTTPS التشفير بالمفتاح العام لمشاركة المفتاح، لكنه يستخدم التشفير المتماثل لتبادل البيانات. [6 درجات] استعن بـ: الأمان والسرعة.</p><p>الإجابة الكاملة ثلاث نقاط، لكل نقطة درجتان: الأمان، ثم السرعة، ثم الربط.</p><p>الأمان</p><p>السرعة</p><p>الربط</p>",
+    "enHtml": "<h3>THE 6-MARK QUESTION</h3><p>Explain why HTTPS uses public-key cryptography to share the key but common-key cryptography to exchange the data. [6] Refer to: security and speed.</p><p>The full answer has three points, two marks each: security, then speed, then the link.</p><p>Security</p><p>Speed</p><p>Link</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-041-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-041-en.m4a"
+   },
+   {
+    "no": 42,
+    "title": "تابع: ركن الامتحان",
+    "image": "/learn/interactive/2-1/pages/page-042.svg",
+    "arHtml": "<h3>نموذج الإجابة</h3><p>1 الأمان: التشفير بالمفتاح العام يسمح بمشاركة المفتاح دون سر مشترك مسبق، والمفتاح الخاص لا يغادر الخادم، فلا يحصل المتنصت على المفتاح المشترك.</p><p>2 السرعة: التشفير بالمفتاح العام بطيء ويحتاج إلى حسابات كثيرة، أما التشفير المتماثل فسريع ومناسب للكميات الكبيرة من البيانات.</p>",
+    "enHtml": "<h3>Model Answer</h3><p>1 Security: public-key cryptography lets the key be shared without a prior shared secret, and the private key never leaves the server, so the eavesdropper cannot get the shared key.</p><p>2 Speed: public-key cryptography is slow and needs heavy calculation, while common-key cryptography is fast and suits large amounts of data.</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-042-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-042-en.m4a"
+   },
+   {
+    "no": 43,
+    "title": "تابع: ركن الامتحان",
+    "image": "/learn/interactive/2-1/pages/page-043.svg",
+    "arHtml": "<h3>3 الربط: يُستخدم كلٌّ في موضع قوته؛ العام مرة واحدة لمشاركة المفتاح، والمتماثل لبقية الاتصال، فيتحقق الأمان والسرعة معًا.</h3><p>الربط هو الذي يأخذ الدرجة الأخيرة؛ أغلب الطلاب يشرحون كل نوع وحده وينسون أن يقولوا لماذا نجمعهما.</p>",
+    "enHtml": "<h3>3 The link: each is used where it is strongest; public-key once to share the key, and common-key for the rest of the connection, so security and speed are achieved together.</h3><p>The link is what earns the last marks; most students explain each type alone and forget to say why we combine them.</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-043-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-043-en.m4a"
+   },
+   {
+    "no": 44,
+    "title": "بطاقة المراجعة الأخيرة",
+    "image": "/learn/interactive/2-1/pages/page-044.svg",
+    "arHtml": "<h3>بطاقة المراجعة الأخيرة</h3><p>1 الأمان طبقات، ولا توجد تقنية واحدة تكفي.</p><p>2 مين يقرأ؟ ← التشفير. مين غيّر؟ ← التوقيع. مين الموقع؟ ← الشهادة. مين المستخدم؟ ← المصادقة متعددة العوامل.</p><p>3 العام يوصّل المفتاح، والمتماثل يشيل البيانات.</p>",
+    "enHtml": "<h3>Final Review Card</h3><p>1 Security comes in layers; no single technology is enough.</p><p>2 Who reads? → Encryption. Who changed it? → Signature. Who is the site? → Certificate. Who is the user? → Multi-factor authentication.</p><p>3 Public-key delivers the key; common-key carries the data.</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-044-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-044-en.m4a"
+   },
+   {
+    "no": 45,
+    "title": "تابع: بطاقة المراجعة الأخيرة",
+    "image": "/learn/interactive/2-1/pages/page-045.svg",
+    "arHtml": "<h3>4 الخاص دايمًا عند صاحبه: يفتح رسايله، ويمضي باسمه.</h3><p>5 العوامل الثلاثة: اللي تعرفه، واللي معاك، واللي هو إنت.</p><p>6 عِدّ الفئات مش الخطوات.</p><p>7 القفل مش معناه إن الموقع أمين.</p>",
+    "enHtml": "<h3>4 The private key always stays with its owner: it opens their messages and signs in their name.</h3><p>5 The three factors: what you know, what you have, and what you are.</p><p>6 Count the categories, not the steps.</p><p>7 The padlock does not mean the site is honest.</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-045-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-045-en.m4a"
+   },
+   {
+    "no": 46,
+    "title": "حلول جرّب وتوقّع",
+    "image": "/learn/interactive/2-1/pages/page-046.svg",
+    "arHtml": "<h3>حلول جرّب وتوقّع</h3><p>جرّب 1: «إنت مين يا موقع؟»؛ الاسم المختلف بحرف علامة موقع مزيف، والبنك لا يطلب كلمة المرور في رسالة.</p><p>توقّع 1: بالتشفير بالمفتاح العام؛ صندوق يُقفل بقفل منى، أو حساب المفتاح عند الطرفين دون إرساله.</p><p>جرّب 2: لا؛ لأن القفل يُغلق بالمفتاح العام، ولا يفتحه إلا المفتاح الخاص الذي مع منى وحدها.</p>",
+    "enHtml": "<h3>Answers to Try It and Predict</h3><p>Try It 1: &quot;Who are you, website?&quot;; a name off by one letter is a sign of a fake site, and the bank does not ask for your password in a message.</p><p>Predict 1: with public-key cryptography; a box locked with Mona&#x27;s padlock, or both sides calculating the key without sending it.</p><p>Try It 2: No; the padlock closes with the public key, and only the private key, which Mona alone holds, opens it.</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-046-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-046-en.m4a"
+   },
+   {
+    "no": 47,
+    "title": "تابع: حلول جرّب وتوقّع",
+    "image": "/learn/interactive/2-1/pages/page-047.svg",
+    "arHtml": "<h3>جرّب 3: يصبح التحميل بطيئًا جدًا؛ لأن التشفير بالمفتاح العام يحتاج إلى حسابات كثيرة، والفيديو بيانات كبيرة.</h3><p>جرّب 4: تختلف الإجابة من موقع إلى آخر؛ المهم أن تجد اسم الجهة في بيانات الشهادة.</p><p>توقّع 2: لا؛ تغيير حرف أو رقم واحد يغيّر البصمة تمامًا، فيُكتشف التعديل.</p>",
+    "enHtml": "<h3>Try It 3: loading becomes very slow; public-key cryptography needs heavy calculation, and a video is a large amount of data.</h3><p>Try It 4: the answer differs from site to site; what matters is finding the authority&#x27;s name in the certificate details.</p><p>Predict 2: No; changing one letter or number changes the hash completely, so the change is detected.</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-047-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-047-en.m4a"
+   },
+   {
+    "no": 48,
+    "title": "تابع: حلول جرّب وتوقّع",
+    "image": "/learn/interactive/2-1/pages/page-048.svg",
+    "arHtml": "<h3>لعبة «فئة ولا خطوة؟»: أ × (معرفة + معرفة)، ب × (معرفة + معرفة)، جـ ○ (معرفة + حيازة)، د ○ (سمات حيوية + حيازة)، هـ × (سمات حيوية + سمات حيوية).</h3><p>جرّب 5: قد تتصل منى بموقع مزيف اتصالًا مشفرًا تمامًا، فتعطي بياناتها للمحتال نفسه؛ التشفير وحده لا يكفي.</p>",
+    "enHtml": "<h3>&quot;Category or Step?&quot; game: a × (knowledge + knowledge), b × (knowledge + knowledge), c ○ (knowledge + possession), d ○ (biometric + possession), e × (biometric + biometric).</h3><p>Try It 5: Mona could connect to a fake site over a fully encrypted connection and give her details to the scammer himself; encryption alone is not enough.</p>",
+    "audioAr": "/learn/interactive/2-1/audio/page-048-ar.m4a",
+    "audioEn": "/learn/interactive/2-1/audio/page-048-en.m4a"
+   }
+  ],
+  "audioCount": 48
+ },
+ "quiz": {
+  "mcq": [
+   {
+    "stem": "ما الوظيفة الأساسية للتشفير غير المتماثل في مصافحة TLS؟",
+    "options": [
+     "تشارك المفتاح المتماثل بأمان بين المتصفح والسيرفر",
+     "تشفير كميات البيانات الكبيرة بسرعة بعد انتهاء الاتصال",
+     "التحقق من أن الموقع حصل على شهادة من جهة تجارية",
+     "منع المستخدم من إنكار أنه أرسل الطلب إلى الموقع"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو تشارك المفتاح المتماثل بأمان؛ فالمفتاح العام يشفّر المفتاح المتماثل ويفكّه المفتاح الخاص، وبعدها يُستخدم المتماثل في البيانات الكبيرة. والتحقق من الشهادة وظيفة سلطة الإصدار لا التشفير."
+   },
+   {
+    "stem": "لماذا يجمع HTTPS بين التشفير غير المتماثل والمتماثل في الاتصال الواحد؟",
+    "options": [
+     "ليتجنب الحاجة إلى شهادة رقمية من سلطة إصدار",
+     "ليمنع تسجيل الدخول متعدد العوامل نهائيًا",
+     "لأن الأول يتشارك المفتاح بأمان والثاني يتبادل البيانات بسرعة",
+     "لأن الأول يكشف التلاعب والثاني يخفي عنوان الخادم"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو الجمع بين أمان تشارك المفتاح وسرعة تبادل البيانات؛ فغير المتماثل بطيء لكنه آمن في المشاركة، والمتماثل سريع في نقل الكميات الكبيرة."
+   },
+   {
+    "stem": "لماذا لا يكفي التوقيع الرقمي وحده لمنع التنصّت على البيانات؟",
+    "options": [
+     "لأنه يشفّر المحتوى بمفتاح عام لا يعرفه أحد",
+     "لأنه يكشف التلاعب والانتحال ولا يمنع قراءة المحتوى",
+     "لأنه يعمل في المرحلة الثانية من مصافحة TLS فقط",
+     "لأنه يعتمد على كلمة سر يحفظها المستخدم"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو أن التوقيع يكشف التلاعب والانتحال ويحقق عدم الإنكار لكنه لا يخفي المحتوى؛ ومنع القراءة وظيفة التشفير لا التوقيع."
+   },
+   {
+    "stem": "أي عامل مصادقة يُعد من عامل الحيازة؟",
+    "options": [
+     "رقم سري طويل يحفظه المستخدم في ذاكرته",
+     "بصمة إصبع المستخدم لفتح التطبيق",
+     "إجابة سؤال الأمان الشخصي المسجل مسبقًا",
+     "تطبيق يولّد رموزًا مؤقتة على الهاتف"
+    ],
+    "answer": 3,
+    "explain": "الخيار الصحيح هو تطبيق الرموز على الهاتف لأنه شيء يملكه المستخدم (حيازة)؛ والرقم السري وسؤال الأمان من عامل المعرفة، والبصمة من العامل البيومتري."
+   },
+   {
+    "stem": "ما الوظيفة التي تؤديها سلطة إصدار الشهادات في اتصال HTTPS؟",
+    "options": [
+     "تشفير بيانات الجلسة باستخدام المفتاح المتماثل",
+     "توقيع الطلبات الرقمية نيابة عن المستخدم",
+     "التحقق من أصالة الموقع وإصدار شهادته الرقمية",
+     "توليد كلمات المرور متعددة العوامل للمستخدم"
+    ],
+    "answer": 2,
+    "explain": "الخيار الصحيح هو التحقق من أصالة الموقع وإصدار شهادته؛ فهي جهة موثوقة تشهد بأن الموقع أصلي، أما تشفير الجلسة فيتم بالمفتاح المتماثل."
+   },
+   {
+    "stem": "متصفح يعرض تحذيرًا بأن شهادة الموقع لا تحمل توقيع سلطة موثوقة. ما التصرف الصحيح؟",
+    "options": [
+     "إيقاف إدخال البيانات الحساسة والتحقق من صحة الموقع",
+     "متابعة الاتصال لأن HTTPS يعني أن كل شيء آمن دائمًا",
+     "تعطيل مصافحة TLS لتسريع فتح الصفحة",
+     "تجاهل التحذير وإدخال كلمة السر مرة واحدة"
+    ],
+    "answer": 0,
+    "explain": "الخيار الصحيح هو إيقاف إدخال البيانات والتحقق؛ فشهادة غير موثوقة تعني احتمال انتحال هوية الموقع، ومتابعة الاتصال أو تعطيل TLS يعرض البيانات للخطر."
+   },
+   {
+    "stem": "أي خيار يمثل العامل البيومتري في المصادقة؟",
+    "options": [
+     "كلمة مرور طويلة يتم حفظها في المدير",
+     "تطبيق على الهاتف يولّد رمزًا مؤقتًا",
+     "بطاقة ذكية يوضع عليها رمز سري",
+     "مسح بصمة الإصبع عند فتح التطبيق"
+    ],
+    "answer": 3,
+    "explain": "الخيار الصحيح هو مسح بصمة الإصبع لأنه يعتمد على صفة في جسم المستخدم؛ وكلمة المرور معرفة، وتطبيق الرموز والبطاقة حيازة."
+   },
+   {
+    "stem": "ما الخطر الذي يصده التشفير بين الطرفين، ولا يمنعه التوقيع الرقمي وحده؟",
+    "options": [
+     "تغيير البيانات أثناء النقل",
+     "قراءة طرف ثالث محتوى الاتصال",
+     "انتحال شخصية مرسل الرسالة",
+     "إنكار المرسل أنه أرسل البيانات"
+    ],
+    "answer": 1,
+    "explain": "الخيار الصحيح هو قراءة طرف ثالث للمحتوى لأن منعها وظيفة التشفير؛ أما تغيير البيانات والانتحال والإنكار فيصدها التوقيع الرقمي."
+   }
+  ],
+  "tf": [
+   {
+    "text": "في مصافحة TLS يتم تبادل البيانات في المرحلة الأولى باستخدام التشفير المتماثل.",
+    "answer": false,
+    "correction": "المرحلتان الأولى والثانية تستخدمان التشفير غير المتماثل لتشارك المفتاح، والمرحلة الثالثة فقط تستخدم المفتاح المتماثل لتبادل البيانات."
+   },
+   {
+    "text": "المفتاح الخاص يبقى عند صاحبه فقط ويفك ما شفّره المفتاح العام.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ المفتاح العام منشور لمن يريد التشفير، والمفتاح الخاص سري عند صاحبه ويفك التشفير."
+   },
+   {
+    "text": "المصادقة متعددة العوامل تمنع الدخول غير المصرح به لأن كسر عامل واحد لا يكفي للدخول.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ فالجمع بين عاملين أو أكثر يعني أن كسر أحد العوامل لا يفتح الحساب ما دامت العوامل الأخرى سليمة."
+   },
+   {
+    "text": "المفتاح العام يستخدم لفك التشفير بينما المفتاح الخاص يستخدم للتشفير.",
+    "answer": false,
+    "correction": "في التشفير العادي يشفر المفتاح العام ويفك التشفير المفتاح الخاص، أما في التوقيع الرقمي فيوقّع المفتاح الخاص ويتحقق المفتاح العام."
+   },
+   {
+    "text": "تُنشئ مصافحة TLS المفتاح المتماثل بين المتصفح والسيرفر لاستخدامه في تبادل البيانات.",
+    "answer": true,
+    "correction": "عبارة صحيحة؛ المتصفح يولّد المفتاح المتماثل ويشفّره بالمفتاح العام للسيرفر، ثم يستخدمه الطرفان في تبادل البيانات."
+   }
+  ],
+  "fill": [
+   {
+    "text": "في التوقيع الرقمي يوقّع المرسل البيانات بمفتاحه ......... ويتحقق الطرف الآخر بالمفتاح العام.",
+    "answer": "الخاص"
+   },
+   {
+    "text": "الجمع بين كلمة السر وبصمة الإصبع في تسجيل الدخول يمثل المصادقة متعددة .........",
+    "answer": "العوامل"
+   },
+   {
+    "text": "في التوقيع الرقمي يتحقق الطرف الآخر من صحة التوقيع باستخدام المفتاح ......... للمرسل.",
+    "answer": "العام"
+   },
+   {
+    "text": "الخاصية التي تمنع المرسل من إنكار أنه أرسل البيانات بعد إرسالها تسمى عدم .........",
+    "answer": "الإنكار"
+   },
+   {
+    "text": "المرحلة الأولى من مصافحة TLS تستخدم التشفير غير ......... لتبادل الشهادة والمفتاح العام.",
+    "answer": "المتماثل"
+   },
+   {
+    "text": "العامل الذي يعتمد على شيء يملكه المستخدم مثل بطاقة أو تطبيق رموز يسمى عامل .........",
+    "answer": "الحيازة"
+   },
+   {
+    "text": "عامل ......... يعتمد على شيء يملكه المستخدم مثل الهاتف أو البطاقة.",
+    "answer": "الحيازة"
+   },
+   {
+    "text": "الخاصية الأولى التي يوفرها HTTPS فتمنع قراءة المحتوى من أي طرف ثالث تسمى .........",
+    "answer": "التشفير"
+   }
+  ],
+  "essay": [
+   {
+    "prompt": "اشرح لماذا يُعد الجمع بين التشفير غير المتماثل والمتماثل في HTTPS أكثر أمانًا وكفاءة من استخدام أحدهما وحده.",
+    "model": "التشفير غير المتماثل بطيء لكنه يحل مشكلة تبادل المفتاح: يرسل الخادم مفتاحه العام فيتفق الطرفان على مفتاح جلسة متماثل دون نقله مكشوفًا. والتشفير المتماثل أسرع كثيرًا ويناسب تبادل البيانات الكبيرة، لذلك تُستخدم الجلسة المتماثلة لتشفير المحتوى. فبتوليفة HTTPS يحصل الاتصال على أمان إدارة المفتاح وسرعة تشفير البيانات معًا، أما استخدام أحدهما وحده فيجمع بين البطء أو صعوبة تبادل المفتاح."
+   },
+   {
+    "prompt": "يظن مستخدم أن وجود HTTPS كافٍ وحده للأمان الكامل ويدخل كلمة سره في أي موقع يبدأ بـHTTPS. قيّم هذا الاعتقاد وبيّن حدود HTTPS.",
+    "model": "HTTPS يشفّر الاتصال بين المتصفح والخادم ويمنع التنصت والتلاعب أثناء النقل، لكنه لا يضمن أن الموقع صادق أو أن محتواه آمن، فقد ينشئ محتال موقعًا مزيفًا بشهادة صحيحة. كما لا يحمي من ثغرات التطبيق أو من كلمة سر ضعيفة أو من تسريب البيانات من الخادم. والإجراء العملي: التحقق من اسم النطاق والشهادة في المتصفح وعدم إدخال بيانات حساسة إلا في موقع موثوق معروف."
+   },
+   {
+    "prompt": "حلّل كيف يحقق التوقيع الرقمي كشف التلاعب والانتحال وعدم الإنكار، مع بيان الفرق بينه وبين التشفير.",
+    "model": "في التوقيع الرقمي يوقّع المرسل البيانات بمفتاحه الخاص، فيتحقق المستقبل بالمفتاح العام المقابل. فأي تغيير في البيانات يفسد التوقيع فيُكشف التلاعب، ولا يستطيع إلا صاحب المفتاح الخاص إنتاج التوقيع فيُكشف الانتحال، ولا يستطيع المرسل إنكار أنه وقّع فيتحقق عدم الإنكار. أما التشفير فاتجاهه معاكس: المفتاح العام يقفل والمفتاح الخاص يفتح، وهدفه سرية البيانات لا إثبات المصدر."
+   }
+  ]
+ }
+}
