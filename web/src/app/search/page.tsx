@@ -25,12 +25,13 @@ export default function SearchPage() {
     for (const l of u.lessons) {
       const c = LESSON_CONTENT[l.code];
       const body = c ? plain(c.explanationHtml, 2500) : "";
+      const pageTitles = c?.interactive?.pages.map((p) => p.title).join(" ") ?? "";
       items.push({
         kind: "lesson",
         title: `${l.code} — ${l.titleAr}`,
         sub: `الوحدة ${u.unit}: ${u.titleAr} · ${u.termLabel}`,
         href: `/lessons/${l.code}`,
-        text: `${l.titleAr} ${body}`,
+        text: `${l.titleAr} ${pageTitles} ${body}`,
       });
     }
   }
