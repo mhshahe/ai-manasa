@@ -632,7 +632,6 @@
   /* ================= AUDIO PLAYER ================= */
   function renderAudio(container, L) {
     if (!container) return;
-    container.style.display = 'none'; return; /* no-audio build */
     var pages = L.pages || [];
     if (!pages.length) { container.style.display = 'none'; return; }
     var base = C.assetBase;
