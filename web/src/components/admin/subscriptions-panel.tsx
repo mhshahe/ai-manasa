@@ -1,6 +1,6 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { FormEvent, useMemo, useState } from "react";
 import { useMutation } from "convex/react";
 import type { Id } from "../../../convex/_generated/dataModel";
 import { api } from "../../../convex/_generated/api";
@@ -27,10 +27,13 @@ export function SubscriptionsPanel({ overview }: { overview: Overview }) {
   const [msg, setMsg] = useState<Msg>(null);
   const [busyId, setBusyId] = useState<string | null>(null);
 
-  const now = Date.now();
-  const monthStart = new Date();
-  monthStart.setDate(1);
-  monthStart.setHours(0, 0, 0, 0);
+  const [now] = useState(() => Date.now());
+  const monthStart = useMemo(() => {
+    const d = new Date(now);
+    d.setDate(1);
+    d.setHours(0, 0, 0, 0);
+    return d.getTime();
+  }, [now]);
 
   const subs = overview.subscriptions;
   const activeCount = subs.filter((s) => s.expiresAt > now).length;
@@ -39,7 +42,7 @@ export function SubscriptionsPanel({ overview }: { overview: Overview }) {
   ).length;
   const totalRevenue = subs.reduce((a, s) => a + s.price, 0);
   const monthRevenue = subs
-    .filter((s) => s.createdAt >= monthStart.getTime())
+    .filter((s) => s.createdAt >= monthStart)
     .reduce((a, s) => a + s.price, 0);
   const students = overview.students.filter((s) => s.role === "student");
 

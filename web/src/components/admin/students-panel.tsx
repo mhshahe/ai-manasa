@@ -30,7 +30,7 @@ export function StudentsPanel({ overview }: { overview: Overview }) {
   const [resetFor, setResetFor] = useState<string | null>(null);
   const [newPassword, setNewPassword] = useState("");
 
-  const now = Date.now();
+  const [now] = useState(() => Date.now());
   const q = norm(query);
   const students = overview.students.filter((s) => {
     if (!q) return true;

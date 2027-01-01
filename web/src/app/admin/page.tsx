@@ -79,6 +79,7 @@ function AdminPanel() {
   const overview = useQuery(api.billing.adminOverview);
   const alerts = useQuery(api.alerts.adminAlerts);
   const [tab, setTab] = useState<Tab>("requests");
+  const [now] = useState(() => Date.now());
 
   if (overview === undefined) {
     return <p className="text-muted">جارٍ التحميل…</p>;
@@ -115,7 +116,7 @@ function AdminPanel() {
         </div>
         <div className="card p-3">
           <div className="text-xl font-extrabold text-navy">
-            {data.subscriptions.filter((s) => s.expiresAt > Date.now()).length}
+            {data.subscriptions.filter((s) => s.expiresAt > now).length}
           </div>
           <div className="text-xs text-muted">اشتراكات نشطة</div>
         </div>

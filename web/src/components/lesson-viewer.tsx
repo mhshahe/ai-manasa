@@ -168,13 +168,13 @@ function Viewer({
   const [playing, setPlaying] = useState(false);
   const [activeCaption, setActiveCaption] = useState(-1);
   const [resumedFrom, setResumedFrom] = useState<number | null>(null);
+  const [resumeAppliedState, setResumeAppliedState] = useState(false);
   const [cur, setCur] = useState(0);
   const [dur, setDur] = useState(0);
   const [rate, setRate] = useState(1);
   const [muted, setMuted] = useState(false);
   const wantPlay = useRef(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
-  const resumeApplied = useRef(false);
   const pendingSeek = useRef<number | null>(null);
   const [dl, setDl] = useState<"idle" | "busy" | "done" | "unsupported" | "error">("idle");
   const [dlCount, setDlCount] = useState(0);
@@ -275,14 +275,14 @@ function Viewer({
   };
 
   // استكمال من آخر صفحة وصل إليها الطالب (مرة واحدة عند تحميل القيمة المحفوظة).
-  useEffect(() => {
-    if (resumeApplied.current || resumePage === undefined) return;
-    resumeApplied.current = true;
+  // تعديل الحالة أثناء التصيير (نمط React) لتجنب setState متزامن داخل effect.
+  if (resumePage !== undefined && !resumeAppliedState) {
+    setResumeAppliedState(true);
     if (typeof resumePage === "number" && resumePage > 0 && resumePage < pages.length) {
       setIdx(resumePage);
       setResumedFrom(resumePage);
     }
-  }, [resumePage, pages.length]);
+  }
 
   const page = pages[idx];
   const hasAr = pages.some((p) => p.audioAr);

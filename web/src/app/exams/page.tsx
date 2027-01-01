@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useConvexAuth, useMutation, useQuery } from "convex/react";
 import { useAuthToken } from "@convex-dev/auth/react";
 import { api } from "../../../convex/_generated/api";
@@ -72,6 +72,7 @@ function ExamsView() {
   const [questions, setQuestions] = useState<ExamQuestion[]>([]);
   const [answers, setAnswers] = useState<Record<number, number | boolean>>({});
   const [remaining, setRemaining] = useState(EXAM_SECONDS);
+  const finishingRef = useRef(false);
   const [score, setScore] = useState<{ correct: number; total: number } | null>(null);
   const [whatsappUrl, setWhatsappUrl] = useState<string | null>(null);
   const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "error">("idle");
@@ -146,8 +147,10 @@ function ExamsView() {
   useEffect(() => {
     if (phase !== "running") return;
     if (remaining <= 0) {
-      finishExam();
-      return;
+      if (finishingRef.current) return;
+      finishingRef.current = true;
+      const id = window.setTimeout(() => finishExam(), 0);
+      return () => window.clearTimeout(id);
     }
     const t = window.setTimeout(() => setRemaining((s) => s - 1), 1000);
     return () => window.clearTimeout(t);
@@ -180,6 +183,7 @@ function ExamsView() {
     setAnswers({});
     setScore(null);
     setSaveState("idle");
+    finishingRef.current = false;
     setRemaining(EXAM_SECONDS);
     setPhase("running");
     window.scrollTo({ top: 0 });
