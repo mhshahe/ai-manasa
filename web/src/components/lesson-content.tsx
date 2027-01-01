@@ -77,7 +77,8 @@ function ContentBody({
   } | null>(null);
   const [reloadKey, setReloadKey] = useState(0);
   const viewed = useRef(false);
-  const reqKey = `${code}|${token ?? ""}|${reloadKey}`;
+  // نعتمد على حالة الدخول لا على قيمة الرمز: تجديد رمز الجلسة لا يعيد تحميل الدرس.
+  const reqKey = `${code}|${signedIn ? "in" : "out"}|${reloadKey}`;
 
   useEffect(() => {
     let alive = true;
@@ -93,7 +94,8 @@ function ContentBody({
     return () => {
       alive = false;
     };
-  }, [code, token, reqKey]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [code, signedIn, reqKey]);
 
   const current = loaded?.key === reqKey ? loaded : null;
   const data = current?.data ?? null;

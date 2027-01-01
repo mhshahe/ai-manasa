@@ -92,7 +92,9 @@ function ExamsView() {
     return () => {
       alive = false;
     };
-  }, [authLoading, token]);
+    // نعتمد على حالة الدخول فقط حتى لا يُجلب البنك من جديد عند تجديد رمز الجلسة.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [authLoading, isAuthenticated]);
 
   const availableLessons = (bank ?? []).filter((l) => l.mcq.length + l.tf.length > 0);
   const availableUnits = Array.from(new Set(availableLessons.map((l) => l.unit))).sort(

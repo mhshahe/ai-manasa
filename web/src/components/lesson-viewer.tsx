@@ -180,6 +180,7 @@ function Viewer({
   const [dlCount, setDlCount] = useState(0);
   const captionRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const trackedPlays = useRef<Set<string>>(new Set());
+  const loadedAudioSrc = useRef("");
   const listenStart = useRef<number | null>(null);
   const pageRef = useRef(1);
   const onListenRef = useRef<((page: number, seconds: number) => void) | undefined>(undefined);
@@ -231,7 +232,15 @@ function Viewer({
     setDl("busy");
     setDlCount(0);
     try {
-      await navigator.serviceWorker.ready;
+      // ننتظر عامل الخدمة مدة محدودة (لا يعمل في وضع التطوير فلا ننتظر للأبد).
+      const reg = await Promise.race([
+        navigator.serviceWorker.ready,
+        new Promise<null>((resolve) => window.setTimeout(() => resolve(null), 3000)),
+      ]);
+      if (!reg) {
+        setDl("unsupported");
+        return;
+      }
       const cache = await caches.open("manasa-audio-v1");
       const list: { no: number; title: string; audio: string }[] = [];
       let done = 0;
@@ -281,7 +290,15 @@ function Viewer({
   const withToken = (u: string | undefined) =>
     u ? (u.startsWith("/learn/") && token ? `${u}?t=${encodeURIComponent(token)}` : u) : u;
   const audioSrc = withToken(lang === "ar" ? page.audioAr : page.audioEn);
-  const imageSrc = withToken(page.image) ?? page.image;
+  // رابط الصورة يُحسب لكل صفحة فقط — لا يتغير عند تجديد رمز الجلسة.
+  const imageSrc = useMemo(
+    () =>
+      page.image.startsWith("/learn/") && token
+        ? `${page.image}?t=${encodeURIComponent(token)}`
+        : page.image,
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [page],
+  );
   const textHtml = lang === "ar" ? page.arHtml : page.enHtml;
   // الترجمة المتزامنة (إن وُجدت توقيتات للصفحة باللغة المختارة).
   const captions = useMemo(
@@ -386,6 +403,15 @@ function Viewer({
       wantPlay.current = false;
       setPlaying(false);
       return;
+    }
+    // لا نعيد تحميل الصوت عند تجديد رمز الجلسة — فقط عند تغيير الصفحة أو اللغة
+    // أو وصول رمز كان الرابط بدونه.
+    const prev = loadedAudioSrc.current;
+    const samePath = prev.split("?")[0] === audioSrc.split("?")[0];
+    const gainedToken = !prev.includes("?t=") && audioSrc.includes("?t=");
+    if (!samePath || gainedToken) {
+      loadedAudioSrc.current = audioSrc;
+      a.src = audioSrc;
     }
     if (wantPlay.current) {
       a.play().catch(() => setPlaying(false));
@@ -722,7 +748,6 @@ function Viewer({
             <audio
               key={`${idx}-${lang}`}
               ref={audioRef}
-              src={audioSrc}
               preload="metadata"
               onEnded={onEnded}
               onPlay={() => {
