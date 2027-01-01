@@ -37,11 +37,11 @@ export function SiteHeader() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2.5">
         <Link href="/" className="flex min-w-0 items-center gap-2.5" onClick={() => setOpen(false)}>
           <img src={SITE.logo} alt="" width={40} height={40} className="h-10 w-10 shrink-0 rounded-xl" />
-          <span className="leading-tight">
-            <span className="block text-sm font-extrabold text-navy sm:text-base">
+          <span className="min-w-0 leading-tight">
+            <span className="block truncate text-sm font-extrabold text-navy sm:text-base">
               {SITE.name}
             </span>
-            <span className="block text-[11px] text-muted">
+            <span className="hidden truncate text-[11px] text-muted sm:block">
               {SITE.subject} — البكالوريا المصرية
             </span>
           </span>

@@ -104,7 +104,7 @@ export function SiteFooter() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-4 py-5 text-xs text-slate-400 sm:flex-row">
+        <div className="mx-auto mb-20 flex max-w-6xl flex-col items-center justify-between gap-2 px-4 py-5 text-xs text-slate-400 sm:mb-20 sm:flex-row">
           <span>
             © 2026 {SITE.name} — {SITE.subject} — {SITE.grade}
           </span>
@@ -120,12 +120,12 @@ export function SiteFooter() {
           onClick={() => setOpen((v) => !v)}
           className="relative flex h-14 w-14 items-center justify-center rounded-full bg-gold text-navy shadow-lg transition-transform hover:scale-105"
         >
-          <span className="absolute inset-0 rounded-full bg-gold animate-ping opacity-40" />
+          <span className="pointer-events-none absolute inset-0 rounded-full bg-gold animate-ping opacity-40" />
           <span className="relative text-xl">👤</span>
         </button>
 
         {open ? (
-          <div className="absolute bottom-16 left-0 w-56 rounded-2xl border border-white/10 bg-navy p-3 shadow-2xl">
+          <div className="absolute bottom-16 left-0 w-56 max-w-[calc(100vw-2.5rem)] rounded-2xl border border-white/10 bg-navy p-3 shadow-2xl">
             <p className="mb-2 text-xs font-bold text-gold-2">السيرة والبرتفوليو</p>
             <div className="flex flex-col gap-2">
               <a
