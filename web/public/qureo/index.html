@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <script>document.documentElement.classList.add("qureo-locked");</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qureo — كورسات Python و JavaScript التفاعلية بالعربية</title>
+  <meta name="description" content="كورسان تفاعليان لتعلم بايثون وجافاسكريبت من الصفر: شرح صوتي لكل درس، محرر كود يعمل في المتصفح، تمارين ومشاريع تصحح نفسها.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23245c9c'/%3E%3Ctext x='16' y='23' font-size='17' text-anchor='middle' fill='white'%3E%7B%7D%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/course.css">
+  
+  <link rel="stylesheet" href="assets/css/qureo-guard.css">
+  <script src="assets/js/qureo-guard.js"></script>
+</head>
+<body class="page-home">
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="index.html"><span class="logo" aria-hidden="true">{ }</span> Qureo</a>
+  <nav class="crumbs" aria-label="مسار التصفح"><span>الرئيسية</span></nav>
+  <span class="spacer"></span>
+  
+  <a class="btn small ghost qureo-back" href="/experience">← الخبرة العملية</a>
+  <button type="button" class="btn small" id="themeToggle" aria-label="تبديل الوضع الليلي">🌙 ليلي</button>
+</div></header>
+<main class="wrap">
+  <section class="hero">
+    <span class="kicker">تعلم ذاتي · بالعربية · تفاعلي بالكامل</span>
+    <h1>تعلّم البرمجة بيدك، بلا مدرّس</h1>
+    <p class="hero-credit">إعداد وتصميم المحتوى: <b>المهندس محمد محمود شاهين</b> — خبير البرمجة والذكاء الاصطناعي — بالتربية والتعليم، إدارة قلين التعليمية</p>
+    <p>كورسان كاملان: <b>بايثون (Python)</b> و<b>جافاسكريبت (JavaScript)</b>. لكل درس شرح صوتي يشرح الفكرة والقاعدة وطريقة كتابة الكود وتنفيذه خطوة بخطوة، ثم تكتب الكود وتشغّله فورًا في المتصفح، مع تمارين ومشاريع تصحّح نفسها وتشرح أخطاءك.</p>
+    <div class="stats">
+      <span class="stat"><b>2</b> كورسان</span>
+      <span class="stat"><b>79</b> درسًا تفاعليًا</span>
+      <span class="stat"><b>804</b> تمرينًا ومشروعًا</span>
+      <span class="stat"><b>2</b> بيئة تشغيل داخل المتصفح</span>
+    </div>
+  </section>
+  <h2 class="section-title">اختر كورسك <small>يتقدّم كل كورس على حدة، ويُحفظ تقدمك في متصفحك تلقائيًا</small></h2>
+  <div class="course-cards" id="courseCards"></div>
+  <div class="course-features">
+    <div class="feature"><b>🎧 شرح صوتي لكل درس</b><span>استمع للفكرة والقاعدة وطريقة الكتابة والتنفيذ، مع تظليل السطر المقروء.</span></div>
+    <div class="feature"><b>💻 الكود يعمل أمامك</b><span>محرر كود في الصفحة: بايثون يعمل بـ Pyodide وجافاسكريبت في إطار معزول.</span></div>
+    <div class="feature"><b>✅ تصحيح آلي فوري</b><span>اختبارات حقيقية لكل تمرين، وتغذية راجعة بالعربية وتلميحات متدرجة.</span></div>
+    <div class="feature"><b>🧩 تمارين ومشاريع</b><span>اختيار من متعدد، تتبع كود، اكتشاف خطأ، ترتيب أسطر، كتابة كود، ومشاريع مصغرة.</span></div>
+    <div class="feature"><b>⭐ نقاط وشارات</b><span>نقاط لكل تمرين، وحالة «متقن» عند الحل دون تلميحات، وقفل الدروس بالترتيب.</span></div>
+    <div class="feature"><b>📱 يعمل في أي مكان</b><span>موقع ثابت بمسارات نسبية: يعمل في أي مجلد أو داخل منصتك عبر iframe.</span></div>
+  </div>
+  <div class="note">💡 <b>كيف تتعلم؟</b> شغّل الشرح الصوتي وتابع السطر المظلل، ثم افتح مختبر الكود وجرّب الأمثلة وعدّلها، ثم حل تمارين الدرس واحدًا بعد الآخر. عندما تنهي كل تمارين الدرس يُفتح الدرس التالي. لا تخف من الخطأ: المنصة تشرح لك الخطأ وتقترح تلميحًا.</div>
+</main>
+<footer>Qureo — منصة تعلم البرمجة التفاعلية · بايثون وجافاسكريبت من الصفر إلى الاحتراف<br><span class="credit">تصميم المحتوى وإعداد المنصة: <b>المهندس محمد محمود شاهين</b> — خبير البرمجة والذكاء الاصطناعي — بالتربية والتعليم، إدارة قلين التعليمية<br>📱 <span class="ltr" dir="ltr">01029966799</span> · <span class="ltr" dir="ltr">01043647668</span> · <span class="ltr" dir="ltr">01013077856</span></span></footer>
+<div class="credit-marquee" aria-hidden="true"><div class="mq-track"><span class="mq-item"><b>تصميم المحتوى:</b> المهندس محمد محمود شاهين <span class="mq-sep">✦</span> خبير البرمجة والذكاء الاصطناعي <span class="mq-sep">✦</span> بالتربية والتعليم — إدارة قلين التعليمية <span class="mq-sep">✦</span> 📱 <span class="ltr" dir="ltr">01029966799</span> · <span class="ltr" dir="ltr">01043647668</span> · <span class="ltr" dir="ltr">01013077856</span></span><span class="mq-item"><b>تصميم المحتوى:</b> المهندس محمد محمود شاهين <span class="mq-sep">✦</span> خبير البرمجة والذكاء الاصطناعي <span class="mq-sep">✦</span> بالتربية والتعليم — إدارة قلين التعليمية <span class="mq-sep">✦</span> 📱 <span class="ltr" dir="ltr">01029966799</span> · <span class="ltr" dir="ltr">01043647668</span> · <span class="ltr" dir="ltr">01013077856</span></span></div></div>
+<script>window.COURSES = [{"slug":"javascript","emoji":"🟨","titleAr":"كورس جافاسكريبت","titleEn":"JavaScript Course","descAr":"تعلّم جافاسكريبت من الصفر: اكتب الكود وشغّله في متصفحك، مع شرح صوتي لكل درس، وتمارين ومشاريع تصحّح نفسها.","lessonCount":54,"exerciseCount":542,"lessons":[{"id":"01"},{"id":"02"},{"id":"03"},{"id":"04"},{"id":"05"},{"id":"06"},{"id":"07"},{"id":"08"},{"id":"09"},{"id":"10"},{"id":"11"},{"id":"12"},{"id":"13"},{"id":"14"},{"id":"15"},{"id":"16"},{"id":"17"},{"id":"18"},{"id":"19"},{"id":"20"},{"id":"21"},{"id":"22"},{"id":"23"},{"id":"24"},{"id":"25"},{"id":"26"},{"id":"27"},{"id":"28"},{"id":"29"},{"id":"30"},{"id":"31"},{"id":"32"},{"id":"33"},{"id":"34"},{"id":"35"},{"id":"36"},{"id":"37"},{"id":"38"},{"id":"39"},{"id":"40"},{"id":"41"},{"id":"42"},{"id":"43"},{"id":"44"},{"id":"45"},{"id":"46"},{"id":"47"},{"id":"48"},{"id":"49"},{"id":"50"},{"id":"51"},{"id":"52"},{"id":"53"},{"id":"54"}]},{"slug":"python","emoji":"🐍","titleAr":"كورس بايثون","titleEn":"Python Course","descAr":"تعلّم بايثون من الصفر: اكتب الكود وشغّله في متصفحك، مع شرح صوتي لكل درس، وتمارين ومشاريع تصحّح نفسها.","lessonCount":25,"exerciseCount":262,"lessons":[{"id":"01"},{"id":"02"},{"id":"03"},{"id":"04"},{"id":"05"},{"id":"06"},{"id":"07"},{"id":"08"},{"id":"09"},{"id":"10"},{"id":"11"},{"id":"12"},{"id":"13"},{"id":"14"},{"id":"15"},{"id":"16"},{"id":"17"},{"id":"18"},{"id":"19"},{"id":"20"},{"id":"21"},{"id":"22"},{"id":"23"},{"id":"24"},{"id":"25"}]}];</script>
+<script src="assets/js/course.js"></script>
+</body></html>

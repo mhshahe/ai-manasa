@@ -41,8 +41,8 @@ export function SiteHeader() {
           </span>
         </Link>
 
-        <div className="flex flex-wrap items-center gap-1 sm:gap-2">
-          <nav className="flex items-center gap-1 text-sm">
+        <div className="flex min-w-0 max-w-full flex-wrap items-center gap-1 sm:gap-2">
+          <nav className="flex max-w-full flex-wrap items-center gap-1 text-sm">
             {NAV.map((item) => {
               const active =
                 item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);

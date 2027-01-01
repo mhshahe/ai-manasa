@@ -1,0 +1,245 @@
+/* Qureo — تحسين العرض لكل الشاشات + حماية النسخ والطباعة (الطالب) + طباعة المدير */
+
+/* ---------- العرض المتجاوب على كل الشاشات ---------- */
+html,
+body {
+  max-width: 100%;
+}
+html {
+  overflow-x: clip;
+}
+.wrap {
+  width: 100%;
+}
+.lesson-layout,
+.lesson-main,
+.lesson-main > *,
+.card,
+.ex,
+.example,
+.slide,
+.codebox,
+.code-editor,
+pre,
+textarea,
+table {
+  max-width: 100%;
+  min-width: 0;
+}
+.lesson-main,
+.lesson-main > *,
+.lesson-body {
+  overflow-wrap: anywhere;
+}
+img,
+svg,
+iframe {
+  max-width: 100%;
+}
+footer .credit {
+  overflow-wrap: anywhere;
+}
+.qureo-back {
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .wrap {
+    padding-inline: 12px;
+  }
+  .topbar .wrap {
+    gap: 8px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .brand {
+    font-size: 17px;
+  }
+  .hero {
+    margin-top: 14px;
+    padding: 22px 14px;
+    border-radius: 20px;
+  }
+  .hero p {
+    font-size: 15.5px;
+  }
+  .hero .stats {
+    gap: 6px;
+  }
+  .hero .stat {
+    font-size: 12.5px;
+    padding: 5px 11px;
+  }
+  .section-title {
+    font-size: 20px;
+    margin: 22px 0 10px;
+  }
+  .course-head {
+    margin-top: 14px;
+    padding: 16px 14px;
+  }
+  .card,
+  .lesson-head {
+    padding: 14px 12px;
+    border-radius: 16px;
+  }
+  .ex,
+  .example,
+  .err-card {
+    padding: 12px;
+  }
+  .codebox,
+  .code-editor {
+    font-size: 13px;
+  }
+  .codebox {
+    padding: 10px 12px;
+  }
+  .ex-actions .btn,
+  .run-row .btn {
+    flex: 1 1 auto;
+  }
+  footer {
+    padding: 0 12px;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 380px) {
+  .wrap {
+    padding-inline: 10px;
+  }
+  .brand .logo {
+    width: 30px;
+    height: 30px;
+  }
+  .btn {
+    padding: 6px 10px;
+    font-size: 13.5px;
+  }
+}
+
+/* ---------- وضع القفل للطلاب والزوار ---------- */
+html.qureo-locked,
+html.qureo-locked body,
+html.qureo-locked body * {
+  -webkit-user-select: none !important;
+  user-select: none !important;
+  -webkit-touch-callout: none !important;
+}
+html.qureo-locked input,
+html.qureo-locked textarea,
+html.qureo-locked select,
+html.qureo-locked [contenteditable="true"] {
+  -webkit-user-select: text !important;
+  user-select: text !important;
+}
+html.qureo-locked img,
+html.qureo-locked svg {
+  -webkit-user-drag: none;
+  user-drag: none;
+}
+
+/* علامة مائية باسم الطالب ورقمه (لردع التصوير/مشاركة اللقطات) */
+.qureo-watermark {
+  position: fixed;
+  inset: 0;
+  z-index: 85;
+  pointer-events: none;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-content: space-around;
+  gap: 26px 8px;
+  opacity: 0.085;
+  direction: ltr;
+}
+.qureo-watermark span {
+  font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  color: #0a1d37;
+  text-align: center;
+  white-space: nowrap;
+  transform: rotate(-24deg);
+  unicode-bidi: plaintext;
+}
+html.dark .qureo-watermark span {
+  color: #e9eef4;
+}
+
+/* شارة صغيرة للمدير */
+.qureo-badge {
+  position: fixed;
+  inset-inline-start: 12px;
+  bottom: 54px;
+  z-index: 95;
+  background: #0a1d37;
+  color: #f2ce7a;
+  border: 1px solid #d9a53b;
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 12.5px;
+  font-weight: 800;
+  pointer-events: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+/* ---------- الطباعة ---------- */
+/* الطالب/الزائر: الطباعة مغلقة تمامًا (صفحة فارغة) */
+@media print {
+  html.qureo-locked body {
+    display: none !important;
+  }
+}
+
+/* المدير: طباعة نظيفة للمحتوى */
+html.qureo-admin .qureo-badge,
+html.qureo-admin .credit-marquee,
+html.qureo-admin .toast,
+html.qureo-admin .qureo-watermark {
+  display: none !important;
+}
+@media print {
+  html.qureo-admin .topbar,
+  html.qureo-admin .lesson-side,
+  html.qureo-admin .credit-marquee,
+  html.qureo-admin .ex-actions,
+  html.qureo-admin .run-row,
+  html.qureo-admin .qureo-badge,
+  html.qureo-admin .qureo-back,
+  html.qureo-admin #themeToggle {
+    display: none !important;
+  }
+  html.qureo-admin body {
+    padding-bottom: 0 !important;
+    background: #fff !important;
+    color: #111 !important;
+  }
+  html.qureo-admin .wrap {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+  html.qureo-admin .lesson-layout {
+    display: block !important;
+  }
+  html.qureo-admin .card,
+  html.qureo-admin .lesson-head,
+  html.qureo-admin .ex,
+  html.qureo-admin .example,
+  html.qureo-admin .slide {
+    break-inside: avoid;
+    border-color: #bbb !important;
+    background: #fff !important;
+    box-shadow: none !important;
+  }
+  html.qureo-admin .codebox,
+  html.qureo-admin .code-editor {
+    background: #f4f4f4 !important;
+    color: #111 !important;
+    border: 1px solid #bbb !important;
+    white-space: pre-wrap !important;
+    word-break: break-word !important;
+  }
+}
