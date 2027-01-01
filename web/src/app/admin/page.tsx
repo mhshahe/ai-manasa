@@ -18,6 +18,8 @@ import { RequestsPanel } from "@/components/admin/requests-panel";
 import { StudentsPanel } from "@/components/admin/students-panel";
 import { AuditPanel } from "@/components/admin/audit-panel";
 import { AnalyticsPanel } from "@/components/admin/analytics-panel";
+import { DiscountsPanel } from "@/components/admin/discounts-panel";
+import { AlertsPanel } from "@/components/admin/alerts-panel";
 import type { Overview } from "@/components/admin/types";
 
 export default function AdminPage() {
@@ -49,7 +51,9 @@ type Tab =
   | "requests"
   | "subscriptions"
   | "analytics"
+  | "alerts"
   | "plans"
+  | "discounts"
   | "students"
   | "audit"
   | "settings";
@@ -73,6 +77,7 @@ function AdminDashboard() {
 
 function AdminPanel() {
   const overview = useQuery(api.billing.adminOverview);
+  const alerts = useQuery(api.alerts.adminAlerts);
   const [tab, setTab] = useState<Tab>("requests");
 
   if (overview === undefined) {
@@ -83,8 +88,10 @@ function AdminPanel() {
   const tabs: { id: Tab; label: string; badge?: number }[] = [
     { id: "requests", label: "طلبات الاشتراك", badge: data.stats.pendingRequests },
     { id: "subscriptions", label: "الاشتراكات والمالية" },
+    { id: "alerts", label: "التنبيهات", badge: alerts?.expiring.length ?? 0 },
     { id: "analytics", label: "إحصائيات الاستخدام" },
     { id: "plans", label: "الباقات والأسعار" },
+    { id: "discounts", label: "أكواد الخصم" },
     { id: "students", label: "الطلاب", badge: data.stats.pendingResets },
     { id: "audit", label: "سجل العمليات" },
     { id: "settings", label: "الإعدادات" },
@@ -168,8 +175,10 @@ function AdminPanel() {
 
       {tab === "requests" ? <RequestsPanel requests={data.requests} /> : null}
       {tab === "subscriptions" ? <SubscriptionsPanel overview={data} /> : null}
+      {tab === "alerts" ? <AlertsPanel /> : null}
       {tab === "analytics" ? <AnalyticsPanel /> : null}
       {tab === "plans" ? <PlansPanel plans={data.plans} /> : null}
+      {tab === "discounts" ? <DiscountsPanel overview={data} /> : null}
       {tab === "students" ? <StudentsPanel overview={data} /> : null}
       {tab === "audit" ? <AuditPanel rows={data.auditLog} /> : null}
       {tab === "settings" ? (

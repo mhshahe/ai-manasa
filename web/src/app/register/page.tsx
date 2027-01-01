@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { FormEvent, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import { FormEvent, Suspense, useState } from "react";
 import { useConvex } from "convex/react";
 import { useAuthActions } from "@convex-dev/auth/react";
 import { useSignUpWithUsernamePassword } from "@convex-dev/auth/methods/username-password/react";
@@ -20,7 +20,11 @@ import {
 
 export default function RegisterPage() {
   if (!CONVEX_CONFIGURED) return <SetupNotice />;
-  return <RegisterForm />;
+  return (
+    <Suspense fallback={<div className="mx-auto max-w-md px-4 py-10 text-center text-sm text-muted">جارٍ التحميل…</div>}>
+      <RegisterForm />
+    </Suspense>
+  );
 }
 
 type SignUpUserError = {
@@ -77,6 +81,8 @@ function profileErrorText(code: string): string {
 
 function RegisterForm() {
   const router = useRouter();
+  const searchParams = useSearchParams();
+  const refCode = (searchParams.get("ref") ?? "").trim().toUpperCase();
   const convex = useConvex();
   const { signUp, pending } = useSignUpWithUsernamePassword(api.auth);
   const { signOut } = useAuthActions();
@@ -147,6 +153,7 @@ function RegisterForm() {
           username: cleanUsername,
           phone: cleanPhone,
           email: cleanEmail || undefined,
+          referralCode: refCode || undefined,
         },
       );
       if (!profile.ok) {
@@ -171,6 +178,11 @@ function RegisterForm() {
       title="إنشاء حساب طالب"
       subtitle="سجّل بالاسم واسم المستخدم ورقم التليفون. يمكنك بعد ذلك الدخول باسم المستخدم أو رقم التليفون."
     >
+      {refCode ? (
+        <p className="mb-4 rounded-xl border border-gold/40 bg-gold/10 px-3 py-2 text-xs font-semibold text-navy">
+          تمت دعوتك بكود إحالة: <span dir="ltr">{refCode}</span>
+        </p>
+      ) : null}
       <form method="post" onSubmit={onSubmit} className="space-y-3.5">
         <label className="block text-sm">
           <span className="mb-1.5 block font-bold text-navy">الاسم الكامل</span>

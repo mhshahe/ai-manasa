@@ -3,11 +3,11 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useConvexAuth, useMutation, useQuery } from "convex/react";
+import { useAuthToken } from "@convex-dev/auth/react";
 import { api } from "../../../convex/_generated/api";
 import { CONVEX_CONFIGURED } from "@/lib/convex-ready";
 import { SetupNotice } from "@/components/setup-notice";
 import { UNITS } from "@/lib/content";
-import { LESSON_CONTENT } from "@/generated/lessons";
 import { formatDateAr } from "@/lib/format";
 
 const EXAM_SECONDS = 15 * 60;
@@ -31,9 +31,13 @@ type ExamQuestion =
       correction: string;
     };
 
-const ALL_LESSONS = UNITS.flatMap((u) =>
-  u.lessons.map((l) => ({ code: l.code, title: l.titleAr, unit: u.unit })),
+const LESSON_TITLE = new Map<string, string>(
+  UNITS.flatMap((u) => u.lessons.map((l) => [l.code, l.titleAr] as const)),
 );
+
+type PoolMcq = { stem: string; options: string[]; answer: number; explain: string };
+type PoolTf = { text: string; answer: boolean; correction: string };
+type PoolLesson = { code: string; unit: number; mcq: PoolMcq[]; tf: PoolTf[] };
 
 function shuffle<T>(arr: T[]): T[] {
   const a = arr.slice();
@@ -56,7 +60,8 @@ export default function ExamsPage() {
 }
 
 function ExamsView() {
-  const { isAuthenticated } = useConvexAuth();
+  const { isAuthenticated, isLoading: authLoading } = useConvexAuth();
+  const token = useAuthToken();
   const access = useQuery(api.billing.myAccess);
   const attempts = useQuery(api.learning.myAttempts, isAuthenticated ? {} : "skip");
   const saveAttempt = useMutation(api.learning.saveAttempt);
@@ -68,26 +73,35 @@ function ExamsView() {
   const [remaining, setRemaining] = useState(EXAM_SECONDS);
   const [score, setScore] = useState<{ correct: number; total: number } | null>(null);
   const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "error">("idle");
+  const [bank, setBank] = useState<PoolLesson[] | null>(null);
+  const [poolError, setPoolError] = useState(false);
 
-  const quizAllowed = (code: string) =>
-    Boolean(access) &&
-    !access?.blocked &&
-    (!access?.paywallEnabled || Boolean(access?.admin) || access.quizSlugs.includes(code));
+  // بنك الأسئلة يُجلب من الخادم بعد فحص الصلاحية (لا تُرسل أسئلة الدروس المحمية مع الصفحة).
+  useEffect(() => {
+    if (authLoading) return;
+    let alive = true;
+    const headers: HeadersInit = token ? { Authorization: `Bearer ${token}` } : {};
+    fetch("/api/exams", { headers, cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error("http"))))
+      .then((json: { lessons: PoolLesson[] }) => {
+        if (alive) setBank(json.lessons);
+      })
+      .catch(() => {
+        if (alive) setPoolError(true);
+      });
+    return () => {
+      alive = false;
+    };
+  }, [authLoading, token]);
 
-  const availableLessons = ALL_LESSONS.filter((l) => {
-    const c = LESSON_CONTENT[l.code];
-    return Boolean(c && (c.quiz.mcq.length > 0 || c.quiz.tf.length > 0) && quizAllowed(l.code));
-  });
+  const availableLessons = (bank ?? []).filter((l) => l.mcq.length + l.tf.length > 0);
   const availableUnits = Array.from(new Set(availableLessons.map((l) => l.unit))).sort(
     (a, b) => a - b,
   );
 
   const pool = availableLessons.filter((l) => scope === "all" || l.unit === scope);
-  const poolMcq = pool.reduce(
-    (a, l) => a + (LESSON_CONTENT[l.code]?.quiz.mcq.length ?? 0),
-    0,
-  );
-  const poolTf = pool.reduce((a, l) => a + (LESSON_CONTENT[l.code]?.quiz.tf.length ?? 0), 0);
+  const poolMcq = pool.reduce((a, l) => a + l.mcq.length, 0);
+  const poolTf = pool.reduce((a, l) => a + l.tf.length, 0);
   const examSize = Math.min(MAX_MCQ, poolMcq) + Math.min(MAX_TF, poolTf);
 
   const finishExam = () => {
@@ -122,7 +136,7 @@ function ExamsView() {
 
   const start = () => {
     const mcqs: ExamQuestion[] = pool.flatMap((l) =>
-      (LESSON_CONTENT[l.code]?.quiz.mcq ?? []).map((q) => ({
+      l.mcq.map((q) => ({
         type: "mcq" as const,
         code: l.code,
         stem: q.stem,
@@ -132,7 +146,7 @@ function ExamsView() {
       })),
     );
     const tfs: ExamQuestion[] = pool.flatMap((l) =>
-      (LESSON_CONTENT[l.code]?.quiz.tf ?? []).map((q) => ({
+      l.tf.map((q) => ({
         type: "tf" as const,
         code: l.code,
         text: q.text,
@@ -169,7 +183,18 @@ function ExamsView() {
         </div>
       </section>
 
-      {access === undefined ? (
+      {poolError ? (
+        <div className="card p-8 text-center text-sm text-muted">
+          <p>تعذّر تحميل بنك الأسئلة. تحقق من الاتصال بالإنترنت وحاول مرة أخرى.</p>
+          <button
+            type="button"
+            onClick={() => window.location.reload()}
+            className="btn-navy mt-4 text-sm"
+          >
+            إعادة المحاولة
+          </button>
+        </div>
+      ) : access === undefined || bank === null ? (
         <div className="card p-8 text-center text-sm text-muted">جارٍ التحميل…</div>
       ) : phase === "setup" ? (
         <div className="space-y-6">
@@ -355,6 +380,8 @@ function ExamsView() {
             </div>
           </div>
 
+          {score ? <WeakPoints questions={questions} answers={answers} /> : null}
+
           <h2 className="text-lg font-extrabold text-navy">مراجعة الإجابات</h2>
           <ol className="space-y-4">
             {questions.map((q, i) => (
@@ -366,6 +393,56 @@ function ExamsView() {
         </div>
       )}
     </main>
+  );
+}
+
+// تقرير نقاط الضعف: تجميع الأسئلة الخاطئة/غير المجابة حسب الدرس مع رابط مراجعة كل درس.
+function WeakPoints({
+  questions,
+  answers,
+}: {
+  questions: ExamQuestion[];
+  answers: Record<number, number | boolean>;
+}) {
+  const wrong = new Map<string, number>();
+  questions.forEach((q, i) => {
+    if (answers[i] !== q.answer) wrong.set(q.code, (wrong.get(q.code) ?? 0) + 1);
+  });
+  const rows = [...wrong.entries()].sort((a, b) => b[1] - a[1]);
+  if (rows.length === 0) {
+    return (
+      <div className="card border-emerald-200 bg-emerald-50 p-5 text-sm font-semibold text-emerald-900">
+        ✓ لا توجد نقاط ضعف: أجبت إجابة صحيحة عن كل أسئلة هذا الاختبار.
+      </div>
+    );
+  }
+  return (
+    <section className="card p-5">
+      <h2 className="text-lg font-extrabold text-navy">تقرير نقاط الضعف</h2>
+      <p className="mt-1 text-xs text-muted">
+        الدروس التي تحتاج مراجعتها، حسب عدد الأسئلة الخاطئة أو غير المجابة:
+      </p>
+      <ul className="mt-3 space-y-2">
+        {rows.map(([code, count]) => (
+          <li
+            key={code}
+            className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-200 bg-amber-50/60 px-3 py-2 text-sm"
+          >
+            <span className="font-bold text-navy">
+              {code} — {LESSON_TITLE.get(code) ?? "درس"}
+            </span>
+            <span className="flex items-center gap-2 text-xs">
+              <span className="rounded-full bg-white px-2 py-0.5 font-bold text-amber-800">
+                {count} سؤالًا للمراجعة
+              </span>
+              <Link href={`/lessons/${code}`} className="font-bold text-navy-3 hover:underline">
+                راجع الدرس ←
+              </Link>
+            </span>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 

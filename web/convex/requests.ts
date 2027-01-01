@@ -3,6 +3,7 @@ import { v } from "convex/values";
 import { components } from "./_generated/api";
 import type { Id } from "./_generated/dataModel";
 import { mutation, query } from "./_generated/server";
+import { resolveDiscount } from "./discounts";
 import { normalizePhone } from "./phone";
 import {
   cleanText,
@@ -35,6 +36,7 @@ export const createRequest = mutation({
     planId: v.id("plans"),
     paymentMethod: v.string(),
     note: v.optional(v.string()),
+    discountCode: v.optional(v.string()),
     screenshotId: v.optional(v.id("_storage")),
   },
   handler: async (ctx, args): Promise<{ ok: true; id: Id<"subscriptionRequests"> } | Fail> => {
@@ -66,16 +68,31 @@ export const createRequest = mutation({
       screenshotId = args.screenshotId;
     }
 
+    // كود الخصم (اختياري): يُتحقق منه على الخادم ويُطبَّق على السعر.
+    let price = plan.price;
+    let discountCode: string | undefined;
+    let discountPercent: number | undefined;
+    if (args.discountCode !== undefined && args.discountCode.trim() !== "") {
+      const d = await resolveDiscount(ctx, args.discountCode);
+      if (!d.ok) return { ok: false, error: d.error };
+      discountCode = d.code;
+      discountPercent = d.percent;
+      price = Math.round(plan.price * (100 - d.percent)) / 100;
+      price = Math.round(price * 100) / 100;
+    }
+
     const id = await ctx.db.insert("subscriptionRequests", {
       userId: me._id,
       planId: plan._id,
       title: plan.title,
-      price: plan.price,
+      price,
       durationDays: plan.durationDays,
       lessonSlugs: plan.lessonSlugs,
       quizSlugs: plan.quizSlugs,
       paymentMethod: args.paymentMethod,
       note: cleanText(args.note, 300),
+      discountCode,
+      discountPercent,
       screenshotId,
       status: "pending",
       createdAt: Date.now(),
@@ -102,6 +119,8 @@ export const myRequests = query({
       price: r.price,
       durationDays: r.durationDays,
       paymentMethod: r.paymentMethod ?? "",
+      discountCode: r.discountCode ?? "",
+      discountPercent: r.discountPercent ?? 0,
       status: r.status,
       adminNote: r.adminNote ?? "",
       createdAt: r.createdAt,
@@ -166,6 +185,20 @@ export const approveRequest = mutation({
     });
     if (!res.ok) return res;
 
+    // احتساب استخدام كود الخصم مرة واحدة (وقت الموافقة وليس وقت الطلب فقط).
+    if (req.discountCode) {
+      const codeRow = await ctx.db
+        .query("discountCodes")
+        .withIndex("by_code", (q) => q.eq("code", req.discountCode!))
+        .unique();
+      if (codeRow) {
+        await ctx.db.patch(codeRow._id, {
+          uses: codeRow.uses + 1,
+          updatedAt: Date.now(),
+        });
+      }
+    }
+
     await ctx.db.patch(req._id, {
       status: "approved",
       reviewedBy: admin._id,
@@ -176,7 +209,9 @@ export const approveRequest = mutation({
       ctx,
       admin._id,
       "قبول طلب اشتراك",
-      `${req.title} لـ ${student?.name ?? "طالب"} — ${req.price} ج.م`,
+      `${req.title} لـ ${student?.name ?? "طالب"} — ${req.price} ج.م${
+        req.discountCode ? ` (خصم ${req.discountPercent ?? 0}% بكود ${req.discountCode})` : ""
+      }`,
     );
     return { ok: true, subscriptionId: res.id };
   },

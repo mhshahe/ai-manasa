@@ -9,9 +9,11 @@
  */
 
 import type * as admin from "../admin.js";
+import type * as alerts from "../alerts.js";
 import type * as analytics from "../analytics.js";
 import type * as auth from "../auth.js";
 import type * as billing from "../billing.js";
+import type * as discounts from "../discounts.js";
 import type * as learning from "../learning.js";
 import type * as phone from "../phone.js";
 import type * as progress from "../progress.js";
@@ -27,9 +29,11 @@ import type {
 
 declare const fullApi: ApiFromModules<{
   admin: typeof admin;
+  alerts: typeof alerts;
   analytics: typeof analytics;
   auth: typeof auth;
   billing: typeof billing;
+  discounts: typeof discounts;
   learning: typeof learning;
   phone: typeof phone;
   progress: typeof progress;

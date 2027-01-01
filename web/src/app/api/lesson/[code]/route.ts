@@ -1,45 +1,14 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { getLessonContent } from "@/generated/lessons";
+import { checkLessonsServer, tokenFromRequest } from "@/lib/lesson-access-server";
 
 // تقديم محتوى الدرس (النص + الشرح التفاعلي + الأسئلة) بعد التحقق من الصلاحية على الخادم.
 // نص الدرس لا يُضمَّن في صفحة HTML؛ لا يصل للواجهة إلا بعد فحص billing.checkLesson
 // برمز جلسة الطالب (Authorization: Bearer) — أو يكون الدرس مجانيًا/النظام المدفوع متوقفًا.
 
-const CONVEX_URL = process.env.NEXT_PUBLIC_CONVEX_URL ?? "";
 const CODE_RE = /^\d-\d$/;
 
 export const dynamic = "force-dynamic";
-
-type Access = { lesson: boolean; quiz: boolean };
-
-async function checkAccess(code: string, token: string | null): Promise<Access> {
-  // لم تُضبط قاعدة البيانات (تشغيل محلي بلا خادم): نسمح بالمحتوى.
-  if (!CONVEX_URL) return { lesson: true, quiz: true };
-  try {
-    const res = await fetch(`${CONVEX_URL}/api/query`, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        ...(token ? { Authorization: `Bearer ${token}` } : {}),
-      },
-      body: JSON.stringify({
-        path: "billing:checkLesson",
-        args: { lessonSlug: code },
-        format: "json",
-      }),
-      cache: "no-store",
-    });
-    if (!res.ok) return { lesson: false, quiz: false };
-    const data = (await res.json()) as {
-      status?: string;
-      value?: { lesson?: boolean; quiz?: boolean };
-    };
-    if (data.status !== "success") return { lesson: false, quiz: false };
-    return { lesson: data.value?.lesson === true, quiz: data.value?.quiz === true };
-  } catch {
-    return { lesson: false, quiz: false };
-  }
-}
 
 export async function GET(req: NextRequest, ctx: { params: Promise<{ code: string }> }) {
   const { code } = await ctx.params;
@@ -51,9 +20,8 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ code: strin
     return NextResponse.json({ error: "NOT_FOUND" }, { status: 404 });
   }
 
-  const auth = req.headers.get("authorization");
-  const token = auth?.startsWith("Bearer ") ? auth.slice(7) : null;
-  const access = await checkAccess(code, token);
+  const accessMap = await checkLessonsServer([code], tokenFromRequest(req));
+  const access = accessMap.get(code) ?? { lesson: false, quiz: false };
 
   const quizCount =
     c.quiz.mcq.length + c.quiz.tf.length + c.quiz.fill.length + c.quiz.essay.length;

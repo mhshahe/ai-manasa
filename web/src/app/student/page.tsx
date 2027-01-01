@@ -17,6 +17,8 @@ import { SetupNotice } from "@/components/setup-notice";
 import { UNITS } from "@/lib/content";
 import { normalizePhone } from "@/lib/auth-validation";
 import { daysLeft, formatDateAr, formatEGP } from "@/lib/format";
+import { StudyPlan } from "@/components/study-plan";
+import { ReferralCard } from "@/components/referral-card";
 
 const LESSON_TITLE = new Map<string, string>(
   UNITS.flatMap((u) => u.lessons.map((l) => [l.code, l.titleAr] as const)),
@@ -291,6 +293,7 @@ type Me = {
   email?: string;
   role: "student" | "admin";
   blocked?: boolean;
+  referralCode?: string;
 } | null;
 
 type Attempt = {
@@ -441,6 +444,10 @@ function StudentDashboard() {
           </div>
         </div>
       </section>
+
+      {!me.blocked ? <StudyPlan progress={progress} /> : null}
+
+      <ReferralCard code={me.referralCode ?? null} />
 
       <section>
         <div className="mb-3 flex items-center justify-between">

@@ -19,6 +19,7 @@ const NAV = [
   { href: "/experience", label: "الخبرة العملية" },
   { href: "/exams", label: "الاختبار الشامل" },
   { href: "/glossary", label: "المصطلحات" },
+  { href: "/flashcards", label: "المراجعة" },
   { href: "/search", label: "بحث" },
   { href: "/pricing", label: "الاشتراكات" },
 ];

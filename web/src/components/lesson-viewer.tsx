@@ -1,10 +1,12 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useConvexAuth, useMutation, useQuery } from "convex/react";
 import { useAuthToken } from "@convex-dev/auth/react";
 import { api } from "../../convex/_generated/api";
 import { CONVEX_CONFIGURED } from "@/lib/convex-ready";
+import { nowMs } from "@/lib/format";
 import type { InteractivePage } from "@/generated/lessons";
 
 function fmtTime(t: number) {
@@ -48,38 +50,89 @@ function Chevron({ dir }: { dir: "prev" | "next" }) {
   );
 }
 
+// خلفية علامة مائية خفيفة (اسم الطالب) لمنع تسريب المحتوى.
+function watermarkStyle(text: string) {
+  const safe = text.replace(/[<>&"'\\]/g, "").slice(0, 40) || "منصة المهندس محمد شاهين";
+  const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='280' height='150'><text x='10' y='95' transform='rotate(-24 140 75)' font-size='13' font-weight='700' fill='rgba(10,29,55,0.75)' font-family='Cairo, Tahoma, sans-serif'>${safe}</text></svg>`;
+  return {
+    backgroundImage: `url("data:image/svg+xml;utf8,${encodeURIComponent(svg)}")`,
+    backgroundRepeat: "repeat",
+  } as const;
+}
+
+const DOWNLOADS_KEY = "manasa-downloads";
+
+export type OfflineRecord = {
+  code: string;
+  title: string;
+  lang: "ar" | "en";
+  pages: { no: number; title: string; audio: string }[];
+  savedAt: number;
+};
+
 type ViewerProps = {
   pages: InteractivePage[];
+  code: string;
   token: string | null;
+  lessonTitle?: string;
+  // اسم الطالب للعلامة المائية (أو اسم المنصة للزوار).
+  watermark?: string;
   // آخر صفحة محفوظة للطالب (undefined = لم تُحمَّل بعد، null = لا يوجد حفظ).
   resumePage?: number | null;
   onPageChange?: (page: number) => void;
   // يُستدعى مرة واحدة لكل صفحة ولغة عند بدء تشغيل الصوت (لعدّاد الاستخدام).
   onAudioPlay?: () => void;
+  // يُستدعى بمدة الاستماع بالثواني لصفحة معيّنة (لإحصائية مدة الاستماع).
+  onListen?: (page: number, seconds: number) => void;
 };
 
 // يعرض الشرح التفاعلي المسموع. عند وجود جلسة: يجلب رمزها لإرفاقه بروابط
 // الصور والصوت (ليتحقق الخادم من الصلاحية)، ويستكمل من آخر صفحة وصل إليها الطالب.
-export function LessonViewer({ pages, code }: { pages: InteractivePage[]; code: string }) {
+export function LessonViewer({
+  pages,
+  code,
+  title,
+}: {
+  pages: InteractivePage[];
+  code: string;
+  title?: string;
+}) {
   if (!CONVEX_CONFIGURED) {
-    return <Viewer pages={pages} token={null} />;
+    return <Viewer pages={pages} code={code} token={null} lessonTitle={title} />;
   }
-  return <ConnectedViewer pages={pages} code={code} />;
+  return <ConnectedViewer pages={pages} code={code} title={title} />;
 }
 
-function ConnectedViewer({ pages, code }: { pages: InteractivePage[]; code: string }) {
+function ConnectedViewer({
+  pages,
+  code,
+  title,
+}: {
+  pages: InteractivePage[];
+  code: string;
+  title?: string;
+}) {
   const token = useAuthToken();
   const { isAuthenticated } = useConvexAuth();
   const saved = useQuery(
     api.progress.getLastPage,
     isAuthenticated ? { lessonSlug: code } : "skip",
   );
+  const me = useQuery(api.users.me, isAuthenticated ? {} : "skip");
   const setLastPage = useMutation(api.progress.setLastPage);
   const track = useMutation(api.analytics.track);
+  const trackListen = useMutation(api.analytics.trackListen);
+  const watermark =
+    [me?.name, me?.phone].filter(Boolean).join(" · ") ||
+    me?.username ||
+    "منصة المهندس محمد شاهين";
   return (
     <Viewer
       pages={pages}
+      code={code}
       token={token ?? null}
+      lessonTitle={title ?? code}
+      watermark={watermark}
       resumePage={isAuthenticated ? saved : undefined}
       onPageChange={
         isAuthenticated
@@ -91,11 +144,24 @@ function ConnectedViewer({ pages, code }: { pages: InteractivePage[]; code: stri
       onAudioPlay={() => {
         void Promise.resolve(track({ type: "audio_play", lessonSlug: code })).catch(() => {});
       }}
+      onListen={(page, seconds) => {
+        void Promise.resolve(trackListen({ lessonSlug: code, page, seconds })).catch(() => {});
+      }}
     />
   );
 }
 
-function Viewer({ pages, token, resumePage, onPageChange, onAudioPlay }: ViewerProps) {
+function Viewer({
+  pages,
+  code,
+  token,
+  lessonTitle,
+  watermark,
+  resumePage,
+  onPageChange,
+  onAudioPlay,
+  onListen,
+}: ViewerProps) {
   const [idx, setIdx] = useState(0);
   const [lang, setLang] = useState<"ar" | "en">("ar");
   const [showText, setShowText] = useState(true);
@@ -110,8 +176,94 @@ function Viewer({ pages, token, resumePage, onPageChange, onAudioPlay }: ViewerP
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const resumeApplied = useRef(false);
   const pendingSeek = useRef<number | null>(null);
+  const [dl, setDl] = useState<"idle" | "busy" | "done" | "unsupported" | "error">("idle");
+  const [dlCount, setDlCount] = useState(0);
   const captionRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const trackedPlays = useRef<Set<string>>(new Set());
+  const listenStart = useRef<number | null>(null);
+  const pageRef = useRef(1);
+  const onListenRef = useRef<((page: number, seconds: number) => void) | undefined>(undefined);
+
+  const wmStyle = useMemo(
+    () => watermarkStyle(watermark ?? "منصة المهندس محمد شاهين"),
+    [watermark],
+  );
+
+  useEffect(() => {
+    pageRef.current = idx + 1;
+  }, [idx]);
+  useEffect(() => {
+    onListenRef.current = onListen;
+  }, [onListen]);
+
+  // إرسال مدة الاستماع المتراكمة (عند الإيقاف أو مغادرة الصفحة).
+  const flushListen = useCallback(() => {
+    const start = listenStart.current;
+    listenStart.current = null;
+    if (start === null) return;
+    const sec = Math.round((performance.now() - start) / 1000);
+    const cb = onListenRef.current;
+    if (cb && sec >= 3) cb(pageRef.current, Math.min(600, sec));
+  }, []);
+
+  useEffect(() => {
+    const onHide = () => {
+      if (document.visibilityState === "hidden") flushListen();
+    };
+    document.addEventListener("visibilitychange", onHide);
+    return () => {
+      document.removeEventListener("visibilitychange", onHide);
+      flushListen();
+    };
+  }, [flushListen]);
+
+  // تنزيل صوت الدرس للاستماع دون اتصال: يخزّن كل تسجيلات الدرس في ذاكرة المتصفح
+  // (Cache Storage) ويحفظ بياناتها محليًا لصفحة /downloads.
+  const downloadLesson = async () => {
+    if (
+      typeof navigator === "undefined" ||
+      !("serviceWorker" in navigator) ||
+      typeof caches === "undefined"
+    ) {
+      setDl("unsupported");
+      return;
+    }
+    setDl("busy");
+    setDlCount(0);
+    try {
+      await navigator.serviceWorker.ready;
+      const cache = await caches.open("manasa-audio-v1");
+      const list: { no: number; title: string; audio: string }[] = [];
+      let done = 0;
+      for (const p of pages) {
+        const raw = lang === "ar" ? p.audioAr : p.audioEn;
+        if (!raw) continue;
+        const url = withToken(raw) ?? raw;
+        const res = await fetch(url);
+        if (res.ok) {
+          const path = raw.split("?")[0];
+          await cache.put(new Request(new URL(path, window.location.origin).pathname), res.clone());
+          list.push({ no: p.no, title: p.title, audio: path });
+        }
+        done += 1;
+        setDlCount(done);
+      }
+      const store = JSON.parse(
+        window.localStorage.getItem(DOWNLOADS_KEY) ?? "{}",
+      ) as Record<string, OfflineRecord>;
+      store[`${code}-${lang}`] = {
+        code,
+        title: lessonTitle ?? code,
+        lang,
+        pages: list,
+        savedAt: nowMs(),
+      };
+      window.localStorage.setItem(DOWNLOADS_KEY, JSON.stringify(store));
+      setDl(list.length > 0 ? "done" : "error");
+    } catch {
+      setDl("error");
+    }
+  };
 
   // استكمال من آخر صفحة وصل إليها الطالب (مرة واحدة عند تحميل القيمة المحفوظة).
   useEffect(() => {
@@ -218,11 +370,13 @@ function Viewer({ pages, token, resumePage, onPageChange, onAudioPlay }: ViewerP
 
   const goto = (next: number, keepPlaying: boolean) => {
     if (next < 0 || next >= total) return;
+    flushListen();
     wantPlay.current = keepPlaying;
     if (next !== idx) onPageChange?.(next);
     setActiveCaption(-1);
     setCur(0);
     setDur(0);
+    setDl("idle");
     setIdx(next);
   };
 
@@ -239,6 +393,7 @@ function Viewer({ pages, token, resumePage, onPageChange, onAudioPlay }: ViewerP
   }, [idx, lang, audioSrc]);
 
   const onEnded = () => {
+    flushListen();
     let n = idx + 1;
     while (n < total && !(lang === "ar" ? pages[n].audioAr : pages[n].audioEn)) n++;
     if (n < total) {
@@ -266,10 +421,12 @@ function Viewer({ pages, token, resumePage, onPageChange, onAudioPlay }: ViewerP
 
   const switchLang = (l: "ar" | "en") => {
     if (l === lang) return;
+    flushListen();
     wantPlay.current = playing;
     setActiveCaption(-1);
     setCur(0);
     setDur(0);
+    setDl("idle");
     setLang(l);
   };
 
@@ -297,7 +454,7 @@ function Viewer({ pages, token, resumePage, onPageChange, onAudioPlay }: ViewerP
 
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_270px]">
         <div className="min-w-0">
-          <div className="mx-auto w-full max-w-[540px]">
+          <div className="relative mx-auto w-full max-w-[540px]">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={imageSrc}
@@ -306,6 +463,11 @@ function Viewer({ pages, token, resumePage, onPageChange, onAudioPlay }: ViewerP
               height={1350}
               draggable={false}
               className="w-full rounded-2xl border border-line bg-white shadow-[0_18px_40px_-24px_rgba(10,29,55,0.5)]"
+            />
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0 z-10 rounded-2xl opacity-[0.12]"
+              style={wmStyle}
             />
           </div>
 
@@ -466,12 +628,37 @@ function Viewer({ pages, token, resumePage, onPageChange, onAudioPlay }: ViewerP
             </button>
           </div>
 
-          {showText ? (
-            <div
-              dir={lang === "en" ? "ltr" : "rtl"}
-              lang={lang}
-              className="lesson-prose lesson-prose-sm mt-4 max-h-[340px] overflow-y-auto rounded-xl border border-line bg-[#fdfcf9] p-4"
+          <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <button
+              type="button"
+              onClick={() => void downloadLesson()}
+              disabled={dl === "busy"}
+              className="rounded-lg border border-line bg-white px-3 py-1.5 font-semibold text-navy hover:bg-cream disabled:opacity-50"
             >
+              {dl === "busy"
+                ? `جارٍ التنزيل… ${dlCount}/${pages.length}`
+                : dl === "done"
+                  ? "✓ محمّل للاستماع دون اتصال"
+                  : "تنزيل صوت الدرس (استماع دون اتصال)"}
+            </button>
+            {dl === "done" ? (
+              <Link href="/downloads" className="font-bold text-navy-3 hover:underline">
+                اذهب إلى التنزيلات ←
+              </Link>
+            ) : dl === "unsupported" ? (
+              <span className="text-muted">التنزيل غير مدعوم في هذا المتصفح.</span>
+            ) : dl === "error" ? (
+              <span className="text-red-700">تعذّر التنزيل. حاول مرة أخرى.</span>
+            ) : null}
+          </div>
+
+          {showText ? (
+            <div className="relative mt-4">
+              <div
+                dir={lang === "en" ? "ltr" : "rtl"}
+                lang={lang}
+                className="lesson-prose lesson-prose-sm max-h-[340px] overflow-y-auto rounded-xl border border-line bg-[#fdfcf9] p-4"
+              >
               {synced ? (
                 <div>
                   {headingsHtml ? (
@@ -522,6 +709,12 @@ function Viewer({ pages, token, resumePage, onPageChange, onAudioPlay }: ViewerP
               ) : (
                 <p className="text-muted">لا يوجد نص لهذه الصفحة باللغة المختارة.</p>
               )}
+              </div>
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 rounded-xl opacity-[0.10]"
+                style={wmStyle}
+              />
             </div>
           ) : null}
 
@@ -534,13 +727,17 @@ function Viewer({ pages, token, resumePage, onPageChange, onAudioPlay }: ViewerP
               onEnded={onEnded}
               onPlay={() => {
                 setPlaying(true);
+                if (listenStart.current === null) listenStart.current = performance.now();
                 const k = `${idx}-${lang}`;
                 if (onAudioPlay && !trackedPlays.current.has(k)) {
                   trackedPlays.current.add(k);
                   onAudioPlay();
                 }
               }}
-              onPause={() => setPlaying(false)}
+              onPause={() => {
+                setPlaying(false);
+                flushListen();
+              }}
               onTimeUpdate={(e) => setCur(e.currentTarget.currentTime)}
               onSeeking={(e) => setCur(e.currentTarget.currentTime)}
               onDurationChange={(e) => {

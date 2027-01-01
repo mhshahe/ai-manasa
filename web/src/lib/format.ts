@@ -1,5 +1,10 @@
 // تنسيق المبالغ والتواريخ المشترك بين صفحات الاشتراكات ولوحة المدير.
 
+// الوقت الحالي بالمللي ثانية (دالة مساعدة بدل استدعاء Date.now داخل الواجهات).
+export function nowMs(): number {
+  return Date.now();
+}
+
 export function formatEGP(n: number): string {
   const rounded = Math.round(n * 100) / 100;
   return `${rounded.toLocaleString("en-US")} ج.م`;

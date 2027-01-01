@@ -12,11 +12,17 @@ export default defineSchema({
     phone: v.optional(v.string()),
     role: v.union(v.literal("student"), v.literal("admin")),
     blocked: v.optional(v.boolean()),
+    // كود الإحالة الخاص بالطالب + من أحاله (طالب دعاه بكوده عند التسجيل).
+    referralCode: v.optional(v.string()),
+    referredBy: v.optional(v.id("users")),
+    referredAt: v.optional(v.number()),
     createdAt: v.optional(v.number()),
   })
     .index("by_email", ["email"])
     .index("by_phone", ["phone"])
-    .index("by_username", ["username"]),
+    .index("by_username", ["username"])
+    .index("by_referral_code", ["referralCode"])
+    .index("by_referred_by", ["referredBy"]),
 
   levels: defineTable({
     slug: v.string(),
@@ -133,6 +139,8 @@ export default defineSchema({
     quizSlugs: v.array(v.string()),
     paymentMethod: v.optional(v.string()),
     note: v.optional(v.string()),
+    discountCode: v.optional(v.string()),
+    discountPercent: v.optional(v.number()),
     screenshotId: v.optional(v.id("_storage")),
     status: v.union(v.literal("pending"), v.literal("approved"), v.literal("rejected")),
     adminNote: v.optional(v.string()),
@@ -162,11 +170,25 @@ export default defineSchema({
     day: v.string(),
     type: v.string(),
     lessonSlug: v.string(),
+    page: v.optional(v.number()),
     count: v.number(),
     updatedAt: v.number(),
   })
     .index("by_key", ["key"])
     .index("by_day", ["day"]),
+
+  // أكواد الخصم: نسبة مئوية من سعر الباقة، مع حد للاستخدام وتاريخ انتهاء اختياريين.
+  discountCodes: defineTable({
+    code: v.string(),
+    percent: v.number(),
+    active: v.boolean(),
+    maxUses: v.optional(v.number()),
+    uses: v.number(),
+    expiresAt: v.optional(v.number()),
+    note: v.optional(v.string()),
+    createdAt: v.number(),
+    updatedAt: v.number(),
+  }).index("by_code", ["code"]),
 
   // سجل العمليات الإدارية.
   auditLog: defineTable({

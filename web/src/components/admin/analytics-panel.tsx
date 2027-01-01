@@ -5,13 +5,19 @@ import { api } from "../../../convex/_generated/api";
 import { UNITS } from "@/lib/content";
 
 // لوحة إحصائيات الاستخدام: رسوم بيانية بسيطة (SVG بدون مكتبات خارجية)
-// من عدّادات analytics.adminCharts (آخر 30 يومًا، أعلى الدروس، الإجماليات).
+// من عدّادات analytics.adminCharts (آخر 30 يومًا، أعلى الدروس والصفحات، الإتمام، الإجماليات).
 
-type Bucket = { views: number; plays: number; quizzes: number };
+type Bucket = { views: number; plays: number; quizzes: number; seconds: number };
+
+type PageRow = { slug: string; page: number; seconds: number };
+type CompletionRow = { slug: string; done: number; students: number; percent: number };
 
 type ChartData = {
   daily: ({ day: string } & Bucket)[];
   lessons: ({ slug: string } & Bucket)[];
+  pages: PageRow[];
+  completion: CompletionRow[];
+  students: number;
   totals: { today: Bucket; week: Bucket; month: Bucket };
   hasData: boolean;
 };
@@ -39,6 +45,12 @@ function shortDay(day: string): string {
   return `${Number(d)}/${Number(m)}`;
 }
 
+function minutes(seconds: number): string {
+  const m = seconds / 60;
+  if (m < 60) return `${Math.round(m * 10) / 10} د`;
+  return `${Math.round((m / 60) * 10) / 10} ساعة`;
+}
+
 export function AnalyticsPanel() {
   const data = useQuery(api.analytics.adminCharts) as ChartData | undefined;
 
@@ -47,10 +59,7 @@ export function AnalyticsPanel() {
   }
 
   const recent = data.daily.slice(-CHART_DAYS);
-  const maxDay = Math.max(
-    1,
-    ...recent.map((d) => Math.max(d.views, d.plays, d.quizzes)),
-  );
+  const maxDay = Math.max(1, ...recent.map((d) => Math.max(d.views, d.plays, d.quizzes)));
   const plotW = W - PAD_L - PAD_R;
   const plotH = H - PAD_T - PAD_B;
   const groupW = plotW / recent.length;
@@ -61,10 +70,9 @@ export function AnalyticsPanel() {
     value: Math.round(maxDay * f),
     y: PAD_T + plotH - plotH * f,
   }));
-  const maxLesson = Math.max(
-    1,
-    ...data.lessons.map((l) => Math.max(l.views, l.plays, l.quizzes)),
-  );
+  const maxLesson = Math.max(1, ...data.lessons.map((l) => Math.max(l.views, l.plays, l.quizzes)));
+  const doneBySlug = new Map(data.completion.map((c) => [c.slug, c]));
+  const maxPageSeconds = Math.max(1, ...data.pages.map((p) => p.seconds));
 
   const rows: { label: string; bucket: Bucket }[] = [
     { label: "اليوم", bucket: data.totals.today },
@@ -75,8 +83,9 @@ export function AnalyticsPanel() {
   return (
     <div className="space-y-6">
       <p className="text-sm leading-7 text-muted">
-        إحصائيات استخدام المنصة: عدد مرات فتح الدروس، وتشغيل التسجيلات الصوتية، وإنهاء
-        اختبارات «اختبر نفسك» — محسوبة على الخادم من آخر 30 يومًا (بتوقيت القاهرة).
+        إحصائيات استخدام المنصة: فتح الدروس، تشغيل التسجيلات الصوتية، مدة الاستماع لكل صفحة،
+        إنهاء اختبارات «اختبر نفسك»، ونسبة إتمام الدروس — محسوبة على الخادم من آخر 30 يومًا
+        (بتوقيت القاهرة).
       </p>
 
       {!data.hasData ? (
@@ -89,7 +98,7 @@ export function AnalyticsPanel() {
       <section className="card overflow-hidden p-4 sm:p-5">
         <h2 className="text-sm font-extrabold text-navy">الإجماليات</h2>
         <div className="mt-3 overflow-x-auto">
-          <table className="w-full min-w-[420px] text-sm">
+          <table className="w-full min-w-[520px] text-sm">
             <thead>
               <tr className="border-b border-line text-xs text-muted">
                 <th className="py-2 pe-3 text-start font-semibold">الفترة</th>
@@ -98,6 +107,7 @@ export function AnalyticsPanel() {
                     {s.label}
                   </th>
                 ))}
+                <th className="px-3 py-2 text-center font-semibold">مدة الاستماع</th>
               </tr>
             </thead>
             <tbody>
@@ -109,6 +119,9 @@ export function AnalyticsPanel() {
                       {r.bucket[s.key]}
                     </td>
                   ))}
+                  <td className="px-3 py-2 text-center font-extrabold text-navy">
+                    {minutes(r.bucket.seconds)}
+                  </td>
                 </tr>
               ))}
             </tbody>
@@ -189,7 +202,7 @@ export function AnalyticsPanel() {
                           </g>
                         );
                       })}
-                      {(i % 2 === recent.length % 2) && (
+                      {i % 2 === recent.length % 2 && (
                         <text
                           x={PAD_L + i * groupW + groupW / 2}
                           y={H - 8}
@@ -215,34 +228,113 @@ export function AnalyticsPanel() {
               <p className="text-sm text-muted">لا توجد بيانات دروس بعد.</p>
             ) : (
               <ul className="space-y-3">
-                {data.lessons.map((l) => (
-                  <li key={l.slug}>
+                {data.lessons.map((l) => {
+                  const comp = doneBySlug.get(l.slug);
+                  return (
+                    <li key={l.slug}>
+                      <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                        <span className="min-w-0 font-bold text-navy">
+                          {l.slug} — {LESSON_TITLE.get(l.slug) ?? "درس"}
+                        </span>
+                        <span className="flex shrink-0 flex-wrap items-center gap-2 text-muted">
+                          <span className="rounded-full bg-cream px-2 py-0.5 font-bold text-navy">
+                            فتح {l.views}
+                          </span>
+                          <span className="rounded-full bg-gold/20 px-2 py-0.5 font-bold text-navy">
+                            صوت {l.plays}
+                          </span>
+                          <span className="rounded-full bg-sky-50 px-2 py-0.5 font-bold text-sky-800">
+                            استماع {minutes(l.seconds)}
+                          </span>
+                          <span className="rounded-full bg-emerald-50 px-2 py-0.5 font-bold text-emerald-700">
+                            اختبار {l.quizzes}
+                          </span>
+                          {comp ? (
+                            <span className="rounded-full bg-cream px-2 py-0.5 font-bold text-navy">
+                              إتمام {comp.percent}%
+                            </span>
+                          ) : null}
+                        </span>
+                      </div>
+                      <div className="mt-1.5 flex h-2 overflow-hidden rounded-full bg-cream">
+                        {SERIES.map((s) => (
+                          <div
+                            key={s.key}
+                            style={{
+                              width: `${(l[s.key] / maxLesson) * 100 * 0.34}%`,
+                              background: s.color,
+                            }}
+                          />
+                        ))}
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+          </section>
+
+          <section className="card p-4 sm:p-5">
+            <h2 className="mb-1 text-sm font-extrabold text-navy">
+              أكثر صفحات الشرح استماعًا (آخر 30 يومًا)
+            </h2>
+            <p className="mb-3 text-xs text-muted">مجموع مدة الاستماع لكل صفحة.</p>
+            {data.pages.length === 0 ? (
+              <p className="text-sm text-muted">
+                لا توجد بيانات استماع بعد. تُحتسب المدة تلقائيًا عند تشغيل صوت الشرح.
+              </p>
+            ) : (
+              <ul className="space-y-2.5">
+                {data.pages.map((p) => (
+                  <li key={`${p.slug}-${p.page}`}>
                     <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-                      <span className="min-w-0 font-bold text-navy">
-                        {l.slug} — {LESSON_TITLE.get(l.slug) ?? "درس"}
+                      <span className="font-bold text-navy">
+                        الدرس {p.slug} — صفحة {p.page}
                       </span>
-                      <span className="flex shrink-0 items-center gap-2 text-muted">
-                        <span className="rounded-full bg-cream px-2 py-0.5 font-bold text-navy">
-                          فتح {l.views}
-                        </span>
-                        <span className="rounded-full bg-gold/20 px-2 py-0.5 font-bold text-navy">
-                          صوت {l.plays}
-                        </span>
-                        <span className="rounded-full bg-emerald-50 px-2 py-0.5 font-bold text-emerald-700">
-                          اختبار {l.quizzes}
-                        </span>
+                      <span className="rounded-full bg-sky-50 px-2 py-0.5 font-bold text-sky-800">
+                        {minutes(p.seconds)}
                       </span>
                     </div>
-                    <div className="mt-1.5 flex h-2 overflow-hidden rounded-full bg-cream">
-                      {SERIES.map((s) => (
-                        <div
-                          key={s.key}
-                          style={{
-                            width: `${(l[s.key] / maxLesson) * 100 * 0.34}%`,
-                            background: s.color,
-                          }}
-                        />
-                      ))}
+                    <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-cream">
+                      <div
+                        className="h-full rounded-full bg-sky-500"
+                        style={{ width: `${(p.seconds / maxPageSeconds) * 100}%` }}
+                      />
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </section>
+
+          <section className="card p-4 sm:p-5">
+            <h2 className="mb-1 text-sm font-extrabold text-navy">
+              نسبة إتمام الدروس (عدد حسابات الطلاب: {data.students})
+            </h2>
+            <p className="mb-3 text-xs text-muted">
+              النسبة = الطلاب الذين علّموا الدرس كمكتمل ÷ كل حسابات الطلاب.
+            </p>
+            {data.completion.length === 0 ? (
+              <p className="text-sm text-muted">
+                لم يعلّم أي طالب درسًا كمكتمل بعد.
+              </p>
+            ) : (
+              <ul className="space-y-2.5">
+                {data.completion.map((c) => (
+                  <li key={c.slug}>
+                    <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                      <span className="font-bold text-navy">
+                        {c.slug} — {LESSON_TITLE.get(c.slug) ?? "درس"}
+                      </span>
+                      <span className="text-muted">
+                        <b className="text-navy">{c.done}</b> من {c.students} · {c.percent}%
+                      </span>
+                    </div>
+                    <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-cream">
+                      <div
+                        className="h-full rounded-full bg-emerald-500"
+                        style={{ width: `${Math.min(100, c.percent)}%` }}
+                      />
                     </div>
                   </li>
                 ))}

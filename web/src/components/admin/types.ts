@@ -47,7 +47,22 @@ export type StudentOption = {
   email: string | null;
   role: "student" | "admin";
   blocked: boolean;
+  referralCode: string | null;
+  referredByName: string | null;
+  referrals: number;
   createdAt: number | null;
+};
+
+export type DiscountRow = {
+  _id: string;
+  code: string;
+  percent: number;
+  active: boolean;
+  maxUses: number | null;
+  uses: number;
+  expiresAt: number | null;
+  note: string;
+  createdAt: number;
 };
 
 export type RequestRow = {
@@ -99,6 +114,7 @@ export type Overview = {
   requests: RequestRow[];
   resetRequests: ResetRequestRow[];
   auditLog: AuditRow[];
+  discountCodes: DiscountRow[];
   stats: {
     attempts: number;
     pendingRequests: number;
@@ -130,6 +146,16 @@ export function saveErrorText(code: string): string {
       return "الطالب غير موجود. حدّث الصفحة وحاول مرة أخرى.";
     case "NOT_FOUND":
       return "العنصر غير موجود. حدّث الصفحة.";
+    case "INVALID_CODE":
+      return "اكتب كود خصم صحيحًا (3 إلى 24 حرفًا إنجليزيًا كبيرًا أو أرقامًا).";
+    case "CODE_TAKEN":
+      return "هذا الكود موجود بالفعل. اختر كودًا آخر.";
+    case "INVALID_PERCENT":
+      return "نسبة الخصم يجب أن تكون رقمًا صحيحًا من 1 إلى 100.";
+    case "INVALID_MAX_USES":
+      return "حد الاستخدام غير صحيح.";
+    case "INVALID_EXPIRY":
+      return "تاريخ الانتهاء غير صحيح.";
     case "ALREADY_REVIEWED":
       return "تمت مراجعة هذا الطلب بالفعل. حدّث الصفحة.";
     case "CANNOT_BLOCK_SELF":

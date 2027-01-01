@@ -367,8 +367,19 @@ function RequestForm({
   const fileRef = useRef<HTMLInputElement | null>(null);
   const [paymentMethod, setPaymentMethod] = useState(PAYMENT_METHODS[0]);
   const [note, setNote] = useState("");
+  const [code, setCode] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+
+  // فحص كود الخصم على الخادم (إن كتبه الطالب) وحساب السعر النهائي.
+  const trimmedCode = code.trim();
+  const discount = useQuery(
+    api.discounts.validateDiscount,
+    trimmedCode.length >= 3 ? { code: trimmedCode } : "skip",
+  );
+  const finalPrice = discount?.ok
+    ? Math.round(plan.price * (100 - discount.percent)) / 100
+    : plan.price;
 
   const onSubmit = async (e: FormEvent) => {
     e.preventDefault();
@@ -403,6 +414,7 @@ function RequestForm({
         planId: plan._id as Id<"plans">,
         paymentMethod,
         note: note.trim() || undefined,
+        discountCode: trimmedCode || undefined,
         screenshotId,
       });
       if (res.ok) {
@@ -423,7 +435,12 @@ function RequestForm({
       className="mt-3 space-y-3 rounded-2xl border border-line bg-cream/60 p-4 text-start"
     >
       <div className="text-xs font-extrabold text-navy">
-        طلب الاشتراك في «{plan.title}» — {formatEGP(plan.price)}
+        طلب الاشتراك في «{plan.title}» — {formatEGP(finalPrice)}
+        {discount?.ok ? (
+          <span className="ms-2 font-bold text-emerald-700">
+            (بدل {formatEGP(plan.price)} — خصم {discount.percent}%)
+          </span>
+        ) : null}
       </div>
       <label className="block text-xs">
         <span className="mb-1 block font-bold text-navy">طريقة الدفع</span>
@@ -451,6 +468,30 @@ function RequestForm({
           className="block w-full text-xs text-muted file:me-2 file:rounded-lg file:border-0 file:bg-navy file:px-3 file:py-1.5 file:text-xs file:font-bold file:text-white"
           disabled={busy}
         />
+      </label>
+      <label className="block text-xs">
+        <span className="mb-1 block font-bold text-navy">
+          كود خصم <span className="font-normal text-muted">(اختياري)</span>
+        </span>
+        <input
+          type="text"
+          dir="ltr"
+          value={code}
+          onChange={(e) => setCode(e.target.value.toUpperCase())}
+          maxLength={24}
+          placeholder="مثال: RAMADAN20"
+          className="field"
+          disabled={busy}
+        />
+        {trimmedCode.length >= 3 && discount && !discount.ok ? (
+          <span className="mt-1 block text-[11px] font-semibold text-red-700">
+            {discountErrorText(discount.error)}
+          </span>
+        ) : trimmedCode.length >= 3 && discount?.ok ? (
+          <span className="mt-1 block text-[11px] font-semibold text-emerald-700">
+            ✓ تم تطبيق خصم {discount.percent}% — السعر بعد الخصم {formatEGP(finalPrice)}
+          </span>
+        ) : null}
       </label>
       <label className="block text-xs">
         <span className="mb-1 block font-bold text-navy">ملاحظة (اختياري)</span>
@@ -490,8 +531,28 @@ function RequestForm({
   );
 }
 
+function discountErrorText(code: string): string {
+  switch (code) {
+    case "INVALID_CODE":
+      return "كود الخصم غير صحيح.";
+    case "CODE_INACTIVE":
+      return "كود الخصم متوقف حاليًا.";
+    case "CODE_EXPIRED":
+      return "انتهت صلاحية كود الخصم.";
+    case "CODE_USED_UP":
+      return "كود الخصم استنفد عدد مرات استخدامه.";
+    default:
+      return "تعذّر التحقق من الكود.";
+  }
+}
+
 function requestErrorText(code: string): string {
   switch (code) {
+    case "INVALID_CODE":
+    case "CODE_INACTIVE":
+    case "CODE_EXPIRED":
+    case "CODE_USED_UP":
+      return discountErrorText(code);
     case "PLAN_NOT_FOUND":
       return "هذه الباقة لم تعد متاحة. حدّث الصفحة.";
     case "TOO_MANY_PENDING":

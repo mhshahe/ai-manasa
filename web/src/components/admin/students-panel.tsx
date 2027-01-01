@@ -170,9 +170,20 @@ export function StudentsPanel({ overview }: { overview: Overview }) {
                         سجّل {formatDateAr(s.createdAt)}
                       </div>
                     ) : null}
+                    {s.referrals > 0 ? (
+                      <div className="text-[11px] font-semibold text-emerald-700">
+                        إحالات: {s.referrals}
+                      </div>
+                    ) : null}
+                    {s.referredByName ? (
+                      <div className="text-[11px] text-muted">دعوة من: {s.referredByName}</div>
+                    ) : null}
                   </td>
                   <td dir="ltr" className="px-3 py-2 text-right">
                     {s.username ?? "—"}
+                    {s.referralCode ? (
+                      <div className="text-[11px] text-muted">كود: {s.referralCode}</div>
+                    ) : null}
                   </td>
                   <td dir="ltr" className="px-3 py-2 text-right">
                     {s.phone ?? "—"}

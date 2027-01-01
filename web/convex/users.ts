@@ -29,10 +29,14 @@ export const createUser = internalMutation({
   },
   returns: v.id("users"),
   handler: async (ctx) => {
-    return await ctx.db.insert("users", {
+    const id = await ctx.db.insert("users", {
       role: "student",
       createdAt: Date.now(),
     });
+    // كود إحالة فريد لكل طالب، مبني على آخر أحرف من معرّفه.
+    const tail = id.replace(/[^a-zA-Z0-9]/g, "").slice(-6).toUpperCase();
+    await ctx.db.patch(id, { referralCode: `M${tail}` });
+    return id;
   },
 });
 
@@ -43,6 +47,7 @@ export const completeProfile = mutation({
     username: v.optional(v.string()),
     phone: v.string(),
     email: v.optional(v.string()),
+    referralCode: v.optional(v.string()),
   },
   handler: async (
     ctx,
@@ -97,11 +102,25 @@ export const completeProfile = mutation({
       }
     }
 
+    // كود الإحالة (اختياري): يُحفظ مرة واحدة فقط ولا يؤثر على نجاح التسجيل.
+    let referredBy: typeof user.referredBy;
+    if (args.referralCode && args.referralCode.trim() !== "" && !user.referredBy) {
+      const refCode = args.referralCode.trim().toUpperCase();
+      if (refCode !== (user.referralCode ?? "")) {
+        const referrer = await ctx.db
+          .query("users")
+          .withIndex("by_referral_code", (q) => q.eq("referralCode", refCode))
+          .first();
+        if (referrer && referrer._id !== user._id) referredBy = referrer._id;
+      }
+    }
+
     await ctx.db.patch(user._id, {
       name,
       ...(username !== undefined ? { username } : {}),
       phone,
       ...(email !== undefined ? { email } : {}),
+      ...(referredBy !== undefined ? { referredBy, referredAt: Date.now() } : {}),
     });
     return { ok: true };
   },
@@ -147,6 +166,20 @@ export const me = query({
     const userId = await getAuthUserId(ctx);
     if (userId === null) return null;
     return await ctx.db.get("users", userId);
+  },
+});
+
+// عدد الطلاب الذين سجّلوا بكود إحالة المستخدم الحالي.
+export const myReferrals = query({
+  args: {},
+  handler: async (ctx) => {
+    const userId = await getAuthUserId(ctx);
+    if (userId === null) return { count: 0 };
+    const rows = await ctx.db
+      .query("users")
+      .withIndex("by_referred_by", (q) => q.eq("referredBy", userId))
+      .collect();
+    return { count: rows.length };
   },
 });
 

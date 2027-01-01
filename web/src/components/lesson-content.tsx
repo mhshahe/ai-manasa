@@ -28,14 +28,16 @@ type TrackEvent = (args: {
   lessonSlug: string;
 }) => Promise<unknown>;
 
-export function LessonContent({ code }: { code: string }) {
+export function LessonContent({ code, title }: { code: string; title?: string }) {
   if (!CONVEX_CONFIGURED) {
-    return <ContentBody code={code} token={null} signedIn={false} track={undefined} />;
+    return (
+      <ContentBody code={code} title={title} token={null} signedIn={false} track={undefined} />
+    );
   }
-  return <ConnectedContent code={code} />;
+  return <ConnectedContent code={code} title={title} />;
 }
 
-function ConnectedContent({ code }: { code: string }) {
+function ConnectedContent({ code, title }: { code: string; title?: string }) {
   const token = useAuthToken();
   const { isLoading, isAuthenticated } = useConvexAuth();
   const track = useMutation(api.analytics.track);
@@ -47,6 +49,7 @@ function ConnectedContent({ code }: { code: string }) {
   return (
     <ContentBody
       code={code}
+      title={title}
       token={token ?? null}
       signedIn={isAuthenticated}
       track={track as TrackEvent}
@@ -56,11 +59,13 @@ function ConnectedContent({ code }: { code: string }) {
 
 function ContentBody({
   code,
+  title,
   token,
   signedIn,
   track,
 }: {
   code: string;
+  title?: string;
   token: string | null;
   signedIn: boolean;
   track: TrackEvent | undefined;
@@ -170,7 +175,7 @@ function ContentBody({
         id: "interactive",
         label: "الشرح التفاعلي المسموع",
         badge: `${data.pagesCount} صفحة`,
-        content: <LessonViewer pages={data.interactive.pages} code={code} />,
+        content: <LessonViewer pages={data.interactive.pages} code={code} title={title} />,
       });
     }
   }

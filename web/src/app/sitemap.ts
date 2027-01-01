@@ -10,9 +10,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/units", priority: 0.9, freq: "weekly" },
     { path: "/experience", priority: 0.8, freq: "weekly" },
     { path: "/glossary", priority: 0.8, freq: "weekly" },
+    { path: "/flashcards", priority: 0.7, freq: "weekly" },
+    { path: "/downloads", priority: 0.4, freq: "monthly" },
     { path: "/pricing", priority: 0.8, freq: "weekly" },
     { path: "/exams", priority: 0.7, freq: "weekly" },
-    { path: "/search", priority: 0.5, freq: "monthly" },
+    { path: "/search", priority: 0.6, freq: "monthly" },
     { path: "/faq", priority: 0.5, freq: "monthly" },
     { path: "/about", priority: 0.5, freq: "monthly" },
   ];

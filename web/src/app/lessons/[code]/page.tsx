@@ -70,7 +70,7 @@ export default async function LessonPage({ params }: { params: Promise<{ code: s
       </section>
 
       <div className="mt-6">
-        <LessonContent code={decoded} />
+        <LessonContent code={decoded} title={l.titleAr} />
       </div>
 
       {prev || next ? (

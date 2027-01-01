@@ -1,7 +1,7 @@
 import { getAuthUserId } from "@convex-dev/auth/server";
 import { v } from "convex/values";
 import type { Id } from "./_generated/dataModel";
-import { mutation, query } from "./_generated/server";
+import { mutation, query, type QueryCtx } from "./_generated/server";
 import {
   activeSubsFor,
   cleanSlugs,
@@ -46,13 +46,11 @@ export const getPricing = query({
   },
 });
 
-// فحص صلاحية الوصول لدرس واختباره للمستخدم الحالي (أو الزائر).
-export const checkLesson = query({
-  args: { lessonSlug: v.string() },
-  handler: async (ctx, args) => {
+// صلاحية الوصول لدرس واختباره للمستخدم الحالي (أو الزائر) — منطق مشترك.
+async function accessFor(ctx: QueryCtx, slug: string) {
+  {
     const settings = await settingsFor(ctx);
     const userId = await getAuthUserId(ctx);
-    const slug = args.lessonSlug;
     const freeLesson = settings.freeLessonSlugs.includes(slug);
     const freeQuiz = settings.freeQuizSlugs.includes(slug);
     const base = {
@@ -89,6 +87,25 @@ export const checkLesson = query({
       if (s.quizSlugs.includes(slug)) quiz = true;
     }
     return { ...base, lesson, quiz };
+  }
+}
+
+// فحص صلاحية الوصول لدرس واختباره للمستخدم الحالي (أو الزائر).
+export const checkLesson = query({
+  args: { lessonSlug: v.string() },
+  handler: async (ctx, args) => await accessFor(ctx, args.lessonSlug),
+});
+
+// فحص جماعي لعدة دروس (تستخدمه صفحات الاختبار الشامل والبحث الذكي).
+export const checkLessons = query({
+  args: { lessonSlugs: v.array(v.string()) },
+  handler: async (ctx, args) => {
+    const out: { slug: string; lesson: boolean; quiz: boolean }[] = [];
+    for (const slug of args.lessonSlugs.slice(0, 60)) {
+      const a = await accessFor(ctx, slug);
+      out.push({ slug, lesson: a.lesson, quiz: a.quiz });
+    }
+    return out;
   },
 });
 
@@ -187,6 +204,11 @@ export const adminOverview = query({
     const auditRows = await ctx.db.query("auditLog").withIndex("by_created").order("desc").take(120);
     const attempts = await ctx.db.query("quizAttempts").collect();
     const userById = new Map(users.map((u) => [u._id, u]));
+    const refCounts = new Map<string, number>();
+    for (const u of users) {
+      if (u.referredBy) refCounts.set(u.referredBy, (refCounts.get(u.referredBy) ?? 0) + 1);
+    }
+    const discounts = await ctx.db.query("discountCodes").collect();
 
     const studentOf = (userId: Id<"users">) => {
       const u = userById.get(userId);
@@ -265,9 +287,25 @@ export const adminOverview = query({
           email: u.email ?? null,
           role: u.role,
           blocked: Boolean(u.blocked),
+          referralCode: u.referralCode ?? null,
+          referredByName: u.referredBy ? (userById.get(u.referredBy)?.name ?? null) : null,
+          referrals: refCounts.get(u._id) ?? 0,
           createdAt: u.createdAt ?? null,
         }))
         .sort((a, b) => (a.name ?? "").localeCompare(b.name ?? "", "ar")),
+      discountCodes: discounts
+        .sort((a, b) => b.createdAt - a.createdAt)
+        .map((d) => ({
+          _id: d._id,
+          code: d.code,
+          percent: d.percent,
+          active: d.active,
+          maxUses: d.maxUses ?? null,
+          uses: d.uses,
+          expiresAt: d.expiresAt ?? null,
+          note: d.note ?? "",
+          createdAt: d.createdAt,
+        })),
       requests: requestRows,
       resetRequests: resetReqs
         .sort((a, b) => b.createdAt - a.createdAt)
