@@ -1,12 +1,17 @@
+"use client";
+
 import Link from "next/link";
+import { useState } from "react";
 import { SITE } from "@/lib/site";
 
 export function SiteFooter() {
   const t = SITE.teacher;
+  const [open, setOpen] = useState(false);
+
   return (
     <footer className="mt-16 bg-navy text-slate-300">
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 md:grid-cols-2 lg:grid-cols-4">
-        <div className="lg:col-span-2">
+      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:grid-cols-2 lg:grid-cols-4">
+        <div>
           <div className="flex items-center gap-3">
             <img src={SITE.logo} alt="" width={48} height={48} className="h-12 w-12 rounded-xl" />
             <div className="leading-tight">
@@ -14,7 +19,7 @@ export function SiteFooter() {
               <div className="text-xs text-gold-2">{SITE.subject} — {SITE.grade}</div>
             </div>
           </div>
-          <p className="mt-4 max-w-md text-sm leading-7 text-slate-300">{SITE.tagline}</p>
+          <p className="mt-4 text-sm leading-7 text-slate-300">{SITE.tagline}</p>
           <p className="mt-4 text-sm leading-7">
             <span className="block font-bold text-white">{t.name}</span>
             <span className="block text-slate-300">{t.role}</span>
@@ -55,8 +60,10 @@ export function SiteFooter() {
               </a>
             </li>
           </ul>
+        </div>
 
-          <h4 className="mb-3 mt-6 text-sm font-extrabold text-gold-2">مواقع وزارية</h4>
+        <div>
+          <h4 className="mb-3 text-sm font-extrabold text-gold-2">مواقع وزارية</h4>
           <ul className="space-y-2 text-xs leading-6">
             {SITE.ministryLinks.map((l) => (
               <li key={l.href}>
@@ -71,6 +78,28 @@ export function SiteFooter() {
               </li>
             ))}
           </ul>
+
+          <h4 className="mb-3 mt-6 text-sm font-extrabold text-gold-2">السيرة والبرتفوليو</h4>
+          <div className="flex flex-col gap-2 text-sm">
+            <a
+              href={t.cvUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-3 py-2 hover:bg-white/10 hover:text-white"
+            >
+              <span>📄</span>
+              <span>السيرة الذاتية</span>
+            </a>
+            <a
+              href={t.portfolioUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/15 px-3 py-2 hover:bg-white/10 hover:text-white"
+            >
+              <span>💼</span>
+              <span>البرتفوليو</span>
+            </a>
+          </div>
         </div>
       </div>
 
@@ -81,6 +110,43 @@ export function SiteFooter() {
           </span>
           <span>إعداد وتقديم: {t.name}</span>
         </div>
+      </div>
+
+      {/* Pulsing side icon with CV/portfolio */}
+      <div className="fixed bottom-5 left-5 z-40 sm:bottom-6 sm:left-6">
+        <button
+          type="button"
+          aria-label="السيرة الذاتية والبرتفوليو"
+          onClick={() => setOpen((v) => !v)}
+          className="relative flex h-14 w-14 items-center justify-center rounded-full bg-gold text-navy shadow-lg transition-transform hover:scale-105"
+        >
+          <span className="absolute inset-0 rounded-full bg-gold animate-ping opacity-40" />
+          <span className="relative text-xl">👤</span>
+        </button>
+
+        {open ? (
+          <div className="absolute bottom-16 left-0 w-56 rounded-2xl border border-white/10 bg-navy p-3 shadow-2xl">
+            <p className="mb-2 text-xs font-bold text-gold-2">السيرة والبرتفوليو</p>
+            <div className="flex flex-col gap-2">
+              <a
+                href={t.cvUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-lg bg-white/5 px-3 py-2 text-sm hover:bg-white/10"
+              >
+                📄 السيرة الذاتية
+              </a>
+              <a
+                href={t.portfolioUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-lg bg-white/5 px-3 py-2 text-sm hover:bg-white/10"
+              >
+                💼 البرتفوليو
+              </a>
+            </div>
+          </div>
+        ) : null}
       </div>
     </footer>
   );

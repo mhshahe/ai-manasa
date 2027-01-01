@@ -13,6 +13,8 @@ export const SITE = {
     phones: ["01029966799", "01043647668", "01013077856"],
     email: "mhshahen6@gmail.com",
     bio: "خبرة تتجاوز 25 عامًا في نظم المعلومات وهندسة البرمجيات والذكاء الاصطناعي، وقيادة مشاريع التحول الرقمي في مصر والخليج.",
+    cvUrl: "https://mhshahe.github.io/cv/",
+    portfolioUrl: "https://github.com/mhshahe",
   },
   photo: "/brand/portrait.webp",
   photoAlt: "/brand/portrait-2.webp",

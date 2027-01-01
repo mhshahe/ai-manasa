@@ -46,7 +46,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="ar" dir="rtl">
-      <body className="min-h-screen bg-cream text-ink antialiased">
+      <body className="min-h-screen overflow-x-hidden bg-cream text-ink antialiased">
         <ConvexClientProvider>
           <SiteHeader />
           <div className="flex min-h-[calc(100vh-4rem)] flex-col">
