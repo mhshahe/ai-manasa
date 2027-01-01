@@ -257,3 +257,46 @@ textarea {
 .no-scrollbar {
   scrollbar-width: none;
 }
+
+/* حماية نص الدروس: منع التحديد والنسخ والطباعة لنص الشرح والترجمة والأسئلة */
+.lesson-protected,
+.lesson-protected * {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+@media print {
+  .lesson-protected {
+    display: none !important;
+  }
+}
+
+/* شريط موضع الصوت المخصص */
+.audio-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  outline: none;
+}
+.audio-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #0a1d37;
+  border: 2px solid #f2ce7a;
+  cursor: pointer;
+}
+.audio-range::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #0a1d37;
+  border: 2px solid #f2ce7a;
+  cursor: pointer;
+}
+.audio-range:disabled {
+  opacity: 0.5;
+}

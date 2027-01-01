@@ -155,6 +155,19 @@ export default defineSchema({
     .index("by_user", ["userId"])
     .index("by_status", ["status"]),
 
+  // إحصائيات الاستخدام اليومية (مجمّعة): فتح الدروس وتشغيل الصوت وإنهاء الاختبارات
+  // لكل درس ولكل يوم — تُستخدم في رسوم لوحة المدير.
+  usageDaily: defineTable({
+    key: v.string(),
+    day: v.string(),
+    type: v.string(),
+    lessonSlug: v.string(),
+    count: v.number(),
+    updatedAt: v.number(),
+  })
+    .index("by_key", ["key"])
+    .index("by_day", ["day"]),
+
   // سجل العمليات الإدارية.
   auditLog: defineTable({
     adminId: v.id("users"),

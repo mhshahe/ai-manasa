@@ -6,32 +6,20 @@ import { SearchClient, type SearchItem } from "@/components/search-client";
 
 export const metadata: Metadata = { title: "البحث في المنصة" };
 
-function plain(html: string, max: number): string {
-  const text = html
-    .replace(/<[^>]*>/g, " ")
-    .replace(/&nbsp;/g, " ")
-    .replace(/&amp;/g, "&")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/\s+/g, " ")
-    .trim();
-  return text.slice(0, max);
-}
-
 export default function SearchPage() {
   const items: SearchItem[] = [];
 
+  // الفهرس يعرض العناوين وأسماء صفحات الشرح فقط — نص الدرس المحمي لا يُرسل لصفحة البحث.
   for (const u of UNITS) {
     for (const l of u.lessons) {
       const c = LESSON_CONTENT[l.code];
-      const body = c ? plain(c.explanationHtml, 2500) : "";
       const pageTitles = c?.interactive?.pages.map((p) => p.title).join(" ") ?? "";
       items.push({
         kind: "lesson",
         title: `${l.code} — ${l.titleAr}`,
         sub: `الوحدة ${u.unit}: ${u.titleAr} · ${u.termLabel}`,
         href: `/lessons/${l.code}`,
-        text: `${l.titleAr} ${pageTitles} ${body}`,
+        text: `${l.titleAr} ${pageTitles} ${u.titleAr}`,
       });
     }
   }
@@ -52,7 +40,7 @@ export default function SearchPage() {
         <span className="text-xs font-extrabold text-gold">بحث موحّد</span>
         <h1 className="mt-1 text-3xl font-extrabold text-navy">ابحث في المنصة</h1>
         <p className="mt-2 max-w-2xl text-sm leading-7 text-muted">
-          ابحث في عناوين الدروس وشروحها وفي قاموس المصطلحات — اكتب كلمة أو جزءًا من كلمة.
+          ابحث في عناوين الدروس وفصول الشرح وفي قاموس المصطلحات — اكتب كلمة أو جزءًا من كلمة.
         </p>
       </header>
       <SearchClient items={items} />

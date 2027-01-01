@@ -54,6 +54,8 @@ type ViewerProps = {
   // آخر صفحة محفوظة للطالب (undefined = لم تُحمَّل بعد، null = لا يوجد حفظ).
   resumePage?: number | null;
   onPageChange?: (page: number) => void;
+  // يُستدعى مرة واحدة لكل صفحة ولغة عند بدء تشغيل الصوت (لعدّاد الاستخدام).
+  onAudioPlay?: () => void;
 };
 
 // يعرض الشرح التفاعلي المسموع. عند وجود جلسة: يجلب رمزها لإرفاقه بروابط
@@ -73,6 +75,7 @@ function ConnectedViewer({ pages, code }: { pages: InteractivePage[]; code: stri
     isAuthenticated ? { lessonSlug: code } : "skip",
   );
   const setLastPage = useMutation(api.progress.setLastPage);
+  const track = useMutation(api.analytics.track);
   return (
     <Viewer
       pages={pages}
@@ -85,22 +88,30 @@ function ConnectedViewer({ pages, code }: { pages: InteractivePage[]; code: stri
             }
           : undefined
       }
+      onAudioPlay={() => {
+        void Promise.resolve(track({ type: "audio_play", lessonSlug: code })).catch(() => {});
+      }}
     />
   );
 }
 
-function Viewer({ pages, token, resumePage, onPageChange }: ViewerProps) {
+function Viewer({ pages, token, resumePage, onPageChange, onAudioPlay }: ViewerProps) {
   const [idx, setIdx] = useState(0);
   const [lang, setLang] = useState<"ar" | "en">("ar");
   const [showText, setShowText] = useState(true);
   const [playing, setPlaying] = useState(false);
   const [activeCaption, setActiveCaption] = useState(-1);
   const [resumedFrom, setResumedFrom] = useState<number | null>(null);
+  const [cur, setCur] = useState(0);
+  const [dur, setDur] = useState(0);
+  const [rate, setRate] = useState(1);
+  const [muted, setMuted] = useState(false);
   const wantPlay = useRef(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const resumeApplied = useRef(false);
   const pendingSeek = useRef<number | null>(null);
   const captionRefs = useRef<(HTMLButtonElement | null)[]>([]);
+  const trackedPlays = useRef<Set<string>>(new Set());
 
   // استكمال من آخر صفحة وصل إليها الطالب (مرة واحدة عند تحميل القيمة المحفوظة).
   useEffect(() => {
@@ -180,11 +191,38 @@ function Viewer({ pages, token, resumePage, onPageChange }: ViewerProps) {
     });
   };
 
+  // تطبيق السرعة والكتم على عنصر الصوت الحالي (يتغير العنصر عند تبديل الصفحة أو اللغة).
+  useEffect(() => {
+    const a = audioRef.current;
+    if (!a) return;
+    a.playbackRate = rate;
+    a.muted = muted;
+  }, [rate, muted, idx, lang]);
+
+  // أدوات الصوت: تحريك موضع التشغيل، والتنقل خطوة 10 ثوانٍ.
+  const seekTo = (t: number) => {
+    const a = audioRef.current;
+    if (!a) return;
+    const max = isFinite(a.duration) && a.duration > 0 ? a.duration : dur;
+    const target = Math.max(0, Math.min(max > 0 ? max : 0, t));
+    if (a.readyState >= 1) a.currentTime = target;
+    else pendingSeek.current = target;
+    setCur(target);
+  };
+  const seekBy = (delta: number) => {
+    const a = audioRef.current;
+    if (!a) return;
+    seekTo((a.readyState >= 1 ? a.currentTime : cur) + delta);
+  };
+  const pct = dur > 0 ? Math.min(100, Math.max(0, (cur / dur) * 100)) : 0;
+
   const goto = (next: number, keepPlaying: boolean) => {
     if (next < 0 || next >= total) return;
     wantPlay.current = keepPlaying;
     if (next !== idx) onPageChange?.(next);
     setActiveCaption(-1);
+    setCur(0);
+    setDur(0);
     setIdx(next);
   };
 
@@ -227,8 +265,11 @@ function Viewer({ pages, token, resumePage, onPageChange }: ViewerProps) {
   };
 
   const switchLang = (l: "ar" | "en") => {
+    if (l === lang) return;
     wantPlay.current = playing;
     setActiveCaption(-1);
+    setCur(0);
+    setDur(0);
     setLang(l);
   };
 
@@ -263,6 +304,7 @@ function Viewer({ pages, token, resumePage, onPageChange }: ViewerProps) {
               alt={page.title}
               width={1080}
               height={1350}
+              draggable={false}
               className="w-full rounded-2xl border border-line bg-white shadow-[0_18px_40px_-24px_rgba(10,29,55,0.5)]"
             />
           </div>
@@ -298,6 +340,87 @@ function Viewer({ pages, token, resumePage, onPageChange }: ViewerProps) {
             <p className="mt-2 text-center text-xs text-muted">
               لا يوجد تسجيل صوتي لهذه الصفحة باللغة المختارة — يمكنك قراءة النص أو تغيير اللغة.
             </p>
+          ) : null}
+
+          {audioSrc ? (
+            <div
+              role="group"
+              aria-label="أدوات تشغيل الصوت"
+              className="mt-4 rounded-2xl border border-line bg-[#fdfcf9] p-3"
+            >
+              <div className="flex items-center gap-2" dir="ltr">
+                <span className="w-9 shrink-0 text-center text-[11px] font-bold tabular-nums text-muted">
+                  {fmtTime(cur)}
+                </span>
+                <input
+                  type="range"
+                  min={0}
+                  max={dur > 0 ? dur : 0}
+                  step={0.1}
+                  value={dur > 0 ? Math.min(cur, dur) : 0}
+                  onChange={(e) => seekTo(Number(e.target.value))}
+                  disabled={dur <= 0}
+                  aria-label="موضع التشغيل"
+                  className="audio-range min-w-0 flex-1 cursor-pointer"
+                  style={{
+                    background: `linear-gradient(to right, #d9a53b ${pct}%, #e6dfd1 ${pct}%)`,
+                  }}
+                />
+                <span className="w-9 shrink-0 text-center text-[11px] font-bold tabular-nums text-muted">
+                  {fmtTime(dur)}
+                </span>
+              </div>
+              <div className="mt-2 flex flex-wrap items-center justify-center gap-2 text-xs">
+                <button
+                  type="button"
+                  onClick={() => seekBy(-10)}
+                  disabled={dur <= 0}
+                  title="ارجع 10 ثوانٍ"
+                  aria-label="ارجع 10 ثوانٍ"
+                  className="rounded-lg border border-line bg-white px-2.5 py-1.5 font-bold text-navy hover:bg-cream disabled:opacity-40"
+                >
+                  <span dir="ltr">−10s</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => seekBy(10)}
+                  disabled={dur <= 0}
+                  title="تقدم 10 ثوانٍ"
+                  aria-label="تقدم 10 ثوانٍ"
+                  className="rounded-lg border border-line bg-white px-2.5 py-1.5 font-bold text-navy hover:bg-cream disabled:opacity-40"
+                >
+                  <span dir="ltr">+10s</span>
+                </button>
+                <label className="flex items-center gap-1.5 rounded-lg border border-line bg-white px-2.5 py-1.5 font-bold text-navy">
+                  <span className="text-[11px] font-semibold text-muted">السرعة</span>
+                  <select
+                    value={rate}
+                    onChange={(e) => setRate(Number(e.target.value))}
+                    aria-label="سرعة الصوت"
+                    className="bg-transparent text-xs font-bold text-navy outline-none"
+                  >
+                    {[0.75, 1, 1.25, 1.5, 2].map((r) => (
+                      <option key={r} value={r}>
+                        {r}×
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <button
+                  type="button"
+                  onClick={() => setMuted((m) => !m)}
+                  aria-pressed={muted}
+                  className={
+                    "rounded-lg border px-2.5 py-1.5 font-bold transition " +
+                    (muted
+                      ? "border-gold bg-gold/20 text-navy"
+                      : "border-line bg-white text-navy hover:bg-cream")
+                  }
+                >
+                  {muted ? "الصوت مكتوم" : "كتم الصوت"}
+                </button>
+              </div>
+            </div>
           ) : null}
 
           <div className="mt-4 h-1.5 overflow-hidden rounded-full bg-slate-100">
@@ -409,11 +532,27 @@ function Viewer({ pages, token, resumePage, onPageChange }: ViewerProps) {
               src={audioSrc}
               preload="metadata"
               onEnded={onEnded}
-              onPlay={() => setPlaying(true)}
+              onPlay={() => {
+                setPlaying(true);
+                const k = `${idx}-${lang}`;
+                if (onAudioPlay && !trackedPlays.current.has(k)) {
+                  trackedPlays.current.add(k);
+                  onAudioPlay();
+                }
+              }}
               onPause={() => setPlaying(false)}
+              onTimeUpdate={(e) => setCur(e.currentTarget.currentTime)}
+              onSeeking={(e) => setCur(e.currentTarget.currentTime)}
+              onDurationChange={(e) => {
+                const d = e.currentTarget.duration;
+                setDur(isFinite(d) ? d : 0);
+              }}
               onLoadedMetadata={(e) => {
+                const a = e.currentTarget;
+                if (isFinite(a.duration)) setDur(a.duration);
                 if (pendingSeek.current !== null) {
-                  e.currentTarget.currentTime = pendingSeek.current;
+                  a.currentTime = pendingSeek.current;
+                  setCur(pendingSeek.current);
                   pendingSeek.current = null;
                 }
               }}

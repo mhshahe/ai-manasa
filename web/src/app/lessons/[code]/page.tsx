@@ -3,9 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { UNITS } from "@/lib/content";
 import { getLessonContent } from "@/generated/lessons";
-import { LessonAccess } from "@/components/lesson-access";
-import { LessonViewer } from "@/components/lesson-viewer";
-import { LessonQuiz } from "@/components/lesson-quiz";
+import { LessonContent } from "@/components/lesson-content";
 import { LessonDoneButton } from "@/components/lesson-done";
 
 export function generateStaticParams() {
@@ -32,35 +30,10 @@ export default async function LessonPage({ params }: { params: Promise<{ code: s
   if (pos === -1) notFound();
   const l = FLAT[pos];
   const unit = UNITS.find((u) => u.unit === l.unit)!;
-  const c = getLessonContent(decoded);
+  // نقرأ صفحات الكتاب فقط (نص الدرس نفسه يُجلب للواجهة من /api/lesson بعد فحص الصلاحية).
+  const bookPages = getLessonContent(decoded)?.bookPages ?? "";
   const prev = pos > 0 ? FLAT[pos - 1] : null;
   const next = pos < FLAT.length - 1 ? FLAT[pos + 1] : null;
-
-  const qCount = c
-    ? c.quiz.mcq.length + c.quiz.tf.length + c.quiz.fill.length + c.quiz.essay.length
-    : 0;
-
-  const explainNode = c ? (
-    <div>
-      <div className="card p-5 sm:p-8">
-        <article className="lesson-prose" dangerouslySetInnerHTML={{ __html: c.explanationHtml }} />
-      </div>
-      {!c.interactive ? (
-        <p className="mt-4 rounded-2xl border border-dashed border-line bg-white/60 p-4 text-center text-xs leading-6 text-muted">
-          الشرح التفاعلي المسموع لهذا الدرس قيد الإعداد — يمكنك الآن مذاكرة الشرح الكامل
-          وحل أسئلة الدرس.
-        </p>
-      ) : null}
-    </div>
-  ) : (
-    <div className="card p-8 text-center text-sm text-muted">
-      محتوى هذا الدرس قيد الإعداد.
-    </div>
-  );
-  const interactiveNode = c?.interactive ? (
-    <LessonViewer pages={c.interactive.pages} code={decoded} />
-  ) : null;
-  const quizNode = c && qCount > 0 ? <LessonQuiz quiz={c.quiz} code={decoded} /> : null;
 
   return (
     <main className="mx-auto max-w-5xl px-4 py-8 sm:py-10">
@@ -88,7 +61,7 @@ export default async function LessonPage({ params }: { params: Promise<{ code: s
               </h1>
               <p className="mt-2 text-xs text-slate-300 sm:text-sm">
                 {unit.termLabel}
-                {c?.bookPages ? ` · كتاب الوزارة: صفحات ${c.bookPages}` : ""}
+                {bookPages ? ` · كتاب الوزارة: صفحات ${bookPages}` : ""}
               </p>
             </div>
             <LessonDoneButton code={l.code} />
@@ -97,14 +70,7 @@ export default async function LessonPage({ params }: { params: Promise<{ code: s
       </section>
 
       <div className="mt-6">
-        <LessonAccess
-          code={decoded}
-          explain={explainNode}
-          interactive={interactiveNode}
-          pagesCount={c?.interactive?.pages.length ?? 0}
-          quiz={quizNode}
-          quizCount={qCount}
-        />
+        <LessonContent code={decoded} />
       </div>
 
       {prev || next ? (

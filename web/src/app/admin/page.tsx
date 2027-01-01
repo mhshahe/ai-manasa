@@ -17,6 +17,7 @@ import { SubscriptionsPanel } from "@/components/admin/subscriptions-panel";
 import { RequestsPanel } from "@/components/admin/requests-panel";
 import { StudentsPanel } from "@/components/admin/students-panel";
 import { AuditPanel } from "@/components/admin/audit-panel";
+import { AnalyticsPanel } from "@/components/admin/analytics-panel";
 import type { Overview } from "@/components/admin/types";
 
 export default function AdminPage() {
@@ -44,7 +45,14 @@ function RedirectToLogin() {
   return <p className="text-muted">جارٍ التحويل إلى صفحة الدخول…</p>;
 }
 
-type Tab = "requests" | "subscriptions" | "plans" | "students" | "audit" | "settings";
+type Tab =
+  | "requests"
+  | "subscriptions"
+  | "analytics"
+  | "plans"
+  | "students"
+  | "audit"
+  | "settings";
 
 function AdminDashboard() {
   const me = useQuery(api.users.me);
@@ -75,6 +83,7 @@ function AdminPanel() {
   const tabs: { id: Tab; label: string; badge?: number }[] = [
     { id: "requests", label: "طلبات الاشتراك", badge: data.stats.pendingRequests },
     { id: "subscriptions", label: "الاشتراكات والمالية" },
+    { id: "analytics", label: "إحصائيات الاستخدام" },
     { id: "plans", label: "الباقات والأسعار" },
     { id: "students", label: "الطلاب", badge: data.stats.pendingResets },
     { id: "audit", label: "سجل العمليات" },
@@ -159,6 +168,7 @@ function AdminPanel() {
 
       {tab === "requests" ? <RequestsPanel requests={data.requests} /> : null}
       {tab === "subscriptions" ? <SubscriptionsPanel overview={data} /> : null}
+      {tab === "analytics" ? <AnalyticsPanel /> : null}
       {tab === "plans" ? <PlansPanel plans={data.plans} /> : null}
       {tab === "students" ? <StudentsPanel overview={data} /> : null}
       {tab === "audit" ? <AuditPanel rows={data.auditLog} /> : null}

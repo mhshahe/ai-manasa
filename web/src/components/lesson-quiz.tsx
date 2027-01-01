@@ -32,6 +32,7 @@ function ConnectedQuiz({ quiz, code }: { quiz: LessonQuizData; code: string }) {
   const { isAuthenticated } = useConvexAuth();
   const attempts = useQuery(api.learning.myAttempts, isAuthenticated ? {} : "skip");
   const saveAttempt = useMutation(api.learning.saveAttempt);
+  const track = useMutation(api.analytics.track);
   const mine = (attempts ?? []).filter((a) => a.lessonSlug === code);
   return (
     <QuizView
@@ -41,6 +42,9 @@ function ConnectedQuiz({ quiz, code }: { quiz: LessonQuizData; code: string }) {
       isAuthenticated={isAuthenticated}
       onSave={async (correct, total) => {
         await saveAttempt({ lessonSlug: code, correct, total });
+      }}
+      onTrackDone={() => {
+        void Promise.resolve(track({ type: "quiz_done", lessonSlug: code })).catch(() => {});
       }}
     />
   );
@@ -52,12 +56,14 @@ function QuizView({
   attempts,
   isAuthenticated,
   onSave,
+  onTrackDone,
 }: {
   quiz: LessonQuizData;
   code: string;
   attempts: AttemptRow[];
   isAuthenticated: boolean;
   onSave?: (correct: number, total: number) => Promise<void>;
+  onTrackDone?: () => void;
 }) {
   const [mcqAns, setMcqAns] = useState<Record<number, number>>({});
   const [tfAns, setTfAns] = useState<Record<number, boolean>>({});
@@ -65,6 +71,7 @@ function QuizView({
   const [fillChecked, setFillChecked] = useState<Record<number, boolean>>({});
   const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "error">("idle");
   const savedRef = useRef(false);
+  const trackedRef = useRef(false);
 
   const totalObj = quiz.mcq.length + quiz.tf.length + quiz.fill.length;
   const answered =
@@ -81,10 +88,14 @@ function QuizView({
       return alts.includes(norm(fillDraft[i] ?? ""));
     }).length;
 
-  // حفظ النتيجة تلقائيًا مرة واحدة عند اكتمال الأسئلة الموضوعية (للطلاب المسجَّلين).
+  // عند اكتمال الأسئلة الموضوعية: عدّاد الإنهاء (لكل الزوار) + حفظ النتيجة (للطلاب المسجَّلين).
   useEffect(() => {
-    if (!onSave || !isAuthenticated || totalObj === 0) return;
-    if (answered < totalObj || savedRef.current) return;
+    if (totalObj === 0 || answered < totalObj) return;
+    if (onTrackDone && !trackedRef.current) {
+      trackedRef.current = true;
+      onTrackDone();
+    }
+    if (!onSave || !isAuthenticated || savedRef.current) return;
     savedRef.current = true;
     setSaveState("saving");
     onSave(correct, totalObj)
@@ -93,7 +104,7 @@ function QuizView({
         savedRef.current = false;
         setSaveState("error");
       });
-  }, [answered, totalObj, correct, isAuthenticated, onSave]);
+  }, [answered, totalObj, correct, isAuthenticated, onSave, onTrackDone]);
 
   const reset = () => {
     setMcqAns({});
@@ -101,6 +112,7 @@ function QuizView({
     setFillDraft({});
     setFillChecked({});
     savedRef.current = false;
+    trackedRef.current = false;
     setSaveState("idle");
   };
 
