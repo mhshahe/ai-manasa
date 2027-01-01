@@ -305,3 +305,5 @@ body { padding-bottom: 52px; }
   .credit-marquee .mq-item { font-size: 12.5px; padding: 0 14px; gap: 6px; }
   body { padding-bottom: 46px; }
 }
+
+.whiteboard { width: 100%; height: auto; border-radius: 16px; border: 2px solid var(--line); background: #fffef6; margin-bottom: 10px; }

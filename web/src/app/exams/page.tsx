@@ -63,6 +63,7 @@ function ExamsView() {
   const { isAuthenticated, isLoading: authLoading } = useConvexAuth();
   const token = useAuthToken();
   const access = useQuery(api.billing.myAccess);
+  const me = useQuery(api.users.me);
   const attempts = useQuery(api.learning.myAttempts, isAuthenticated ? {} : "skip");
   const saveAttempt = useMutation(api.learning.saveAttempt);
 
@@ -72,6 +73,7 @@ function ExamsView() {
   const [answers, setAnswers] = useState<Record<number, number | boolean>>({});
   const [remaining, setRemaining] = useState(EXAM_SECONDS);
   const [score, setScore] = useState<{ correct: number; total: number } | null>(null);
+  const [whatsappUrl, setWhatsappUrl] = useState<string | null>(null);
   const [saveState, setSaveState] = useState<"idle" | "saving" | "saved" | "error">("idle");
   const [bank, setBank] = useState<PoolLesson[] | null>(null);
   const [poolError, setPoolError] = useState(false);
@@ -121,6 +123,22 @@ function ExamsView() {
         .then(() => setSaveState("saved"))
         .catch(() => setSaveState("error"));
     }
+    const studentName = me?.name ?? "طالب";
+    const studentUser = me?.username ?? "—";
+    const studentPhone = me?.phone ?? "—";
+    const scopeLabel = scope === "all" ? "كل الدروس" : `الوحدة ${scope}`;
+    const pct = total > 0 ? Math.round((correct / total) * 100) : 0;
+    const msg =
+      "نتيجة اختبار شامل\n" +
+      "الطالب: " + studentName + "\n" +
+      "اسم المستخدم: " + studentUser + "\n" +
+      "الهاتف: " + studentPhone + "\n" +
+      "نطاق الاختبار: " + scopeLabel + "\n" +
+      "النتيجة: " + correct + " / " + total + " (" + pct + "%)\n" +
+      "عدد الأسئلة: " + total;
+    const url = "https://wa.me/201043647668?text=" + encodeURIComponent(msg);
+    setWhatsappUrl(url);
+    try { window.open(url, "_blank"); } catch (e) {}
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
@@ -333,40 +351,32 @@ function ExamsView() {
       ) : (
         <div className="space-y-6">
           <div className="card p-6 text-center">
-            {score ? (
-              <>
-                <div className="text-sm font-bold text-muted">نتيجتك في الاختبار الشامل</div>
-                <div className="mt-2 text-4xl font-extrabold text-navy">
-                  {score.correct} / {score.total}
-                </div>
-                <div className="mt-1 text-lg font-extrabold text-gold">
-                  {score.total > 0 ? Math.round((score.correct / score.total) * 100) : 0}%
-                </div>
-                <p className="mt-2 text-sm text-muted">
-                  {score.correct / Math.max(1, score.total) >= 0.8
-                    ? "ممتاز! مستواك قوي — راجع الأسئلة التي أخطأت فيها فقط."
-                    : score.correct / Math.max(1, score.total) >= 0.5
-                      ? "جيد. راجع الأسئلة الخاطئة ثم أعد المحاولة."
-                      : "تحتاج إلى مراجعة الدروس. اقرأ الشرح ثم أعد الاختبار."}
-                </p>
-                {isAuthenticated ? (
-                  <p className="mt-2 text-xs font-semibold">
-                    {saveState === "saving"
-                      ? "جارٍ حفظ النتيجة…"
-                      : saveState === "saved"
-                        ? "✓ تم حفظ النتيجة في حسابك."
-                        : saveState === "error"
-                          ? "تعذّر حفظ النتيجة."
-                          : ""}
-                  </p>
-                ) : (
-                  <p className="mt-2 text-xs text-muted">
-                    سجّل الدخول لتُحفظ نتيجتك في لوحة الطالب.
-                  </p>
-                )}
-              </>
+            <div className="text-sm font-bold text-muted">تم تسليم الاختبار</div>
+            <p className="mt-2 text-sm text-muted">
+              تم إرسال نتيجة الاختبار وبيانات الطالب إلى واتساب (01043647668). لا تظهر النتيجة على الشاشة.
+            </p>
+            {isAuthenticated ? (
+              <p className="mt-2 text-xs font-semibold">
+                {saveState === "saving"
+                  ? "جارٍ حفظ النتيجة…"
+                  : saveState === "saved"
+                    ? "✓ تم حفظ النتيجة في حسابك."
+                    : saveState === "error"
+                      ? "تعذّر حفظ النتيجة."
+                      : ""}
+              </p>
             ) : null}
             <div className="mt-5 flex flex-wrap justify-center gap-2">
+              {whatsappUrl ? (
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-gold text-sm"
+                >
+                  فتح واتساب للتسليم
+                </a>
+              ) : null}
               <button type="button" onClick={() => setPhase("setup")} className="btn-navy text-sm">
                 اختبار جديد
               </button>
@@ -381,17 +391,6 @@ function ExamsView() {
               )}
             </div>
           </div>
-
-          {score ? <WeakPoints questions={questions} answers={answers} /> : null}
-
-          <h2 className="text-lg font-extrabold text-navy">مراجعة الإجابات</h2>
-          <ol className="space-y-4">
-            {questions.map((q, i) => (
-              <li key={i}>
-                <QuestionCard q={q} index={i} value={answers[i]} review />
-              </li>
-            ))}
-          </ol>
         </div>
       )}
     </main>

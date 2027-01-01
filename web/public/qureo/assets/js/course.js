@@ -643,6 +643,7 @@
           '<button type="button" data-lang="en">English</button>' +
         '</div></div>' +
       '<p class="sub">استمع إلى الشرح، وتابع السطر المظلل، ثم انتقل إلى مختبر الكود وطبّق بنفسك. ينتقل الصوت تلقائيًا إلى المقطع التالي.</p>' +
+      '<canvas class="whiteboard" id="wb" width="640" height="200" aria-label="لوحة شرح تفاعلية"></canvas>' +
       '<div class="slide"><div class="slide-title"><h3 id="slideTitle"></h3><span class="en" id="slideTitleEn"></span></div>' +
         '<ol class="lines" id="slideLines"></ol></div>' +
       '<div class="audio-controls">' +
@@ -663,11 +664,12 @@
     var btnPlay = $('#btnPlay', container), btnPrev = $('#btnPrevPage', container), btnNext = $('#btnNextPage', container);
     var prog = $('#aProg', container), timeEl = $('#aTime', container), speedSel = $('#aSpeed', container), counter = $('#aCounter', container);
     var titleEl = $('#slideTitle', container), titleEn = $('#slideTitleEn', container), linesEl = $('#slideLines', container), statusEl = $('#aStatus', container);
+    var wb = $('#wb', container);
     var langBtns = container.querySelectorAll('.lang-switch button');
 
     function pad3(n) { return ('00' + n).slice(-3); }
     function fmt(t) { if (!isFinite(t) || t < 0) t = 0; var m = Math.floor(t / 60), s = Math.floor(t % 60); return m + ':' + (s < 10 ? '0' : '') + s; }
-    function audioSrc(n) { return base + '/audio/page-' + pad3(n) + '-' + st.lang + '.mp3'; }
+    function audioSrc(n) { return base + '/audio/page-' + pad3(n) + '-' + st.lang + '.ogg'; }
     function loadTimeline(lang) {
       if (st.timelines[lang]) return Promise.resolve(st.timelines[lang]);
       if (st.tlLoading[lang]) return st.tlLoading[lang];
@@ -682,6 +684,7 @@
       linesEl.innerHTML = (pg.lines || []).map(function (ln) {
         return '<li><div class="ar">' + ESC(ln.ar || '') + '</div>' + (ln.en ? '<div class="en">' + ESC(ln.en) + '</div>' : '') + '</li>';
       }).join('');
+      drawWhiteboard(pg.titleAr || '');
       counter.textContent = 'المقطع ' + (st.page + 1) + ' من ' + pages.length;
       btnPrev.disabled = st.page === 0;
       btnNext.disabled = st.page === pages.length - 1;
@@ -693,6 +696,39 @@
     function highlight(i) {
       var items = linesEl.children;
       for (var k = 0; k < items.length; k++) items[k].classList.toggle('active', k === i);
+      drawWhiteboard(i >= 0 && pages[st.page] && (pages[st.page].lines || [])[i] ? (pages[st.page].lines[i].ar || '') : (pages[st.page] ? (pages[st.page].titleAr || '') : ''));
+    }
+    function wrapText(ctx, text, maxW) {
+      var words = String(text || '').split(/\s+/).filter(Boolean);
+      var out = [], line = '';
+      for (var i = 0; i < words.length; i++) {
+        var test = line ? line + ' ' + words[i] : words[i];
+        if (ctx.measureText(test).width > maxW && line) { out.push(line); line = words[i]; }
+        else line = test;
+      }
+      if (line) out.push(line);
+      return out.length ? out : [''];
+    }
+    function drawWhiteboard(text) {
+      if (!wb) return;
+      var ctx = wb.getContext('2d');
+      var w = wb.width, h = wb.height;
+      ctx.fillStyle = '#fffef6';
+      ctx.fillRect(0, 0, w, h);
+      ctx.strokeStyle = '#d6c9a8';
+      ctx.lineWidth = 2;
+      ctx.strokeRect(1, 1, w - 2, h - 2);
+      ctx.fillStyle = '#1f3864';
+      ctx.font = 'bold 15px Cairo, sans-serif';
+      ctx.textAlign = 'right';
+      ctx.textBaseline = 'top';
+      try { ctx.direction = 'rtl'; } catch (e) {}
+      ctx.fillText('لوحة الشرح', w - 16, 10);
+      ctx.fillStyle = '#222222';
+      ctx.font = 'bold 18px Cairo, sans-serif';
+      var lines = wrapText(ctx, text, w - 32);
+      var y = 36;
+      for (var i = 0; i < lines.length && y < h - 20; i++) { ctx.fillText(lines[i], w - 16, y); y += 26; }
     }
     function paintPlay() { btnPlay.textContent = st.playing ? '⏸ إيقاف' : '▶ تشغيل الشرح'; }
     function stop() { st.playing = false; audio.pause(); if (raf) { cancelAnimationFrame(raf); raf = null; } paintPlay(); }
