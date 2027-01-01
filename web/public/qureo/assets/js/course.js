@@ -643,7 +643,7 @@
           '<button type="button" data-lang="en">English</button>' +
         '</div></div>' +
       '<p class="sub">استمع إلى الشرح، وتابع السطر المظلل، ثم انتقل إلى مختبر الكود وطبّق بنفسك. ينتقل الصوت تلقائيًا إلى المقطع التالي.</p>' +
-      '<canvas class="whiteboard" id="wb" width="640" height="200" aria-label="لوحة شرح تفاعلية"></canvas>' +
+      '<svg class="whiteboard" id="wb" viewBox="0 0 640 220" preserveAspectRatio="xMidYMid meet" aria-label="لوحة شرح تفاعلية" xmlns="http://www.w3.org/2000/svg"></svg>' +
       '<div class="slide"><div class="slide-title"><h3 id="slideTitle"></h3><span class="en" id="slideTitleEn"></span></div>' +
         '<ol class="lines" id="slideLines"></ol></div>' +
       '<div class="audio-controls">' +
@@ -698,37 +698,47 @@
       for (var k = 0; k < items.length; k++) items[k].classList.toggle('active', k === i);
       drawWhiteboard(i >= 0 && pages[st.page] && (pages[st.page].lines || [])[i] ? (pages[st.page].lines[i].ar || '') : (pages[st.page] ? (pages[st.page].titleAr || '') : ''));
     }
-    function wrapText(ctx, text, maxW) {
+    function wrapLines(text, maxChars) {
       var words = String(text || '').split(/\s+/).filter(Boolean);
       var out = [], line = '';
       for (var i = 0; i < words.length; i++) {
         var test = line ? line + ' ' + words[i] : words[i];
-        if (ctx.measureText(test).width > maxW && line) { out.push(line); line = words[i]; }
+        if (test.length > maxChars && line) { out.push(line); line = words[i]; }
         else line = test;
       }
       if (line) out.push(line);
       return out.length ? out : [''];
     }
+    function svgEsc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
     function drawWhiteboard(text) {
       if (!wb) return;
-      var ctx = wb.getContext('2d');
-      var w = wb.width, h = wb.height;
-      ctx.fillStyle = '#fffef6';
-      ctx.fillRect(0, 0, w, h);
-      ctx.strokeStyle = '#d6c9a8';
-      ctx.lineWidth = 2;
-      ctx.strokeRect(1, 1, w - 2, h - 2);
-      ctx.fillStyle = '#1f3864';
-      ctx.font = 'bold 15px Cairo, sans-serif';
-      ctx.textAlign = 'right';
-      ctx.textBaseline = 'top';
-      try { ctx.direction = 'rtl'; } catch (e) {}
-      ctx.fillText('لوحة الشرح', w - 16, 10);
-      ctx.fillStyle = '#222222';
-      ctx.font = 'bold 18px Cairo, sans-serif';
-      var lines = wrapText(ctx, text, w - 32);
-      var y = 36;
-      for (var i = 0; i < lines.length && y < h - 20; i++) { ctx.fillText(lines[i], w - 16, y); y += 26; }
+      var codeish = looksLikeCode(text);
+      var lines = wrapLines(text, 48);
+      var svg = '';
+      svg += '<rect x="0" y="0" width="640" height="220" rx="16" fill="#fffef6"/>';
+      svg += '<rect x="1" y="1" width="638" height="218" rx="15" fill="none" stroke="#d6c9a8" stroke-width="2"/>';
+      svg += '<rect x="0" y="0" width="640" height="34" rx="16" fill="#1f3864"/>';
+      svg += '<rect x="0" y="18" width="640" height="16" fill="#1f3864"/>';
+      svg += '<text x="624" y="22" text-anchor="end" font-family="Cairo, sans-serif" font-size="15" font-weight="800" fill="#fffef6">لوحة الشرح</text>';
+      svg += '<g transform="translate(12,8)"><path d="M2 18 L14 6 L18 10 L6 22 Z" fill="#c9a227" stroke="#7a4e28" stroke-width="1"/><circle cx="16" cy="4" r="2" fill="#c0501f"/></g>';
+      if (codeish) {
+        var bh = Math.min(160, 20 + lines.length * 22);
+        svg += '<rect x="16" y="46" width="608" height="' + bh + '" rx="10" fill="#1e1e2e"/>';
+        svg += '<text x="32" y="64" font-family="Cairo, sans-serif" font-size="12" fill="#8b949e">كود:</text>';
+        var y = 86;
+        for (var i = 0; i < lines.length && y < 200; i++) {
+          svg += '<text x="612" y="' + y + '" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="15" fill="#e6edf3" direction="ltr">' + svgEsc(lines[i]) + '</text>';
+          y += 22;
+        }
+      } else {
+        var y = 52;
+        for (var i = 0; i < lines.length && y < 200; i++) {
+          svg += '<text x="624" y="' + y + '" text-anchor="end" font-family="Cairo, sans-serif" font-size="18" font-weight="700" fill="#222222">' + svgEsc(lines[i]) + '</text>';
+          y += 26;
+        }
+        svg += '<line x1="16" y1="205" x2="624" y2="205" stroke="#d6c9a8" stroke-width="1" stroke-dasharray="4 4"/>';
+      }
+      wb.innerHTML = svg;
     }
     function paintPlay() { btnPlay.textContent = st.playing ? '⏸ إيقاف' : '▶ تشغيل الشرح'; }
     function stop() { st.playing = false; audio.pause(); if (raf) { cancelAnimationFrame(raf); raf = null; } paintPlay(); }
