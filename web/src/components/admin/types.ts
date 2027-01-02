@@ -170,6 +170,12 @@ export function saveErrorText(code: string): string {
       return "كلمة السر شائعة جدًا. اختر كلمة أقوى.";
     case "RESET_FAILED":
       return "تعذّر تغيير كلمة السر. حاول مرة أخرى.";
+    case "FILE_TOO_LARGE":
+      return "حجم الملف أكبر من 2 ميجابايت.";
+    case "INVALID_FILE":
+      return "الملف ليس صفحة HTML صحيحة.";
+    case "FILE_NOT_FOUND":
+      return "لم يُعثر على الملف المرفوع. أعد المحاولة.";
     case "FORBIDDEN":
     case "NOT_SIGNED_IN":
       return "هذه العملية للمدير فقط.";

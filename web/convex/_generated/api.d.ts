@@ -14,6 +14,7 @@ import type * as analytics from "../analytics.js";
 import type * as auth from "../auth.js";
 import type * as billing from "../billing.js";
 import type * as discounts from "../discounts.js";
+import type * as embeds from "../embeds.js";
 import type * as learning from "../learning.js";
 import type * as phone from "../phone.js";
 import type * as progress from "../progress.js";
@@ -34,6 +35,7 @@ declare const fullApi: ApiFromModules<{
   auth: typeof auth;
   billing: typeof billing;
   discounts: typeof discounts;
+  embeds: typeof embeds;
   learning: typeof learning;
   phone: typeof phone;
   progress: typeof progress;

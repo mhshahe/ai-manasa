@@ -47,7 +47,7 @@ export const getPricing = query({
 });
 
 // صلاحية الوصول لدرس واختباره للمستخدم الحالي (أو الزائر) — منطق مشترك.
-async function accessFor(ctx: QueryCtx, slug: string) {
+export async function accessFor(ctx: QueryCtx, slug: string) {
   {
     const settings = await settingsFor(ctx);
     const userId = await getAuthUserId(ctx);

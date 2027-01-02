@@ -190,6 +190,18 @@ export default defineSchema({
     updatedAt: v.number(),
   }).index("by_code", ["code"]),
 
+  // محتوى HTML يرفعه المدير (شرح إضافي أو اختبار إضافي) ويُربط بدرس ويُعرض داخل إطار.
+  lessonEmbeds: defineTable({
+    lessonSlug: v.string(),
+    kind: v.union(v.literal("explanation"), v.literal("quiz")),
+    title: v.string(),
+    fileId: v.id("_storage"),
+    order: v.number(),
+    active: v.boolean(),
+    createdAt: v.number(),
+    updatedAt: v.number(),
+  }).index("by_lesson", ["lessonSlug"]),
+
   // سجل العمليات الإدارية.
   auditLog: defineTable({
     adminId: v.id("users"),

@@ -47,6 +47,45 @@ export async function checkLessonsServer(
   return out;
 }
 
+export type LessonEmbedItem = { _id: string; title: string; url: string };
+export type LessonEmbeds = { explanation: LessonEmbedItem[]; quiz: LessonEmbedItem[] };
+
+// جلب المحتوى الإضافي (HTML) لدرس من Convex — الاستعلام نفسه يفحص صلاحية الوصول.
+export async function getLessonEmbedsServer(
+  slug: string,
+  token: string | null,
+): Promise<LessonEmbeds> {
+  const empty: LessonEmbeds = { explanation: [], quiz: [] };
+  if (!CONVEX_URL) return empty;
+  try {
+    const res = await fetch(`${CONVEX_URL}/api/query`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        ...(token ? { Authorization: `Bearer ${token}` } : {}),
+      },
+      body: JSON.stringify({
+        path: "embeds:listForLesson",
+        args: { lessonSlug: slug },
+        format: "json",
+      }),
+      cache: "no-store",
+    });
+    if (!res.ok) return empty;
+    const data = (await res.json()) as {
+      status?: string;
+      value?: { explanation?: LessonEmbedItem[]; quiz?: LessonEmbedItem[] };
+    };
+    if (data.status !== "success" || !data.value) return empty;
+    return {
+      explanation: Array.isArray(data.value.explanation) ? data.value.explanation : [],
+      quiz: Array.isArray(data.value.quiz) ? data.value.quiz : [],
+    };
+  } catch {
+    return empty;
+  }
+}
+
 export function tokenFromRequest(req: Request): string | null {
   const auth = req.headers.get("authorization");
   if (auth?.startsWith("Bearer ")) return auth.slice(7);

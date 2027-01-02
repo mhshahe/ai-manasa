@@ -1,6 +1,10 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { getLessonContent } from "@/generated/lessons";
-import { checkLessonsServer, tokenFromRequest } from "@/lib/lesson-access-server";
+import {
+  checkLessonsServer,
+  getLessonEmbedsServer,
+  tokenFromRequest,
+} from "@/lib/lesson-access-server";
 
 // تقديم محتوى الدرس (النص + الشرح التفاعلي + الأسئلة) بعد التحقق من الصلاحية على الخادم.
 // نص الدرس لا يُضمَّن في صفحة HTML؛ لا يصل للواجهة إلا بعد فحص billing.checkLesson
@@ -20,7 +24,11 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ code: strin
     return NextResponse.json({ error: "NOT_FOUND" }, { status: 404 });
   }
 
-  const accessMap = await checkLessonsServer([code], tokenFromRequest(req));
+  const token = tokenFromRequest(req);
+  const [accessMap, embeds] = await Promise.all([
+    checkLessonsServer([code], token),
+    getLessonEmbedsServer(code, token),
+  ]);
   const access = accessMap.get(code) ?? { lesson: false, quiz: false };
 
   const quizCount =
@@ -35,6 +43,7 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ code: strin
       explanationHtml: access.lesson ? c.explanationHtml : null,
       interactive: access.lesson ? c.interactive : null,
       quiz: access.quiz ? c.quiz : null,
+      embeds,
     },
     { headers: { "Cache-Control": "no-store" } },
   );

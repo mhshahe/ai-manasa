@@ -20,6 +20,7 @@ import { AuditPanel } from "@/components/admin/audit-panel";
 import { AnalyticsPanel } from "@/components/admin/analytics-panel";
 import { DiscountsPanel } from "@/components/admin/discounts-panel";
 import { AlertsPanel } from "@/components/admin/alerts-panel";
+import { EmbedsPanel } from "@/components/admin/embeds-panel";
 import type { Overview } from "@/components/admin/types";
 
 export default function AdminPage() {
@@ -55,6 +56,7 @@ type Tab =
   | "plans"
   | "discounts"
   | "students"
+  | "embeds"
   | "audit"
   | "settings";
 
@@ -94,6 +96,7 @@ function AdminPanel() {
     { id: "plans", label: "الباقات والأسعار" },
     { id: "discounts", label: "أكواد الخصم" },
     { id: "students", label: "الطلاب", badge: data.stats.pendingResets },
+    { id: "embeds", label: "محتوى إضافي (HTML)" },
     { id: "audit", label: "سجل العمليات" },
     { id: "settings", label: "الإعدادات" },
   ];
@@ -181,6 +184,7 @@ function AdminPanel() {
       {tab === "plans" ? <PlansPanel plans={data.plans} /> : null}
       {tab === "discounts" ? <DiscountsPanel overview={data} /> : null}
       {tab === "students" ? <StudentsPanel overview={data} /> : null}
+      {tab === "embeds" ? <EmbedsPanel /> : null}
       {tab === "audit" ? <AuditPanel rows={data.auditLog} /> : null}
       {tab === "settings" ? (
         <>

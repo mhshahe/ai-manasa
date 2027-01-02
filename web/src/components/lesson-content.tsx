@@ -9,7 +9,11 @@ import { LessonTabs, type LessonTab } from "@/components/lesson-tabs";
 import { LessonViewer } from "@/components/lesson-viewer";
 import { LessonQuiz } from "@/components/lesson-quiz";
 import { LockCard } from "@/components/lesson-access";
+import { EmbedFrame } from "@/components/embed-frame";
 import type { InteractivePage, LessonQuiz as LessonQuizData } from "@/generated/lessons";
+
+type LessonEmbedItem = { _id: string; title: string; url: string };
+type LessonEmbeds = { explanation: LessonEmbedItem[]; quiz: LessonEmbedItem[] };
 
 // محتوى الدرس (النص + الشرح التفاعلي + الأسئلة) يُجلب من /api/lesson/[code]
 // بعد فحص الصلاحية على الخادم — فلا يُرسل نص الدرس المحمي مع صفحة HTML.
@@ -21,6 +25,7 @@ type LessonData = {
   explanationHtml: string | null;
   interactive: { pages: InteractivePage[] } | null;
   quiz: LessonQuizData | null;
+  embeds?: LessonEmbeds;
 };
 
 type TrackEvent = (args: {
@@ -150,6 +155,8 @@ function ContentBody({
     );
   }
 
+  const extraExplain = data.embeds?.explanation ?? [];
+  const extraQuiz = data.embeds?.quiz ?? [];
   const tabs: LessonTab[] = [];
   if (data.lesson && data.explanationHtml !== null) {
     tabs.push({
@@ -180,6 +187,23 @@ function ContentBody({
         content: <LessonViewer pages={data.interactive.pages} code={code} title={title} />,
       });
     }
+    if (extraExplain.length > 0) {
+      tabs.push({
+        id: "extra-explain",
+        label: "شرح إضافي",
+        badge: `${extraExplain.length}`,
+        content: (
+          <div className="space-y-4">
+            <p className="rounded-2xl border border-line bg-white/70 p-3 text-xs leading-6 text-muted">
+              محتوى إضافي مرفوع كملف HTML ويُعرض داخل إطار معزول.
+            </p>
+            {extraExplain.map((item) => (
+              <EmbedFrame key={item._id} title={item.title} url={item.url} />
+            ))}
+          </div>
+        ),
+      });
+    }
   }
   if (data.quizCount > 0) {
     tabs.push({
@@ -190,6 +214,23 @@ function ContentBody({
         <LessonQuiz quiz={data.quiz} code={code} />
       ) : (
         <LockCard code={code} kind="quiz" signedIn={signedIn} />
+      ),
+    });
+  }
+  if (extraQuiz.length > 0) {
+    tabs.push({
+      id: "extra-quiz",
+      label: "اختبارات إضافية",
+      badge: `${extraQuiz.length}`,
+      content: (
+        <div className="space-y-4">
+          <p className="rounded-2xl border border-line bg-white/70 p-3 text-xs leading-6 text-muted">
+            اختبارات إضافية للتدريب — لا تُسجَّل نتيجتها في تقدمك.
+          </p>
+          {extraQuiz.map((item) => (
+            <EmbedFrame key={item._id} title={item.title} url={item.url} />
+          ))}
+        </div>
       ),
     });
   }
